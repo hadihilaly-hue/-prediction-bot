@@ -113,14 +113,19 @@ jobs:
           PBOT_SHARP_LANE: ${{ vars.PBOT_SHARP_LANE || 'paper' }}
           PBOT_SHARP_LANE_BANDS: ${{ vars.PBOT_SHARP_LANE_BANDS || 'longshot,main' }}
           PBOT_SHARP_LANE_MAX_DAILY_LOSS: ${{ vars.PBOT_SHARP_LANE_MAX_DAILY_LOSS || '50' }}
+          # Edge the sharp lane needs after fees: to buy at the ask now (TAKE) or to rest
+          # an order (MIN). 0.5c each since 2026-11-28 (code default 1c).
+          PBOT_SHARP_LANE_TAKE_EDGE: ${{ vars.PBOT_SHARP_LANE_TAKE_EDGE || '0.005' }}
+          PBOT_SHARP_LANE_MIN_EDGE: ${{ vars.PBOT_SHARP_LANE_MIN_EDGE || '0.005' }}
           PBOT_KALSHI_API_BASE: https://api.elections.kalshi.com/trade-api/v2
           PBOT_PAPER_DB_PATH: ledger/paper.sqlite
           # v1 strategies only (book_scanner and the sportsbook_arb/underdog_value
           # shadows). The v3 threshold is PBOT_V2_MIN_NET_EDGE below.
           PBOT_MIN_EDGE: "0.01"
           # Net edge after the taker fee that v2/v3 require (doubled below 40c, see
-          # PBOT_V3_LOW_PRICE_THRESHOLD_MULTIPLIER in config.py).
-          PBOT_V2_MIN_NET_EDGE: ${{ vars.PBOT_V2_MIN_NET_EDGE || '0.02' }}
+          # PBOT_V3_LOW_PRICE_THRESHOLD_MULTIPLIER in config.py). 0.5c since 2026-11-28
+          # (was 2c; code default 2c).
+          PBOT_V2_MIN_NET_EDGE: ${{ vars.PBOT_V2_MIN_NET_EDGE || '0.005' }}
           # DraftKings/FanDuel never set the fair; set the repo Variable to true to
           # let them act as the reference when no sharp book quotes (pre-v5 behavior).
           PBOT_V3_ALLOW_SOFT_REFERENCE: ${{ vars.PBOT_V3_ALLOW_SOFT_REFERENCE || 'false' }}
