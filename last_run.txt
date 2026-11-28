@@ -1,5 +1,1 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=3 cash=1559.28
- scanned=1120 signals=0 filled=0 orders_placed=0 settled=0 cash=1559.28
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-underdog lane daily loss limit hit: -64.57 <= -50.00
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=4 cash=1559.28
