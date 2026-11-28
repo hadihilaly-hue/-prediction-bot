@@ -34,6 +34,13 @@ def test_prefix_token_normalization_keeps_parenthetical_tokens() -> None:
     assert alias_builder._prefix_tokens("Texas A&M") == ["texas", "a", "m"]
 
 
+def test_prefix_tokens_read_bare_st_as_state_on_both_sides() -> None:
+    kalshi = alias_builder._prefix_tokens("Appalachian St.")
+    odds = alias_builder._prefix_tokens("Appalachian St Mountaineers")
+    assert odds[: len(kalshi)] == kalshi == ["appalachian", "state"]
+    assert alias_builder._prefix_tokens("Ball State Cardinals")[:2] == ["ball", "state"]
+
+
 def test_alias_proposal_requires_both_legs_and_unique_date_pairing() -> None:
     kalshi = {
         "KXNFLGAME": [
@@ -463,3 +470,115 @@ def test_report_includes_unmatched_mappings_and_credits() -> None:
     assert "LAC" in text
     assert "Los Angeles Chargers" in text
     assert "x-requests-last=0" in text
+
+
+def _ncaab_event(ticker: str, legs: list[tuple[str, str]]) -> dict[str, object]:
+    return {
+        "event_ticker": ticker,
+        "markets": [{"ticker": f"{ticker}-{code}", "yes_sub_title": name} for code, name in legs],
+    }
+
+
+def test_prefix_pairing_runs_without_participants_list(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    # The CI run passes no /participants list; event names must feed the prefix pass.
+    monkeypatch.setattr(alias_builder, "_market_team", lambda name, rules, candidates: None)
+    ticker = "KXNCAAMBGAME-26NOV29ALSTAMCC"
+    kalshi = {
+        "KXNCAAMBGAME": [
+            _ncaab_event(ticker, [("ALST", "Alabama St."), ("AMCC", "Texas A&M-Corpus Christi")])
+        ]
+    }
+    odds = {
+        "basketball_ncaab": [
+            {
+                "home_team": "Alabama State Hornets",
+                "away_team": "Texas A&M-Corpus Christi Islanders",
+                "commence_time": "2026-11-29T20:00:00Z",
+            },
+            {
+                "home_team": "Alabama A&M Bulldogs",
+                "away_team": "Grambling St Tigers",
+                "commence_time": "2026-11-29T22:00:00Z",
+            },
+        ]
+    }
+
+    proposal, report = build_alias_proposal(kalshi, odds, None, {"KXNCAAMBGAME"})
+
+    teams = proposal["basketball_ncaab"]
+    assert teams["alabama-state-hornets"]["kalshi_codes"] == ["ALST"]
+    assert teams["texas-a-m-corpus-christi-islanders"]["kalshi_codes"] == ["AMCC"]
+    assert "ALST" not in report["basketball_ncaab"]["codes_unmatched"]
+
+
+def test_prefix_fallback_without_participants_still_needs_a_unique_game(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    # Unmapped codes: "Zeta" prefixes two Odds names that both meet "Omega" that day.
+    monkeypatch.setattr(alias_builder, "_market_team", lambda name, rules, candidates: None)
+    ticker = "KXNCAAMBGAME-26NOV29QXAQXB"
+    kalshi = {"KXNCAAMBGAME": [_ncaab_event(ticker, [("QXA", "Zeta"), ("QXB", "Omega")])]}
+    odds = {
+        "basketball_ncaab": [
+            {
+                "home_team": "Zeta Owls",
+                "away_team": "Omega Hawks",
+                "commence_time": "2026-11-29T20:00:00Z",
+            },
+            {
+                "home_team": "Zeta State Bears",
+                "away_team": "Omega Hawks",
+                "commence_time": "2026-11-29T23:00:00Z",
+            },
+        ]
+    }
+
+    proposal, report = build_alias_proposal(kalshi, odds, None, {"KXNCAAMBGAME"})
+
+    assert {"QXA", "QXB"} <= set(report["basketball_ncaab"]["codes_unmatched"])
+    assert all(
+        not {"QXA", "QXB"} & set(t["kalshi_codes"]) for t in proposal["basketball_ncaab"].values()
+    )
+
+
+def test_prefix_fallback_without_participants_needs_both_legs(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    monkeypatch.setattr(alias_builder, "_market_team", lambda name, rules, candidates: None)
+    ticker = "KXNCAAMBGAME-26NOV29ALSTZZZ"
+    kalshi = {"KXNCAAMBGAME": [_ncaab_event(ticker, [("ALST", "Alabama St."), ("ZZZ", "Nowhere")])]}
+    odds = {
+        "basketball_ncaab": [
+            {
+                "home_team": "Alabama State Hornets",
+                "away_team": "Jackson State Tigers",
+                "commence_time": "2026-11-29T20:00:00Z",
+            }
+        ]
+    }
+
+    proposal, report = build_alias_proposal(kalshi, odds, None, {"KXNCAAMBGAME"})
+
+    assert "ALST" in report["basketball_ncaab"]["codes_unmatched"]
+    assert all("ALST" not in t["kalshi_codes"] for t in proposal["basketball_ncaab"].values())
+
+
+def test_prefix_pairing_matches_odds_st_abbreviation(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    monkeypatch.setattr(alias_builder, "_market_team", lambda name, rules, candidates: None)
+    ticker = "KXNCAAMBGAME-26NOV29QXCQXD"
+    kalshi = {"KXNCAAMBGAME": [_ncaab_event(ticker, [("QXC", "Zeta St."), ("QXD", "Omega")])]}
+    odds = {
+        "basketball_ncaab": [
+            {
+                "home_team": "Zeta St Owls",
+                "away_team": "Omega Hawks",
+                "commence_time": "2026-11-29T20:00:00Z",
+            },
+            {
+                "home_team": "Zeta Tigers",
+                "away_team": "Delta Rams",
+                "commence_time": "2026-11-29T20:00:00Z",
+            },
+        ]
+    }
+
+    proposal, _ = build_alias_proposal(kalshi, odds, None, {"KXNCAAMBGAME"})
+
+    assert proposal["basketball_ncaab"]["zeta-st-owls"]["kalshi_codes"] == ["QXC"]
+    assert proposal["basketball_ncaab"]["omega-hawks"]["kalshi_codes"] == ["QXD"]

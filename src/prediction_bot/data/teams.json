@@ -2760,6 +2760,17 @@
       "odds_names": [
         "Yale University Bulldogs"
       ]
+    },
+    "louisiana-ragin-cajuns": {
+      "kalshi_codes": [
+        "ULL"
+      ],
+      "kalshi_names": [
+        "Louisiana"
+      ],
+      "odds_names": [
+        "Louisiana Ragin Cajuns"
+      ]
     }
   },
   "americanfootball_nfl": {
