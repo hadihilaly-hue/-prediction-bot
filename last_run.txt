@@ -1,48 +1,13 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=1 cash=1478.67
- scanned=1260 signals=0 filled=0 orders_placed=10 settled=0 cash=1478.67
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=2 cash=1478.67
+ scanned=1253 signals=0 filled=0 orders_placed=1 settled=0 cash=1478.67
 underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
-sharp lane: orders_placed=10 bought_at_ask=0 pulled=0 
-skipped=[sharp_lane_edge=38, sharp_lane_game=10, sharp_lane_held=2]
+sharp lane: orders_placed=1 bought_at_ask=0 pulled=1 
+skipped=[sharp_lane_edge=36, sharp_lane_game=9, sharp_lane_held=2, 
+sharp_lane_resting=7]
 ┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
 ┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.8400 │ 0.8554 │ 0.0131 │ 11   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.5500 │ 0.5731 │ 0.0188 │ 18   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.3500 │ 0.3659 │ 0.0120 │ 28   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.5700 │ 0.5857 │ 0.0114 │ 17   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.3900 │ 0.4067 │ 0.0126 │ 25   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.4700 │ 0.4934 │ 0.0190 │ 21   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.7100 │ 0.7267 │ 0.0131 │ 14   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.7100 │ 0.7323 │ 0.0187 │ 14   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.2700 │ 0.2867 │ 0.0133 │ 37   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.8200 │ 0.8376 │ 0.0150 │ 12   │ sharp     │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.5800 │ 0.6001 │ 0.0159 │ 17   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
