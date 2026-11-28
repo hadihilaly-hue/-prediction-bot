@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-28 17:27 UTC. Cash **$1478.67** (started $1000.00), realized PnL **$691.65**, fees $79.78, settled 119, wins 39, open positions 13.
+Updated 2026-11-28 17:48 UTC. Cash **$1478.67** (started $1000.00), realized PnL **$691.65**, fees $79.78, settled 119, wins 39, open positions 13.
 
 Brier (lower is better): strategy 0.2214 vs market price 0.2235.
 
@@ -46,6 +46,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-28 17:48 | sharp\_lane | KXNCAAFGAME-26NOV28UTEPNIU-UTEP — NO: Kalshi says 65%, we say 67%; placed order at 65¢ | no | 0.6500 | 0.6665 | +0.0125 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UTEPNIU-UTEP |
+| 2026-11-28 17:48 | sharp\_lane | KXNCAAFGAME-26NOV28ORSTFRES-FRES — NO: Kalshi says 45%, we say 46%; placed order at 45¢ | no | 0.4500 | 0.4645 | +0.0102 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28ORSTFRES-FRES |
 | 2026-11-28 17:18 | sharp\_lane | Washington St. wins — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.6001 | +0.0159 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SDSUWSU-WSU |
 | 2026-11-28 16:48 | sharp\_lane | Washington wins — NO: Kalshi says 82%, we say 84%; placed order at 82¢ | no | 0.8200 | 0.8376 | +0.0150 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28WASHORE-WASH |
 | 2026-11-28 16:48 | sharp\_lane | Texas St. wins — NO: Kalshi says 27%, we say 29%; placed order at 27¢ | no | 0.2700 | 0.2867 | +0.0133 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28TXSTUSU-TXST |
