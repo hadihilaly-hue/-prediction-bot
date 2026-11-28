@@ -6,7 +6,7 @@ them as `polymarket_names` in `teams.json` once checked.
 
 ## Unresolved Polymarket names
 
-- `1. FC Union Berlin` (22 events)
+- `1. FC Union Berlin` (19 events)
 - `1. FSV Mainz 05` (15 events)
 - `AEK` (49 events)
 - `AFC Bournemouth` (96 events)
@@ -25,12 +25,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Aston Villa FC` (124 events)
 - `Athletic Club` (15 events)
 - `Austin Peay` (57 events)
-- `BV Borussia 09 Dortmund` (71 events)
+- `BV Borussia 09 Dortmund` (68 events)
 - `Ball State` (39 events)
-- `Bayer 04 Leverkusen` (22 events)
+- `Bayer 04 Leverkusen` (19 events)
 - `Bethune-Cookman` (27 events)
 - `Boise State` (60 events)
-- `Borussia Mönchengladbach` (12 events)
+- `Borussia Mönchengladbach` (9 events)
 - `Brentford FC` (65 events)
 - `Brighton & Hove Albion FC` (86 events)
 - `Brown` (26 events)
@@ -198,10 +198,10 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Rhode Island` (26 events)
 - `Richmond` (17 events)
 - `Robert Morris` (17 events)
-- `SC Paderborn 07` (22 events)
+- `SC Paderborn 07` (19 events)
 - `SK Slavia Praha` (55 events)
 - `SSC Napoli` (49 events)
-- `SV 07 Elversberg` (22 events)
+- `SV 07 Elversberg` (19 events)
 - `SV Werder Bremen` (5 events)
 - `Sacramento State` (22 events)
 - `Sacred Heart` (17 events)
@@ -228,7 +228,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Stonehill` (17 events)
 - `Stony Brook` (17 events)
 - `Sunderland AFC` (96 events)
-- `TSG 1899 Hoffenheim` (22 events)
+- `TSG 1899 Hoffenheim` (19 events)
 - `Tarleton State` (28 events)
 - `Temple` (4 events)
 - `Tennessee State` (26 events)
@@ -284,9 +284,9 @@ them as `polymarket_names` in `teams.json` once checked.
 | Kalshi event | Reason | Days seen | Last seen |
 |---|---|---:|---|
 | `KXBUNDESLIGAGAME-26NOV20BMUKOE` | no_market | 5 | 2026-11-20T00:17 |
-| `KXBUNDESLIGAGAME-26NOV21SGETSG` | no_market | 4 | 2026-11-17T00:07 |
-| `KXBUNDESLIGAGAME-26NOV21SVESCF` | no_market | 4 | 2026-11-17T00:07 |
-| `KXBUNDESLIGAGAME-26NOV21UNIRBL` | no_market | 4 | 2026-11-17T00:07 |
+| `KXBUNDESLIGAGAME-26NOV21SGETSG` | no_market | 3 | 2026-11-17T00:07 |
+| `KXBUNDESLIGAGAME-26NOV21SVESCF` | no_market | 3 | 2026-11-17T00:07 |
+| `KXBUNDESLIGAGAME-26NOV21UNIRBL` | no_market | 3 | 2026-11-17T00:07 |
 | `KXBUNDESLIGAGAME-26NOV22FCAM05` | no_market | 5 | 2026-11-22T08:47 |
 | `KXBUNDESLIGAGAME-26NOV28KOESVE` | no_market | 5 | 2026-11-26T00:17 |
 | `KXBUNDESLIGAGAME-26NOV28M05UNI` | no_market | 5 | 2026-11-26T00:17 |
