@@ -50,11 +50,11 @@ both, or in a band switched off with `PBOT_SHARP_LANE_BANDS`, is not entered.
 
 Per candidate:
 
-1. **Taker.** If fair - ask - taker fee >= `PBOT_SHARP_LANE_TAKE_EDGE` (0.01): filled at
+1. **Taker.** If fair - ask - taker fee >= `PBOT_SHARP_LANE_TAKE_EDGE` (0.005): filled at
    the ask now, tagged `taker`, `rule_ask`.
 2. **Maker.** Otherwise the practice book's price: bid + 1c when the spread is 2c or more
    (`rule_bid_plus_1`), the bid when it is 1c (`rule_at_bid`). If fair - that price -
-   maker fee >= `PBOT_SHARP_LANE_MIN_EDGE` (0.01): a resting paper order, tagged `maker`.
+   maker fee >= `PBOT_SHARP_LANE_MIN_EDGE` (0.005): a resting paper order, tagged `maker`.
 3. Otherwise a `sharp_lane_edge` block.
 
 Fees in the edge test are the unrounded per-contract rate of the series' schedule; the fee
