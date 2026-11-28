@@ -7,7 +7,7 @@ them as `polymarket_names` in `teams.json` once checked.
 ## Unresolved Polymarket names
 
 - `1. FC Union Berlin` (19 events)
-- `1. FSV Mainz 05` (15 events)
+- `1. FSV Mainz 05` (14 events)
 - `AEK` (49 events)
 - `AFC Bournemouth` (96 events)
 - `AJ Auxerre` (8 events)
@@ -73,7 +73,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Eastern Washington` (31 events)
 - `Elon` (26 events)
 - `Everton FC` (79 events)
-- `FC Augsburg` (15 events)
+- `FC Augsburg` (14 events)
 - `FC Barcelona` (80 events)
 - `FC Bayern München` (70 events)
 - `FC Internazionale Milano` (55 events)
@@ -97,7 +97,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Georgia State` (76 events)
 - `Getafe CF` (5 events)
 - `Grambling State` (48 events)
-- `Hamburger SV` (15 events)
+- `Hamburger SV` (14 events)
 - `Hampton` (17 events)
 - `Harvard` (43 events)
 - `Holy Cross` (17 events)
@@ -202,7 +202,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `SK Slavia Praha` (55 events)
 - `SSC Napoli` (49 events)
 - `SV 07 Elversberg` (19 events)
-- `SV Werder Bremen` (5 events)
+- `SV Werder Bremen` (4 events)
 - `Sacramento State` (22 events)
 - `Sacred Heart` (17 events)
 - `Samford` (27 events)
@@ -287,7 +287,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXBUNDESLIGAGAME-26NOV21SGETSG` | no_market | 3 | 2026-11-17T00:07 |
 | `KXBUNDESLIGAGAME-26NOV21SVESCF` | no_market | 3 | 2026-11-17T00:07 |
 | `KXBUNDESLIGAGAME-26NOV21UNIRBL` | no_market | 3 | 2026-11-17T00:07 |
-| `KXBUNDESLIGAGAME-26NOV22FCAM05` | no_market | 5 | 2026-11-22T08:47 |
+| `KXBUNDESLIGAGAME-26NOV22FCAM05` | no_market | 4 | 2026-11-22T08:47 |
 | `KXBUNDESLIGAGAME-26NOV28KOESVE` | no_market | 5 | 2026-11-26T00:17 |
 | `KXBUNDESLIGAGAME-26NOV28M05UNI` | no_market | 5 | 2026-11-26T00:17 |
 | `KXBUNDESLIGAGAME-26NOV29BVBLEV` | no_market | 5 | 2026-11-26T00:17 |
