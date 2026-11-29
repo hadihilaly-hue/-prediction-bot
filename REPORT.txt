@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1664.42 │
-│ open positions       │       9 │
-│ open cost            │  142.43 │
-│ settled fills        │     126 │
-│ wins                 │      42 │
-│ realized pnl         │  806.85 │
+│ cash                 │ 1677.42 │
+│ open positions       │       8 │
+│ open cost            │  133.02 │
+│ settled fills        │     127 │
+│ wins                 │      43 │
+│ realized pnl         │  810.44 │
 │ fees paid            │   80.00 │
-│ brier (strategy)     │  0.2254 │
-│ brier (market price) │  0.2280 │
+│ brier (strategy)     │  0.2251 │
+│ brier (market price) │  0.2278 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │       6 │    5 │        35.36 │  0.34 │ 0.2803 │       0.2878 │
+│ sharp_lane   │       7 │    6 │        38.95 │  0.34 │ 0.2567 │       0.2646 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  2.49 │ 0.2977 │       0.2760 │
 │ underdog_va… │      53 │   16 │       629.38 │ 35.08 │ 0.2478 │       0.2528 │
@@ -31,7 +31,7 @@
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    3 │      59 │   19 │       525.47 │ 0.1954 │       0.2024 │
+│ KXNCAAFGAME   │    2 │      60 │   20 │       529.06 │ 0.1951 │       0.2021 │
 │ KXNFLGAME     │    4 │      32 │    7 │      -361.60 │ 0.2009 │       0.1835 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
@@ -53,9 +53,6 @@
 │ Boise St.    │ San Diego    │ no   │ 100   │ 12.19 │ 0.149    │ KXNCAAFGAME… │
 │ does NOT win │ St. vs Boise │      │       │       │          │              │
 │              │ St. (Dec 4)  │      │       │       │          │              │
-│ Arizona St.  │ Arizona St.  │ no   │ 13    │ 9.41  │ 0.740    │ KXNCAAFGAME… │
-│ does NOT win │ vs Arizona   │      │       │       │          │              │
-│              │ (Nov 28)     │      │       │       │          │              │
 │ Texas St.    │ Texas St. vs │ no   │ 37    │ 10.12 │ 0.287    │ KXNCAAFGAME… │
 │ does NOT win │ Utah St.     │      │       │       │          │              │
 │              │ (Nov 28)     │      │       │       │          │              │
