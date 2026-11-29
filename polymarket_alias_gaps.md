@@ -31,7 +31,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Bethune-Cookman` (27 events)
 - `Boise State` (62 events)
 - `Borussia Mönchengladbach` (6 events)
-- `Brentford FC` (73 events)
+- `Brentford FC` (72 events)
 - `Brighton & Hove Albion FC` (98 events)
 - `Brown` (26 events)
 - `Bryant` (26 events)
@@ -72,7 +72,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Eastern Kentucky` (26 events)
 - `Eastern Washington` (28 events)
 - `Elon` (26 events)
-- `Everton FC` (92 events)
+- `Everton FC` (91 events)
 - `FC Augsburg` (13 events)
 - `FC Barcelona` (82 events)
 - `FC Bayern München` (70 events)
@@ -309,7 +309,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26NOV21TOTIPS` | no_market | 1 | 2026-11-16T00:07 |
 | `KXEPLGAME-26NOV22HULBRI` | no_market | 1 | 2026-11-16T00:07 |
 | `KXEPLGAME-26NOV22LFCMUN` | no_market | 1 | 2026-11-16T00:07 |
-| `KXEPLGAME-26NOV23BREEVE` | no_market | 4 | 2026-11-23T00:07 |
+| `KXEPLGAME-26NOV23BREEVE` | no_market | 3 | 2026-11-23T00:07 |
 | `KXEPLGAME-26NOV27NFOCFC` | no_market | 6 | 2026-11-27T00:17 |
 | `KXEPLGAME-26NOV28IPSAVL` | no_market | 7 | 2026-11-28T00:17 |
 | `KXEPLGAME-26NOV28LEECOV` | no_market | 7 | 2026-11-28T00:17 |
