@@ -66,6 +66,17 @@
         "Alabama State Hornets"
       ]
     },
+    "albany": {
+      "kalshi_codes": [
+        "ALBY"
+      ],
+      "kalshi_names": [
+        "University at Albany"
+      ],
+      "odds_names": [
+        "Albany"
+      ]
+    },
     "alcorn-state-braves": {
       "kalshi_codes": [
         "ALCN"
@@ -1144,6 +1155,17 @@
         "LIU Sharks"
       ]
     },
+    "louisiana-ragin-cajuns": {
+      "kalshi_codes": [
+        "ULL"
+      ],
+      "kalshi_names": [
+        "Louisiana"
+      ],
+      "odds_names": [
+        "Louisiana Ragin Cajuns"
+      ]
+    },
     "louisiana-tech-bulldogs": {
       "kalshi_codes": [
         "LT"
@@ -1276,17 +1298,6 @@
         "Merrimack Warriors"
       ]
     },
-    "miami-oh-redhawks": {
-      "kalshi_codes": [
-        "MOH"
-      ],
-      "kalshi_names": [
-        "Miami (OH)"
-      ],
-      "odds_names": [
-        "Miami (OH) RedHawks"
-      ]
-    },
     "miami-hurricanes": {
       "kalshi_codes": [
         "MIA"
@@ -1296,6 +1307,17 @@
       ],
       "odds_names": [
         "Miami Hurricanes"
+      ]
+    },
+    "miami-oh-redhawks": {
+      "kalshi_codes": [
+        "MOH"
+      ],
+      "kalshi_names": [
+        "Miami (OH)"
+      ],
+      "odds_names": [
+        "Miami (OH) RedHawks"
       ]
     },
     "michigan-state-spartans": {
@@ -1395,6 +1417,17 @@
       ],
       "odds_names": [
         "Monmouth Hawks"
+      ]
+    },
+    "montana-grizzlies": {
+      "kalshi_codes": [
+        "MONT"
+      ],
+      "kalshi_names": [
+        "Montana"
+      ],
+      "odds_names": [
+        "Montana Grizzlies"
       ]
     },
     "montana-state-bobcats": {
@@ -1595,6 +1628,17 @@
         "North Carolina Tar Heels"
       ]
     },
+    "north-dakota-fighting-hawks": {
+      "kalshi_codes": [
+        "UND"
+      ],
+      "kalshi_names": [
+        "North Dakota"
+      ],
+      "odds_names": [
+        "North Dakota Fighting Hawks"
+      ]
+    },
     "north-dakota-state-bison": {
       "kalshi_codes": [
         "NDSU"
@@ -1793,6 +1837,17 @@
         "Penn State Nittany Lions"
       ]
     },
+    "pittsburgh-panthers": {
+      "kalshi_codes": [
+        "PITT"
+      ],
+      "kalshi_names": [
+        "Pittsburgh"
+      ],
+      "odds_names": [
+        "Pittsburgh Panthers"
+      ]
+    },
     "portland-state-vikings": {
       "kalshi_codes": [
         "PRST"
@@ -1958,6 +2013,17 @@
         "San Diego State Aztecs"
       ]
     },
+    "san-diego-toreros": {
+      "kalshi_codes": [
+        "USD"
+      ],
+      "kalshi_names": [
+        "San Diego"
+      ],
+      "odds_names": [
+        "San Diego Toreros"
+      ]
+    },
     "san-jose-state-spartans": {
       "kalshi_codes": [
         "SJSU"
@@ -2013,6 +2079,17 @@
         "South Carolina State Bulldogs"
       ]
     },
+    "south-dakota-coyotes": {
+      "kalshi_codes": [
+        "SDAK"
+      ],
+      "kalshi_names": [
+        "South Dakota"
+      ],
+      "odds_names": [
+        "South Dakota Coyotes"
+      ]
+    },
     "south-dakota-state-jackrabbits": {
       "kalshi_codes": [
         "SDST"
@@ -2066,6 +2143,17 @@
       ],
       "odds_names": [
         "Southern Illinois Salukis"
+      ]
+    },
+    "southern-mississippi-golden-eagles": {
+      "kalshi_codes": [
+        "USM"
+      ],
+      "kalshi_names": [
+        "Southern Miss"
+      ],
+      "odds_names": [
+        "Southern Mississippi Golden Eagles"
       ]
     },
     "southern-university-jaguars": {
@@ -2398,6 +2486,17 @@
         "UConn Huskies"
       ]
     },
+    "ul-monroe-warhawks": {
+      "kalshi_codes": [
+        "ULM"
+      ],
+      "kalshi_names": [
+        "Louisiana-Monroe"
+      ],
+      "odds_names": [
+        "UL Monroe Warhawks"
+      ]
+    },
     "umass-minutemen": {
       "kalshi_codes": [
         "MASS"
@@ -2429,6 +2528,17 @@
       ],
       "odds_names": [
         "USC Trojans"
+      ]
+    },
+    "ut-martin-skyhawks": {
+      "kalshi_codes": [
+        "UTM"
+      ],
+      "kalshi_names": [
+        "Tennessee-Martin"
+      ],
+      "odds_names": [
+        "UT Martin Skyhawks"
       ]
     },
     "ut-rio-grande-valley-vaqueros": {
@@ -2695,6 +2805,17 @@
         "Western Michigan Broncos"
       ]
     },
+    "william-and-mary-tribe": {
+      "kalshi_codes": [
+        "WM"
+      ],
+      "kalshi_names": [
+        "William & Mary"
+      ],
+      "odds_names": [
+        "William and Mary Tribe"
+      ]
+    },
     "wisconsin-badgers": {
       "kalshi_codes": [
         "WIS"
@@ -2726,28 +2847,6 @@
       ],
       "odds_names": [
         "Wyoming Cowboys"
-      ]
-    },
-    "albany": {
-      "kalshi_codes": [
-        "ALBY"
-      ],
-      "kalshi_names": [
-        "University at Albany"
-      ],
-      "odds_names": [
-        "Albany"
-      ]
-    },
-    "pittsburgh-panthers": {
-      "kalshi_codes": [
-        "PITT"
-      ],
-      "kalshi_names": [
-        "Pittsburgh"
-      ],
-      "odds_names": [
-        "Pittsburgh Panthers"
       ]
     },
     "yale-university-bulldogs": {
@@ -3888,6 +3987,17 @@
     }
   },
   "basketball_ncaab": {
+    "abilene-christian-wildcats": {
+      "kalshi_codes": [
+        "AC"
+      ],
+      "kalshi_names": [
+        "Abilene Christian"
+      ],
+      "odds_names": [
+        "Abilene Christian Wildcats"
+      ]
+    },
     "air-force-falcons": {
       "kalshi_codes": [
         "AFA"
@@ -3964,6 +4074,17 @@
       "odds_names": [
         "Alcorn St Braves",
         "Alcorn State Braves"
+      ]
+    },
+    "american-eagles": {
+      "kalshi_codes": [
+        "AMER"
+      ],
+      "kalshi_names": [
+        "American"
+      ],
+      "odds_names": [
+        "American Eagles"
       ]
     },
     "appalachian-st-mountaineers": {
@@ -4199,6 +4320,28 @@
         "Bryant Bulldogs"
       ]
     },
+    "bucknell-bison": {
+      "kalshi_codes": [
+        "BUCK"
+      ],
+      "kalshi_names": [
+        "Bucknell"
+      ],
+      "odds_names": [
+        "Bucknell Bison"
+      ]
+    },
+    "buffalo-bulls": {
+      "kalshi_codes": [
+        "BUFF"
+      ],
+      "kalshi_names": [
+        "Buffalo"
+      ],
+      "odds_names": [
+        "Buffalo Bulls"
+      ]
+    },
     "butler-bulldogs": {
       "kalshi_codes": [
         "BUT"
@@ -4386,6 +4529,18 @@
       ],
       "odds_names": [
         "Clemson Tigers"
+      ]
+    },
+    "cleveland-st-vikings": {
+      "kalshi_codes": [
+        "CLEV"
+      ],
+      "kalshi_names": [
+        "Cleveland St."
+      ],
+      "odds_names": [
+        "Cleveland St Vikings",
+        "Cleveland State Vikings"
       ]
     },
     "coastal-carolina-chanticleers": {
@@ -4831,6 +4986,17 @@
         "Florida St Seminoles"
       ]
     },
+    "fordham-rams": {
+      "kalshi_codes": [
+        "FOR"
+      ],
+      "kalshi_names": [
+        "Fordham"
+      ],
+      "odds_names": [
+        "Fordham Rams"
+      ]
+    },
     "fort-wayne-mastodons": {
       "kalshi_codes": [
         "PFW"
@@ -5019,6 +5185,18 @@
       ],
       "odds_names": [
         "Harvard Crimson"
+      ]
+    },
+    "hawaii-rainbow-warriors": {
+      "kalshi_codes": [
+        "HAW"
+      ],
+      "kalshi_names": [
+        "Hawai'i"
+      ],
+      "odds_names": [
+        "Hawai'i Rainbow Warriors",
+        "Hawaii Rainbow Warriors"
       ]
     },
     "high-point-panthers": {
@@ -5342,6 +5520,17 @@
       ],
       "odds_names": [
         "Lafayette Leopards"
+      ]
+    },
+    "lamar-cardinals": {
+      "kalshi_codes": [
+        "LAM"
+      ],
+      "kalshi_names": [
+        "Lamar"
+      ],
+      "odds_names": [
+        "Lamar Cardinals"
       ]
     },
     "le-moyne-dolphins": {
@@ -5902,6 +6091,17 @@
         "New Hampshire Wildcats"
       ]
     },
+    "new-haven-chargers": {
+      "kalshi_codes": [
+        "NHC"
+      ],
+      "kalshi_names": [
+        "New Haven"
+      ],
+      "odds_names": [
+        "New Haven Chargers"
+      ]
+    },
     "new-mexico-lobos": {
       "kalshi_codes": [
         "UNM"
@@ -6001,6 +6201,17 @@
       ],
       "odds_names": [
         "North Carolina A&T Aggies"
+      ]
+    },
+    "north-carolina-central-eagles": {
+      "kalshi_codes": [
+        "NCCU"
+      ],
+      "kalshi_names": [
+        "North Carolina Central"
+      ],
+      "odds_names": [
+        "North Carolina Central Eagles"
       ]
     },
     "north-carolina-tar-heels": {
@@ -6967,6 +7178,18 @@
       ],
       "odds_names": [
         "Syracuse Orange"
+      ]
+    },
+    "tarleton-st-texans": {
+      "kalshi_codes": [
+        "TARL"
+      ],
+      "kalshi_names": [
+        "Tarleton St."
+      ],
+      "odds_names": [
+        "Tarleton St Texans",
+        "Tarleton State Texans"
       ]
     },
     "tcu-horned-frogs": {
