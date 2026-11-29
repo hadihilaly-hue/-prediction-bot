@@ -2859,17 +2859,6 @@
       "odds_names": [
         "Yale University Bulldogs"
       ]
-    },
-    "louisiana-ragin-cajuns": {
-      "kalshi_codes": [
-        "ULL"
-      ],
-      "kalshi_names": [
-        "Louisiana"
-      ],
-      "odds_names": [
-        "Louisiana Ragin Cajuns"
-      ]
     }
   },
   "americanfootball_nfl": {
@@ -9131,6 +9120,32 @@
       "odds_names": [
         "Werder Bremen"
       ]
+    },
+    "borussia-monchengladbach": {
+      "kalshi_codes": [
+        "BMG"
+      ],
+      "kalshi_names": [
+        "M´gladbach",
+        "M'gladbach",
+        "Mönchengladbach"
+      ],
+      "odds_names": [
+        "Borussia Monchengladbach",
+        "Borussia Mönchengladbach"
+      ]
+    },
+    "hamburger-sv": {
+      "kalshi_codes": [
+        "HSV"
+      ],
+      "kalshi_names": [
+        "Hamburg"
+      ],
+      "odds_names": [
+        "Hamburger SV",
+        "Hamburg SV"
+      ]
     }
   },
   "soccer_italy_serie_a": {
@@ -10527,6 +10542,54 @@
       "odds_names": [
         "Universitatea Craiova"
       ]
+    },
+    "red-star-belgrade": {
+      "kalshi_codes": [
+        "CZV"
+      ],
+      "kalshi_names": [
+        "Crvena Zvezda"
+      ],
+      "odds_names": [
+        "Red Star Belgrade",
+        "Crvena Zvezda",
+        "FK Crvena Zvezda"
+      ]
+    },
+    "kf-egnatia": {
+      "kalshi_codes": [
+        "EGR"
+      ],
+      "kalshi_names": [
+        "Egnatia Rrogozhine"
+      ],
+      "odds_names": [
+        "KF Egnatia"
+      ]
+    },
+    "kups-kuopio": {
+      "kalshi_codes": [
+        "KUPS"
+      ],
+      "kalshi_names": [
+        "Kuopion Palloseura"
+      ],
+      "odds_names": [
+        "KuPS Kuopio"
+      ]
+    },
+    "sint-truiden": {
+      "kalshi_codes": [
+        "STT"
+      ],
+      "kalshi_names": [
+        "St. Truidense"
+      ],
+      "odds_names": [
+        "Sint-Truiden",
+        "Sint Truiden",
+        "Sint-Truidense VV"
+      ]
     }
   },
   "soccer_uefa_europa_league": {
@@ -10881,6 +10944,28 @@
       ],
       "odds_names": [
         "Viktoria Plzeň"
+      ]
+    },
+    "celtic": {
+      "kalshi_codes": [
+        "CEL"
+      ],
+      "kalshi_names": [
+        "Celtic"
+      ],
+      "odds_names": [
+        "Celtic"
+      ]
+    },
+    "pfc-levski-sofia": {
+      "kalshi_codes": [
+        "LEV"
+      ],
+      "kalshi_names": [
+        "Levski Sofia"
+      ],
+      "odds_names": [
+        "PFC Levski Sofia"
       ]
     }
   },
