@@ -3,24 +3,24 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1559.28 │
-│ open positions       │      13 │
-│ open cost            │  200.23 │
-│ settled fills        │     121 │
-│ wins                 │      40 │
-│ realized pnl         │  759.51 │
+│ cash                 │ 1574.28 │
+│ open positions       │      11 │
+│ open cost            │  176.34 │
+│ settled fills        │     123 │
+│ wins                 │      41 │
+│ realized pnl         │  750.62 │
 │ fees paid            │   79.94 │
-│ brier (strategy)     │  0.2246 │
-│ brier (market price) │  0.2269 │
+│ brier (strategy)     │  0.2221 │
+│ brier (market price) │  0.2245 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │       4 │    4 │        39.30 │  0.28 │ 0.2478 │       0.2594 │
+│ sharp_lane   │       5 │    5 │        44.63 │  0.28 │ 0.2269 │       0.2384 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  2.49 │ 0.2977 │       0.2760 │
-│ underdog_va… │      50 │   15 │       578.10 │ 35.08 │ 0.2486 │       0.2533 │
+│ underdog_va… │      51 │   15 │       563.88 │ 35.08 │ 0.2437 │       0.2482 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -31,7 +31,7 @@
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    8 │      54 │   17 │       478.13 │ 0.1914 │       0.1983 │
+│ KXNCAAFGAME   │    6 │      56 │   18 │       469.24 │ 0.1873 │       0.1939 │
 │ KXNFLGAME     │    3 │      32 │    7 │      -361.60 │ 0.2009 │       0.1835 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
@@ -59,17 +59,12 @@
 │ Auburn does  │ Auburn vs    │ no   │ 11    │ 9.27  │ 0.855    │ KXNCAAFGAME… │
 │ NOT win      │ Alabama (Nov │      │       │       │          │              │
 │              │ 28)          │      │       │       │          │              │
-│ BYU does NOT │ Cincinnati   │ no   │ 100   │ 14.22 │ 0.161    │ KXNCAAFGAME… │
-│ win          │ vs BYU (Nov  │      │       │       │          │              │
-│              │ 28)          │      │       │       │          │              │
 │ Tennessee    │ Tennessee vs │ no   │ 100   │ 17.25 │ 0.195    │ KXNCAAFGAME… │
 │ does NOT win │ Vanderbilt   │      │       │       │          │              │
 │              │ (Nov 28)     │      │       │       │          │              │
 │ Texas St.    │ Texas St. vs │ no   │ 37    │ 10.12 │ 0.287    │ KXNCAAFGAME… │
 │ does NOT win │ Utah St.     │      │       │       │          │              │
 │              │ (Nov 28)     │      │       │       │          │              │
-│ UCLA does    │ USC vs UCLA  │ no   │ 15    │ 9.67  │ 0.656    │ KXNCAAFGAME… │
-│ NOT win      │ (Nov 28)     │      │       │       │          │              │
 │ Oregon does  │ Washington   │ no   │ 100   │ 17.25 │ 0.198    │ KXNCAAFGAME… │
 │ NOT win      │ vs Oregon    │      │       │       │          │              │
 │              │ (Nov 28)     │      │       │       │          │              │

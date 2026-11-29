@@ -1,14 +1,5 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=3 cash=1559.28
- scanned=1090 signals=0 filled=0 orders_placed=1 settled=0 cash=1559.28
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=11 cash=1574.28
+ scanned=1140 signals=0 filled=0 orders_placed=0 settled=0 cash=1574.28
 underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-underdog lane daily loss limit hit: -64.57 <= -50.00
-sharp lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[sharp_lane_edge=6,
-sharp_lane_game=2, sharp_lane_held=2, sharp_lane_resting=1]
-┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
-┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
-┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.8200 │ 0.8306 │ 0.0080 │ 12   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
+sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[sharp_lane_edge=4,
+sharp_lane_game=2, sharp_lane_held=1, sharp_lane_resting=1]
