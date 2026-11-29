@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-29 00:18 UTC. Cash **$1574.28** (started $1000.00), realized PnL **$750.62**, fees $79.94, settled 123, wins 41, open positions 11.
+Updated 2026-11-29 00:48 UTC. Cash **$1574.28** (started $1000.00), realized PnL **$750.62**, fees $79.94, settled 123, wins 41, open positions 11.
 
 Brier (lower is better): strategy 0.2221 vs market price 0.2245.
 
@@ -49,7 +49,7 @@ Per league (Kalshi series):
 | 2026-11-28 23:18 | sharp\_lane | Los Angeles F wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6145 | +0.0145 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXMLSGAME-26NOV28LAFCSTL-LAFC |
 | 2026-11-28 23:17 | sharp\_lane | Tennessee wins — NO: Kalshi says 15%, we say 17%; placed order at 15¢ | no | 0.1500 | 0.1699 | +0.0176 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26NOV28TENNVAN-TENN |
 | 2026-11-28 20:18 | sharp\_lane | Oregon wins — YES: Kalshi says 82%, we say 83%; placed order at 82¢ | yes | 0.8200 | 0.8328 | +0.0102 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28WASHORE-ORE |
-| 2026-11-28 19:47 | sharp\_lane | North Texas wins — NO: Kalshi says 44%, we say 46%; placed order at 44¢ | no | 0.4400 | 0.4565 | +0.0121 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UABUNT-UNT |
+| 2026-11-28 19:47 | sharp\_lane | North Texas wins — NO: Kalshi says 44%, we say 46%; placed order at 44¢ | no | 0.4400 | 0.4565 | +0.0121 | 22 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UABUNT-UNT |
 | 2026-11-28 19:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 48%, we say 50%; placed order at 48¢ | yes | 0.4800 | 0.5033 | +0.0189 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29SUNTOT-TOT |
 | 2026-11-28 19:18 | sharp\_lane | Fulham wins — YES: Kalshi says 32%, we say 34%; placed order at 32¢ | yes | 0.3200 | 0.3396 | +0.0158 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29FULBOU-FUL |
 | 2026-11-28 19:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5650 | +0.0206 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29EVELFC-LFC |
@@ -66,7 +66,7 @@ Per league (Kalshi series):
 | 2026-11-28 16:48 | sharp\_lane | Texas St. wins — NO: Kalshi says 27%, we say 29%; bought at 27¢ | no | 0.2700 | 0.2867 | +0.0133 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28TXSTUSU-TXST |
 | 2026-11-28 16:48 | sharp\_lane | SMU wins — YES: Kalshi says 71%, we say 73%; placed order at 71¢ | yes | 0.7100 | 0.7323 | +0.0187 | 14 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SMUSTAN-SMU |
 | 2026-11-28 16:48 | sharp\_lane | Penn St. wins — YES: Kalshi says 71%, we say 73%; placed order at 71¢ | yes | 0.7100 | 0.7267 | +0.0131 | 14 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28PSUMD-PSU |
-| 2026-11-28 16:48 | sharp\_lane | Oklahoma wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4934 | +0.0190 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA |
+| 2026-11-28 16:48 | sharp\_lane | Oklahoma wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4934 | +0.0190 | 21 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA |
 | 2026-11-28 16:48 | sharp\_lane | Middle Tennessee wins — NO: Kalshi says 39%, we say 41%; placed order at 39¢ | no | 0.3900 | 0.4067 | +0.0126 | 25 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28NMSUMTU-MTU |
 | 2026-11-28 16:48 | sharp\_lane | Delaware wins — YES: Kalshi says 57%, we say 59%; placed order at 57¢ | yes | 0.5700 | 0.5857 | +0.0114 | 17 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28JVSTDEL-DEL |
 | 2026-11-28 16:48 | sharp\_lane | Northwestern wins — NO: Kalshi says 35%, we say 37%; placed order at 35¢ | no | 0.3500 | 0.3659 | +0.0120 | 28 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28ILLNW-NW |
@@ -79,7 +79,7 @@ Per league (Kalshi series):
 | 2026-11-28 01:48 | sharp\_lane | UCF wins — NO: Kalshi says 52%, we say 54%; placed order at 52¢ | no | 0.5200 | 0.5381 | +0.0138 | 19 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UCFCOLO-UCF |
 | 2026-11-28 01:48 | sharp\_lane | Arkansas St. wins — YES: Kalshi says 60%, we say 62%; placed order at 60¢ | yes | 0.6000 | 0.6244 | +0.0202 | 16 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28TROYARST-ARST |
 | 2026-11-28 01:48 | sharp\_lane | Stanford wins — NO: Kalshi says 71%, we say 73%; placed order at 71¢ | no | 0.7100 | 0.7286 | +0.0150 | 14 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SMUSTAN-STAN |
-| 2026-11-28 01:48 | sharp\_lane | South Carolina wins — YES: Kalshi says 67%, we say 70%; placed order at 67¢ | yes | 0.6700 | 0.6964 | +0.0225 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SCARCLEM-SCAR |
+| 2026-11-28 01:48 | sharp\_lane | South Carolina wins — YES: Kalshi says 67%, we say 70%; placed order at 67¢ | yes | 0.6700 | 0.6964 | +0.0225 | 14 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SCARCLEM-SCAR |
 | 2026-11-28 01:48 | sharp\_lane | UNLV wins — YES: Kalshi says 64%, we say 66%; placed order at 64¢ | yes | 0.6400 | 0.6605 | +0.0165 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28NEVUNLV-UNLV |
 | 2026-11-28 01:48 | sharp\_lane | Michigan wins — NO: Kalshi says 76%, we say 79%; placed order at 76¢ | no | 0.7600 | 0.7869 | +0.0238 | 13 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28MICHOSU-MICH |
 | 2026-11-28 01:48 | sharp\_lane | East Carolina wins — NO: Kalshi says 47%, we say 49%; placed order at 47¢ | no | 0.4700 | 0.4853 | +0.0109 | 21 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28FAUECU-ECU |
@@ -100,7 +100,7 @@ Per league (Kalshi series):
 | 2026-11-27 16:48 | sharp\_lane | Colorado wins — YES: Kalshi says 52%, we say 54%; placed order at 52¢ | yes | 0.5200 | 0.5408 | +0.0164 | 19 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UCFCOLO-COLO |
 | 2026-11-27 16:48 | sharp\_lane | Arkansas St. wins — YES: Kalshi says 60%, we say 62%; placed order at 60¢ | yes | 0.6000 | 0.6244 | +0.0202 | 16 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28TROYARST-ARST |
 | 2026-11-27 16:48 | sharp\_lane | Stanford wins — NO: Kalshi says 71%, we say 73%; placed order at 71¢ | no | 0.7100 | 0.7295 | +0.0159 | 14 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SMUSTAN-STAN |
-| 2026-11-27 16:48 | sharp\_lane | South Carolina wins — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6912 | +0.0173 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SCARCLEM-SCAR |
+| 2026-11-27 16:48 | sharp\_lane | South Carolina wins — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6912 | +0.0173 | 14 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SCARCLEM-SCAR |
 | 2026-11-27 16:48 | sharp\_lane | UNLV wins — YES: Kalshi says 64%, we say 67%; placed order at 64¢ | yes | 0.6400 | 0.6682 | +0.0242 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28NEVUNLV-UNLV |
 | 2026-11-27 16:48 | sharp\_lane | Ohio St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7869 | +0.0138 | 12 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28MICHOSU-OSU |
 | 2026-11-27 16:48 | sharp\_lane | Georgia Southern wins — YES: Kalshi says 53%, we say 55%; placed order at 53¢ | yes | 0.5300 | 0.5537 | +0.0193 | 18 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28LTGASO-GASO |
