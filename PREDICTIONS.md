@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-29 13:47 UTC. Cash **$1714.42** (started $1000.00), realized PnL **$837.32**, fees $80.00, settled 128, wins 44, open positions 7.
+Updated 2026-11-29 14:17 UTC. Cash **$1714.42** (started $1000.00), realized PnL **$837.32**, fees $80.00, settled 128, wins 44, open positions 7.
 
 Brier (lower is better): strategy 0.2263 vs market price 0.2290.
 
@@ -52,7 +52,7 @@ Per league (Kalshi series):
 | 2026-11-28 19:47 | sharp\_lane | North Texas wins — NO: Kalshi says 44%, we say 46%; placed order at 44¢ | no | 0.4400 | 0.4565 | +0.0121 | 22 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UABUNT-UNT |
 | 2026-11-28 19:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 48%, we say 50%; placed order at 48¢ | yes | 0.4800 | 0.5033 | +0.0189 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29SUNTOT-TOT |
 | 2026-11-28 19:18 | sharp\_lane | Fulham wins — YES: Kalshi says 32%, we say 34%; placed order at 32¢ | yes | 0.3200 | 0.3396 | +0.0158 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29FULBOU-FUL |
-| 2026-11-28 19:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5650 | +0.0206 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29EVELFC-LFC |
+| 2026-11-28 19:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5650 | +0.0206 | 18 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29EVELFC-LFC |
 | 2026-11-28 19:18 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 75%; placed order at 73¢ | no | 0.7300 | 0.7481 | +0.0146 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26NOV29ARSMCI-TIE |
 | 2026-11-28 19:18 | sharp\_lane | Fulham wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2268 | +0.0139 | 47 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC03TOTFUL-FUL |
 | 2026-11-28 19:18 | sharp\_lane | Tie is the result — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8132 | +0.0104 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02LFCSUN-TIE |
@@ -263,7 +263,7 @@ Per league (Kalshi series):
 | 2026-11-15 16:17 | underdog\_value | Clemson wins — YES: Kalshi says 23%, we say 25%; bought at 23¢ | yes | 0.2300 | 0.2502 | +0.0102 | 100 | yes | WON (yes) | underdog \(4.3x payout\); Clemson Tigers consensus 0.250 from 2 books \(Duke Blue Devils vs Clemson Tigers\) | KXNCAAFGAME-26NOV20CLEMDUKE-CLEM |
 | 2026-11-15 16:17 | underdog\_value | Bowling Green wins — YES: Kalshi says 14%, we say 16%; placed order at 14¢ | yes | 0.1400 | 0.1614 | +0.0114 | 100 | yes | lost (no) | underdog \(7.1x payout\); Bowling Green Falcons consensus 0.161 from 2 books \(Toledo Rockets vs Bowling Green Falcons\) | KXNCAAFGAME-26NOV20BGSUTOL-BGSU |
 | 2026-11-15 06:17 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2677 | +0.0177 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.268 from 2 books \(Fulham vs Bournemouth\) | KXEPLGAME-26NOV29FULBOU-TIE |
-| 2026-11-15 06:17 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2655 | +0.0155 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.266 from 2 books \(Everton vs Liverpool\) | KXEPLGAME-26NOV29EVELFC-TIE |
+| 2026-11-15 06:17 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2655 | +0.0155 | 100 | yes | WON (yes) | underdog \(4.2x payout\); Draw consensus 0.266 from 2 books \(Everton vs Liverpool\) | KXEPLGAME-26NOV29EVELFC-TIE |
 | 2026-11-15 06:17 | underdog\_value | Hull City wins — YES: Kalshi says 20%, we say 24%; placed order at 20¢ | yes | 0.2000 | 0.2370 | +0.0270 | 100 | yes | open | underdog \(5.0x payout\); Hull City consensus 0.237 from 2 books \(Crystal Palace vs Hull City\) | KXEPLGAME-26NOV29CRYHUL-HUL |
 | 2026-11-15 06:17 | underdog\_value | Newcastle wins — YES: Kalshi says 15%, we say 18%; placed order at 15¢ | yes | 0.1500 | 0.1768 | +0.0168 | 100 | yes | open | underdog \(6.7x payout\); Newcastle United consensus 0.177 from 2 books \(Brighton and Hove Albion vs Newcastle United\) | KXEPLGAME-26NOV29BRINEW-NEW |
 | 2026-11-15 06:17 | underdog\_value | Manchester City wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2819 | +0.0219 | 100 | yes | open | underdog \(4.0x payout\); Manchester City consensus 0.282 from 2 books \(Arsenal vs Manchester City\) | KXEPLGAME-26NOV29ARSMCI-MCI |
