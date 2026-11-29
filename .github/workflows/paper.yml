@@ -129,8 +129,9 @@ jobs:
           # DraftKings/FanDuel never set the fair; set the repo Variable to true to
           # let them act as the reference when no sharp book quotes (pre-v5 behavior).
           PBOT_V3_ALLOW_SOFT_REFERENCE: ${{ vars.PBOT_V3_ALLOW_SOFT_REFERENCE || 'false' }}
-          # Entry window in hours before kickoff; also bounds feed planning.
-          PBOT_ENTRY_WINDOW_MIN_HOURS: ${{ vars.PBOT_ENTRY_WINDOW_MIN_HOURS || '72' }}
+          # Entry window in hours before kickoff; also bounds feed planning. The min also
+          # sets min_lead_hours and the underdog lane's window. 24h since 2026-11-29 (was 72h).
+          PBOT_ENTRY_WINDOW_MIN_HOURS: ${{ vars.PBOT_ENTRY_WINDOW_MIN_HOURS || '24' }}
           PBOT_ENTRY_WINDOW_MAX_HOURS: ${{ vars.PBOT_ENTRY_WINDOW_MAX_HOURS || '168' }}
           # Shadow-only T-6h / T-90m pulls for feeds that never reach the window;
           # set the cap Variable to 0 to stop them.
