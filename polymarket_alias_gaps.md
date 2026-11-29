@@ -265,7 +265,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Yale` (27 events)
 - `akron-zips:0.19-0.25` (1 events)
 - `arkansas-razorbacks:0.14-0.2` (2 events)
-- `clemson-tigers:0.19-0.25` (1 events)
 - `draw:0.26 vs kalshi 0.4000` (1 events)
 - `houston-cougars:0.71-0.77` (1 events)
 - `north-texas-mean-green:0.67-0.74` (1 events)
@@ -360,7 +359,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 3 | 2026-11-29T00:17 |
 | `KXNCAAFGAME-26NOV17BALLOHIO` | no_market | 2 | 2026-11-17T00:07 |
 | `KXNCAAFGAME-26NOV17MOHKENT` | no_market | 2 | 2026-11-17T00:07 |
-| `KXNCAAFGAME-26NOV20CLEMDUKE` | wide_book | 1 | 2026-11-15T19:47 |
 | `KXNCAAFGAME-26NOV20ISUUCF` | no_market | 5 | 2026-11-20T00:17 |
 | `KXNCAAFGAME-26NOV20OREMSU` | no_market | 6 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV21ARIZKSU` | no_market | 1 | 2026-11-16T01:07 |
