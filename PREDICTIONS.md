@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-29 02:47 UTC. Cash **$1574.28** (started $1000.00), realized PnL **$750.62**, fees $79.94, settled 123, wins 41, open positions 11.
+Updated 2026-11-29 03:17 UTC. Cash **$1574.28** (started $1000.00), realized PnL **$750.62**, fees $79.94, settled 123, wins 41, open positions 11.
 
 Brier (lower is better): strategy 0.2221 vs market price 0.2245.
 
@@ -61,7 +61,7 @@ Per league (Kalshi series):
 | 2026-11-28 18:47 | sharp\_lane | Virginia wins — YES: Kalshi says 44%, we say 47%; placed order at 44¢ | yes | 0.4400 | 0.4721 | +0.0278 | 22 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UVAVT-UVA |
 | 2026-11-28 17:48 | sharp\_lane | UTEP wins — NO: Kalshi says 65%, we say 67%; placed order at 65¢ | no | 0.6500 | 0.6665 | +0.0125 | 15 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28UTEPNIU-UTEP |
 | 2026-11-28 17:48 | sharp\_lane | Fresno St. wins — NO: Kalshi says 45%, we say 46%; placed order at 45¢ | no | 0.4500 | 0.4645 | +0.0102 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28ORSTFRES-FRES |
-| 2026-11-28 17:18 | sharp\_lane | Washington St. wins — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.6001 | +0.0159 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SDSUWSU-WSU |
+| 2026-11-28 17:18 | sharp\_lane | Washington St. wins — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.6001 | +0.0159 | 17 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SDSUWSU-WSU |
 | 2026-11-28 16:48 | sharp\_lane | Washington wins — NO: Kalshi says 82%, we say 84%; placed order at 82¢ | no | 0.8200 | 0.8376 | +0.0150 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28WASHORE-WASH |
 | 2026-11-28 16:48 | sharp\_lane | Texas St. wins — NO: Kalshi says 27%, we say 29%; bought at 27¢ | no | 0.2700 | 0.2867 | +0.0133 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28TXSTUSU-TXST |
 | 2026-11-28 16:48 | sharp\_lane | SMU wins — YES: Kalshi says 71%, we say 73%; placed order at 71¢ | yes | 0.7100 | 0.7323 | +0.0187 | 14 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28SMUSTAN-SMU |
