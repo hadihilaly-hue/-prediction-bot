@@ -109,7 +109,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Illinois State` (68 events)
 - `Incarnate Word` (28 events)
 - `Indiana State` (32 events)
-- `Iowa State` (60 events)
+- `Iowa State` (59 events)
 - `Ipswich Town FC` (35 events)
 - `Jackson State` (32 events)
 - `Jacksonville State` (70 events)
@@ -143,7 +143,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Mercer` (32 events)
 - `Mercyhurst` (17 events)
 - `Merrimack` (17 events)
-- `Michigan State` (52 events)
+- `Michigan State` (51 events)
 - `Middle Tennessee` (52 events)
 - `Mississippi State` (32 events)
 - `Mississippi Valley State` (27 events)
@@ -244,7 +244,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `UC Davis` (28 events)
 - `UNLV` (51 events)
 - `UT Rio Grande Valley` (35 events)
-- `UTEP` (33 events)
+- `UTEP` (32 events)
 - `Utah State` (55 events)
 - `Utah Tech` (32 events)
 - `VMI` (17 events)
@@ -362,7 +362,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26NOV17MOHKENT` | no_market | 2 | 2026-11-17T00:07 |
 | `KXNCAAFGAME-26NOV20CLEMDUKE` | wide_book | 1 | 2026-11-15T19:47 |
 | `KXNCAAFGAME-26NOV20ISUUCF` | no_market | 5 | 2026-11-20T00:17 |
-| `KXNCAAFGAME-26NOV20OREMSU` | no_market | 7 | 2026-11-21T00:17 |
+| `KXNCAAFGAME-26NOV20OREMSU` | no_market | 6 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV21ARIZKSU` | no_market | 1 | 2026-11-16T01:07 |
 | `KXNCAAFGAME-26NOV21ARIZKSU` | no_market | 1 | 2026-11-17T00:07 |
 | `KXNCAAFGAME-26NOV21CSUFRES` | no_market | 1 | 2026-11-22T00:17 |
