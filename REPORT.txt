@@ -3,36 +3,37 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1714.42 │
-│ open positions       │       6 │
-│ open cost            │  100.73 │
-│ settled fills        │     129 │
+│ cash                 │ 1704.43 │
+│ open positions       │       5 │
+│ open cost            │   71.17 │
+│ settled fills        │     131 │
 │ wins                 │      44 │
-│ realized pnl         │  815.15 │
-│ fees paid            │   80.00 │
-│ brier (strategy)     │  0.2245 │
-│ brier (market price) │  0.2270 │
+│ realized pnl         │  775.60 │
+│ fees paid            │   80.13 │
+│ brier (strategy)     │  0.2208 │
+│ brier (market price) │  0.2230 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │       8 │    7 │        65.83 │  0.34 │ 0.3173 │       0.3290 │
+│ sharp_lane   │       8 │    7 │        65.83 │  0.47 │ 0.3173 │       0.3290 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  2.49 │ 0.2977 │       0.2760 │
-│ underdog_va… │      54 │   16 │       607.21 │ 35.08 │ 0.2439 │       0.2485 │
+│ underdog_va… │      56 │   16 │       567.66 │ 35.08 │ 0.2363 │       0.2403 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ league        ┃ open ┃ settled ┃ wins ┃ realized pnl ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
+│ KXEPLGAME     │    1 │       0 │    0 │         0.00 │      - │            - │
 │ KXLALIGAGAME  │    1 │       4 │    1 │        32.23 │ 0.2016 │       0.2014 │
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │    1 │      61 │   21 │       555.94 │ 0.1976 │       0.2047 │
-│ KXNFLGAME     │    4 │      32 │    7 │      -361.60 │ 0.2009 │       0.1835 │
+│ KXNFLGAME     │    2 │      34 │    7 │      -401.15 │ 0.1874 │       0.1707 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    0 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
@@ -43,19 +44,15 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ bet          ┃ game         ┃ side ┃ count ┃ cost  ┃ avg fair ┃ ticker       ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ Brighton     │ Bournemouth  │ yes  │ 34    │ 9.99  │ 0.301    │ KXEPLGAME-2… │
+│ wins         │ vs Brighton  │      │       │       │          │              │
+│              │ (Dec 2)      │      │       │       │          │              │
 │ Barcelona    │ Barcelona vs │ no   │ 100   │ 13.80 │ 0.150    │ KXLALIGAGAM… │
 │ does NOT win │ Celta Vigo   │      │       │       │          │              │
 │              │ (Dec 5)      │      │       │       │          │              │
 │ Boise St.    │ San Diego    │ no   │ 100   │ 12.19 │ 0.149    │ KXNCAAFGAME… │
 │ does NOT win │ St. vs Boise │      │       │       │          │              │
 │              │ St. (Dec 4)  │      │       │       │          │              │
-│ Minnesota    │ Atlanta vs   │ no   │ 100   │ 23.31 │ 0.251    │ KXNFLGAME-2… │
-│ does NOT win │ Minnesota    │      │       │       │          │              │
-│              │ (Nov 29)     │      │       │       │          │              │
-│ Cincinnati   │ New Orleans  │ no   │ 100   │ 16.24 │ 0.185    │ KXNFLGAME-2… │
-│ does NOT win │ vs           │      │       │       │          │              │
-│              │ Cincinnati   │      │       │       │          │              │
-│              │ (Nov 29)     │      │       │       │          │              │
 │ Indianapolis │ New York G   │ yes  │ 100   │ 25.33 │ 0.274    │ KXNFLGAME-2… │
 │ wins         │ vs           │      │       │       │          │              │
 │              │ Indianapolis │      │       │       │          │              │
