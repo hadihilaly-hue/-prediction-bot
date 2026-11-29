@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-29 03:48 UTC. Cash **$1574.28** (started $1000.00), realized PnL **$733.37**, fees $79.94, settled 124, wins 41, open positions 10.
+Updated 2026-11-29 04:17 UTC. Cash **$1574.28** (started $1000.00), realized PnL **$733.37**, fees $79.94, settled 124, wins 41, open positions 10.
 
 Brier (lower is better): strategy 0.2201 vs market price 0.2223.
 
@@ -43,10 +43,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 03:47 | sharp\_lane | KXNFLGAME-26NOV30CARTB-TB — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
-| 2026-11-29 03:47 | sharp\_lane | KXNFLGAME-26NOV29SEASF-SF — NO: Kalshi says 52%, we say 53%; placed order at 52¢ | no | 0.5200 | 0.5317 | +0.0073 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV29SEASF-SF |
+| 2026-11-29 03:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
+| 2026-11-29 03:47 | sharp\_lane | San Francisco wins — NO: Kalshi says 52%, we say 53%; placed order at 52¢ | no | 0.5200 | 0.5317 | +0.0073 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV29SEASF-SF |
 | 2026-11-29 03:47 | sharp\_lane | New York G wins — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7130 | +0.0093 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV29NYGIND-NYG |
-| 2026-11-29 03:47 | sharp\_lane | KXNFLGAME-26NOV29ATLMIN-ATL — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2610 | +0.0077 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26NOV29ATLMIN-ATL |
+| 2026-11-29 03:47 | sharp\_lane | Atlanta wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2610 | +0.0077 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26NOV29ATLMIN-ATL |
 | 2026-11-28 23:47 | sharp\_lane | Washington wins — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8306 | +0.0080 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26NOV28WASHORE-WASH |
 | 2026-11-28 23:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2510 | +0.0110 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXMLSGAME-26NOV28PORDAL-TIE |
 | 2026-11-28 23:18 | sharp\_lane | Los Angeles F wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6145 | +0.0145 | 16 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXMLSGAME-26NOV28LAFCSTL-LAFC |
