@@ -78,7 +78,7 @@ setting is a repository Variable, so it can change without a code change.
   Soft books are off in the workflow (`PBOT_V3_ALLOW_SOFT_REFERENCE=false`). Books older
   than 3h, or with no readable update time, don't count.
 * **Entry.** Buy at the Kalshi ask only when the edge after that series' fee is at least
-  `PBOT_V2_MIN_NET_EDGE` (0.5¢; twice that below 40¢), the price is 25¢–90¢, at least 50
+  `PBOT_V2_MIN_NET_EDGE` (0.5¢; twice that below 40¢), the price is 10¢–90¢ (`PBOT_V2_PRICE_FLOOR`; under 25¢ it also needs 4¢ before fees), at least 50
   contracts are offered, and kickoff is 24–168h away (`PBOT_ENTRY_WINDOW_MIN_HOURS` /
   `PBOT_ENTRY_WINDOW_MAX_HOURS`). Rejected candidates are logged with a reason and scored
   as near misses.

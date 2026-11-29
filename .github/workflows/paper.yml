@@ -126,6 +126,9 @@ jobs:
           # PBOT_V3_LOW_PRICE_THRESHOLD_MULTIPLIER in config.py). 0.5c since 2026-11-28
           # (was 2c; code default 2c).
           PBOT_V2_MIN_NET_EDGE: ${{ vars.PBOT_V2_MIN_NET_EDGE || '0.005' }}
+          # Lowest price v3 may buy at. 10c since 2026-11-29 (was 25c; code default 25c).
+          # Under 25c v3 still needs 4c of edge before fees (v2_longshot_min_gross).
+          PBOT_V2_PRICE_FLOOR: ${{ vars.PBOT_V2_PRICE_FLOOR || '0.10' }}
           # DraftKings/FanDuel never set the fair; set the repo Variable to true to
           # let them act as the reference when no sharp book quotes (pre-v5 behavior).
           PBOT_V3_ALLOW_SOFT_REFERENCE: ${{ vars.PBOT_V3_ALLOW_SOFT_REFERENCE || 'false' }}
