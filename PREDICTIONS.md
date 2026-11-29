@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-29 17:47 UTC. Cash **$1714.42** (started $1000.00), realized PnL **$815.15**, fees $80.00, settled 129, wins 44, open positions 6.
+Updated 2026-11-29 18:18 UTC. Cash **$1714.42** (started $1000.00), realized PnL **$815.15**, fees $80.00, settled 129, wins 44, open positions 6.
 
 Brier (lower is better): strategy 0.2245 vs market price 0.2270.
 
@@ -39,6 +39,14 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC03TOTFUL-TOT — NO: Kalshi says 45%, we say 46%; placed order at 45¢ | no | 0.4500 | 0.4633 | +0.0090 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC03TOTFUL-TOT |
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC02MCILEE-TIE — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7808 | +0.0077 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02MCILEE-TIE |
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC02HULNFO-TIE — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7357 | +0.0122 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02HULNFO-TIE |
+| 2026-11-29 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7910 | +0.0080 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02CFCCRY-TIE |
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC02BREARS-ARS — YES: Kalshi says 49%, we say 51%; placed order at 49¢ | yes | 0.4900 | 0.5125 | +0.0181 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-ARS |
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC02BOUBRI-BRI — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3008 | +0.0072 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BOUBRI-BRI |
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC02AVLEVE-AVL — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4918 | +0.0075 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02AVLEVE-AVL |
+| 2026-11-29 18:18 | sharp\_lane | KXEPLGAME-26DEC01COVIPS-TIE — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7352 | +0.0117 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC01COVIPS-TIE |
 | 2026-11-29 17:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
 | 2026-11-29 03:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
 | 2026-11-29 03:47 | sharp\_lane | San Francisco wins — NO: Kalshi says 52%, we say 53%; placed order at 52¢ | no | 0.5200 | 0.5317 | +0.0073 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV29SEASF-SF |
