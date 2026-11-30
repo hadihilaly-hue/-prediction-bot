@@ -4265,6 +4265,18 @@
         "Boston College Eagles"
       ]
     },
+    "boston-univ-terriers": {
+      "kalshi_codes": [
+        "BU"
+      ],
+      "kalshi_names": [
+        "Boston University"
+      ],
+      "odds_names": [
+        "Boston Univ. Terriers",
+        "Boston University Terriers"
+      ]
+    },
     "bowling-green-falcons": {
       "kalshi_codes": [
         "BGSU"
@@ -6069,6 +6081,17 @@
         "Nebraska Cornhuskers"
       ]
     },
+    "nevada-wolf-pack": {
+      "kalshi_codes": [
+        "NEV"
+      ],
+      "kalshi_names": [
+        "Nevada"
+      ],
+      "odds_names": [
+        "Nevada Wolf Pack"
+      ]
+    },
     "new-hampshire-wildcats": {
       "kalshi_codes": [
         "UNH"
@@ -7246,6 +7269,18 @@
       ],
       "odds_names": [
         "Texas A&M Aggies"
+      ]
+    },
+    "texas-a-m-cc-islanders": {
+      "kalshi_codes": [
+        "AMCC"
+      ],
+      "kalshi_names": [
+        "Texas A&M-Corpus Christi"
+      ],
+      "odds_names": [
+        "Texas A&M-CC Islanders",
+        "Texas A&M-Corpus Christi Islanders"
       ]
     },
     "texas-longhorns": {
