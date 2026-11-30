@@ -75,7 +75,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Everton FC` (98 events)
 - `FC Augsburg` (12 events)
 - `FC Barcelona` (86 events)
-- `FC Bayern München` (70 events)
+- `FC Bayern München` (69 events)
 - `FC Internazionale Milano` (55 events)
 - `FC Lorient` (16 events)
 - `FC Porto` (49 events)
@@ -281,7 +281,7 @@ them as `polymarket_names` in `teams.json` once checked.
 
 | Kalshi event | Reason | Days seen | Last seen |
 |---|---|---:|---|
-| `KXBUNDESLIGAGAME-26NOV20BMUKOE` | no_market | 5 | 2026-11-20T00:17 |
+| `KXBUNDESLIGAGAME-26NOV20BMUKOE` | no_market | 4 | 2026-11-20T00:17 |
 | `KXBUNDESLIGAGAME-26NOV21SGETSG` | no_market | 1 | 2026-11-17T00:07 |
 | `KXBUNDESLIGAGAME-26NOV21SVESCF` | no_market | 1 | 2026-11-17T00:07 |
 | `KXBUNDESLIGAGAME-26NOV21UNIRBL` | no_market | 1 | 2026-11-17T00:07 |
