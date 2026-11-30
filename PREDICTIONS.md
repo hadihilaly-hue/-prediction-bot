@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-30 21:47 UTC. Cash **$1659.53** (started $1000.00), realized PnL **$754.41**, fees $80.46, settled 133, wins 45, open positions 9.
+Updated 2026-11-30 22:17 UTC. Cash **$1659.53** (started $1000.00), realized PnL **$754.41**, fees $80.46, settled 133, wins 45, open positions 9.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -63,7 +63,7 @@ Per league (Kalshi series):
 | 2026-11-30 06:48 | sharp\_lane | Pittsburgh wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5921 | +0.0078 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06HOUPIT-PIT |
 | 2026-11-30 06:48 | sharp\_lane | Detroit wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3194 | +0.0056 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06DETATL-DET |
 | 2026-11-30 06:48 | sharp\_lane | Kansas City wins — NO: Kalshi says 45%, we say 46%; placed order at 45¢ | no | 0.4500 | 0.4640 | +0.0097 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC03KCLAR-KC |
-| 2026-11-30 04:17 | sharp\_lane | Getafe wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2105 | +0.0077 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26NOV30ESPGET-GET |
+| 2026-11-30 04:17 | sharp\_lane | Getafe wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2105 | +0.0077 | 50 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26NOV30ESPGET-GET |
 | 2026-11-30 04:17 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7930 | +0.0100 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC07SEVMCF-TIE |
 | 2026-11-30 04:17 | sharp\_lane | Elche wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2747 | +0.0113 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC06OSAELC-ELC |
 | 2026-11-30 04:17 | sharp\_lane | Getafe wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.3954 | +0.0113 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC06GETVCF-GET |
