@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-11-30 17:47 UTC. Cash **$1669.53** (started $1000.00), realized PnL **$754.41**, fees $80.40, settled 133, wins 45, open positions 8.
+Updated 2026-11-30 18:17 UTC. Cash **$1669.53** (started $1000.00), realized PnL **$754.41**, fees $80.40, settled 133, wins 45, open positions 8.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -42,6 +42,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 18:17 | sharp\_lane | Wake Forest wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6048 | +0.0106 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05WAKEMIA-WAKE |
+| 2026-11-30 18:17 | sharp\_lane | KXNCAAFGAME-26DEC05UNTUTSA-UNT — NO: Kalshi says 71%, we say 73%; placed order at 71¢ | no | 0.7100 | 0.7314 | +0.0178 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05UNTUTSA-UNT |
+| 2026-11-30 18:17 | sharp\_lane | Toledo wins — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7327 | +0.0091 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05TOLBUFF-TOL |
+| 2026-11-30 18:17 | sharp\_lane | KXNCAAFGAME-26DEC04UTAHTTU-UTAH — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4345 | +0.0102 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04UTAHTTU-UTAH |
+| 2026-11-30 18:17 | sharp\_lane | KXNCAAFGAME-26DEC04JVSTLIB-LIB — YES: Kalshi says 81%, we say 82%; placed order at 81¢ | yes | 0.8100 | 0.8239 | +0.0112 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04JVSTLIB-LIB |
 | 2026-11-30 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7325 | +0.0090 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC06TOTARS-TIE |
 | 2026-11-30 12:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 64%, we say 66%; placed order at 64¢ | yes | 0.6400 | 0.6579 | +0.0138 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05MUNCOV-MUN |
 | 2026-11-30 12:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 32%, we say 33%; placed order at 32¢ | yes | 0.3200 | 0.3309 | +0.0071 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02NEWMUN-MUN |
