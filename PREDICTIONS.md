@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 00:48 UTC. Cash **$1634.98** (started $1000.00), realized PnL **$754.41**, fees $80.92, settled 133, wins 45, open positions 10.
+Updated 2026-12-01 01:08 UTC. Cash **$1634.98** (started $1000.00), realized PnL **$754.41**, fees $80.92, settled 133, wins 45, open positions 10.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -44,7 +44,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 00:48 | underdog\_value | KXNCAAMBGAME-26DEC01UTEPCOLO-UTEP — YES: Kalshi says 22%, we say 24%; would buy at 22¢ | yes | 0.2200 | 0.2407 | +0.0107 | 100 | no | open | underdog \(4.5x payout\); UTEP Miners consensus 0.241 from 2 books \(Colorado Buffaloes vs UTEP Miners\) | KXNCAAMBGAME-26DEC01UTEPCOLO-UTEP |
+| 2026-12-01 00:48 | underdog\_value | UTEP wins — YES: Kalshi says 22%, we say 24%; would buy at 22¢ | yes | 0.2200 | 0.2407 | +0.0107 | 100 | no | open | underdog \(4.5x payout\); UTEP Miners consensus 0.241 from 2 books \(Colorado Buffaloes vs UTEP Miners\) | KXNCAAMBGAME-26DEC01UTEPCOLO-UTEP |
 | 2026-12-01 00:17 | sharp\_lane | Tennessee wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3037 | +0.0101 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06WASTEN-TEN |
 | 2026-12-01 00:17 | sharp\_lane | New York G wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7121 | +0.0084 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06SFNYG-NYG |
 | 2026-12-01 00:17 | sharp\_lane | Arizona wins — NO: Kalshi says 66%, we say 67%; placed order at 66¢ | no | 0.6600 | 0.6730 | +0.0091 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06PHIARI-ARI |
