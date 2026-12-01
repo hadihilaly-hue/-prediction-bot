@@ -6,8 +6,8 @@ them as `polymarket_names` in `teams.json` once checked.
 
 ## Unresolved Polymarket names
 
-- `1. FC Union Berlin` (10 events)
-- `1. FSV Mainz 05` (11 events)
+- `1. FC Union Berlin` (16 events)
+- `1. FSV Mainz 05` (17 events)
 - `AEK` (49 events)
 - `AFC Bournemouth` (124 events)
 - `AJ Auxerre` (8 events)
@@ -25,9 +25,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Aston Villa FC` (146 events)
 - `Athletic Club` (19 events)
 - `Austin Peay` (43 events)
-- `BV Borussia 09 Dortmund` (59 events)
+- `BV Borussia 09 Dortmund` (61 events)
 - `Ball State` (34 events)
-- `Bayer 04 Leverkusen` (10 events)
+- `Bayer 04 Leverkusen` (16 events)
 - `Bethune-Cookman` (16 events)
 - `Boise State` (61 events)
 - `Brentford FC` (91 events)
@@ -72,9 +72,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Eastern Washington` (16 events)
 - `Elon` (16 events)
 - `Everton FC` (112 events)
-- `FC Augsburg` (11 events)
+- `FC Augsburg` (17 events)
 - `FC Barcelona` (90 events)
-- `FC Bayern München` (68 events)
+- `FC Bayern München` (69 events)
 - `FC Internazionale Milano` (55 events)
 - `FC Lorient` (16 events)
 - `FC Porto` (49 events)
@@ -197,11 +197,11 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Rhode Island` (16 events)
 - `Richmond` (12 events)
 - `Robert Morris` (12 events)
-- `SC Paderborn 07` (10 events)
+- `SC Paderborn 07` (11 events)
 - `SK Slavia Praha` (55 events)
 - `SSC Napoli` (49 events)
-- `SV 07 Elversberg` (10 events)
-- `SV Werder Bremen` (1 events)
+- `SV 07 Elversberg` (12 events)
+- `SV Werder Bremen` (7 events)
 - `Sacramento State` (26 events)
 - `Sacred Heart` (12 events)
 - `Samford` (16 events)
@@ -226,7 +226,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Stonehill` (12 events)
 - `Stony Brook` (12 events)
 - `Sunderland AFC` (118 events)
-- `TSG 1899 Hoffenheim` (10 events)
+- `TSG 1899 Hoffenheim` (16 events)
 - `Tarleton State` (16 events)
 - `Temple` (4 events)
 - `Tennessee State` (16 events)
@@ -264,6 +264,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Yale` (16 events)
 - `akron-zips:0.19-0.25` (1 events)
 - `arkansas-razorbacks:0.14-0.2` (2 events)
+- `dallas-mavericks:0.26-0.33` (1 events)
 - `draw:0.26 vs kalshi 0.4000` (1 events)
 - `houston-cougars:0.71-0.77` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
@@ -280,6 +281,15 @@ them as `polymarket_names` in `teams.json` once checked.
 
 | Kalshi event | Reason | Days seen | Last seen |
 |---|---|---:|---|
+| `KXBUNDESLIGAGAME-26DEC04BMUPAD` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC05FCAKOE` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC05LEVBMG` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC05RBLM05` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC05SCFTSG` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC05SGESVW` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC05UNIHSV` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC06SCHBVB` | no_market | 1 | 2026-12-01T02:48 |
+| `KXBUNDESLIGAGAME-26DEC06SVEVFB` | no_market | 1 | 2026-12-01T02:48 |
 | `KXBUNDESLIGAGAME-26NOV20BMUKOE` | no_market | 3 | 2026-11-20T00:17 |
 | `KXBUNDESLIGAGAME-26NOV22FCAM05` | no_market | 1 | 2026-11-22T08:47 |
 | `KXBUNDESLIGAGAME-26NOV28KOESVE` | no_market | 5 | 2026-11-26T00:17 |
@@ -360,6 +370,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXMLSGAME-26NOV28LAFCSTL` | no_market | 2 | 2026-11-25T00:17 |
 | `KXMLSGAME-26NOV28PHINE` | no_market | 1 | 2026-11-24T00:57 |
 | `KXMLSGAME-26NOV28PORDAL` | no_market | 2 | 2026-11-25T00:17 |
+| `KXNBAGAME-26DEC04SASDAL` | wide_book | 1 | 2026-12-01T02:48 |
 | `KXNCAAFGAME-26DEC04JVSTLIB` | no_market | 2 | 2026-12-01T00:17 |
 | `KXNCAAFGAME-26DEC04NDSUUNM` | no_market | 2 | 2026-12-01T00:17 |
 | `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 2 | 2026-12-01T00:17 |
