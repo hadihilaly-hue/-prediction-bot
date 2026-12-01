@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 13:48 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
+Updated 2026-12-01 14:19 UTC. Cash **$1590.70** (started $1000.00), realized PnL **$754.41**, fees $81.57, settled 133, wins 45, open positions 12.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -13,7 +13,7 @@ Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 1, wins 1, realized PnL $89.84, Brier 0.7735 vs market 0.8100
 - `KXEPLGAME`: open 2, settled 0, wins 0, realized PnL $0.00, Brier - vs market -
-- `KXLALIGAGAME`: open 2, settled 4, wins 1, realized PnL $32.23, Brier 0.2016 vs market 0.2014
+- `KXLALIGAGAME`: open 3, settled 4, wins 1, realized PnL $32.23, Brier 0.2016 vs market 0.2014
 - `KXLIGUE1GAME`: open 0, settled 4, wins 0, realized PnL $-30.98, Brier 0.0239 vs market 0.0173
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
@@ -25,12 +25,13 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (11)
+## Open positions (12)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Brighton wins | Bournemouth vs Brighton \(Dec 2\) | 34 | $9.99 | 30% | `KXEPLGAME-26DEC02BOUBRI-BRI` |
 | Tottenham does NOT win | Tottenham vs Fulham \(Dec 3\) | 22 | $10.00 | 46% | `KXEPLGAME-26DEC03TOTFUL-TOT` |
+| Real Madrid does NOT win | Real Sociedad vs Real Madrid \(Dec 2\) | 32 | $10.04 | 34% | `KXLALIGAGAME-26DEC02RSORMA-RMA` |
 | Barcelona does NOT win | Barcelona vs Celta Vigo \(Dec 5\) | 100 | $13.80 | 15% | `KXLALIGAGAME-26DEC05BARRCC-BAR` |
 | Real Madrid wins | Real Madrid vs Osasuna \(Dec 13\) | 11 | $9.60 | 88% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | New Mexico wins | Mountain West Championship: North Dakota St. vs New Mexico \(Dec 4\) | 48 | $34.50 | 73% | `KXNCAAFGAME-26DEC04NDSUUNM-UNM` |
@@ -45,6 +46,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 14:19 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7795 | +0.0064 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05LILAUX-TIE |
 | 2026-12-01 12:18 | sharp\_lane | Liberty wins — YES: Kalshi says 81%, we say 82%; placed order at 81¢ | yes | 0.8100 | 0.8239 | +0.0112 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04JVSTLIB-LIB |
 | 2026-12-01 12:18 | sharp\_lane | Arsenal wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5029 | +0.0086 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-ARS |
 | 2026-12-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 80%; placed order at 78¢ | no | 0.7800 | 0.8003 | +0.0173 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC07SEVMCF-TIE |
@@ -91,7 +93,7 @@ Per league (Kalshi series):
 | 2026-12-01 08:18 | sharp\_lane | Everton wins — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2533 | +0.0101 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC02AVLEVE-EVE |
 | 2026-12-01 08:18 | sharp\_lane | Coventry wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6039 | +0.0096 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC01COVIPS-COV |
 | 2026-12-01 06:49 | sharp\_lane | PSG wins — NO: Kalshi says 32%, we say 34%; placed order at 32¢ | no | 0.3200 | 0.3434 | +0.0195 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-PSG |
-| 2026-12-01 06:18 | sharp\_lane | Real Madrid wins — NO: Kalshi says 31%, we say 34%; placed order at 31¢ | no | 0.3100 | 0.3392 | +0.0255 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02RSORMA-RMA |
+| 2026-12-01 06:18 | sharp\_lane | Real Madrid wins — NO: Kalshi says 31%, we say 34%; bought at 31¢ | no | 0.3100 | 0.3392 | +0.0255 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02RSORMA-RMA |
 | 2026-12-01 04:18 | sharp\_lane | Monaco wins — YES: Kalshi says 76%, we say 77%; placed order at 76¢ | yes | 0.7600 | 0.7709 | +0.0077 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05ASMANG-ASM |
 | 2026-12-01 04:18 | sharp\_lane | Toulouse wins — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1576 | +0.0053 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-TFC |
 | 2026-12-01 04:18 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7402 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-TIE |
