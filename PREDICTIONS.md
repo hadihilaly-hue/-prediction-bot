@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 04:18 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
+Updated 2026-12-01 04:48 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -46,7 +46,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-01 04:18 | sharp\_lane | Monaco wins — YES: Kalshi says 76%, we say 77%; placed order at 76¢ | yes | 0.7600 | 0.7709 | +0.0077 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05ASMANG-ASM |
-| 2026-12-01 04:18 | sharp\_lane | KXLIGUE1GAME-26DEC04TFCPSG-TFC — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1576 | +0.0053 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-TFC |
+| 2026-12-01 04:18 | sharp\_lane | Toulouse wins — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1576 | +0.0053 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-TFC |
 | 2026-12-01 04:18 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7402 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-TIE |
 | 2026-12-01 02:17 | sharp\_lane | M´gladbach wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3478 | +0.0139 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-BMG |
 | 2026-12-01 02:17 | sharp\_lane | Hamburg wins — YES: Kalshi says 41%, we say 43%; placed order at 41¢ | yes | 0.4100 | 0.4297 | +0.0155 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC11HSVSCH-HSV |
@@ -117,7 +117,7 @@ Per league (Kalshi series):
 | 2026-11-30 12:18 | sharp\_lane | Brentford wins — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2406 | +0.0075 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-BRE |
 | 2026-11-30 12:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 48%, we say 50%; placed order at 48¢ | yes | 0.4800 | 0.4978 | +0.0135 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02AVLEVE-AVL |
 | 2026-11-30 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2810 | +0.0076 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC01COVIPS-TIE |
-| 2026-11-30 06:48 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 63%, we say 64%; placed order at 63¢ | yes | 0.6300 | 0.6431 | +0.0090 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
+| 2026-11-30 06:48 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 63%, we say 64%; placed order at 63¢ | yes | 0.6300 | 0.6431 | +0.0090 | 15 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
 | 2026-11-30 06:48 | sharp\_lane | Arizona wins — NO: Kalshi says 62%, we say 63%; placed order at 62¢ | no | 0.6200 | 0.6338 | +0.0097 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06PHIARI-ARI |
 | 2026-11-30 06:48 | sharp\_lane | Pittsburgh wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5921 | +0.0078 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06HOUPIT-PIT |
 | 2026-11-30 06:48 | sharp\_lane | Detroit wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3194 | +0.0056 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06DETATL-DET |
@@ -151,8 +151,8 @@ Per league (Kalshi series):
 | 2026-11-29 18:18 | sharp\_lane | Brighton wins — YES: Kalshi says 29%, we say 30%; bought at 29¢ | yes | 0.2900 | 0.3008 | +0.0072 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BOUBRI-BRI |
 | 2026-11-29 18:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4918 | +0.0075 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02AVLEVE-AVL |
 | 2026-11-29 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7352 | +0.0117 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC01COVIPS-TIE |
-| 2026-11-29 17:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
-| 2026-11-29 03:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
+| 2026-11-29 17:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
+| 2026-11-29 03:47 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6101 | +0.0059 | 16 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV30CARTB-TB |
 | 2026-11-29 03:47 | sharp\_lane | San Francisco wins — NO: Kalshi says 52%, we say 53%; placed order at 52¢ | no | 0.5200 | 0.5317 | +0.0073 | 19 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV29SEASF-SF |
 | 2026-11-29 03:47 | sharp\_lane | New York G wins — YES: Kalshi says 70%, we say 71%; bought at 70¢ | yes | 0.7000 | 0.7130 | +0.0093 | 14 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26NOV29NYGIND-NYG |
 | 2026-11-29 03:47 | sharp\_lane | Atlanta wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2610 | +0.0077 | 40 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26NOV29ATLMIN-ATL |
