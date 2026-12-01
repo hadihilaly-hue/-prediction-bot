@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 05:48 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
+Updated 2026-12-01 06:18 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -45,6 +45,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 06:18 | sharp\_lane | KXLALIGAGAME-26DEC02RSORMA-RMA — NO: Kalshi says 31%, we say 34%; placed order at 31¢ | no | 0.3100 | 0.3392 | +0.0255 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02RSORMA-RMA |
 | 2026-12-01 04:18 | sharp\_lane | Monaco wins — YES: Kalshi says 76%, we say 77%; placed order at 76¢ | yes | 0.7600 | 0.7709 | +0.0077 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05ASMANG-ASM |
 | 2026-12-01 04:18 | sharp\_lane | Toulouse wins — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1576 | +0.0053 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-TFC |
 | 2026-12-01 04:18 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7402 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-TIE |
