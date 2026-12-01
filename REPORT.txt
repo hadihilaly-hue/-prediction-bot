@@ -81,6 +81,7 @@
 │              │ North Texas  │      │       │       │          │              │
 │              │ vs UTSA (Dec │      │       │       │          │              │
 │              │ 5)           │      │       │       │          │              │
-│ Green Bay    │ KXNFLGAME-2… │ yes  │ 33    │ 24.55 │ 0.751    │ KXNFLGAME-2… │
-│ wins         │              │      │       │       │          │              │
+│ Green Bay    │ Green Bay vs │ yes  │ 33    │ 24.55 │ 0.751    │ KXNFLGAME-2… │
+│ wins         │ New Orleans  │      │       │       │          │              │
+│              │ (Dec 6)      │      │       │       │          │              │
 └──────────────┴──────────────┴──────┴───────┴───────┴──────────┴──────────────┘
