@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 16:18 UTC. Cash **$1590.70** (started $1000.00), realized PnL **$754.41**, fees $81.57, settled 133, wins 45, open positions 12.
+Updated 2026-12-01 16:48 UTC. Cash **$1590.70** (started $1000.00), realized PnL **$754.41**, fees $81.57, settled 133, wins 45, open positions 12.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -47,7 +47,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-01 16:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 33%, we say 34%; placed order at 33¢ | yes | 0.3300 | 0.3396 | +0.0057 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02NEWMUN-MUN |
-| 2026-12-01 16:18 | sharp\_lane | KXEPLGAME-26DEC02LFCSUN-LFC — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7530 | +0.0096 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02LFCSUN-LFC |
+| 2026-12-01 16:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7530 | +0.0096 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02LFCSUN-LFC |
 | 2026-12-01 16:18 | sharp\_lane | Brentford wins — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2480 | +0.0149 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-BRE |
 | 2026-12-01 16:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 48%, we say 50%; placed order at 48¢ | yes | 0.4800 | 0.4954 | +0.0110 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02AVLEVE-AVL |
 | 2026-12-01 14:19 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7795 | +0.0064 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05LILAUX-TIE |
