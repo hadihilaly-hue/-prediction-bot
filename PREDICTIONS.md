@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 17:48 UTC. Cash **$1590.70** (started $1000.00), realized PnL **$754.41**, fees $81.57, settled 133, wins 45, open positions 12.
+Updated 2026-12-01 18:19 UTC. Cash **$1590.70** (started $1000.00), realized PnL **$754.41**, fees $81.57, settled 133, wins 45, open positions 12.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -46,6 +46,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 18:18 | sharp\_lane | KXBUNDESLIGAGAME-26DEC13M05SCF-SCF — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3715 | +0.0075 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC13M05SCF-SCF |
+| 2026-12-01 18:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2797 | +0.0062 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05UNIHSV-TIE |
 | 2026-12-01 16:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 33%, we say 34%; placed order at 33¢ | yes | 0.3300 | 0.3396 | +0.0057 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02NEWMUN-MUN |
 | 2026-12-01 16:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7530 | +0.0096 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02LFCSUN-LFC |
 | 2026-12-01 16:18 | sharp\_lane | Brentford wins — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2480 | +0.0149 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-BRE |
