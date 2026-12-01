@@ -100,11 +100,11 @@ jobs:
           PBOT_EXP_ROAD_DOG_MODE: ${{ vars.PBOT_EXP_ROAD_DOG_MODE || 'shadow' }}
           # Underdog lane: underdog_value picks (10c-25c sides) as resting paper orders
           # that fill only on a trade-through, with an instant-fill comparison book.
-          # shadow (default) keeps picks, orders, fills and grading as a comparison book
-          # that never moves cash; paper puts cash on them again; off is shadow rows only.
+          # paper (default) puts cash on them; shadow keeps picks, orders, fills and grading
+          # as a comparison book that never moves cash; off is shadow rows only.
           # In paper the lane stops for the UTC day once its own settled PnL reaches
           # -PBOT_UNDERDOG_LANE_MAX_DAILY_LOSS. A repo Variable of this name overrides it.
-          PBOT_UNDERDOG_LANE: ${{ vars.PBOT_UNDERDOG_LANE || 'shadow' }}
+          PBOT_UNDERDOG_LANE: ${{ vars.PBOT_UNDERDOG_LANE || 'paper' }}
           PBOT_UNDERDOG_LANE_MAX_DAILY_LOSS: ${{ vars.PBOT_UNDERDOG_LANE_MAX_DAILY_LOSS || '50' }}
           # Sharp lane: v3's sharp-backed sides (the practice book's feed) as paper bets
           # in two bands, longshot (10c-25c) and main (above 25c, up to 90c). Set the
