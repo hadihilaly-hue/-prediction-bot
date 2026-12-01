@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 11:48 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
+Updated 2026-12-01 12:18 UTC. Cash **$1600.74** (started $1000.00), realized PnL **$754.41**, fees $81.45, settled 133, wins 45, open positions 11.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -45,6 +45,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 12:18 | sharp\_lane | Liberty wins — YES: Kalshi says 81%, we say 82%; placed order at 81¢ | yes | 0.8100 | 0.8239 | +0.0112 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04JVSTLIB-LIB |
+| 2026-12-01 12:18 | sharp\_lane | Arsenal wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5029 | +0.0086 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02BREARS-ARS |
 | 2026-12-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 80%; placed order at 78¢ | no | 0.7800 | 0.8003 | +0.0173 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC07SEVMCF-TIE |
 | 2026-12-01 10:18 | sharp\_lane | Getafe wins — NO: Kalshi says 61%, we say 62%; placed order at 61¢ | no | 0.6100 | 0.6238 | +0.0097 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC06GETVCF-GET |
 | 2026-12-01 10:18 | sharp\_lane | Real Madrid wins — NO: Kalshi says 39%, we say 40%; placed order at 39¢ | no | 0.3900 | 0.4012 | +0.0070 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC06ATHRMA-RMA |
