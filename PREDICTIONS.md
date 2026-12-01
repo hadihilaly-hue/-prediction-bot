@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 20:18 UTC. Cash **$1581.19** (started $1000.00), realized PnL **$754.41**, fees $81.64, settled 133, wins 45, open positions 13.
+Updated 2026-12-01 20:48 UTC. Cash **$1581.19** (started $1000.00), realized PnL **$754.41**, fees $81.64, settled 133, wins 45, open positions 13.
 
 Brier (lower is better): strategy 0.2190 vs market price 0.2212.
 
@@ -47,9 +47,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 20:18 | sharp\_lane | KXMLSGAME-26DEC06CLTCIN-CLT — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4678 | +0.0078 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXMLSGAME-26DEC06CLTCIN-CLT |
-| 2026-12-01 20:18 | underdog\_value | KXUCLGAME-26DEC09BVBINT-TIE — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2524 | +0.0124 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.252 from 3 books \(Borussia Dortmund vs Inter Milan\) | KXUCLGAME-26DEC09BVBINT-TIE |
-| 2026-12-01 20:18 | underdog\_value | KXUCLGAME-26DEC08BMUSLA-BMU — NO: Kalshi says 18%, we say 22%; placed order at 18¢ | no | 0.1800 | 0.2168 | +0.0268 | 100 | yes | open | underdog \(5.6x payout\); Bayern Munich consensus 0.783 from 3 books \(Bayern Munich vs Slavia Praha\) | KXUCLGAME-26DEC08BMUSLA-BMU |
+| 2026-12-01 20:18 | sharp\_lane | Charlotte wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4678 | +0.0078 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXMLSGAME-26DEC06CLTCIN-CLT |
+| 2026-12-01 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2524 | +0.0124 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.252 from 3 books \(Borussia Dortmund vs Inter Milan\) | KXUCLGAME-26DEC09BVBINT-TIE |
+| 2026-12-01 20:18 | underdog\_value | Bayern Munich wins — NO: Kalshi says 18%, we say 22%; placed order at 18¢ | no | 0.1800 | 0.2168 | +0.0268 | 100 | yes | open | underdog \(5.6x payout\); Bayern Munich consensus 0.783 from 3 books \(Bayern Munich vs Slavia Praha\) | KXUCLGAME-26DEC08BMUSLA-BMU |
 | 2026-12-01 19:49 | sharp\_lane | Sunderland wins — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7810 | +0.0079 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC06NEWSUN-SUN |
 | 2026-12-01 18:18 | sharp\_lane | Freiburg wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3715 | +0.0075 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC13M05SCF-SCF |
 | 2026-12-01 18:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2797 | +0.0062 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05UNIHSV-TIE |
