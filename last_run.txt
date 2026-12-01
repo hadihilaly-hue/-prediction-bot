@@ -1,18 +1,1 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1590.70
- scanned=1184 signals=0 filled=0 orders_placed=2 settled=0 cash=1590.70
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=2 skipped=[]
-sharp lane: orders_placed=2 bought_at_ask=0 pulled=2 skipped=[sharp_lane_band=1,
-sharp_lane_budget=3, sharp_lane_edge=31, sharp_lane_game=9, sharp_lane_held=3, 
-sharp_lane_resting=14]
-┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
-┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
-┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXBUNDESL… │ yes  │ 0.2700 │ 0.2797 │ 0.0062 │ 37   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXBUNDESL… │ yes  │ 0.3600 │ 0.3715 │ 0.0075 │ 27   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
-└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
