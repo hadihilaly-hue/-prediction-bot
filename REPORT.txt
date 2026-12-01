@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1590.70 │
-│ open positions       │      12 │
-│ open cost            │  163.71 │
+│ cash                 │ 1581.19 │
+│ open positions       │      13 │
+│ open cost            │  173.22 │
 │ settled fills        │     133 │
 │ wins                 │      45 │
 │ realized pnl         │  754.41 │
-│ fees paid            │   81.57 │
+│ fees paid            │   81.64 │
 │ brier (strategy)     │  0.2190 │
 │ brier (market price) │  0.2212 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │       9 │    8 │        69.97 │  0.95 │ 0.2977 │       0.3091 │
+│ sharp_lane   │       9 │    8 │        69.97 │  1.02 │ 0.2977 │       0.3091 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      57 │   16 │       542.33 │ 35.08 │ 0.2332 │       0.2369 │
@@ -27,7 +27,7 @@
 ┃ league        ┃ open ┃ settled ┃ wins ┃ realized pnl ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
-│ KXEPLGAME     │    2 │       0 │    0 │         0.00 │      - │            - │
+│ KXEPLGAME     │    3 │       0 │    0 │         0.00 │      - │            - │
 │ KXLALIGAGAME  │    3 │       4 │    1 │        32.23 │ 0.2016 │       0.2014 │
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
@@ -44,6 +44,9 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ bet          ┃ game         ┃ side ┃ count ┃ cost  ┃ avg fair ┃ ticker       ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ Coventry     │ Coventry vs  │ no   │ 16    │ 9.51  │ 0.604    │ KXEPLGAME-2… │
+│ does NOT win │ Ipswich Town │      │       │       │          │              │
+│              │ (Dec 1)      │      │       │       │          │              │
 │ Brighton     │ Bournemouth  │ yes  │ 34    │ 9.99  │ 0.301    │ KXEPLGAME-2… │
 │ wins         │ vs Brighton  │      │       │       │          │              │
 │              │ (Dec 2)      │      │       │       │          │              │
