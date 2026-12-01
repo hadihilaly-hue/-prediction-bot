@@ -119,6 +119,8 @@ jobs:
           PBOT_SHARP_LANE_MIN_EDGE: ${{ vars.PBOT_SHARP_LANE_MIN_EDGE || '0.005' }}
           # Resting orders wait up to this many minutes (never past the kickoff buffer).
           PBOT_SHARP_LANE_TTL_MINUTES: ${{ vars.PBOT_SHARP_LANE_TTL_MINUTES || '1440' }}
+          # Lane fills plus resting lane orders may tie up at most this share of the bankroll.
+          PBOT_SHARP_LANE_MAX_OPEN_FRACTION: ${{ vars.PBOT_SHARP_LANE_MAX_OPEN_FRACTION || '0.60' }}
           PBOT_KALSHI_API_BASE: https://api.elections.kalshi.com/trade-api/v2
           PBOT_PAPER_DB_PATH: ledger/paper.sqlite
           # v1 strategies only (book_scanner and the sportsbook_arb/underdog_value
