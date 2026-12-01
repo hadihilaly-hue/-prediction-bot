@@ -1,1 +1,27 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1590.70
+ scanned=1152 signals=0 filled=0 orders_placed=4 settled=0 cash=1590.70
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
+sharp lane: orders_placed=4 bought_at_ask=0 pulled=4 skipped=[sharp_lane_band=3,
+sharp_lane_budget=13, sharp_lane_edge=69, sharp_lane_game=18, sharp_lane_held=4,
+sharp_lane_resting=20]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.4800 │ 0.4954 │ 0.0110 │ 20   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.2300 │ 0.2480 │ 0.0149 │ 43   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.7400 │ 0.7530 │ 0.0096 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.3300 │ 0.3396 │ 0.0057 │ 30   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
