@@ -117,6 +117,8 @@ jobs:
           # an order (MIN). 0.5c each since 2026-11-28 (code default 1c).
           PBOT_SHARP_LANE_TAKE_EDGE: ${{ vars.PBOT_SHARP_LANE_TAKE_EDGE || '0.005' }}
           PBOT_SHARP_LANE_MIN_EDGE: ${{ vars.PBOT_SHARP_LANE_MIN_EDGE || '0.005' }}
+          # Resting orders wait up to this many minutes (never past the kickoff buffer).
+          PBOT_SHARP_LANE_TTL_MINUTES: ${{ vars.PBOT_SHARP_LANE_TTL_MINUTES || '1440' }}
           PBOT_KALSHI_API_BASE: https://api.elections.kalshi.com/trade-api/v2
           PBOT_PAPER_DB_PATH: ledger/paper.sqlite
           # v1 strategies only (book_scanner and the sportsbook_arb/underdog_value
