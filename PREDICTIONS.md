@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 17:18 UTC. Cash **$1516.28** (started $1000.00), realized PnL **$744.90**, fees $83.22, settled 134, wins 45, open positions 17.
+Updated 2026-12-02 17:49 UTC. Cash **$1516.28** (started $1000.00), realized PnL **$744.90**, fees $83.22, settled 134, wins 45, open positions 17.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -51,6 +51,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 17:48 | sharp\_lane | Sevilla wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4334 | +0.0092 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC11ELCSEV-SEV |
+| 2026-12-02 17:48 | sharp\_lane | Barcelona wins — NO: Kalshi says 12%, we say 13%; placed order at 12¢ | no | 0.1200 | 0.1314 | +0.0095 | 83 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC05BARRCC-BAR |
+| 2026-12-02 17:48 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2802 | +0.0067 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC04ALAESP-TIE |
+| 2026-12-02 17:48 | sharp\_lane | KXLALIGAGAME-26DEC02BARATM-BAR — NO: Kalshi says 30%, we say 31%; placed order at 30¢ | no | 0.3000 | 0.3100 | +0.0064 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02BARATM-BAR |
 | 2026-12-02 16:18 | sharp\_lane | Cincinnati wins — YES: Kalshi says 73%, we say 75%; placed order at 73¢ | yes | 0.7300 | 0.7454 | +0.0120 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06CINCLE-CIN |
 | 2026-12-02 16:18 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 64%, we say 65%; placed order at 64¢ | yes | 0.6400 | 0.6493 | +0.0052 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13TSGBMU-BMU |
 | 2026-12-02 16:18 | sharp\_lane | Tie is the result — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2305 | +0.0176 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-TIE |
