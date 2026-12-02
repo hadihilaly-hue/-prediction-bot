@@ -266,7 +266,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `arkansas-razorbacks:0.14-0.2` (2 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
 - `draw:0.26 vs kalshi 0.4000` (1 events)
-- `houston-cougars:0.71-0.77` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
 - `north-texas-mean-green:0.08-0.52` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
@@ -393,7 +392,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26NOV21CSUFRES` | no_market | 1 | 2026-11-22T00:17 |
 | `KXNCAAFGAME-26NOV21CSUFRES` | no_market | 3 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV21DELNMSU` | no_market | 3 | 2026-11-21T00:17 |
-| `KXNCAAFGAME-26NOV21HOUWVU` | wide_book | 1 | 2026-11-18T16:47 |
 | `KXNCAAFGAME-26NOV21MOSUJVST` | no_market | 3 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV21NIUNDSU` | no_market | 3 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV21OSUNEB` | no_market | 3 | 2026-11-21T00:17 |
