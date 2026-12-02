@@ -193,3 +193,43 @@ def test_2026_11_26_alias_run_additions() -> None:
         ("KXNCAAMBGAME", "PRIN", "princeton-tigers"),
     ):
         assert team_for_code(series, code) == team_id
+
+
+def test_shared_kalshi_code_resolves_by_kalshi_name() -> None:
+    # UEL "CEL" is Celtic or NK Celje, "LEV" Leverkusen or Levski Sofia.
+    assert team_for_code("KXUELGAME", "CEL", "Celtic") == "celtic"
+    assert team_for_code("KXUELGAME", "CEL", "NK Celje") == "nk-celje"
+    assert team_for_code("KXUELGAME", "LEV", "Leverkusen") == "bayer-leverkusen"
+    assert team_for_code("KXUELGAME", "LEV", "Levski Sofia") == "pfc-levski-sofia"
+    # Without a name, or with an unknown one, a shared code fails closed.
+    assert team_for_code("KXUELGAME", "CEL") is None
+    assert team_for_code("KXUELGAME", "LEV", "Somebody Else") is None
+    # Unshared codes ignore the name, and other series are untouched.
+    assert team_for_code("KXUELGAME", "OLY") == "olympiakos-piraeus"
+    assert team_for_code("KXBUNDESLIGAGAME", "LEV") == "bayer-leverkusen"
+
+
+def test_alias_validation_rejects_shared_code_with_overlapping_names() -> None:
+    overlapping = {
+        "sport": {
+            "team-a": {"kalshi_codes": ["A"], "kalshi_names": ["Same"], "odds_names": ["A FC"]},
+            "team-b": {"kalshi_codes": ["A"], "kalshi_names": ["Same"], "odds_names": ["B FC"]},
+        }
+    }
+    distinct = {
+        "sport": {
+            "team-a": {"kalshi_codes": ["A"], "kalshi_names": ["Alpha"], "odds_names": ["A FC"]},
+            "team-b": {"kalshi_codes": ["A"], "kalshi_names": ["Beta"], "odds_names": ["B FC"]},
+        }
+    }
+    with pytest.raises(ValueError, match="Kalshi code"):
+        _validate_aliases(overlapping)
+    assert _validate_aliases(distinct) is distinct
+
+
+def test_leg_outcome_uses_kalshi_name_for_shared_codes() -> None:
+    from prediction_bot.clv import leg_outcome
+
+    assert leg_outcome("KXUELGAME-26DEC10CELOLY-CEL", "NK Celje") == "nk-celje"
+    assert leg_outcome("KXUELGAME-26DEC10CELOLY-CEL") is None
+    assert leg_outcome("KXUELGAME-26DEC10CELOLY-TIE") == "draw"

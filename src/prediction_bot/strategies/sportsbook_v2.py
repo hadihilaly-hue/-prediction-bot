@@ -1756,7 +1756,7 @@ class SportsbookV2Strategy(SportsbookArbStrategy):
                 if is_draw:
                     ids_by_ticker[market.ticker] = "draw"
                     continue
-                team_id = team_for_code(series, code)
+                team_id = team_for_code(series, code, market.subtitle)
                 if team_id is None:
                     self._block("mapping_failed", event_ticker, market.ticker, code)
                     mapping_error = True

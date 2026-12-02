@@ -233,7 +233,7 @@ def _run_single_sharp_scenario(
     monkeypatch.setattr(
         sportsbook_v2_module,
         "team_for_code",
-        lambda current_series, code: code_to_id.get(code),
+        lambda current_series, code, name=None: code_to_id.get(code),
     )
     monkeypatch.setattr(
         sportsbook_v2_module,
@@ -561,7 +561,7 @@ def test_v3_college_swapped_aliases_block_on_title_mismatch(
     settings, monkeypatch, series: str, code: str, swapped_title: str
 ) -> None:  # type: ignore[no-untyped-def]
     monkeypatch.setattr(
-        sportsbook_v2_module, "team_for_code", lambda current_series, value: "team-id"
+        sportsbook_v2_module, "team_for_code", lambda current_series, value, name=None: "team-id"
     )
     monkeypatch.setattr(
         sportsbook_v2_module,
@@ -621,7 +621,7 @@ def test_v3_college_mapping_sum_gate_runs_for_each_sport(
     monkeypatch.setattr(
         sportsbook_v2_module,
         "team_for_code",
-        lambda current_series, code: team_by_code.get(code),
+        lambda current_series, code, name=None: team_by_code.get(code),
     )
     monkeypatch.setattr(
         sportsbook_v2_module,
@@ -710,7 +710,7 @@ def _patch_synthetic_team_mappings(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(
         sportsbook_v2_module,
         "team_for_code",
-        lambda current_series, code: team_by_code.get(code),
+        lambda current_series, code, name=None: team_by_code.get(code),
     )
     monkeypatch.setattr(
         sportsbook_v2_module,
@@ -2145,3 +2145,47 @@ def test_v3_reports_matched_game_to_kalshi_event_links(settings) -> None:  # typ
     }
     strategy.evaluate([])
     assert strategy.seen_event_links() == {}
+
+
+@pytest.mark.parametrize(
+    ("code", "subtitle"),
+    [("CEL", "NK Celje"), ("CEL", "Celtic"), ("LEV", "Leverkusen"), ("LEV", "Levski Sofia")],
+)
+def test_v3_shared_uel_codes_map_by_kalshi_name(settings, code: str, subtitle: str) -> None:  # type: ignore[no-untyped-def]
+    """UEL reuses CEL and LEV for two clubs each; the market subtitle picks the club."""
+    strategy = SportsbookV3Strategy(
+        settings, FakeOdds([]), clock=fixed_clock("2026-12-02T00:00:00Z")
+    )
+    event_ticker = f"KXUELGAME-26DEC10{code}OLY"
+    rules_primary = (
+        "After 90 minutes plus stoppage time (does not include extra time or penalties)."
+    )
+    markets = [
+        make_market(
+            f"{event_ticker}-{code}",
+            "0.40",
+            "0.41",
+            subtitle=subtitle,
+            raw={"rules_primary": rules_primary},
+        ),
+        make_market(
+            f"{event_ticker}-OLY",
+            "0.30",
+            "0.31",
+            subtitle="Olympiacos",
+            raw={"rules_primary": rules_primary},
+        ),
+        make_market(
+            f"{event_ticker}-TIE",
+            "0.30",
+            "0.31",
+            subtitle="Tie",
+            raw={"rules_primary": rules_primary},
+        ),
+    ]
+    strategy.evaluate(markets)
+
+    reasons = {block.reason for block in strategy.seen_blocks()}
+    assert "mapping_failed" not in reasons
+    assert "title_mismatch" not in reasons
+    assert "no_odds_match" in reasons
