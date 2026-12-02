@@ -614,8 +614,11 @@ SHARP_CLOSE_LOOKBACK = timedelta(days=7)
 _DRAW_NAMES = {"tie", "draw"}
 
 
-def leg_outcome(ticker: str) -> str | None:
-    """Outcome id of the Kalshi leg a ticker trades: a team id, or 'draw' for TIE legs."""
+def leg_outcome(ticker: str, kalshi_name: str | None = None) -> str | None:
+    """Outcome id of the Kalshi leg a ticker trades: a team id, or 'draw' for TIE legs.
+
+    `kalshi_name` (the market's yes subtitle) resolves a code two clubs share.
+    """
     event_ticker, _, code = str(ticker).rpartition("-")
     series = event_ticker.split("-", 1)[0]
     sport = KALSHI_SERIES_TO_SPORT.get(series)
@@ -623,7 +626,13 @@ def leg_outcome(ticker: str) -> str | None:
         return None
     if sport.startswith("soccer_") and code.upper() in {"TIE", "DRAW"}:
         return "draw"
-    return team_for_code(series, code)
+    return team_for_code(series, code, kalshi_name)
+
+
+def _ledger_leg_outcome(ledger: Ledger, ticker: str) -> str | None:
+    """leg_outcome with the market subtitle the ledger remembered for `ticker`, if any."""
+    row = ledger.conn.execute("SELECT subtitle FROM markets WHERE ticker=?", (ticker,)).fetchone()
+    return leg_outcome(ticker, None if row is None or row[0] is None else str(row[0]))
 
 
 SHARP_CLOSE_METHODS = {
@@ -757,7 +766,7 @@ def record_sharp_clv(ledger: Ledger, *, now: datetime | None = None) -> int:
             if commence > now or (not backfill and commence < now - SHARP_CLOSE_LOOKBACK):
                 continue
             sport = KALSHI_SERIES_TO_SPORT.get(event_ticker.split("-", 1)[0])
-            outcome = leg_outcome(str(ticker))
+            outcome = _ledger_leg_outcome(ledger, str(ticker))
             if sport is None or outcome is None:
                 continue
             if event_ticker not in snapshot_cache:
@@ -888,7 +897,7 @@ def record_polymarket_clv(ledger: Ledger, *, now: datetime | None = None) -> int
             sql
         ).fetchall():
             event = str(raw_event or "") or str(ticker).rsplit("-", 1)[0]
-            outcome = leg_outcome(str(ticker))
+            outcome = _ledger_leg_outcome(ledger, str(ticker))
             if event not in quoted or outcome is None or not raw_commence:
                 continue
             try:

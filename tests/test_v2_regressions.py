@@ -139,7 +139,7 @@ def test_kickoff_guard_regression_cases(
         }
         monkeypatch.setattr(
             "prediction_bot.strategies.sportsbook_v2.team_for_code",
-            lambda series, code: ids.get(code),
+            lambda series, code, name=None: ids.get(code),
         )
         monkeypatch.setattr(
             "prediction_bot.strategies.sportsbook_v2.team_for_odds_name",
@@ -264,7 +264,7 @@ def test_future_commence_in_play_detector_uses_snapshot_history(
         }
         monkeypatch.setattr(
             "prediction_bot.strategies.sportsbook_v2.team_for_code",
-            lambda series, code: ids.get(code),
+            lambda series, code, name=None: ids.get(code),
         )
         monkeypatch.setattr(
             "prediction_bot.strategies.sportsbook_v2.team_for_odds_name",

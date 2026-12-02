@@ -12,13 +12,11 @@ def _validate_aliases(
     data: dict[str, dict[str, dict[str, list[str]]]],
 ) -> dict[str, dict[str, dict[str, list[str]]]]:
     for sport, teams in data.items():
-        codes: dict[str, str] = {}
+        codes: dict[str, list[str]] = {}
         names: dict[str, str] = {}
         for team_id, aliases in teams.items():
             for code in aliases["kalshi_codes"]:
-                owner = codes.setdefault(code, team_id)
-                if owner != team_id:
-                    raise ValueError(f"Kalshi code {code!r} maps to multiple teams in {sport}")
+                codes.setdefault(code, []).append(team_id)
             for name in aliases["odds_names"]:
                 owner = names.setdefault(name, team_id)
                 if owner != team_id:
@@ -27,6 +25,20 @@ def _validate_aliases(
                 owner = names.setdefault(name, team_id)
                 if owner != team_id:
                     raise ValueError(f"ESPN name {name!r} maps to multiple teams in {sport}")
+        # A Kalshi code may be shared by clubs of one league (UEL "CEL": Celtic and NK
+        # Celje) only when their Kalshi names tell them apart; see team_for_code.
+        for code, owners in codes.items():
+            if len(owners) < 2:
+                continue
+            seen: set[str] = set()
+            for team_id in owners:
+                kalshi_names = set(teams[team_id]["kalshi_names"])
+                if not kalshi_names or kalshi_names & seen:
+                    raise ValueError(
+                        f"Kalshi code {code!r} maps to multiple teams in {sport} "
+                        "without distinct Kalshi names"
+                    )
+                seen |= kalshi_names
     return data
 
 
@@ -43,19 +55,28 @@ def _sport_for_series(series: str) -> str | None:
     return KALSHI_SERIES_TO_SPORT.get(series.split("-", 1)[0])
 
 
-def team_for_code(series: str, code: str) -> str | None:
+def team_for_code(series: str, code: str, kalshi_name: str | None = None) -> str | None:
+    """Team id for a Kalshi team code in `series`, or None.
+
+    A code shared by several teams of the sport resolves only with `kalshi_name` (the
+    market's yes subtitle) naming exactly one of them; without it the code is unmapped.
+    """
     sport = _sport_for_series(series)
     if sport is None:
         return None
     code = code.strip()
-    return next(
-        (
-            team_id
-            for team_id, aliases in _TEAMS.get(sport, {}).items()
-            if code in aliases["kalshi_codes"]
-        ),
-        None,
-    )
+    owners = [
+        team_id
+        for team_id, aliases in _TEAMS.get(sport, {}).items()
+        if code in aliases["kalshi_codes"]
+    ]
+    if len(owners) == 1:
+        return owners[0]
+    if len(owners) < 2 or kalshi_name is None:
+        return None
+    name = kalshi_name.strip()
+    named = [team_id for team_id in owners if name in _TEAMS[sport][team_id]["kalshi_names"]]
+    return named[0] if len(named) == 1 else None
 
 
 def team_name_for_code(series: str, code: str) -> str | None:

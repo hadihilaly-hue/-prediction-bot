@@ -11002,6 +11002,28 @@
       "odds_names": [
         "PFC Levski Sofia"
       ]
+    },
+    "nk-celje": {
+      "kalshi_codes": [
+        "CEL"
+      ],
+      "kalshi_names": [
+        "NK Celje"
+      ],
+      "odds_names": [
+        "NK Celje"
+      ]
+    },
+    "bayer-leverkusen": {
+      "kalshi_codes": [
+        "LEV"
+      ],
+      "kalshi_names": [
+        "Leverkusen"
+      ],
+      "odds_names": [
+        "Bayer Leverkusen"
+      ]
     }
   },
   "soccer_usa_mls": {
