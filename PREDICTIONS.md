@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 20:19 UTC. Cash **$1496.60** (started $1000.00), realized PnL **$734.86**, fees $83.38, settled 135, wins 45, open positions 18.
+Updated 2026-12-02 20:48 UTC. Cash **$1496.60** (started $1000.00), realized PnL **$734.86**, fees $83.38, settled 135, wins 45, open positions 18.
 
 Brier (lower is better): strategy 0.2189 vs market price 0.2210.
 
@@ -53,7 +53,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-02 20:19 | sharp\_lane | San Francisco wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7237 | +0.0101 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06SFNYG-SF |
-| 2026-12-02 20:19 | sharp\_lane | KXNFLGAME-26DEC06LACTB-TB — YES: Kalshi says 73%, we say 74%; placed order at 73¢ | yes | 0.7300 | 0.7387 | +0.0053 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06LACTB-TB |
+| 2026-12-02 20:19 | sharp\_lane | Tampa Bay wins — YES: Kalshi says 73%, we say 74%; placed order at 73¢ | yes | 0.7300 | 0.7387 | +0.0053 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06LACTB-TB |
 | 2026-12-02 20:19 | sharp\_lane | Cleveland wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7506 | +0.0072 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06CINCLE-CLE |
 | 2026-12-02 19:58 | sharp\_lane | Manchester United wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3545 | +0.0207 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC02NEWMUN-MUN |
 | 2026-12-02 19:18 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2618 | +0.0086 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC02NEWMUN-TIE |
