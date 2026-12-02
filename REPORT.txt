@@ -4,20 +4,20 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1496.60 │
-│ open positions       │      19 │
-│ open cost            │  248.30 │
-│ settled fills        │     134 │
+│ open positions       │      18 │
+│ open cost            │  238.26 │
+│ settled fills        │     135 │
 │ wins                 │      45 │
-│ realized pnl         │  744.90 │
+│ realized pnl         │  734.86 │
 │ fees paid            │   83.38 │
-│ brier (strategy)     │  0.2193 │
-│ brier (market price) │  0.2214 │
+│ brier (strategy)     │  0.2189 │
+│ brier (market price) │  0.2210 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      10 │    8 │        60.46 │  1.55 │ 0.3035 │       0.3125 │
+│ sharp_lane   │      11 │    8 │        50.42 │  1.55 │ 0.2756 │       0.2805 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      57 │   16 │       542.33 │ 36.29 │ 0.2332 │       0.2369 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    4 │       1 │    0 │        -9.51 │ 0.3647 │       0.3481 │
-│ KXLALIGAGAME  │    4 │       4 │    1 │        32.23 │ 0.2016 │       0.2014 │
+│ KXLALIGAGAME  │    3 │       5 │    1 │        22.19 │ 0.1952 │       0.1936 │
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -56,10 +56,6 @@
 │ Manchester   │ Brentford vs │ yes  │ 20    │ 9.69  │ 0.496    │ KXEPLGAME-2… │
 │ City wins    │ Manchester   │      │       │       │          │              │
 │              │ City (Dec 5) │      │       │       │          │              │
-│ Real Madrid  │ Real         │ no   │ 32    │ 10.04 │ 0.339    │ KXLALIGAGAM… │
-│ does NOT win │ Sociedad vs  │      │       │       │          │              │
-│              │ Real Madrid  │      │       │       │          │              │
-│              │ (Dec 2)      │      │       │       │          │              │
 │ Barcelona    │ Barcelona vs │ no   │ 100   │ 13.80 │ 0.150    │ KXLALIGAGAM… │
 │ does NOT win │ Celta Vigo   │      │       │       │          │              │
 │              │ (Dec 5)      │      │       │       │          │              │
