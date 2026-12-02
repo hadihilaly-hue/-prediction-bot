@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 07:48 UTC. Cash **$1525.97** (started $1000.00), realized PnL **$744.90**, fees $83.13, settled 134, wins 45, open positions 16.
+Updated 2026-12-02 08:19 UTC. Cash **$1525.97** (started $1000.00), realized PnL **$744.90**, fees $83.13, settled 134, wins 45, open positions 16.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -50,6 +50,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 08:19 | sharp\_lane | Washington wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3194 | +0.0056 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06WASTEN-WAS |
+| 2026-12-02 08:19 | sharp\_lane | Jacksonville wins — NO: Kalshi says 62%, we say 63%; placed order at 62¢ | no | 0.6200 | 0.6303 | +0.0061 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06JACCHI-JAC |
+| 2026-12-02 08:19 | sharp\_lane | Augsburg wins — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1474 | +0.0154 | 76 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA |
+| 2026-12-02 08:19 | sharp\_lane | KXBUNDESLIGAGAME-26DEC05SCFTSG-TSG — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2585 | +0.0052 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SCFTSG-TSG |
+| 2026-12-02 08:19 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 83%, we say 84%; placed order at 83¢ | yes | 0.8300 | 0.8376 | +0.0052 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC04BMUPAD-BMU |
+| 2026-12-02 08:19 | underdog\_value | Augsburg wins — YES: Kalshi says 13%, we say 16%; placed order at 13¢ | yes | 0.1300 | 0.1586 | +0.0186 | 100 | yes | open | underdog \(7.7x payout\); Augsburg consensus 0.159 from 3 books \(Borussia Dortmund vs Augsburg\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA |
 | 2026-12-02 06:18 | sharp\_lane | Louisiana Tech wins — NO: Kalshi says 56%, we say 57%; placed order at 56¢ | no | 0.5600 | 0.5709 | +0.0066 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04LTGASO-LT |
 | 2026-12-02 06:18 | sharp\_lane | Marseille wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2834 | +0.0100 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC13OLOLM-OLM |
 | 2026-12-02 06:18 | sharp\_lane | Stade Brest 29 wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5248 | +0.0104 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC12STBEST-STB |
