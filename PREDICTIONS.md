@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 00:19 UTC. Cash **$1545.98** (started $1000.00), realized PnL **$744.90**, fees $82.85, settled 134, wins 45, open positions 14.
+Updated 2026-12-02 00:48 UTC. Cash **$1545.98** (started $1000.00), realized PnL **$744.90**, fees $82.85, settled 134, wins 45, open positions 14.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -48,7 +48,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 00:18 | sharp\_lane | KXLALIGAGAME-26DEC05RVCLEV-TIE — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7592 | +0.0059 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC05RVCLEV-TIE |
+| 2026-12-02 00:48 | sharp\_lane | Mainz wins — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1820 | +0.0096 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05RBLM05-M05 |
+| 2026-12-02 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7592 | +0.0059 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC05RVCLEV-TIE |
 | 2026-12-02 00:18 | sharp\_lane | Atletico wins — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8623 | +0.0100 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02BARATM-ATM |
 | 2026-12-02 00:19 | underdog\_value | Real Madrid wins — NO: Kalshi says 16%, we say 18%; bought at 16¢ | no | 0.1600 | 0.1825 | +0.0125 | 100 | yes | open | underdog \(6.2x payout\); Real Madrid consensus 0.818 from 3 books \(Real Madrid vs CA Osasuna\) | KXLALIGAGAME-26DEC13RMAOSA-RMA |
 | 2026-12-01 22:18 | sharp\_lane | Monaco wins — YES: Kalshi says 76%, we say 77%; placed order at 76¢ | yes | 0.7600 | 0.7701 | +0.0069 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05ASMANG-ASM |
