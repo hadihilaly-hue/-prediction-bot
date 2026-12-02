@@ -511,7 +511,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26NOV22TENDAL` | no_market | 3 | 2026-11-21T00:17 |
 | `KXNFLGAME-26NOV23CINWAS` | no_market | 5 | 2026-11-24T00:07 |
 | `KXNFLGAME-26NOV25GBLAR` | no_market | 7 | 2026-11-26T00:17 |
-| `KXNFLGAME-26NOV26CHIDET` | no_market | 8 | 2026-11-26T00:17 |
+| `KXNFLGAME-26NOV26CHIDET` | no_market | 7 | 2026-11-26T00:17 |
 | `KXNFLGAME-26NOV26KCBUF` | no_market | 8 | 2026-11-27T00:17 |
 | `KXNFLGAME-26NOV26PHIDAL` | no_market | 7 | 2026-11-26T00:17 |
 | `KXNFLGAME-26NOV27DENPIT` | no_market | 8 | 2026-11-27T00:17 |
