@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 11:48 UTC. Cash **$1525.97** (started $1000.00), realized PnL **$744.90**, fees $83.13, settled 134, wins 45, open positions 16.
+Updated 2026-12-02 12:18 UTC. Cash **$1525.97** (started $1000.00), realized PnL **$744.90**, fees $83.13, settled 134, wins 45, open positions 16.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -50,6 +50,18 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 12:18 | sharp\_lane | KXUCLGAME-26DEC09SLOSHA-SHA — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4172 | +0.0130 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SHA |
+| 2026-12-02 12:18 | sharp\_lane | KXUCLGAME-26DEC08BARMCI-TIE — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.1957 | +0.0131 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08BARMCI-TIE |
+| 2026-12-02 12:18 | sharp\_lane | KXNFLGAME-26DEC07DALSEA-DAL — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7290 | +0.0055 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-DAL |
+| 2026-12-02 12:18 | sharp\_lane | KXNFLGAME-26DEC06PHIARI-PHI — YES: Kalshi says 66%, we say 67%; placed order at 66¢ | yes | 0.6600 | 0.6736 | +0.0097 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06PHIARI-PHI |
+| 2026-12-02 12:18 | sharp\_lane | KXLALIGAGAME-26DEC14ESPRCC-TIE — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.2999 | +0.0063 | 34 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC14ESPRCC-TIE |
+| 2026-12-02 12:18 | sharp\_lane | KXLALIGAGAME-26DEC13DEPATH-TIE — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2793 | +0.0058 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-TIE |
+| 2026-12-02 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 80%; placed order at 78¢ | no | 0.7800 | 0.7985 | +0.0155 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC07SEVMCF-TIE |
+| 2026-12-02 12:18 | sharp\_lane | KXLALIGAGAME-26DEC06ATMRBB-TIE — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2160 | +0.0132 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC06ATMRBB-TIE |
+| 2026-12-02 12:18 | sharp\_lane | KXLALIGAGAME-26DEC06ATHRMA-ATH — YES: Kalshi says 19%, we say 20%; placed order at 19¢ | yes | 0.1900 | 0.2035 | +0.0108 | 52 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC06ATHRMA-ATH |
+| 2026-12-02 12:18 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2396 | +0.0065 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC05VILRSO-RSO |
+| 2026-12-02 12:18 | sharp\_lane | KXLALIGAGAME-26DEC05SANDEP-TIE — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7499 | +0.0065 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC05SANDEP-TIE |
+| 2026-12-02 12:18 | sharp\_lane | KXLALIGAGAME-26DEC04ALAESP-TIE — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7191 | +0.0055 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC04ALAESP-TIE |
 | 2026-12-02 10:18 | sharp\_lane | Buffalo wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2693 | +0.0059 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05TOLBUFF-BUFF |
 | 2026-12-02 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7323 | +0.0087 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC06TOTARS-TIE |
 | 2026-12-02 10:18 | sharp\_lane | Everton wins — YES: Kalshi says 39%, we say 41%; placed order at 39¢ | yes | 0.3900 | 0.4054 | +0.0112 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC06EVEFUL-EVE |
