@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 14:18 UTC. Cash **$1516.28** (started $1000.00), realized PnL **$744.90**, fees $83.22, settled 134, wins 45, open positions 17.
+Updated 2026-12-02 14:48 UTC. Cash **$1516.28** (started $1000.00), realized PnL **$744.90**, fees $83.22, settled 134, wins 45, open positions 17.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -52,9 +52,9 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-02 14:18 | sharp\_lane | Liberty wins — YES: Kalshi says 81%, we say 82%; placed order at 81¢ | yes | 0.8100 | 0.8217 | +0.0090 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04JVSTLIB-LIB |
-| 2026-12-02 14:18 | sharp\_lane | KXLIGUE1GAME-26DEC06OLMNIC-TIE — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2381 | +0.0050 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC06OLMNIC-TIE |
-| 2026-12-02 14:18 | sharp\_lane | KXLIGUE1GAME-26DEC05RCSFCL-RCS — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4694 | +0.0050 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCSFCL-RCS |
-| 2026-12-02 14:18 | sharp\_lane | KXLIGUE1GAME-26DEC05RCLHAC-RCL — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7303 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCLHAC-RCL |
+| 2026-12-02 14:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2381 | +0.0050 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC06OLMNIC-TIE |
+| 2026-12-02 14:18 | sharp\_lane | Strasbourg Alsace wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4694 | +0.0050 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCSFCL-RCS |
+| 2026-12-02 14:18 | sharp\_lane | Lens wins — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7303 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCLHAC-RCL |
 | 2026-12-02 14:18 | sharp\_lane | PSG wins — NO: Kalshi says 32%, we say 34%; placed order at 32¢ | no | 0.3200 | 0.3434 | +0.0195 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-PSG |
 | 2026-12-02 12:18 | sharp\_lane | Shakhtar wins — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4172 | +0.0130 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SHA |
 | 2026-12-02 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.1957 | +0.0131 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08BARMCI-TIE |
