@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-02 12:48 UTC. Cash **$1525.97** (started $1000.00), realized PnL **$744.90**, fees $83.13, settled 134, wins 45, open positions 16.
+Updated 2026-12-02 13:18 UTC. Cash **$1516.28** (started $1000.00), realized PnL **$744.90**, fees $83.22, settled 134, wins 45, open positions 17.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 1, wins 1, realized PnL $89.84, Brier 0.7735 vs market 0.8100
-- `KXEPLGAME`: open 2, settled 1, wins 0, realized PnL $-9.51, Brier 0.3647 vs market 0.3481
+- `KXEPLGAME`: open 3, settled 1, wins 0, realized PnL $-9.51, Brier 0.3647 vs market 0.3481
 - `KXLALIGAGAME`: open 4, settled 4, wins 1, realized PnL $32.23, Brier 0.2016 vs market 0.2014
 - `KXLIGUE1GAME`: open 0, settled 4, wins 0, realized PnL $-30.98, Brier 0.0239 vs market 0.0173
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -25,12 +25,13 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (16)
+## Open positions (17)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Brighton wins | Bournemouth vs Brighton \(Dec 2\) | 34 | $9.99 | 30% | `KXEPLGAME-26DEC02BOUBRI-BRI` |
 | Tottenham does NOT win | Tottenham vs Fulham \(Dec 3\) | 22 | $10.00 | 46% | `KXEPLGAME-26DEC03TOTFUL-TOT` |
+| Manchester City wins | Brentford vs Manchester City \(Dec 5\) | 20 | $9.69 | 50% | `KXEPLGAME-26DEC05BREMCI-MCI` |
 | Real Madrid does NOT win | Real Sociedad vs Real Madrid \(Dec 2\) | 32 | $10.04 | 34% | `KXLALIGAGAME-26DEC02RSORMA-RMA` |
 | Barcelona does NOT win | Barcelona vs Celta Vigo \(Dec 5\) | 100 | $13.80 | 15% | `KXLALIGAGAME-26DEC05BARRCC-BAR` |
 | Real Madrid does NOT win | Real Madrid vs Osasuna \(Dec 13\) | 100 | $16.95 | 18% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
@@ -68,7 +69,7 @@ Per league (Kalshi series):
 | 2026-12-02 10:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 65%, we say 66%; placed order at 65¢ | yes | 0.6500 | 0.6619 | +0.0079 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05MUNCOV-MUN |
 | 2026-12-02 10:18 | sharp\_lane | Ipswich Town wins — NO: Kalshi says 85%, we say 87%; placed order at 85¢ | no | 0.8500 | 0.8671 | +0.0149 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05LEEIPS-IPS |
 | 2026-12-02 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2485 | +0.0053 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC05CFCLFC-TIE |
-| 2026-12-02 10:18 | sharp\_lane | Manchester City wins — YES: Kalshi says 48%, we say 50%; placed order at 48¢ | yes | 0.4800 | 0.4962 | +0.0119 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05BREMCI-MCI |
+| 2026-12-02 10:18 | sharp\_lane | Manchester City wins — YES: Kalshi says 48%, we say 50%; bought at 48¢ | yes | 0.4800 | 0.4962 | +0.0119 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05BREMCI-MCI |
 | 2026-12-02 10:18 | sharp\_lane | Bournemouth wins — YES: Kalshi says 69%, we say 71%; placed order at 69¢ | yes | 0.6900 | 0.7061 | +0.0123 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05BOUHUL-BOU |
 | 2026-12-02 10:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 58%, we say 59%; placed order at 58¢ | yes | 0.5800 | 0.5926 | +0.0083 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC05AVLCRY-AVL |
 | 2026-12-02 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2609 | +0.0076 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC02NEWMUN-TIE |

@@ -44,7 +44,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Charlotte` (30 events)
 - `Chattanooga` (12 events)
 - `Chelsea FC` (93 events)
-- `Chicago Fire FC` (7 events)
+- `Chicago Fire FC` (6 events)
 - `Chicago State` (13 events)
 - `Club Atlético de Madrid` (108 events)
 - `Club Brugge KV` (71 events)
@@ -52,7 +52,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Colgate` (12 events)
 - `Colorado State` (52 events)
 - `Columbia` (9 events)
-- `Columbus Crew` (8 events)
+- `Columbus Crew` (7 events)
 - `Como 1907` (67 events)
 - `Cornell` (9 events)
 - `Coventry City FC` (48 events)
@@ -368,8 +368,8 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26NOV29OLASM` | no_market | 4 | 2026-11-26T00:17 |
 | `KXLIGUE1GAME-26NOV29TFCREN` | no_market | 4 | 2026-11-26T00:17 |
 | `KXMLSGAME-26DEC06CLTCIN` | no_market | 2 | 2026-12-02T00:17 |
-| `KXMLSGAME-26NOV21MIACLB` | no_market | 4 | 2026-11-21T00:17 |
-| `KXMLSGAME-26NOV22CHICLT` | no_market | 4 | 2026-11-21T00:17 |
+| `KXMLSGAME-26NOV21MIACLB` | no_market | 3 | 2026-11-21T00:17 |
+| `KXMLSGAME-26NOV22CHICLT` | no_market | 3 | 2026-11-21T00:17 |
 | `KXMLSGAME-26NOV24SJHOU` | mismatch | 1 | 2026-11-19T09:17 |
 | `KXMLSGAME-26NOV27CLBMIA` | no_market | 1 | 2026-11-24T00:57 |
 | `KXMLSGAME-26NOV27CLBMIA` | no_market | 4 | 2026-11-28T00:17 |
