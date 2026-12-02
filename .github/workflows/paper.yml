@@ -127,9 +127,9 @@ jobs:
           # shadows). The v3 threshold is PBOT_V2_MIN_NET_EDGE below.
           PBOT_MIN_EDGE: "0.01"
           # Net edge after the taker fee that v2/v3 require (doubled below 40c, see
-          # PBOT_V3_LOW_PRICE_THRESHOLD_MULTIPLIER in config.py). 0.5c since 2026-11-28
-          # (was 2c; code default 2c).
-          PBOT_V2_MIN_NET_EDGE: ${{ vars.PBOT_V2_MIN_NET_EDGE || '0.005' }}
+          # PBOT_V3_LOW_PRICE_THRESHOLD_MULTIPLIER in config.py). 0.3c since 2026-12-02
+          # (0.5c from 2026-11-28, 2c before; code default 2c).
+          PBOT_V2_MIN_NET_EDGE: ${{ vars.PBOT_V2_MIN_NET_EDGE || '0.003' }}
           # DraftKings/FanDuel never set the fair; set the repo Variable to true to
           # let them act as the reference when no sharp book quotes (pre-v5 behavior).
           PBOT_V3_ALLOW_SOFT_REFERENCE: ${{ vars.PBOT_V3_ALLOW_SOFT_REFERENCE || 'false' }}
