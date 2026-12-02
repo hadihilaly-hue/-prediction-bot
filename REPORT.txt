@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1562.93 │
-│ open positions       │      13 │
-│ open cost            │  181.97 │
+│ cash                 │ 1545.98 │
+│ open positions       │      14 │
+│ open cost            │  198.92 │
 │ settled fills        │     134 │
 │ wins                 │      45 │
 │ realized pnl         │  744.90 │
-│ fees paid            │   81.90 │
+│ fees paid            │   82.85 │
 │ brier (strategy)     │  0.2193 │
 │ brier (market price) │  0.2214 │
 └──────────────────────┴─────────┘
@@ -20,7 +20,7 @@
 │ sharp_lane   │      10 │    8 │        60.46 │  1.02 │ 0.3035 │       0.3125 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
-│ underdog_va… │      57 │   16 │       542.33 │ 35.34 │ 0.2332 │       0.2369 │
+│ underdog_va… │      57 │   16 │       542.33 │ 36.29 │ 0.2332 │       0.2369 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    2 │       1 │    0 │        -9.51 │ 0.3647 │       0.3481 │
-│ KXLALIGAGAME  │    3 │       4 │    1 │        32.23 │ 0.2016 │       0.2014 │
+│ KXLALIGAGAME  │    4 │       4 │    1 │        32.23 │ 0.2016 │       0.2014 │
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -57,6 +57,9 @@
 │ Barcelona    │ Barcelona vs │ no   │ 100   │ 13.80 │ 0.150    │ KXLALIGAGAM… │
 │ does NOT win │ Celta Vigo   │      │       │       │          │              │
 │              │ (Dec 5)      │      │       │       │          │              │
+│ Real Madrid  │ Real Madrid  │ no   │ 100   │ 16.95 │ 0.182    │ KXLALIGAGAM… │
+│ does NOT win │ vs Osasuna   │      │       │       │          │              │
+│              │ (Dec 13)     │      │       │       │          │              │
 │ Real Madrid  │ Real Madrid  │ yes  │ 11    │ 9.60  │ 0.877    │ KXLALIGAGAM… │
 │ wins         │ vs Osasuna   │      │       │       │          │              │
 │              │ (Dec 13)     │      │       │       │          │              │

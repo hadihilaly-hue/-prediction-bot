@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-01 23:48 UTC. Cash **$1562.93** (started $1000.00), realized PnL **$744.90**, fees $81.90, settled 134, wins 45, open positions 13.
+Updated 2026-12-02 00:19 UTC. Cash **$1545.98** (started $1000.00), realized PnL **$744.90**, fees $82.85, settled 134, wins 45, open positions 14.
 
 Brier (lower is better): strategy 0.2193 vs market price 0.2214.
 
@@ -13,7 +13,7 @@ Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 1, wins 1, realized PnL $89.84, Brier 0.7735 vs market 0.8100
 - `KXEPLGAME`: open 2, settled 1, wins 0, realized PnL $-9.51, Brier 0.3647 vs market 0.3481
-- `KXLALIGAGAME`: open 3, settled 4, wins 1, realized PnL $32.23, Brier 0.2016 vs market 0.2014
+- `KXLALIGAGAME`: open 4, settled 4, wins 1, realized PnL $32.23, Brier 0.2016 vs market 0.2014
 - `KXLIGUE1GAME`: open 0, settled 4, wins 0, realized PnL $-30.98, Brier 0.0239 vs market 0.0173
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (13)
+## Open positions (14)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@ Per league (Kalshi series):
 | Tottenham does NOT win | Tottenham vs Fulham \(Dec 3\) | 22 | $10.00 | 46% | `KXEPLGAME-26DEC03TOTFUL-TOT` |
 | Real Madrid does NOT win | Real Sociedad vs Real Madrid \(Dec 2\) | 32 | $10.04 | 34% | `KXLALIGAGAME-26DEC02RSORMA-RMA` |
 | Barcelona does NOT win | Barcelona vs Celta Vigo \(Dec 5\) | 100 | $13.80 | 15% | `KXLALIGAGAME-26DEC05BARRCC-BAR` |
+| Real Madrid does NOT win | Real Madrid vs Osasuna \(Dec 13\) | 100 | $16.95 | 18% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | Real Madrid wins | Real Madrid vs Osasuna \(Dec 13\) | 11 | $9.60 | 88% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | New Mexico wins | Mountain West Championship: North Dakota St. vs New Mexico \(Dec 4\) | 48 | $34.50 | 73% | `KXNCAAFGAME-26DEC04NDSUUNM-UNM` |
 | Boise St. does NOT win | San Diego St. vs Boise St. \(Dec 4\) | 100 | $12.19 | 15% | `KXNCAAFGAME-26DEC04SDSUBSU-BSU` |
@@ -47,6 +48,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 00:18 | sharp\_lane | KXLALIGAGAME-26DEC05RVCLEV-TIE — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7592 | +0.0059 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC05RVCLEV-TIE |
+| 2026-12-02 00:18 | sharp\_lane | Atletico wins — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8623 | +0.0100 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02BARATM-ATM |
+| 2026-12-02 00:19 | underdog\_value | Real Madrid wins — NO: Kalshi says 16%, we say 18%; bought at 16¢ | no | 0.1600 | 0.1825 | +0.0125 | 100 | yes | open | underdog \(6.2x payout\); Real Madrid consensus 0.818 from 3 books \(Real Madrid vs CA Osasuna\) | KXLALIGAGAME-26DEC13RMAOSA-RMA |
 | 2026-12-01 22:18 | sharp\_lane | Monaco wins — YES: Kalshi says 76%, we say 77%; placed order at 76¢ | yes | 0.7600 | 0.7701 | +0.0069 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05ASMANG-ASM |
 | 2026-12-01 20:18 | sharp\_lane | Charlotte wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4678 | +0.0078 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXMLSGAME-26DEC06CLTCIN-CLT |
 | 2026-12-01 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2524 | +0.0124 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.252 from 3 books \(Borussia Dortmund vs Inter Milan\) | KXUCLGAME-26DEC09BVBINT-TIE |

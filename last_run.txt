@@ -1,1 +1,26 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1562.93
+ scanned=1329 signals=0 filled=1 orders_placed=2 settled=0 cash=1545.98
+underdog lane: orders_placed=0 bought_at_ask=1 pulled=0 skipped=[lane_held=1]
+sharp lane: orders_placed=2 bought_at_ask=0 pulled=2 skipped=[sharp_lane_band=3,
+sharp_lane_budget=15, sharp_lane_edge=43, sharp_lane_game=7, 
+sharp_lane_resting=7]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXLALIGAG… │ no   │ 0.1600 │ 0.1825 │ 0.0125 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (6.2x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Real      │
+│            │            │      │        │        │        │      │ Madrid    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.818     │
+│            │            │      │        │        │        │      │ from 3 b  │
+│ sharp_lane │ KXLALIGAG… │ no   │ 0.8500 │ 0.8623 │ 0.0100 │ 11   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ no   │ 0.7500 │ 0.7592 │ 0.0059 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
