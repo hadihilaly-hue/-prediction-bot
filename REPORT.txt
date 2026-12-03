@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1447.41 │
-│ open positions       │      21 │
-│ open cost            │  267.77 │
-│ settled fills        │     137 │
-│ wins                 │      45 │
-│ realized pnl         │  715.18 │
+│ cash                 │ 1469.41 │
+│ open positions       │      20 │
+│ open cost            │  257.77 │
+│ settled fills        │     138 │
+│ wins                 │      46 │
+│ realized pnl         │  727.18 │
 │ fees paid            │   83.76 │
-│ brier (strategy)     │  0.2185 │
-│ brier (market price) │  0.2205 │
+│ brier (strategy)     │  0.2187 │
+│ brier (market price) │  0.2207 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      13 │    8 │        30.74 │  1.93 │ 0.2497 │       0.2520 │
+│ sharp_lane   │      14 │    9 │        42.74 │  1.93 │ 0.2526 │       0.2558 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      57 │   16 │       542.33 │ 36.29 │ 0.2332 │       0.2369 │
@@ -27,7 +27,7 @@
 ┃ league        ┃ open ┃ settled ┃ wins ┃ realized pnl ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
-│ KXEPLGAME     │    4 │       3 │    0 │       -29.19 │ 0.1961 │       0.1862 │
+│ KXEPLGAME     │    3 │       4 │    1 │       -17.19 │ 0.2180 │       0.2140 │
 │ KXLALIGAGAME  │    4 │       5 │    1 │        22.19 │ 0.1952 │       0.1936 │
 │ KXLIGUE1GAME  │    0 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
@@ -44,9 +44,6 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ bet          ┃ game         ┃ side ┃ count ┃ cost  ┃ avg fair ┃ ticker       ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ Tottenham    │ Tottenham vs │ no   │ 22    │ 10.00 │ 0.463    │ KXEPLGAME-2… │
-│ does NOT win │ Fulham (Dec  │      │       │       │          │              │
-│              │ 3)           │      │       │       │          │              │
 │ Aston Villa  │ Aston Villa  │ yes  │ 17    │ 9.94  │ 0.593    │ KXEPLGAME-2… │
 │ wins         │ vs Crystal   │      │       │       │          │              │
 │              │ Palace (Dec  │      │       │       │          │              │
