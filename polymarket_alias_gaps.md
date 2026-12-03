@@ -265,7 +265,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `akron-zips:0.19-0.25` (1 events)
 - `arkansas-razorbacks:0.14-0.2` (2 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
-- `draw:0.26 vs kalshi 0.4000` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
 - `north-texas-mean-green:0.08-0.52` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
@@ -368,7 +367,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXMLSGAME-26DEC06CLTCIN` | no_market | 2 | 2026-12-02T00:17 |
 | `KXMLSGAME-26NOV21MIACLB` | no_market | 2 | 2026-11-21T00:17 |
 | `KXMLSGAME-26NOV22CHICLT` | no_market | 2 | 2026-11-21T00:17 |
-| `KXMLSGAME-26NOV24SJHOU` | mismatch | 1 | 2026-11-19T09:17 |
 | `KXMLSGAME-26NOV27CLBMIA` | no_market | 1 | 2026-11-24T00:57 |
 | `KXMLSGAME-26NOV27CLBMIA` | no_market | 4 | 2026-11-28T00:17 |
 | `KXMLSGAME-26NOV27RSLVAN` | no_market | 1 | 2026-11-24T00:57 |
