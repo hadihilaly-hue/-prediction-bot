@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 20:19 UTC. Cash **$1457.13** (started $1000.00), realized PnL **$715.18**, fees $83.76, settled 137, wins 45, open positions 20.
+Updated 2026-12-03 20:48 UTC. Cash **$1447.41** (started $1000.00), realized PnL **$715.18**, fees $83.76, settled 137, wins 45, open positions 21.
 
 Brier (lower is better): strategy 0.2185 vs market price 0.2205.
 
@@ -21,11 +21,11 @@ Per league (Kalshi series):
 - `KXNFLGAME`: open 2, settled 36, wins 8, realized PnL $-422.34, Brier 0.1820 vs market 0.1657
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 4, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
-- `KXUECLGAME`: open 0, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
+- `KXUECLGAME`: open 1, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
 - `KXUELGAME`: open 0, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (20)
+## Open positions (21)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -49,37 +49,38 @@ Per league (Kalshi series):
 | Manchester United wins | Manchester United vs Leipzig \(Dec 8\) | 20 | $9.69 | 49% | `KXUCLGAME-26DEC08MUNRBL-MUN` |
 | Tie is the result | Viking vs Feyenoord \(Dec 8\) | 43 | $10.03 | 24% | `KXUCLGAME-26DEC08VIKFEY-TIE` |
 | Tie is the result | Dortmund vs Inter \(Dec 9\) | 41 | $9.98 | 25% | `KXUCLGAME-26DEC09BVBINT-TIE` |
+| Getafe wins | Getafe vs IC Escaldes \(Dec 10\) | 12 | $9.72 | 83% | `KXUECLGAME-26DEC10GETESC-GET` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10TRAFKJ-FKJ — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1882 | +0.0182 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10THUKAA-KAA — YES: Kalshi says 43%, we say 47%; placed order at 43¢ | yes | 0.4300 | 0.4701 | +0.0401 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10THUKAA-KAA |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10STTAJA-TIE — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2420 | +0.0220 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10STTAJA-TIE |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10SCFPAN-TIE — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2410 | +0.0210 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10SCFPAN-TIE |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10RFCATA-TIE — YES: Kalshi says 19%, we say 22%; placed order at 19¢ | yes | 0.1900 | 0.2209 | +0.0309 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10RFCATA-TIE |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10MJAPAF-TIE — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2885 | +0.0185 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10MJAPAF-TIE |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10LINFCM-LIN — YES: Kalshi says 10%, we say 13%; placed order at 10¢ | yes | 0.1000 | 0.1293 | +0.0293 | 100 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10LINFCM-LIN |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10KUPSCSK-KUPS — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2283 | +0.0183 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10KUPSCSK-KUPS |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10IBECZV-CZV — YES: Kalshi says 56%, we say 59%; placed order at 56¢ | yes | 0.5600 | 0.5869 | +0.0269 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10IBECZV-CZV |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10HOMBBL-HOM — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.6019 | +0.0219 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10HOMBBL-HOM |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10HAJNJA-NJA — YES: Kalshi says 28%, we say 31%; placed order at 28¢ | yes | 0.2800 | 0.3097 | +0.0297 | 35 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10HAJNJA-NJA |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10GETESC-GET — YES: Kalshi says 81%, we say 83%; placed order at 81¢ | yes | 0.8100 | 0.8253 | +0.0153 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10GETESC-GET |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10FCCLUG-LUG — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.2045 | +0.0245 | 55 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10FCCLUG-LUG |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10EGRKAZ-EGR — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5284 | +0.0184 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10EGRKAZ-EGR |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10BRIASM-TIE — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2143 | +0.0143 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10BRIASM-TIE |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10ALMCSU-TIE — YES: Kalshi says 27%, we say 30%; placed order at 27¢ | yes | 0.2700 | 0.2986 | +0.0286 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10ALMCSU-TIE |
-| 2026-12-03 20:18 | sharp\_lane | KXUECLGAME-26DEC10AGFTWE-TIE — YES: Kalshi says 19%, we say 23%; placed order at 19¢ | yes | 0.1900 | 0.2277 | +0.0377 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10AGFTWE-TIE |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10TRAFKJ-FKJ — YES: Kalshi says 17%, we say 20%; placed order at 17¢ | yes | 0.1700 | 0.1953 | +0.0253 | 100 | yes | open | underdog \(5.9x payout\); FK Jablonec consensus 0.195 from 3 books \(Trabzonspor vs FK Jablonec\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10THUKAA-TIE — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2535 | +0.0235 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 3 books \(FC Thun vs Gent\) | KXUECLGAME-26DEC10THUKAA-TIE |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10SCFPAN-TIE — YES: Kalshi says 22%, we say 25%; placed order at 22¢ | yes | 0.2200 | 0.2457 | +0.0257 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.246 from 3 books \(SC Freiburg vs Panathinaikos FC\) | KXUECLGAME-26DEC10SCFPAN-TIE |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10RFCATA-TIE — YES: Kalshi says 19%, we say 23%; placed order at 19¢ | yes | 0.1900 | 0.2271 | +0.0371 | 100 | yes | open | underdog \(5.3x payout\); Draw consensus 0.227 from 3 books \(Riga FC vs Atalanta BC\) | KXUECLGAME-26DEC10RFCATA-TIE |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10LINFCM-LIN — YES: Kalshi says 10%, we say 14%; placed order at 10¢ | yes | 0.1000 | 0.1393 | +0.0393 | 100 | yes | open | underdog \(10.0x payout\); Lincoln Red Imps FC consensus 0.139 from 3 books \(Lincoln Red Imps FC vs FC Midtjylland\) | KXUECLGAME-26DEC10LINFCM-LIN |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10HOMBBL-BBL — YES: Kalshi says 16%, we say 19%; placed order at 16¢ | yes | 0.1600 | 0.1885 | +0.0285 | 100 | yes | open | underdog \(6.2x payout\); FK Borac Banja Luka consensus 0.189 from 3 books \(Hearts vs FK Borac Banja Luka\) | KXUECLGAME-26DEC10HOMBBL-BBL |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10FCCLUG-LUG — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2118 | +0.0318 | 100 | yes | open | underdog \(5.6x payout\); FC Lugano consensus 0.212 from 3 books \(FC Copenhagen vs FC Lugano\) | KXUECLGAME-26DEC10FCCLUG-LUG |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10BRIASM-TIE — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2213 | +0.0213 | 100 | yes | open | underdog \(5.0x payout\); Draw consensus 0.221 from 3 books \(Brighton and Hove Albion vs AS Monaco\) | KXUECLGAME-26DEC10BRIASM-TIE |
-| 2026-12-03 20:18 | underdog\_value | KXUECLGAME-26DEC10AGFTWE-TIE — YES: Kalshi says 19%, we say 23%; placed order at 19¢ | yes | 0.1900 | 0.2336 | +0.0436 | 100 | yes | open | underdog \(5.3x payout\); Draw consensus 0.234 from 3 books \(AGF Aarhus vs FC Twente Enschede\) | KXUECLGAME-26DEC10AGFTWE-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1882 | +0.0182 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
+| 2026-12-03 20:18 | sharp\_lane | Gent wins — YES: Kalshi says 43%, we say 47%; placed order at 43¢ | yes | 0.4300 | 0.4701 | +0.0401 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10THUKAA-KAA |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2420 | +0.0220 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10STTAJA-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2410 | +0.0210 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10SCFPAN-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 22%; placed order at 19¢ | yes | 0.1900 | 0.2209 | +0.0309 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10RFCATA-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2885 | +0.0185 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10MJAPAF-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Lincoln Red Imps wins — YES: Kalshi says 10%, we say 13%; placed order at 10¢ | yes | 0.1000 | 0.1293 | +0.0293 | 100 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10LINFCM-LIN |
+| 2026-12-03 20:18 | sharp\_lane | Kuopion Palloseura wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2283 | +0.0183 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10KUPSCSK-KUPS |
+| 2026-12-03 20:18 | sharp\_lane | Crvena Zvezda wins — YES: Kalshi says 56%, we say 59%; placed order at 56¢ | yes | 0.5600 | 0.5869 | +0.0269 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10IBECZV-CZV |
+| 2026-12-03 20:18 | sharp\_lane | Heart of Midlothian wins — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.6019 | +0.0219 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10HOMBBL-HOM |
+| 2026-12-03 20:18 | sharp\_lane | Nordsjaelland wins — YES: Kalshi says 28%, we say 31%; placed order at 28¢ | yes | 0.2800 | 0.3097 | +0.0297 | 35 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10HAJNJA-NJA |
+| 2026-12-03 20:18 | sharp\_lane | Getafe wins — YES: Kalshi says 81%, we say 83%; bought at 81¢ | yes | 0.8100 | 0.8253 | +0.0153 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10GETESC-GET |
+| 2026-12-03 20:18 | sharp\_lane | Lugano wins — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.2045 | +0.0245 | 55 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10FCCLUG-LUG |
+| 2026-12-03 20:18 | sharp\_lane | Egnatia Rrogozhine wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5284 | +0.0184 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10EGRKAZ-EGR |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2143 | +0.0143 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10BRIASM-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 30%; placed order at 27¢ | yes | 0.2700 | 0.2986 | +0.0286 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10ALMCSU-TIE |
+| 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 23%; placed order at 19¢ | yes | 0.1900 | 0.2277 | +0.0377 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10AGFTWE-TIE |
+| 2026-12-03 20:18 | underdog\_value | Jablonec wins — YES: Kalshi says 17%, we say 20%; placed order at 17¢ | yes | 0.1700 | 0.1953 | +0.0253 | 100 | yes | open | underdog \(5.9x payout\); FK Jablonec consensus 0.195 from 3 books \(Trabzonspor vs FK Jablonec\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
+| 2026-12-03 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2535 | +0.0235 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 3 books \(FC Thun vs Gent\) | KXUECLGAME-26DEC10THUKAA-TIE |
+| 2026-12-03 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 22%, we say 25%; placed order at 22¢ | yes | 0.2200 | 0.2457 | +0.0257 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.246 from 3 books \(SC Freiburg vs Panathinaikos FC\) | KXUECLGAME-26DEC10SCFPAN-TIE |
+| 2026-12-03 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 19%, we say 23%; placed order at 19¢ | yes | 0.1900 | 0.2271 | +0.0371 | 100 | yes | open | underdog \(5.3x payout\); Draw consensus 0.227 from 3 books \(Riga FC vs Atalanta BC\) | KXUECLGAME-26DEC10RFCATA-TIE |
+| 2026-12-03 20:18 | underdog\_value | Lincoln Red Imps wins — YES: Kalshi says 10%, we say 14%; placed order at 10¢ | yes | 0.1000 | 0.1393 | +0.0393 | 100 | yes | open | underdog \(10.0x payout\); Lincoln Red Imps FC consensus 0.139 from 3 books \(Lincoln Red Imps FC vs FC Midtjylland\) | KXUECLGAME-26DEC10LINFCM-LIN |
+| 2026-12-03 20:18 | underdog\_value | Banja Luka wins — YES: Kalshi says 16%, we say 19%; placed order at 16¢ | yes | 0.1600 | 0.1885 | +0.0285 | 100 | yes | open | underdog \(6.2x payout\); FK Borac Banja Luka consensus 0.189 from 3 books \(Hearts vs FK Borac Banja Luka\) | KXUECLGAME-26DEC10HOMBBL-BBL |
+| 2026-12-03 20:18 | underdog\_value | Lugano wins — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2118 | +0.0318 | 100 | yes | open | underdog \(5.6x payout\); FC Lugano consensus 0.212 from 3 books \(FC Copenhagen vs FC Lugano\) | KXUECLGAME-26DEC10FCCLUG-LUG |
+| 2026-12-03 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2213 | +0.0213 | 100 | yes | open | underdog \(5.0x payout\); Draw consensus 0.221 from 3 books \(Brighton and Hove Albion vs AS Monaco\) | KXUECLGAME-26DEC10BRIASM-TIE |
+| 2026-12-03 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 19%, we say 23%; placed order at 19¢ | yes | 0.1900 | 0.2336 | +0.0436 | 100 | yes | open | underdog \(5.3x payout\); Draw consensus 0.234 from 3 books \(AGF Aarhus vs FC Twente Enschede\) | KXUECLGAME-26DEC10AGFTWE-TIE |
 | 2026-12-03 19:49 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2934 | +0.0099 | 35 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13CRYMUN-CRY |
 | 2026-12-03 19:49 | sharp\_lane | Bournemouth wins — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1686 | +0.0062 | 62 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13ARSBOU-BOU |
 | 2026-12-03 19:49 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7308 | +0.0072 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC06TOTARS-TIE |
