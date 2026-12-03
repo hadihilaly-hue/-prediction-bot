@@ -148,7 +148,7 @@ def plan_kickoffs(
 
 
 STAKE_LOOKBACK = timedelta(days=14)
-NEAR_MISS_LOOKBACK = timedelta(days=7)
+WOULD_TRADE_LOOKBACK = timedelta(days=7)
 
 
 def stake_events(conn: sqlite3.Connection, now: datetime) -> set[str]:
@@ -156,12 +156,13 @@ def stake_events(conn: sqlite3.Connection, now: datetime) -> set[str]:
 
     A paper fill in the last 14 days; an open or filled maker shadow or resting
     paper order (underdog lane) from the last 14 days; or a v3 decision in the last
-    7 days that would have traded or had net edge >= 0. These are the rows the
-    sharp close scores (`clv_sharp_close`) in a way the evidence uses.
+    7 days that would have traded. These are the rows the sharp close scores
+    (`clv_sharp_close`) in a way the evidence uses. Near misses (net edge >= 0 but
+    no trade) no longer count: they were about half the paid closes (2026-12-03).
     """
     now = _utc(now)
     recent = (now - STAKE_LOOKBACK).isoformat()
-    near = (now - NEAR_MISS_LOOKBACK).isoformat()
+    would = (now - WOULD_TRADE_LOOKBACK).isoformat()
     queries = (
         ("SELECT ticker FROM fills WHERE created_at>=?", recent),
         (
@@ -174,8 +175,8 @@ def stake_events(conn: sqlite3.Connection, now: datetime) -> set[str]:
         ),
         (
             "SELECT ticker FROM shadow_decisions WHERE rules_version='v3' AND created_at>=? "
-            "AND (would_trade=1 OR CAST(net_edge AS REAL)>=0)",
-            near,
+            "AND would_trade=1",
+            would,
         ),
     )
     events: set[str] = set()

@@ -808,7 +808,7 @@ def _would_trade(ledger: Ledger, event: str, at: datetime, net_edge: str = "0.02
     ledger.conn.commit()
 
 
-def test_stake_events_counts_fills_would_trades_and_recent_non_negative_edges(
+def test_stake_events_counts_fills_and_would_trades_not_near_misses(
     tmp_path: Path,
 ) -> None:
     from prediction_bot.pull_plan import stake_events
@@ -823,12 +823,9 @@ def test_stake_events_counts_fills_would_trades_and_recent_non_negative_edges(
     _would_trade(ledger, "KXNFLGAME-26NOV08WT", now - timedelta(days=2))
     _would_trade(ledger, "KXNFLGAME-26NOV08EDGE", now - timedelta(days=1), net_edge="0.001")
     _would_trade(ledger, "KXNFLGAME-26NOV08MISS", now - timedelta(days=1), net_edge="-0.01")
-    _would_trade(ledger, "KXNFLGAME-26NOV08OLD", now - timedelta(days=9), net_edge="0.001")
-    assert stake_events(ledger.conn, now) == {
-        "KXNFLGAME-26NOV08FILL",
-        "KXNFLGAME-26NOV08WT",
-        "KXNFLGAME-26NOV08EDGE",
-    }
+    _would_trade(ledger, "KXNFLGAME-26NOV08OLD", now - timedelta(days=9))
+    # A near miss (net edge >= 0 but no trade) is not a stake.
+    assert stake_events(ledger.conn, now) == {"KXNFLGAME-26NOV08FILL", "KXNFLGAME-26NOV08WT"}
 
 
 def test_close_scope_stake_plans_closes_only_for_games_with_a_stake(tmp_path: Path) -> None:

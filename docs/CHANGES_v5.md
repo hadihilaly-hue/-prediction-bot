@@ -792,6 +792,7 @@ All of them are read from repo Variables in `paper.yml` (`PBOT_` prefix), and `P
   - On Nov 6–20, 35 of the 179 games whose close was paid had a stake, about 80% fewer closes.
   - `paper.yml`: `PBOT_ODDS_ENTRY_SHARE` default 0.7 → 0.85, so the plan's share drops to 0.15. `PBOT_PLAN_ALLOWANCE_SINCE` moves to `2026-11-26`, so the smaller share is not applied to credits already spent this month.
   - The simulation script and the slate tests keep `close_scope: all`, because their synthetic games carry no trades.
+- **Near misses no longer count as a stake** (2026-12-03). In the first week of `close_scope: stake` (Nov 26–Dec 2), 66 closes were paid and 30 of them were for games whose only stake was a v3 near miss (net edge ≥ 0, no trade). `stake_events` now counts a v3 decision only if it would have traded; fills, maker shadows and resting orders are unchanged. Replayed on that week, this drops those 30 closes and keeps the other 36.
 
 ## Decisions for Hadi
 1. **Network access for later phases.** Allow `kalshi.com`, `api.elections.kalshi.com`, `gamma-api.polymarket.com` and `clob.polymarket.com` in the environment's network settings. Without them:

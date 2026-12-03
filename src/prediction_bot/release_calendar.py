@@ -118,8 +118,8 @@ class ReleaseCalendar(BaseModel):
     close_priority: Priority = 5
     # Which games get a T-10m close: `all` known games, or only those the bot has a
     # stake in (`pull_plan.stake_events`: a recent paper fill, an open or filled maker
-    # shadow or resting order, or a v3 decision that would have traded or had net
-    # edge >= 0). Closes on other games are never scored against anything.
+    # shadow or resting order, or a v3 decision that would have traded). Closes on
+    # other games are never scored against anything.
     close_scope: Literal["all", "stake"] = "all"
     # Priority of the Phase 3 T-24h/T-6h/T-90m targets on feeds without entries.
     default_priority: Priority = 2
