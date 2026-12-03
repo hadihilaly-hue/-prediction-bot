@@ -208,7 +208,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `San Diego` (11 events)
 - `San Diego State` (65 events)
 - `San Jose State` (17 events)
-- `Sevilla FC` (14 events)
+- `Sevilla FC` (15 events)
 - `South Alabama` (16 events)
 - `South Carolina State` (8 events)
 - `South Dakota` (8 events)
@@ -336,6 +336,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC06ATMRBB` | no_market | 4 | 2026-12-03T00:17 |
 | `KXLALIGAGAME-26DEC06GETVCF` | no_market | 4 | 2026-12-03T00:17 |
 | `KXLALIGAGAME-26DEC07SEVMCF` | no_market | 4 | 2026-12-03T00:17 |
+| `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 1 | 2026-12-03T23:47 |
 | `KXLALIGAGAME-26NOV23LEVELC` | no_market | 1 | 2026-11-23T08:47 |
 | `KXLALIGAGAME-26NOV27LEVSAN` | no_market | 5 | 2026-11-27T00:17 |
 | `KXLALIGAGAME-26NOV28ELCATM` | no_market | 5 | 2026-11-27T00:17 |
@@ -512,7 +513,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26NOV26CHIDET` | no_market | 6 | 2026-11-26T00:17 |
 | `KXNFLGAME-26NOV26KCBUF` | no_market | 7 | 2026-11-27T00:17 |
 | `KXNFLGAME-26NOV26PHIDAL` | no_market | 6 | 2026-11-26T00:17 |
-| `KXNFLGAME-26NOV27DENPIT` | no_market | 8 | 2026-11-27T00:17 |
+| `KXNFLGAME-26NOV27DENPIT` | no_market | 7 | 2026-11-27T00:17 |
 | `KXNFLGAME-26NOV29ATLMIN` | no_market | 9 | 2026-11-29T00:17 |
 | `KXNFLGAME-26NOV29BALHOU` | no_market | 7 | 2026-11-29T04:17 |
 | `KXNFLGAME-26NOV29NOCIN` | no_market | 9 | 2026-11-29T00:17 |
