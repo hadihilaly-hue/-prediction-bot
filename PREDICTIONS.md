@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 05:48 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
+Updated 2026-12-03 06:18 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
 
 Brier (lower is better): strategy 0.2185 vs market price 0.2205.
 
@@ -53,6 +53,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 06:18 | sharp\_lane | Utah wins — NO: Kalshi says 43%, we say 44%; placed order at 43¢ | no | 0.4300 | 0.4418 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04UTAHTTU-UTAH |
+| 2026-12-03 06:18 | sharp\_lane | Louisiana Tech wins — NO: Kalshi says 58%, we say 60%; placed order at 58¢ | no | 0.5800 | 0.6012 | +0.0169 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04LTGASO-LT |
 | 2026-12-03 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2204 | +0.0075 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC14HULTOT-TIE |
 | 2026-12-03 04:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 49%, we say 51%; placed order at 49¢ | yes | 0.4900 | 0.5097 | +0.0154 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13COVAVL-AVL |
 | 2026-12-03 04:18 | sharp\_lane | Brighton wins — YES: Kalshi says 59%, we say 60%; placed order at 59¢ | yes | 0.5900 | 0.5999 | +0.0057 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13BRIEVE-BRI |
