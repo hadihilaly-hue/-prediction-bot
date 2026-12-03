@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 10:18 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
+Updated 2026-12-03 10:48 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
 
 Brier (lower is better): strategy 0.2185 vs market price 0.2205.
 
@@ -55,12 +55,12 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-03 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2428 | +0.0097 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09RCLBOG-TIE |
 | 2026-12-03 10:18 | sharp\_lane | Como wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6042 | +0.0099 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09RBBCOM-COM |
-| 2026-12-03 10:18 | sharp\_lane | KXUCLGAME-26DEC09PSVATM-PSV — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2902 | +0.0168 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUCLGAME-26DEC09PSVATM-PSV |
+| 2026-12-03 10:18 | sharp\_lane | Eindhoven wins — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2902 | +0.0168 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUCLGAME-26DEC09PSVATM-PSV |
 | 2026-12-03 10:18 | sharp\_lane | Fenerbahce wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6008 | +0.0065 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09ASKFEN-FEN |
 | 2026-12-03 10:18 | sharp\_lane | Arsenal wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4375 | +0.0132 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09ARSRMA-ARS |
-| 2026-12-03 10:18 | sharp\_lane | KXUCLGAME-26DEC08VILSBH-TIE — NO: Kalshi says 88%, we say 89%; placed order at 88¢ | no | 0.8800 | 0.8890 | +0.0072 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08VILSBH-TIE |
+| 2026-12-03 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 88%, we say 89%; placed order at 88¢ | no | 0.8800 | 0.8890 | +0.0072 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08VILSBH-TIE |
 | 2026-12-03 10:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4945 | +0.0101 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08MUNRBL-MUN |
-| 2026-12-03 10:18 | sharp\_lane | KXUCLGAME-26DEC08AEKGAL-GAL — NO: Kalshi says 62%, we say 63%; placed order at 62¢ | no | 0.6200 | 0.6325 | +0.0084 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08AEKGAL-GAL |
+| 2026-12-03 10:18 | sharp\_lane | Galatasaray wins — NO: Kalshi says 62%, we say 63%; placed order at 62¢ | no | 0.6200 | 0.6325 | +0.0084 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08AEKGAL-GAL |
 | 2026-12-03 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2524 | +0.0124 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.252 from 3 books \(Borussia Dortmund vs Inter Milan\) | KXUCLGAME-26DEC09BVBINT-TIE |
 | 2026-12-03 06:18 | sharp\_lane | Utah wins — NO: Kalshi says 43%, we say 44%; placed order at 43¢ | no | 0.4300 | 0.4418 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04UTAHTTU-UTAH |
 | 2026-12-03 06:18 | sharp\_lane | Louisiana Tech wins — NO: Kalshi says 58%, we say 60%; placed order at 58¢ | no | 0.5800 | 0.6012 | +0.0169 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04LTGASO-LT |
