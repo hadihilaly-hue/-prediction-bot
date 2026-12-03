@@ -510,8 +510,8 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26NOV23CINWAS` | no_market | 4 | 2026-11-24T00:07 |
 | `KXNFLGAME-26NOV25GBLAR` | no_market | 6 | 2026-11-26T00:17 |
 | `KXNFLGAME-26NOV26CHIDET` | no_market | 6 | 2026-11-26T00:17 |
-| `KXNFLGAME-26NOV26KCBUF` | no_market | 8 | 2026-11-27T00:17 |
-| `KXNFLGAME-26NOV26PHIDAL` | no_market | 7 | 2026-11-26T00:17 |
+| `KXNFLGAME-26NOV26KCBUF` | no_market | 7 | 2026-11-27T00:17 |
+| `KXNFLGAME-26NOV26PHIDAL` | no_market | 6 | 2026-11-26T00:17 |
 | `KXNFLGAME-26NOV27DENPIT` | no_market | 8 | 2026-11-27T00:17 |
 | `KXNFLGAME-26NOV29ATLMIN` | no_market | 9 | 2026-11-29T00:17 |
 | `KXNFLGAME-26NOV29BALHOU` | no_market | 7 | 2026-11-29T04:17 |
