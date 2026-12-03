@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 21:18 UTC. Cash **$1447.41** (started $1000.00), realized PnL **$715.18**, fees $83.76, settled 137, wins 45, open positions 21.
+Updated 2026-12-03 21:28 UTC. Cash **$1447.41** (started $1000.00), realized PnL **$715.18**, fees $83.76, settled 137, wins 45, open positions 21.
 
 Brier (lower is better): strategy 0.2185 vs market price 0.2205.
 
@@ -55,6 +55,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 21:28 | sharp\_lane | Tennessee wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6593 | +0.0053 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06WASTEN-TEN |
+| 2026-12-03 21:28 | sharp\_lane | San Francisco wins — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7290 | +0.0055 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06SFNYG-SF |
 | 2026-12-03 20:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1882 | +0.0182 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
 | 2026-12-03 20:18 | sharp\_lane | Gent wins — YES: Kalshi says 43%, we say 47%; placed order at 43¢ | yes | 0.4300 | 0.4701 | +0.0401 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10THUKAA-KAA |
 | 2026-12-03 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2420 | +0.0220 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10STTAJA-TIE |
