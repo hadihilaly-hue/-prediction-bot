@@ -270,7 +270,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `north-texas-mean-green:0.08-0.52` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
 - `tcu-horned-frogs:0.18-0.25` (1 events)
-- `tcu-horned-frogs:0.18-0.34` (1 events)
 - `tcu-horned-frogs:0.19-0.26` (1 events)
 - `tcu-horned-frogs:0.2-0.35` (1 events)
 - `texas-a-m-aggies:0.24-0.32` (1 events)
@@ -400,7 +399,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26NOV21WSUTXST` | no_market | 2 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV24KENTEMU` | no_market | 2 | 2026-11-24T00:07 |
 | `KXNCAAFGAME-26NOV26TCUTTU` | wide_book | 1 | 2026-11-20T00:17 |
-| `KXNCAAFGAME-26NOV26TCUTTU` | wide_book | 1 | 2026-11-19T04:17 |
 | `KXNCAAFGAME-26NOV26TCUTTU` | wide_book | 1 | 2026-11-22T00:17 |
 | `KXNCAAFGAME-26NOV26TCUTTU` | wide_book | 1 | 2026-11-21T00:17 |
 | `KXNCAAFGAME-26NOV27APPUSA` | no_market | 1 | 2026-11-27T01:17 |
