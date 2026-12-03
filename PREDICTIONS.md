@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 11:48 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
+Updated 2026-12-03 12:18 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
 
 Brier (lower is better): strategy 0.2185 vs market price 0.2205.
 
@@ -53,6 +53,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 12:18 | sharp\_lane | Houston wins — NO: Kalshi says 44%, we say 45%; placed order at 44¢ | no | 0.4400 | 0.4521 | +0.0078 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06HOUPIT-HOU |
+| 2026-12-03 12:18 | sharp\_lane | KXNFLGAME-26DEC06DETATL-ATL — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3136 | +0.0100 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06DETATL-ATL |
+| 2026-12-03 12:18 | sharp\_lane | Cincinnati wins — NO: Kalshi says 24%, we say 25%; placed order at 24¢ | no | 0.2400 | 0.2493 | +0.0061 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC06CINCLE-CIN |
+| 2026-12-03 12:18 | sharp\_lane | Minnesota wins — YES: Kalshi says 73%, we say 74%; placed order at 73¢ | yes | 0.7300 | 0.7403 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06CARMIN-MIN |
 | 2026-12-03 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2428 | +0.0097 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09RCLBOG-TIE |
 | 2026-12-03 10:18 | sharp\_lane | Como wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6042 | +0.0099 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09RBBCOM-COM |
 | 2026-12-03 10:18 | sharp\_lane | Eindhoven wins — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2902 | +0.0168 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUCLGAME-26DEC09PSVATM-PSV |
