@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1466.82 │
-│ open positions       │      19 │
-│ open cost            │  248.36 │
+│ cash                 │ 1457.13 │
+│ open positions       │      20 │
+│ open cost            │  258.05 │
 │ settled fills        │     137 │
 │ wins                 │      45 │
 │ realized pnl         │  715.18 │
-│ fees paid            │   83.67 │
+│ fees paid            │   83.76 │
 │ brier (strategy)     │  0.2185 │
 │ brier (market price) │  0.2205 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      13 │    8 │        30.74 │  1.84 │ 0.2497 │       0.2520 │
+│ sharp_lane   │      13 │    8 │        30.74 │  1.93 │ 0.2497 │       0.2520 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      57 │   16 │       542.33 │ 36.29 │ 0.2332 │       0.2369 │
@@ -35,7 +35,7 @@
 │ KXNCAAFGAME   │    6 │      61 │   21 │       555.94 │ 0.1976 │       0.2047 │
 │ KXNFLGAME     │    2 │      36 │    8 │      -422.34 │ 0.1820 │       0.1657 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
-│ KXUCLGAME     │    3 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
+│ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    0 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
 │ KXUELGAME     │    0 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
@@ -108,6 +108,10 @@
 │ Munich does  │ Munich vs    │      │       │       │          │              │
 │ NOT win      │ Slavia       │      │       │       │          │              │
 │              │ Prague (Dec  │      │       │       │          │              │
+│              │ 8)           │      │       │       │          │              │
+│ Manchester   │ Manchester   │ yes  │ 20    │ 9.69  │ 0.494    │ KXUCLGAME-2… │
+│ United wins  │ United vs    │      │       │       │          │              │
+│              │ Leipzig (Dec │      │       │       │          │              │
 │              │ 8)           │      │       │       │          │              │
 │ Tie is the   │ Viking vs    │ yes  │ 43    │ 10.03 │ 0.241    │ KXUCLGAME-2… │
 │ result       │ Feyenoord    │      │       │       │          │              │
