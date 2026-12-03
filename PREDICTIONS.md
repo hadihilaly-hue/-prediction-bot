@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 22:48 UTC. Cash **$1459.32** (started $1000.00), realized PnL **$727.18**, fees $83.91, settled 138, wins 46, open positions 21.
+Updated 2026-12-03 23:18 UTC. Cash **$1449.32** (started $1000.00), realized PnL **$727.18**, fees $83.91, settled 138, wins 46, open positions 22.
 
 Brier (lower is better): strategy 0.2187 vs market price 0.2207.
 
@@ -22,10 +22,10 @@ Per league (Kalshi series):
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 4, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
 - `KXUECLGAME`: open 1, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
-- `KXUELGAME`: open 0, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
+- `KXUELGAME`: open 1, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (21)
+## Open positions (22)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@ Per league (Kalshi series):
 | Tie is the result | Viking vs Feyenoord \(Dec 8\) | 43 | $10.03 | 24% | `KXUCLGAME-26DEC08VIKFEY-TIE` |
 | Tie is the result | Dortmund vs Inter \(Dec 9\) | 41 | $9.98 | 25% | `KXUCLGAME-26DEC09BVBINT-TIE` |
 | Getafe wins | Getafe vs IC Escaldes \(Dec 10\) | 12 | $9.72 | 83% | `KXUECLGAME-26DEC10GETESC-GET` |
+| Be'er Sheva wins | Be'er Sheva vs Juventus \(Dec 10\) | 100 | $10.00 | 12% | `KXUELGAME-26DEC10HBSJUV-HBS` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
 
@@ -113,7 +114,7 @@ Per league (Kalshi series):
 | 2026-12-03 18:18 | underdog\_value | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2804 | +0.0304 | 100 | yes | open | underdog \(4.0x payout\); Sparta Prague consensus 0.280 from 3 books \(Salzburg vs Sparta Prague\) | KXUELGAME-26DEC10RBSSPA-SPA |
 | 2026-12-03 18:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2678 | +0.0178 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.268 from 3 books \(Lech Poznań vs Ferencváros TC\) | KXUELGAME-26DEC10LPOFTC-TIE |
 | 2026-12-03 18:18 | underdog\_value | Jagiellonia wins — YES: Kalshi says 19%, we say 21%; placed order at 19¢ | yes | 0.1900 | 0.2093 | +0.0193 | 100 | yes | open | underdog \(5.3x payout\); Jagiellonia Białystok consensus 0.209 from 3 books \(Jagiellonia Białystok vs Crystal Palace\) | KXUELGAME-26DEC10JAGCRY-JAG |
-| 2026-12-03 18:18 | underdog\_value | Be'er Sheva wins — YES: Kalshi says 10%, we say 12%; placed order at 10¢ | yes | 0.1000 | 0.1205 | +0.0205 | 100 | yes | open | underdog \(10.0x payout\); Hapoel Be'er Sheva consensus 0.120 from 3 books \(Hapoel Be'er Sheva vs Juventus\) | KXUELGAME-26DEC10HBSJUV-HBS |
+| 2026-12-03 18:18 | underdog\_value | Be'er Sheva wins — YES: Kalshi says 10%, we say 12%; bought at 10¢ | yes | 0.1000 | 0.1205 | +0.0205 | 100 | yes | open | underdog \(10.0x payout\); Hapoel Be'er Sheva consensus 0.120 from 3 books \(Hapoel Be'er Sheva vs Juventus\) | KXUELGAME-26DEC10HBSJUV-HBS |
 | 2026-12-03 18:18 | underdog\_value | Bournemouth wins — NO: Kalshi says 19%, we say 20%; placed order at 19¢ | no | 0.1900 | 0.2041 | +0.0141 | 100 | yes | open | underdog \(5.3x payout\); Bournemouth consensus 0.796 from 3 books \(Bournemouth vs Viktoria Plzeň\) | KXUELGAME-26DEC10BOUVIK-BOU |
 | 2026-12-03 18:18 | underdog\_value | SL Benfica wins — NO: Kalshi says 13%, we say 16%; placed order at 13¢ | no | 0.1300 | 0.1570 | +0.0270 | 100 | yes | open | underdog \(7.7x payout\); Benfica consensus 0.843 from 3 books \(Benfica vs OFI Crete\) | KXUELGAME-26DEC10BENOFI-BEN |
 | 2026-12-03 18:18 | underdog\_value | Tie is the result — YES: Kalshi says 17%, we say 20%; placed order at 17¢ | yes | 0.1700 | 0.1960 | +0.0260 | 100 | yes | open | underdog \(5.9x payout\); Draw consensus 0.196 from 3 books \(AZ Alkmaar vs SK Sturm Graz\) | KXUELGAME-26DEC10AZASTU-TIE |

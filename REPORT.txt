@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1459.32 │
-│ open positions       │      21 │
-│ open cost            │  267.86 │
+│ cash                 │ 1449.32 │
+│ open positions       │      22 │
+│ open cost            │  277.86 │
 │ settled fills        │     138 │
 │ wins                 │      46 │
 │ realized pnl         │  727.18 │
@@ -37,7 +37,7 @@
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    1 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
-│ KXUELGAME     │    0 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
+│ KXUELGAME     │    1 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -121,5 +121,8 @@
 │              │ 9)           │      │       │       │          │              │
 │ Getafe wins  │ Getafe vs IC │ yes  │ 12    │ 9.72  │ 0.825    │ KXUECLGAME-… │
 │              │ Escaldes     │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
+│ Be'er Sheva  │ Be'er Sheva  │ yes  │ 100   │ 10.00 │ 0.120    │ KXUELGAME-2… │
+│ wins         │ vs Juventus  │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
 └──────────────┴──────────────┴──────┴───────┴───────┴──────────┴──────────────┘

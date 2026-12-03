@@ -10,7 +10,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `1. FSV Mainz 05` (29 events)
 - `AEK` (55 events)
 - `AFC Bournemouth` (144 events)
-- `AJ Auxerre` (11 events)
+- `AJ Auxerre` (12 events)
 - `AS Monaco FC` (13 events)
 - `Abilene Christian` (8 events)
 - `Alabama A&M` (8 events)
@@ -236,7 +236,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Texas State` (43 events)
 - `The Citadel` (8 events)
 - `Tottenham Hotspur FC` (69 events)
-- `Toulouse FC` (11 events)
+- `Toulouse FC` (12 events)
 - `Towson` (8 events)
 - `Troy` (36 events)
 - `UAB` (33 events)
@@ -355,6 +355,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC06ESTOL` | no_market | 3 | 2026-12-03T00:17 |
 | `KXLIGUE1GAME-26DEC06OLMNIC` | no_market | 3 | 2026-12-03T00:17 |
 | `KXLIGUE1GAME-26DEC06RENSTB` | no_market | 3 | 2026-12-03T00:17 |
+| `KXLIGUE1GAME-26DEC11AUXTFC` | no_market | 1 | 2026-12-03T23:17 |
 | `KXLIGUE1GAME-26NOV27STBPAR` | no_market | 4 | 2026-11-26T00:17 |
 | `KXLIGUE1GAME-26NOV28ANGRCL` | no_market | 4 | 2026-11-26T00:17 |
 | `KXLIGUE1GAME-26NOV28HACRCS` | no_market | 4 | 2026-11-26T00:17 |
