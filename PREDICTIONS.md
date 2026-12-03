@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-03 03:18 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
+Updated 2026-12-03 03:49 UTC. Cash **$1466.82** (started $1000.00), realized PnL **$715.18**, fees $83.67, settled 137, wins 45, open positions 19.
 
 Brier (lower is better): strategy 0.2185 vs market price 0.2205.
 
@@ -53,6 +53,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 03:48 | sharp\_lane | Tie is the result — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.2999 | +0.0063 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-TIE |
+| 2026-12-03 03:48 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2793 | +0.0058 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13DEPATH-TIE |
 | 2026-12-03 00:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2798 | +0.0063 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05UNIHSV-TIE |
 | 2026-12-03 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7761 | +0.0129 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SCFTSG-TIE |
 | 2026-12-03 00:18 | sharp\_lane | Leipzig wins — YES: Kalshi says 62%, we say 64%; placed order at 62¢ | yes | 0.6200 | 0.6354 | +0.0113 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05RBLM05-RBL |
