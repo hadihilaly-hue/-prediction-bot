@@ -16,7 +16,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Alabama A&M` (4 events)
 - `Alabama State` (5 events)
 - `Alcorn State` (5 events)
-- `Angers SCO` (16 events)
+- `Angers SCO` (20 events)
 - `Appalachian State` (16 events)
 - `Arizona State` (46 events)
 - `Arkansas State` (58 events)
@@ -63,7 +63,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Delaware State` (4 events)
 - `Deportivo Alavés` (20 events)
 - `Duquesne` (3 events)
-- `ES Troyes AC` (24 events)
+- `ES Troyes AC` (28 events)
 - `East Carolina` (25 events)
 - `East Tennessee State` (5 events)
 - `East Texas A&M` (4 events)
@@ -120,7 +120,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `LIU` (3 events)
 - `Lafayette` (3 events)
 - `Lamar` (6 events)
-- `Le Havre AC` (28 events)
+- `Le Havre AC` (32 events)
 - `Leeds United FC` (125 events)
 - `Lehigh` (19 events)
 - `Levante UD` (23 events)
@@ -169,7 +169,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Northern Colorado` (4 events)
 - `Northern Iowa` (4 events)
 - `Nottingham Forest FC` (108 events)
-- `OGC Nice` (20 events)
+- `OGC Nice` (24 events)
 - `Ohio State` (37 events)
 - `Oklahoma State` (41 events)
 - `Olympique Lyonnais` (12 events)
@@ -186,9 +186,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Purdue` (27 events)
 - `RC Celta de Vigo` (30 events)
 - `RC Deportivo A Coruña` (27 events)
-- `RC Strasbourg Alsace` (28 events)
+- `RC Strasbourg Alsace` (32 events)
 - `RCD Espanyol de Barcelona` (13 events)
-- `Racing Club de Lens` (74 events)
+- `Racing Club de Lens` (78 events)
 - `Rayo Vallecano de Madrid` (28 events)
 - `Real Betis Balompié` (79 events)
 - `Real Madrid CF` (92 events)
@@ -220,7 +220,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Southern University` (26 events)
 - `Southern Utah` (5 events)
 - `St. Thomas` (4 events)
-- `Stade Brestois 29` (12 events)
+- `Stade Brestois 29` (16 events)
 - `Stade Rennais FC 1901` (16 events)
 - `Stetson` (7 events)
 - `Stonehill` (3 events)
@@ -359,6 +359,10 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC06OLMNIC` | no_market | 4 | 2026-12-04T00:17 |
 | `KXLIGUE1GAME-26DEC06RENSTB` | no_market | 4 | 2026-12-04T00:17 |
 | `KXLIGUE1GAME-26DEC11AUXTFC` | no_market | 2 | 2026-12-04T00:17 |
+| `KXLIGUE1GAME-26DEC12ANGRCS` | no_market | 1 | 2026-12-04T23:17 |
+| `KXLIGUE1GAME-26DEC12HACMAN` | no_market | 1 | 2026-12-04T23:17 |
+| `KXLIGUE1GAME-26DEC12NICRCL` | no_market | 1 | 2026-12-04T23:17 |
+| `KXLIGUE1GAME-26DEC12STBEST` | no_market | 1 | 2026-12-04T23:17 |
 | `KXLIGUE1GAME-26NOV27STBPAR` | no_market | 4 | 2026-11-26T00:17 |
 | `KXLIGUE1GAME-26NOV28ANGRCL` | no_market | 4 | 2026-11-26T00:17 |
 | `KXLIGUE1GAME-26NOV28HACRCS` | no_market | 4 | 2026-11-26T00:17 |
