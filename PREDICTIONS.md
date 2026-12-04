@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-04 19:28 UTC. Cash **$1409.70** (started $1000.00), realized PnL **$727.18**, fees $84.33, settled 138, wins 46, open positions 26.
+Updated 2026-12-04 19:55 UTC. Cash **$1409.70** (started $1000.00), realized PnL **$727.18**, fees $84.33, settled 138, wins 46, open positions 26.
 
 Brier (lower is better): strategy 0.2187 vs market price 0.2207.
 
@@ -64,14 +64,14 @@ Per league (Kalshi series):
 | 2026-12-04 19:28 | sharp\_lane | Stade Brest 29 wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5277 | +0.0133 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC12STBEST-STB |
 | 2026-12-04 19:28 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2691 | +0.0259 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC12HACMAN-TIE |
 | 2026-12-04 19:28 | sharp\_lane | Strasbourg Alsace wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5339 | +0.0195 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC12ANGRCS-RCS |
-| 2026-12-04 19:28 | sharp\_lane | KXLIGUE1GAME-26DEC11AUXTFC-AUX — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2626 | +0.0194 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC11AUXTFC-AUX |
-| 2026-12-04 19:28 | sharp\_lane | KXLIGUE1GAME-26DEC06OLMNIC-NIC — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2734 | +0.0100 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC06OLMNIC-NIC |
-| 2026-12-04 19:28 | sharp\_lane | KXLIGUE1GAME-26DEC05RCSFCL-TIE — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7233 | +0.0097 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCSFCL-TIE |
-| 2026-12-04 19:28 | sharp\_lane | KXLIGUE1GAME-26DEC05RCLHAC-TIE — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8384 | +0.0059 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCLHAC-TIE |
+| 2026-12-04 19:28 | sharp\_lane | Auxerre wins — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2626 | +0.0194 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC11AUXTFC-AUX |
+| 2026-12-04 19:28 | sharp\_lane | Nice wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2734 | +0.0100 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC06OLMNIC-NIC |
+| 2026-12-04 19:28 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7233 | +0.0097 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCSFCL-TIE |
+| 2026-12-04 19:28 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8384 | +0.0059 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCLHAC-TIE |
 | 2026-12-04 19:28 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 26%; placed order at 23¢ | yes | 0.2300 | 0.2594 | +0.0194 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.259 from 3 books \(Lyon vs Marseille\) | KXLIGUE1GAME-26DEC13OLOLM-TIE |
 | 2026-12-04 19:28 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2701 | +0.0201 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.270 from 3 books \(Le Havre vs Le Mans FC\) | KXLIGUE1GAME-26DEC12HACMAN-TIE |
-| 2026-12-04 19:28 | underdog\_value | KXLIGUE1GAME-26DEC12ANGRCS-TIE — YES: Kalshi says 22%, we say 25%; placed order at 22¢ | yes | 0.2200 | 0.2466 | +0.0166 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.247 from 3 books \(Angers vs Strasbourg\) | KXLIGUE1GAME-26DEC12ANGRCS-TIE |
-| 2026-12-04 19:28 | underdog\_value | KXLIGUE1GAME-26DEC11AUXTFC-AUX — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2668 | +0.0168 | 100 | yes | open | underdog \(4.2x payout\); Auxerre consensus 0.267 from 3 books \(Auxerre vs Toulouse\) | KXLIGUE1GAME-26DEC11AUXTFC-AUX |
+| 2026-12-04 19:28 | underdog\_value | Tie is the result — YES: Kalshi says 22%, we say 25%; placed order at 22¢ | yes | 0.2200 | 0.2466 | +0.0166 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.247 from 3 books \(Angers vs Strasbourg\) | KXLIGUE1GAME-26DEC12ANGRCS-TIE |
+| 2026-12-04 19:28 | underdog\_value | Auxerre wins — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2668 | +0.0168 | 100 | yes | open | underdog \(4.2x payout\); Auxerre consensus 0.267 from 3 books \(Auxerre vs Toulouse\) | KXLIGUE1GAME-26DEC11AUXTFC-AUX |
 | 2026-12-04 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2540 | +0.0140 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RSCTSG-TIE |
 | 2026-12-04 12:18 | underdog\_value | Real Sociedad wins — NO: Kalshi says 19%, we say 22%; placed order at 19¢ | no | 0.1900 | 0.2246 | +0.0346 | 100 | yes | open | underdog \(5.3x payout\); Real Sociedad consensus 0.775 from 3 books \(Real Sociedad vs Torreense\) | KXUELGAME-26DEC10RSOTOR-RSO |
 | 2026-12-04 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2574 | +0.0174 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.257 from 3 books \(Anderlecht vs TSG Hoffenheim\) | KXUELGAME-26DEC10RSCTSG-TIE |
