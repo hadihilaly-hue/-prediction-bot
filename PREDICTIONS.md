@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-04 11:48 UTC. Cash **$1429.82** (started $1000.00), realized PnL **$727.18**, fees $84.11, settled 138, wins 46, open positions 24.
+Updated 2026-12-04 12:18 UTC. Cash **$1429.82** (started $1000.00), realized PnL **$727.18**, fees $84.11, settled 138, wins 46, open positions 24.
 
 Brier (lower is better): strategy 0.2187 vs market price 0.2207.
 
@@ -58,6 +58,15 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2540 | +0.0140 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RSCTSG-TIE |
+| 2026-12-04 12:18 | underdog\_value | KXUELGAME-26DEC10RSOTOR-RSO — NO: Kalshi says 19%, we say 22%; placed order at 19¢ | no | 0.1900 | 0.2246 | +0.0346 | 100 | yes | open | underdog \(5.3x payout\); Real Sociedad consensus 0.775 from 3 books \(Real Sociedad vs Torreense\) | KXUELGAME-26DEC10RSOTOR-RSO |
+| 2026-12-04 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2574 | +0.0174 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.257 from 3 books \(Anderlecht vs TSG Hoffenheim\) | KXUELGAME-26DEC10RSCTSG-TIE |
+| 2026-12-04 12:18 | underdog\_value | Dinamo Zagreb wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2174 | +0.0174 | 100 | yes | open | underdog \(5.0x payout\); Dinamo Zagreb consensus 0.217 from 3 books \(Rennes vs Dinamo Zagreb\) | KXUELGAME-26DEC10RENDIN-DIN |
+| 2026-12-04 12:18 | underdog\_value | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2804 | +0.0304 | 100 | yes | open | underdog \(4.0x payout\); Sparta Prague consensus 0.280 from 3 books \(Salzburg vs Sparta Prague\) | KXUELGAME-26DEC10RBSSPA-SPA |
+| 2026-12-04 12:18 | underdog\_value | SL Benfica wins — NO: Kalshi says 13%, we say 16%; placed order at 13¢ | no | 0.1300 | 0.1570 | +0.0270 | 100 | yes | open | underdog \(7.7x payout\); Benfica consensus 0.843 from 3 books \(Benfica vs OFI Crete\) | KXUELGAME-26DEC10BENOFI-BEN |
+| 2026-12-04 12:18 | underdog\_value | KXUELGAME-26DEC10AZASTU-STU — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1545 | +0.0245 | 100 | yes | open | underdog \(7.7x payout\); SK Sturm Graz consensus 0.154 from 3 books \(AZ Alkmaar vs SK Sturm Graz\) | KXUELGAME-26DEC10AZASTU-STU |
+| 2026-12-04 12:18 | underdog\_value | Ararat-Armenia wins — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1531 | +0.0231 | 100 | yes | open | underdog \(7.7x payout\); FC Ararat-Armenia consensus 0.153 from 3 books \(FC Ararat-Armenia vs NEC Nijmegen\) | KXUELGAME-26DEC10ARANIJ-ARA |
+| 2026-12-04 12:18 | underdog\_value | Sunderland wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2216 | +0.0216 | 100 | yes | open | underdog \(5.0x payout\); Sunderland consensus 0.222 from 3 books \(AC Milan vs Sunderland\) | KXUELGAME-26DEC10ACMSUN-SUN |
 | 2026-12-04 06:18 | sharp\_lane | Tie is the result — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3001 | +0.0065 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-TIE |
 | 2026-12-04 06:18 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 59%, we say 61%; placed order at 59¢ | yes | 0.5900 | 0.6074 | +0.0132 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
 | 2026-12-04 06:18 | sharp\_lane | Bilbao wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4333 | +0.0090 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-ATH |

@@ -1,1 +1,77 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1429.82
+ scanned=1175 signals=0 filled=0 orders_placed=9 settled=0 cash=1429.82
+underdog lane: orders_placed=8 bought_at_ask=0 pulled=0 skipped=[lane_held=1, 
+lane_mapping=2]
+sharp lane: orders_placed=1 bought_at_ask=0 pulled=1 skipped=[sharp_lane_band=1,
+sharp_lane_edge=7, sharp_lane_game=24, sharp_lane_resting=16]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2000 │ 0.2216 │ 0.0216 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Sunderla… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.222     │
+│            │            │      │        │        │        │      │ from 3 bo │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1300 │ 0.1531 │ 0.0231 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.7x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FC        │
+│            │            │      │        │        │        │      │ Ararat-A… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.153 fr  │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1300 │ 0.1545 │ 0.0245 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.7x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ SK Sturm  │
+│            │            │      │        │        │        │      │ Graz      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.154     │
+│            │            │      │        │        │        │      │ from 3    │
+│ underdog_… │ KXUELGAME… │ no   │ 0.1300 │ 0.1570 │ 0.0270 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.7x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Benfica   │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.843     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books     │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2500 │ 0.2804 │ 0.0304 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Sparta    │
+│            │            │      │        │        │        │      │ Prague    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.280     │
+│            │            │      │        │        │        │      │ from 3    │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2000 │ 0.2174 │ 0.0174 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Dinamo    │
+│            │            │      │        │        │        │      │ Zagreb    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.217     │
+│            │            │      │        │        │        │      │ from 3    │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2400 │ 0.2574 │ 0.0174 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.2x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.257     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (A  │
+│ underdog_… │ KXUELGAME… │ no   │ 0.1900 │ 0.2246 │ 0.0346 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Real      │
+│            │            │      │        │        │        │      │ Sociedad  │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.775     │
+│            │            │      │        │        │        │      │ from 3    │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.2400 │ 0.2540 │ 0.0140 │ 41   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
