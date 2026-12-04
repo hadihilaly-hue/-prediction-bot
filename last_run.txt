@@ -1,17 +1,16 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1449.32
- scanned=1214 signals=0 filled=0 orders_placed=2 settled=0 cash=1449.32
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
-sharp lane: orders_placed=2 bought_at_ask=0 pulled=2 skipped=[sharp_lane_band=2,
-sharp_lane_edge=21, sharp_lane_game=11, sharp_lane_held=3, sharp_lane_resting=5]
+ scanned=3000 signals=0 filled=1 orders_placed=0 settled=0 cash=1439.23
+ scanned=1223 signals=0 filled=0 orders_placed=2 settled=0 cash=1439.23
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=2 bought_at_ask=0 pulled=1 skipped=[sharp_lane_edge=9,
+sharp_lane_game=2, sharp_lane_held=2, sharp_lane_resting=1]
 ┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
 ┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXUCLGAME… │ yes  │ 0.1400 │ 0.1524 │ 0.0103 │ 71   │ sharp     │
-│            │            │      │        │        │        │      │ lane      │
-│            │            │      │        │        │        │      │ longshot  │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.5500 │ 0.5665 │ 0.0122 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUCLGAME… │ no   │ 0.4000 │ 0.4140 │ 0.0098 │ 25   │ sharp     │
+│ sharp_lane │ KXNCAAFGA… │ no   │ 0.5800 │ 0.5921 │ 0.0078 │ 17   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
