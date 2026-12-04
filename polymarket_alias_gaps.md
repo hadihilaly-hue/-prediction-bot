@@ -73,7 +73,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Elon` (4 events)
 - `Everton FC` (129 events)
 - `FC Augsburg` (35 events)
-- `FC Barcelona` (104 events)
+- `FC Barcelona` (105 events)
 - `FC Bayern München` (74 events)
 - `FC Internazionale Milano` (64 events)
 - `FC Lorient` (28 events)
@@ -153,7 +153,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Morehead State` (4 events)
 - `Morgan State` (4 events)
 - `Murray State` (4 events)
-- `Málaga CF` (21 events)
+- `Málaga CF` (22 events)
 - `NC State` (38 events)
 - `New Hampshire` (4 events)
 - `New Haven` (3 events)
@@ -189,10 +189,10 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Strasbourg Alsace` (28 events)
 - `RCD Espanyol de Barcelona` (13 events)
 - `Racing Club de Lens` (74 events)
-- `Rayo Vallecano de Madrid` (27 events)
-- `Real Betis Balompié` (78 events)
+- `Rayo Vallecano de Madrid` (28 events)
+- `Real Betis Balompié` (79 events)
 - `Real Madrid CF` (92 events)
-- `Real Racing Club` (15 events)
+- `Real Racing Club` (16 events)
 - `Real Sociedad de Fútbol` (41 events)
 - `Rhode Island` (4 events)
 - `Richmond` (3 events)
@@ -250,7 +250,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Valencia CF` (27 events)
 - `Valparaiso` (4 events)
 - `Villanova` (4 events)
-- `Villarreal CF` (97 events)
+- `Villarreal CF` (98 events)
 - `Wagner` (3 events)
 - `Wake Forest` (24 events)
 - `Washington State` (46 events)
@@ -337,6 +337,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC07SEVMCF` | no_market | 5 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 2 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC12LEVALA` | no_market | 1 | 2026-12-04T16:47 |
+| `KXLALIGAGAME-26DEC12MCFBAR` | no_market | 1 | 2026-12-04T21:17 |
 | `KXLALIGAGAME-26DEC12VILRVC` | no_market | 1 | 2026-12-04T18:47 |
 | `KXLALIGAGAME-26NOV23LEVELC` | no_market | 1 | 2026-11-23T08:47 |
 | `KXLALIGAGAME-26NOV27LEVSAN` | no_market | 5 | 2026-11-27T00:17 |
