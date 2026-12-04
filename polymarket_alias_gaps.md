@@ -61,7 +61,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Davidson` (4 events)
 - `Dayton` (4 events)
 - `Delaware State` (4 events)
-- `Deportivo Alavés` (18 events)
+- `Deportivo Alavés` (19 events)
 - `Duquesne` (3 events)
 - `ES Troyes AC` (24 events)
 - `East Carolina` (25 events)
@@ -123,7 +123,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Le Havre AC` (28 events)
 - `Leeds United FC` (123 events)
 - `Lehigh` (19 events)
-- `Levante UD` (21 events)
+- `Levante UD` (22 events)
 - `Liberty` (30 events)
 - `Lille OSC` (84 events)
 - `Lindenwood` (5 events)
@@ -189,7 +189,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Strasbourg Alsace` (28 events)
 - `RCD Espanyol de Barcelona` (13 events)
 - `Racing Club de Lens` (74 events)
-- `Rayo Vallecano de Madrid` (25 events)
+- `Rayo Vallecano de Madrid` (26 events)
 - `Real Betis Balompié` (78 events)
 - `Real Madrid CF` (92 events)
 - `Real Racing Club` (15 events)
@@ -250,7 +250,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Valencia CF` (27 events)
 - `Valparaiso` (4 events)
 - `Villanova` (4 events)
-- `Villarreal CF` (95 events)
+- `Villarreal CF` (96 events)
 - `Wagner` (3 events)
 - `Wake Forest` (24 events)
 - `Washington State` (46 events)
@@ -334,6 +334,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC06GETVCF` | no_market | 5 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC07SEVMCF` | no_market | 5 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 2 | 2026-12-04T00:17 |
+| `KXLALIGAGAME-26DEC12LEVALA` | no_market | 1 | 2026-12-04T16:47 |
 | `KXLALIGAGAME-26NOV23LEVELC` | no_market | 1 | 2026-11-23T08:47 |
 | `KXLALIGAGAME-26NOV27LEVSAN` | no_market | 5 | 2026-11-27T00:17 |
 | `KXLALIGAGAME-26NOV28ELCATM` | no_market | 5 | 2026-11-27T00:17 |
