@@ -30,7 +30,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Bayer 04 Leverkusen` (34 events)
 - `Bethune-Cookman` (4 events)
 - `Boise State` (61 events)
-- `Brentford FC` (105 events)
+- `Brentford FC` (107 events)
 - `Brighton & Hove Albion FC` (150 events)
 - `Brown` (4 events)
 - `Bryant` (4 events)
@@ -43,7 +43,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Charleston Southern` (4 events)
 - `Charlotte` (22 events)
 - `Chattanooga` (4 events)
-- `Chelsea FC` (103 events)
+- `Chelsea FC` (105 events)
 - `Chicago Fire FC` (4 events)
 - `Chicago State` (5 events)
 - `Club Atlético de Madrid` (103 events)
@@ -61,7 +61,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Davidson` (4 events)
 - `Dayton` (4 events)
 - `Delaware State` (4 events)
-- `Deportivo Alavés` (19 events)
+- `Deportivo Alavés` (20 events)
 - `Duquesne` (3 events)
 - `ES Troyes AC` (24 events)
 - `East Carolina` (25 events)
@@ -73,7 +73,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Elon` (4 events)
 - `Everton FC` (129 events)
 - `FC Augsburg` (35 events)
-- `FC Barcelona` (103 events)
+- `FC Barcelona` (104 events)
 - `FC Bayern München` (74 events)
 - `FC Internazionale Milano` (64 events)
 - `FC Lorient` (28 events)
@@ -87,7 +87,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Florida State` (11 events)
 - `Fordham` (3 events)
 - `Fresno State` (34 events)
-- `Fulham FC` (72 events)
+- `Fulham FC` (74 events)
 - `Furman` (3 events)
 - `Galatasaray SK` (54 events)
 - `Gardner-Webb` (4 events)
@@ -109,7 +109,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Incarnate Word` (4 events)
 - `Indiana State` (5 events)
 - `Iowa State` (49 events)
-- `Ipswich Town FC` (60 events)
+- `Ipswich Town FC` (62 events)
 - `Jackson State` (5 events)
 - `Jacksonville State` (63 events)
 - `James Madison` (26 events)
@@ -121,18 +121,18 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Lafayette` (3 events)
 - `Lamar` (6 events)
 - `Le Havre AC` (28 events)
-- `Leeds United FC` (123 events)
+- `Leeds United FC` (125 events)
 - `Lehigh` (19 events)
-- `Levante UD` (22 events)
+- `Levante UD` (23 events)
 - `Liberty` (30 events)
 - `Lille OSC` (84 events)
 - `Lindenwood` (5 events)
-- `Liverpool FC` (201 events)
+- `Liverpool FC` (203 events)
 - `Louisiana` (53 events)
 - `Louisiana-Monroe` (46 events)
 - `Louisville` (25 events)
 - `Maine` (4 events)
-- `Manchester City FC` (176 events)
+- `Manchester City FC` (178 events)
 - `Manchester United FC` (183 events)
 - `Marist` (4 events)
 - `Marshall` (26 events)
@@ -153,12 +153,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Morehead State` (4 events)
 - `Morgan State` (4 events)
 - `Murray State` (4 events)
-- `Málaga CF` (20 events)
+- `Málaga CF` (21 events)
 - `NC State` (38 events)
 - `New Hampshire` (4 events)
 - `New Haven` (3 events)
 - `New Mexico State` (53 events)
-- `Newcastle United FC` (135 events)
+- `Newcastle United FC` (137 events)
 - `Norfolk State` (3 events)
 - `North Alabama` (4 events)
 - `North Carolina A&T` (3 events)
@@ -189,7 +189,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Strasbourg Alsace` (28 events)
 - `RCD Espanyol de Barcelona` (13 events)
 - `Racing Club de Lens` (74 events)
-- `Rayo Vallecano de Madrid` (26 events)
+- `Rayo Vallecano de Madrid` (27 events)
 - `Real Betis Balompié` (78 events)
 - `Real Madrid CF` (92 events)
 - `Real Racing Club` (15 events)
@@ -250,7 +250,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Valencia CF` (27 events)
 - `Valparaiso` (4 events)
 - `Villanova` (4 events)
-- `Villarreal CF` (96 events)
+- `Villarreal CF` (97 events)
 - `Wagner` (3 events)
 - `Wake Forest` (24 events)
 - `Washington State` (46 events)
@@ -311,6 +311,8 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC06EVEFUL` | no_market | 5 | 2026-12-04T00:17 |
 | `KXEPLGAME-26DEC06NEWSUN` | no_market | 5 | 2026-12-04T00:17 |
 | `KXEPLGAME-26DEC06TOTARS` | no_market | 5 | 2026-12-04T00:17 |
+| `KXEPLGAME-26DEC12FULBRE` | no_market | 1 | 2026-12-04T18:47 |
+| `KXEPLGAME-26DEC12LFCLEE` | no_market | 1 | 2026-12-04T18:47 |
 | `KXEPLGAME-26NOV23BREEVE` | no_market | 2 | 2026-11-23T00:07 |
 | `KXEPLGAME-26NOV27NFOCFC` | no_market | 6 | 2026-11-27T00:17 |
 | `KXEPLGAME-26NOV28IPSAVL` | no_market | 7 | 2026-11-28T00:17 |
@@ -335,6 +337,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC07SEVMCF` | no_market | 5 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 2 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC12LEVALA` | no_market | 1 | 2026-12-04T16:47 |
+| `KXLALIGAGAME-26DEC12VILRVC` | no_market | 1 | 2026-12-04T18:47 |
 | `KXLALIGAGAME-26NOV23LEVELC` | no_market | 1 | 2026-11-23T08:47 |
 | `KXLALIGAGAME-26NOV27LEVSAN` | no_market | 5 | 2026-11-27T00:17 |
 | `KXLALIGAGAME-26NOV28ELCATM` | no_market | 5 | 2026-11-27T00:17 |
