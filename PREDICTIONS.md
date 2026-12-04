@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-04 04:18 UTC. Cash **$1439.23** (started $1000.00), realized PnL **$727.18**, fees $84.06, settled 138, wins 46, open positions 23.
+Updated 2026-12-04 04:49 UTC. Cash **$1439.23** (started $1000.00), realized PnL **$727.18**, fees $84.06, settled 138, wins 46, open positions 23.
 
 Brier (lower is better): strategy 0.2187 vs market price 0.2207.
 
@@ -57,6 +57,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 04:49 | sharp\_lane | Lens wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6647 | +0.0107 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC12NICRCL-RCL |
+| 2026-12-04 04:49 | sharp\_lane | KXLIGUE1GAME-26DEC06RENSTB-REN — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4734 | +0.0091 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC06RENSTB-REN |
+| 2026-12-04 04:49 | sharp\_lane | Strasbourg Alsace wins — NO: Kalshi says 52%, we say 53%; placed order at 52¢ | no | 0.5200 | 0.5297 | +0.0053 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC05RCSFCL-RCS |
+| 2026-12-04 04:49 | underdog\_value | KXLIGUE1GAME-26DEC12HACMAN-TIE — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2701 | +0.0101 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.270 from 3 books \(Le Havre vs Le Mans FC\) | KXLIGUE1GAME-26DEC12HACMAN-TIE |
 | 2026-12-04 00:48 | sharp\_lane | Wake Forest wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5921 | +0.0078 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05WAKEMIA-WAKE |
 | 2026-12-04 00:48 | sharp\_lane | Utah wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5665 | +0.0122 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04UTAHTTU-UTAH |
 | 2026-12-04 00:19 | sharp\_lane | Shakhtar wins — NO: Kalshi says 40%, we say 41%; placed order at 40¢ | no | 0.4000 | 0.4140 | +0.0098 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SHA |
