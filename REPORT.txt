@@ -4,20 +4,20 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1409.70 │
-│ open positions       │      26 │
-│ open cost            │  317.48 │
-│ settled fills        │     138 │
+│ open positions       │      25 │
+│ open cost            │  307.39 │
+│ settled fills        │     139 │
 │ wins                 │      46 │
-│ realized pnl         │  727.18 │
+│ realized pnl         │  717.09 │
 │ fees paid            │   84.33 │
-│ brier (strategy)     │  0.2187 │
-│ brier (market price) │  0.2207 │
+│ brier (strategy)     │  0.2173 │
+│ brier (market price) │  0.2192 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      14 │    9 │        42.74 │  2.50 │ 0.2526 │       0.2558 │
+│ sharp_lane   │      15 │    9 │        32.65 │  2.50 │ 0.2078 │       0.2096 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      57 │   16 │       542.33 │ 36.29 │ 0.2332 │       0.2369 │
@@ -29,7 +29,7 @@
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    3 │       4 │    1 │       -17.19 │ 0.2180 │       0.2140 │
 │ KXLALIGAGAME  │    5 │       5 │    1 │        22.19 │ 0.1952 │       0.1936 │
-│ KXLIGUE1GAME  │    2 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
+│ KXLIGUE1GAME  │    1 │       5 │    0 │       -41.07 │ 0.0239 │       0.0179 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │    7 │      61 │   21 │       555.94 │ 0.1976 │       0.2047 │
@@ -70,8 +70,6 @@
 │ Real Madrid  │ Real Madrid  │ yes  │ 11    │ 9.60  │ 0.877    │ KXLALIGAGAM… │
 │ wins         │ vs Osasuna   │      │       │       │          │              │
 │              │ (Dec 13)     │      │       │       │          │              │
-│ Toulouse     │ Toulouse vs  │ yes  │ 71    │ 10.09 │ 0.154    │ KXLIGUE1GAM… │
-│ wins         │ PSG (Dec 4)  │      │       │       │          │              │
 │ Auxerre wins │ Lille vs     │ yes  │ 71    │ 10.09 │ 0.148    │ KXLIGUE1GAM… │
 │              │ Auxerre (Dec │      │       │       │          │              │
 │              │ 5)           │      │       │       │          │              │
