@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1429.82 │
-│ open positions       │      24 │
-│ open cost            │  297.36 │
+│ cash                 │ 1419.84 │
+│ open positions       │      25 │
+│ open cost            │  307.34 │
 │ settled fills        │     138 │
 │ wins                 │      46 │
 │ realized pnl         │  727.18 │
-│ fees paid            │   84.11 │
+│ fees paid            │   84.19 │
 │ brier (strategy)     │  0.2187 │
 │ brier (market price) │  0.2207 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      14 │    9 │        42.74 │  2.28 │ 0.2526 │       0.2558 │
+│ sharp_lane   │      14 │    9 │        42.74 │  2.36 │ 0.2526 │       0.2558 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      57 │   16 │       542.33 │ 36.29 │ 0.2332 │       0.2369 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    2 │       4 │    0 │       -30.98 │ 0.0239 │       0.0173 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    6 │      61 │   21 │       555.94 │ 0.1976 │       0.2047 │
+│ KXNCAAFGAME   │    7 │      61 │   21 │       555.94 │ 0.1976 │       0.2047 │
 │ KXNFLGAME     │    3 │      36 │    8 │      -422.34 │ 0.1820 │       0.1657 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
@@ -85,6 +85,11 @@
 │ Boise St.    │ San Diego    │ yes  │ 11    │ 9.38  │ 0.860    │ KXNCAAFGAME… │
 │ wins         │ St. vs Boise │      │       │       │          │              │
 │              │ St. (Dec 4)  │      │       │       │          │              │
+│ Utah wins    │ Big 12       │ yes  │ 18    │ 9.98  │ 0.566    │ KXNCAAFGAME… │
+│              │ Championshi… │      │       │       │          │              │
+│              │ Utah vs      │      │       │       │          │              │
+│              │ Texas Tech   │      │       │       │          │              │
+│              │ (Dec 4)      │      │       │       │          │              │
 │ Indiana wins │ Big Ten      │ yes  │ 12    │ 9.99  │ 0.845    │ KXNCAAFGAME… │
 │              │ Championshi… │      │       │       │          │              │
 │              │ Indiana vs   │      │       │       │          │              │
