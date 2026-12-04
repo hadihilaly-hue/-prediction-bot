@@ -1,1 +1,101 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1409.70
+ scanned=1175 signals=0 filled=0 orders_placed=13 settled=0 cash=1409.70
+underdog lane: orders_placed=10 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=3 bought_at_ask=0 pulled=3 skipped=[sharp_lane_band=1,
+sharp_lane_edge=9, sharp_lane_game=23, sharp_lane_held=1, sharp_lane_resting=13]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.2200 │ 0.2397 │ 0.0197 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.5x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.240     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (A  │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1500 │ 0.1862 │ 0.0362 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (6.7x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ AS Monaco │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.186     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ boo       │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1900 │ 0.2118 │ 0.0218 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FC Lugano │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.212     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ boo       │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.2500 │ 0.2790 │ 0.0290 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.279     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (H  │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1700 │ 0.1885 │ 0.0185 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.9x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FK Borac  │
+│            │            │      │        │        │        │      │ Banja     │
+│            │            │      │        │        │        │      │ Luka      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.189     │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1500 │ 0.1791 │ 0.0291 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (6.7x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.179     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (L  │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.2000 │ 0.2224 │ 0.0224 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.222     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (R  │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.2000 │ 0.2234 │ 0.0234 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Panathin… │
+│            │            │      │        │        │        │      │ FC        │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.223 fro │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.2300 │ 0.2535 │ 0.0235 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.253     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (F  │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1700 │ 0.1890 │ 0.0190 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.9x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FK        │
+│            │            │      │        │        │        │      │ Jablonec  │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.189     │
+│            │            │      │        │        │        │      │ from 3 b  │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.3700 │ 0.3824 │ 0.0124 │ 27   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.1900 │ 0.2147 │ 0.0247 │ 52   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUECLGAM… │ no   │ 0.7400 │ 0.7453 │ 0.0053 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
