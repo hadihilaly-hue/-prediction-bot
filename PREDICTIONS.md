@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-05 07:48 UTC. Cash **$1456.86** (started $1000.00), realized PnL **$728.04**, fees $84.53, settled 144, wins 50, open positions 24.
+Updated 2026-12-05 08:18 UTC. Cash **$1456.86** (started $1000.00), realized PnL **$728.04**, fees $84.53, settled 144, wins 50, open positions 24.
 
 Brier (lower is better): strategy 0.2143 vs market price 0.2163.
 
@@ -58,6 +58,30 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-05 08:18 | sharp\_lane | Tie is the result — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1453 | +0.0153 | 76 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RSOTOR-TIE |
+| 2026-12-05 08:18 | sharp\_lane | Stade Rennais wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5554 | +0.0154 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RENDIN-REN |
+| 2026-12-05 08:18 | sharp\_lane | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2771 | +0.0271 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RBSSPA-SPA |
+| 2026-12-05 08:18 | sharp\_lane | KXUELGAME-26DEC10OMOCEL-OMO — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3114 | +0.0114 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10OMOCEL-OMO |
+| 2026-12-05 08:18 | sharp\_lane | KXUELGAME-26DEC10OLUSG-USG — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7065 | +0.0065 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10OLUSG-USG |
+| 2026-12-05 08:18 | sharp\_lane | Marseille wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.3956 | +0.0156 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OLMRCC-OLM |
+| 2026-12-05 08:18 | sharp\_lane | Tie is the result — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2655 | +0.0055 | 38 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10LPOFTC-TIE |
+| 2026-12-05 08:18 | sharp\_lane | KXUELGAME-26DEC10LEVLSK-LEV — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5645 | +0.0245 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10LEVLSK-LEV |
+| 2026-12-05 08:18 | sharp\_lane | Leverkusen wins — YES: Kalshi says 61%, we say 62%; placed order at 61¢ | yes | 0.6100 | 0.6193 | +0.0093 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10LEVBES-LEV |
+| 2026-12-05 08:18 | sharp\_lane | Jagiellonia wins — YES: Kalshi says 19%, we say 20%; placed order at 19¢ | yes | 0.1900 | 0.2028 | +0.0128 | 52 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10JAGCRY-JAG |
+| 2026-12-05 08:18 | sharp\_lane | Juventus wins — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7527 | +0.0127 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10HBSJUV-JUV |
+| 2026-12-05 08:18 | sharp\_lane | NK Celje wins — YES: Kalshi says 14%, we say 16%; placed order at 14¢ | yes | 0.1400 | 0.1568 | +0.0168 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10CELOLY-CEL |
+| 2026-12-05 08:18 | sharp\_lane | Bournemouth wins — YES: Kalshi says 80%, we say 82%; placed order at 80¢ | yes | 0.8000 | 0.8165 | +0.0165 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10BOUVIK-BOU |
+| 2026-12-05 08:18 | sharp\_lane | Sturm Graz wins — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1406 | +0.0106 | 76 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUELGAME-26DEC10AZASTU-STU |
+| 2026-12-05 08:18 | sharp\_lane | Ararat-Armenia wins — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1424 | +0.0124 | 76 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10ARANIJ-ARA |
+| 2026-12-05 08:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2112 | +0.0112 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUELGAME-26DEC10ACMSUN-SUN |
+| 2026-12-05 08:18 | underdog\_value | Real Sociedad wins — NO: Kalshi says 19%, we say 22%; placed order at 19¢ | no | 0.1900 | 0.2246 | +0.0346 | 100 | yes | open | underdog \(5.3x payout\); Real Sociedad consensus 0.775 from 3 books \(Real Sociedad vs Torreense\) | KXUELGAME-26DEC10RSOTOR-RSO |
+| 2026-12-05 08:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2565 | +0.0165 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.256 from 3 books \(Anderlecht vs TSG Hoffenheim\) | KXUELGAME-26DEC10RSCTSG-TIE |
+| 2026-12-05 08:18 | underdog\_value | Dinamo Zagreb wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2174 | +0.0174 | 100 | yes | open | underdog \(5.0x payout\); Dinamo Zagreb consensus 0.217 from 3 books \(Rennes vs Dinamo Zagreb\) | KXUELGAME-26DEC10RENDIN-DIN |
+| 2026-12-05 08:18 | underdog\_value | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2804 | +0.0304 | 100 | yes | open | underdog \(4.0x payout\); Sparta Prague consensus 0.280 from 3 books \(Salzburg vs Sparta Prague\) | KXUELGAME-26DEC10RBSSPA-SPA |
+| 2026-12-05 08:18 | underdog\_value | Bournemouth wins — NO: Kalshi says 19%, we say 20%; placed order at 19¢ | no | 0.1900 | 0.2041 | +0.0141 | 100 | yes | open | underdog \(5.3x payout\); Bournemouth consensus 0.796 from 3 books \(Bournemouth vs Viktoria Plzeň\) | KXUELGAME-26DEC10BOUVIK-BOU |
+| 2026-12-05 08:18 | underdog\_value | SL Benfica wins — NO: Kalshi says 13%, we say 16%; placed order at 13¢ | no | 0.1300 | 0.1574 | +0.0274 | 100 | yes | open | underdog \(7.7x payout\); Benfica consensus 0.843 from 3 books \(Benfica vs OFI Crete\) | KXUELGAME-26DEC10BENOFI-BEN |
+| 2026-12-05 08:18 | underdog\_value | Sturm Graz wins — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1496 | +0.0196 | 100 | yes | open | underdog \(7.7x payout\); SK Sturm Graz consensus 0.150 from 3 books \(AZ Alkmaar vs SK Sturm Graz\) | KXUELGAME-26DEC10AZASTU-STU |
+| 2026-12-05 08:18 | underdog\_value | Sunderland wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2178 | +0.0178 | 100 | yes | open | underdog \(5.0x payout\); Sunderland consensus 0.218 from 3 books \(AC Milan vs Sunderland\) | KXUELGAME-26DEC10ACMSUN-SUN |
 | 2026-12-05 04:48 | sharp\_lane | Marseille wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2834 | +0.0100 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC13OLOLM-OLM |
 | 2026-12-05 04:48 | sharp\_lane | Troyes wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2218 | +0.0190 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC12STBEST-EST |
 | 2026-12-05 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2425 | +0.0094 | 43 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLIGUE1GAME-26DEC12ANGRCS-TIE |
