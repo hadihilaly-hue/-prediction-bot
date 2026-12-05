@@ -60,7 +60,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Galatasaray SK` (53 events)
 - `Georgia Southern` (18 events)
 - `Georgia State` (48 events)
-- `Getafe CF` (24 events)
+- `Getafe CF` (25 events)
 - `Grambling State` (48 events)
 - `Hamburger SV` (11 events)
 - `Harvard` (16 events)
@@ -124,9 +124,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Racing Club de Lens` (85 events)
 - `Rayo Vallecano de Madrid` (34 events)
 - `Real Betis Balompié` (84 events)
-- `Real Madrid CF` (94 events)
+- `Real Madrid CF` (95 events)
 - `Real Racing Club` (21 events)
-- `Real Sociedad de Fútbol` (44 events)
+- `Real Sociedad de Fútbol` (45 events)
 - `SC Paderborn 07` (14 events)
 - `SK Slavia Praha` (59 events)
 - `SSC Napoli` (53 events)
@@ -244,6 +244,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC12MCFBAR` | no_market | 2 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC12RBBSAN` | no_market | 2 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC12VILRVC` | no_market | 2 | 2026-12-05T00:17 |
+| `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 1 | 2026-12-05T23:47 |
 | `KXLALIGAGAME-26NOV23LEVELC` | no_market | 1 | 2026-11-23T08:47 |
 | `KXLALIGAGAME-26NOV27LEVSAN` | no_market | 5 | 2026-11-27T00:17 |
 | `KXLALIGAGAME-26NOV28ELCATM` | no_market | 5 | 2026-11-27T00:17 |
