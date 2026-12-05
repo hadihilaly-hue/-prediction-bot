@@ -3,23 +3,23 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1418.80 │
+│ cash                 │ 1456.86 │
 │ open positions       │      24 │
-│ open cost            │  295.74 │
-│ settled fills        │     142 │
-│ wins                 │      48 │
-│ realized pnl         │  714.54 │
-│ fees paid            │   84.45 │
-│ brier (strategy)     │  0.2150 │
-│ brier (market price) │  0.2169 │
+│ open cost            │  271.18 │
+│ settled fills        │     144 │
+│ wins                 │      50 │
+│ realized pnl         │  728.04 │
+│ fees paid            │   84.53 │
+│ brier (strategy)     │  0.2143 │
+│ brier (market price) │  0.2163 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      17 │   11 │        42.29 │  2.62 │ 0.2016 │       0.2040 │
+│ sharp_lane   │      18 │   12 │        46.43 │  2.70 │ 0.1975 │       0.2001 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
+│ sportsbook_… │       6 │    4 │       -25.43 │  3.45 │ 0.2583 │       0.2425 │
 │ underdog_va… │      58 │   16 │       530.14 │ 36.29 │ 0.2292 │       0.2327 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    1 │       5 │    0 │       -41.07 │ 0.0239 │       0.0179 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    4 │      64 │   23 │       553.39 │ 0.1934 │       0.2003 │
+│ KXNCAAFGAME   │    4 │      66 │   25 │       566.89 │ 0.1922 │       0.1991 │
 │ KXNFLGAME     │    3 │      36 │    8 │      -422.34 │ 0.1820 │       0.1657 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
@@ -77,13 +77,6 @@
 │ Auxerre wins │ Lille vs     │ yes  │ 71    │ 10.09 │ 0.148    │ KXLIGUE1GAM… │
 │              │ Auxerre (Dec │      │       │       │          │              │
 │              │ 5)           │      │       │       │          │              │
-│ New Mexico   │ Mountain     │ yes  │ 48    │ 34.50 │ 0.727    │ KXNCAAFGAME… │
-│ wins         │ West         │      │       │       │          │              │
-│              │ Championshi… │      │       │       │          │              │
-│              │ North Dakota │      │       │       │          │              │
-│              │ St. vs New   │      │       │       │          │              │
-│              │ Mexico (Dec  │      │       │       │          │              │
-│              │ 4)           │      │       │       │          │              │
 │ Indiana wins │ Big Ten      │ yes  │ 12    │ 9.99  │ 0.845    │ KXNCAAFGAME… │
 │              │ Championshi… │      │       │       │          │              │
 │              │ Indiana vs   │      │       │       │          │              │
@@ -99,6 +92,11 @@
 │              │ North Texas  │      │       │       │          │              │
 │              │ vs UTSA (Dec │      │       │       │          │              │
 │              │ 5)           │      │       │       │          │              │
+│ Wake Forest  │ ACC          │ no   │ 17    │ 9.94  │ 0.591    │ KXNCAAFGAME… │
+│ does NOT win │ Championshi… │      │       │       │          │              │
+│              │ Wake Forest  │      │       │       │          │              │
+│              │ vs Miami     │      │       │       │          │              │
+│              │ (FL) (Dec 5) │      │       │       │          │              │
 │ Green Bay    │ Green Bay vs │ yes  │ 33    │ 24.55 │ 0.751    │ KXNFLGAME-2… │
 │ wins         │ New Orleans  │      │       │       │          │              │
 │              │ (Dec 6)      │      │       │       │          │              │
