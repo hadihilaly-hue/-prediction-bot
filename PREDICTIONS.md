@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-05 00:18 UTC. Cash **$1399.82** (started $1000.00), realized PnL **$717.09**, fees $84.33, settled 139, wins 46, open positions 26.
+Updated 2026-12-05 00:48 UTC. Cash **$1399.82** (started $1000.00), realized PnL **$717.09**, fees $84.33, settled 139, wins 46, open positions 26.
 
 Brier (lower is better): strategy 0.2173 vs market price 0.2192.
 
@@ -60,6 +60,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-05 00:48 | sharp\_lane | Toledo wins — YES: Kalshi says 72%, we say 75%; placed order at 72¢ | yes | 0.7200 | 0.7451 | +0.0215 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05TOLBUFF-TOL |
 | 2026-12-04 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7453 | +0.0053 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10SKBBRA-TIE |
 | 2026-12-04 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 21%; bought at 19¢ | yes | 0.1900 | 0.2147 | +0.0247 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10IBECZV-TIE |
 | 2026-12-04 20:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 37%, we say 38%; placed order at 37¢ | yes | 0.3700 | 0.3824 | +0.0124 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10ALMCSU-CSU |
