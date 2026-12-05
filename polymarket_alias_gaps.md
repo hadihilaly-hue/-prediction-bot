@@ -17,7 +17,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Arizona State` (43 events)
 - `Arkansas State` (54 events)
 - `Arsenal FC` (192 events)
-- `Aston Villa FC` (183 events)
+- `Aston Villa FC` (184 events)
 - `Athletic Club` (27 events)
 - `Austin Peay` (23 events)
 - `BV Borussia 09 Dortmund` (76 events)
@@ -37,8 +37,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Colorado State` (40 events)
 - `Columbus Crew` (4 events)
 - `Como 1907` (58 events)
-- `Coventry City FC` (67 events)
-- `Crystal Palace FC` (154 events)
+- `Coventry City FC` (68 events)
+- `Crystal Palace FC` (155 events)
 - `Deportivo Alavés` (22 events)
 - `ES Troyes AC` (34 events)
 - `East Carolina` (22 events)
@@ -89,7 +89,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Louisiana-Monroe` (42 events)
 - `Louisville` (21 events)
 - `Manchester City FC` (183 events)
-- `Manchester United FC` (186 events)
+- `Manchester United FC` (187 events)
 - `Marshall` (22 events)
 - `Maryland` (22 events)
 - `McNeese` (2 events)
@@ -215,6 +215,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC13ARSBOU` | no_market | 1 | 2026-12-05T17:48 |
 | `KXEPLGAME-26DEC13BRIEVE` | no_market | 1 | 2026-12-05T17:48 |
 | `KXEPLGAME-26DEC13COVAVL` | no_market | 1 | 2026-12-05T20:17 |
+| `KXEPLGAME-26DEC13CRYMUN` | no_market | 1 | 2026-12-05T22:47 |
 | `KXEPLGAME-26DEC13SUNNFO` | no_market | 1 | 2026-12-05T17:48 |
 | `KXEPLGAME-26NOV23BREEVE` | no_market | 2 | 2026-11-23T00:07 |
 | `KXEPLGAME-26NOV27NFOCFC` | no_market | 6 | 2026-11-27T00:17 |

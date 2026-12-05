@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-05 22:18 UTC. Cash **$1454.63** (started $1000.00), realized PnL **$699.75**, fees $85.52, settled 151, wins 52, open positions 21.
+Updated 2026-12-05 22:48 UTC. Cash **$1444.80** (started $1000.00), realized PnL **$699.75**, fees $85.63, settled 151, wins 52, open positions 22.
 
 Brier (lower is better): strategy 0.2121 vs market price 0.2139.
 
@@ -20,12 +20,12 @@ Per league (Kalshi series):
 - `KXNCAAFGAME`: open 3, settled 67, wins 25, realized PnL $556.95, Brier 0.1928 vs market 0.1996
 - `KXNFLGAME`: open 3, settled 36, wins 8, realized PnL $-422.34, Brier 0.1820 vs market 0.1657
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
-- `KXUCLGAME`: open 5, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
+- `KXUCLGAME`: open 6, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
 - `KXUECLGAME`: open 2, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
 - `KXUELGAME`: open 4, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (21)
+## Open positions (22)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -41,6 +41,7 @@ Per league (Kalshi series):
 | San Francisco wins | San Francisco vs New York G \(Dec 6\) | 13 | $9.41 | 73% | `KXNFLGAME-26DEC06SFNYG-SF` |
 | Bayern Munich does NOT win | Bayern Munich vs Slavia Prague \(Dec 8\) | 100 | $18.26 | 22% | `KXUCLGAME-26DEC08BMUSLA-BMU` |
 | Manchester United wins | Manchester United vs Leipzig \(Dec 8\) | 20 | $9.69 | 49% | `KXUCLGAME-26DEC08MUNRBL-MUN` |
+| Roma does NOT win | Roma vs Sporting CP \(Dec 8\) | 27 | $9.83 | 37% | `KXUCLGAME-26DEC08ROMSPO-ROM` |
 | Tie is the result | Viking vs Feyenoord \(Dec 8\) | 43 | $10.03 | 24% | `KXUCLGAME-26DEC08VIKFEY-TIE` |
 | Villarreal does NOT win | Villarreal vs Sabah Masazir \(Dec 8\) | 100 | $17.99 | 20% | `KXUCLGAME-26DEC08VILSBH-VIL` |
 | Tie is the result | Dortmund vs Inter \(Dec 9\) | 41 | $9.98 | 25% | `KXUCLGAME-26DEC09BVBINT-TIE` |
@@ -131,7 +132,7 @@ Per league (Kalshi series):
 | 2026-12-05 02:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 34%, we say 36%; placed order at 34¢ | yes | 0.3400 | 0.3560 | +0.0120 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09RBBCOM-RBB |
 | 2026-12-05 02:18 | sharp\_lane | Atletico wins — NO: Kalshi says 50%, we say 51%; placed order at 50¢ | no | 0.5000 | 0.5134 | +0.0090 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09PSVATM-ATM |
 | 2026-12-05 02:18 | sharp\_lane | Porto wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1498 | +0.0077 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09LFCFCP-FCP |
-| 2026-12-05 02:18 | sharp\_lane | Roma wins — NO: Kalshi says 36%, we say 37%; placed order at 36¢ | no | 0.3600 | 0.3712 | +0.0072 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08ROMSPO-ROM |
+| 2026-12-05 02:18 | sharp\_lane | Roma wins — NO: Kalshi says 36%, we say 37%; bought at 36¢ | no | 0.3600 | 0.3712 | +0.0072 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08ROMSPO-ROM |
 | 2026-12-05 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2605 | +0.0173 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08AEKGAL-TIE |
 | 2026-12-05 01:48 | sharp\_lane | Wake Forest wins — NO: Kalshi says 58%, we say 59%; bought at 58¢ | no | 0.5800 | 0.5912 | +0.0069 | 17 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05WAKEMIA-WAKE |
 | 2026-12-05 01:18 | sharp\_lane | Seattle wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7233 | +0.0097 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-SEA |
