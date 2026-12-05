@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1472.62 │
-│ open positions       │      23 │
-│ open cost            │  260.56 │
+│ cash                 │ 1454.63 │
+│ open positions       │      24 │
+│ open cost            │  278.55 │
 │ settled fills        │     148 │
 │ wins                 │      52 │
 │ realized pnl         │  733.18 │
-│ fees paid            │   84.53 │
+│ fees paid            │   85.52 │
 │ brier (strategy)     │  0.2137 │
 │ brier (market price) │  0.2156 │
 └──────────────────────┴─────────┘
@@ -20,7 +20,7 @@
 │ sharp_lane   │      22 │   14 │        51.57 │  2.70 │ 0.1900 │       0.1923 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       6 │    4 │       -25.43 │  3.45 │ 0.2583 │       0.2425 │
-│ underdog_va… │      58 │   16 │       530.14 │ 36.29 │ 0.2292 │       0.2327 │
+│ underdog_va… │      58 │   16 │       530.14 │ 37.28 │ 0.2292 │       0.2327 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -35,7 +35,7 @@
 │ KXNCAAFGAME   │    4 │      66 │   25 │       566.89 │ 0.1922 │       0.1991 │
 │ KXNFLGAME     │    3 │      36 │    8 │      -422.34 │ 0.1820 │       0.1657 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
-│ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
+│ KXUCLGAME     │    5 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    2 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
 │ KXUELGAME     │    4 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
@@ -104,6 +104,10 @@
 │ Tie is the   │ Viking vs    │ yes  │ 43    │ 10.03 │ 0.241    │ KXUCLGAME-2… │
 │ result       │ Feyenoord    │      │       │       │          │              │
 │              │ (Dec 8)      │      │       │       │          │              │
+│ NO on        │ Villarreal   │ no   │ 100   │ 17.99 │ 0.197    │ KXUCLGAME-2… │
+│ KXUCLGAME-2… │ vs Sabah     │      │       │       │          │              │
+│              │ Masazir (Dec │      │       │       │          │              │
+│              │ 8)           │      │       │       │          │              │
 │ Tie is the   │ Dortmund vs  │ yes  │ 41    │ 9.98  │ 0.251    │ KXUCLGAME-2… │
 │ result       │ Inter (Dec   │      │       │       │          │              │
 │              │ 9)           │      │       │       │          │              │

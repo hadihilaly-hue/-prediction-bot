@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-05 19:48 UTC. Cash **$1472.62** (started $1000.00), realized PnL **$733.18**, fees $84.53, settled 148, wins 52, open positions 23.
+Updated 2026-12-05 20:19 UTC. Cash **$1454.63** (started $1000.00), realized PnL **$733.18**, fees $85.52, settled 148, wins 52, open positions 24.
 
 Brier (lower is better): strategy 0.2137 vs market price 0.2156.
 
@@ -20,12 +20,12 @@ Per league (Kalshi series):
 - `KXNCAAFGAME`: open 4, settled 66, wins 25, realized PnL $566.89, Brier 0.1922 vs market 0.1991
 - `KXNFLGAME`: open 3, settled 36, wins 8, realized PnL $-422.34, Brier 0.1820 vs market 0.1657
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
-- `KXUCLGAME`: open 4, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
+- `KXUCLGAME`: open 5, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
 - `KXUECLGAME`: open 2, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
 - `KXUELGAME`: open 4, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (23)
+## Open positions (24)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@ Per league (Kalshi series):
 | Bayern Munich does NOT win | Bayern Munich vs Slavia Prague \(Dec 8\) | 100 | $18.26 | 22% | `KXUCLGAME-26DEC08BMUSLA-BMU` |
 | Manchester United wins | Manchester United vs Leipzig \(Dec 8\) | 20 | $9.69 | 49% | `KXUCLGAME-26DEC08MUNRBL-MUN` |
 | Tie is the result | Viking vs Feyenoord \(Dec 8\) | 43 | $10.03 | 24% | `KXUCLGAME-26DEC08VIKFEY-TIE` |
+| NO on KXUCLGAME-26DEC08VILSBH-VIL | Villarreal vs Sabah Masazir \(Dec 8\) | 100 | $17.99 | 20% | `KXUCLGAME-26DEC08VILSBH-VIL` |
 | Tie is the result | Dortmund vs Inter \(Dec 9\) | 41 | $9.98 | 25% | `KXUCLGAME-26DEC09BVBINT-TIE` |
 | Getafe wins | Getafe vs IC Escaldes \(Dec 10\) | 12 | $9.72 | 83% | `KXUECLGAME-26DEC10GETESC-GET` |
 | Tie is the result | Iberia vs Crvena Zvezda \(Dec 10\) | 52 | $9.88 | 21% | `KXUECLGAME-26DEC10IBECZV-TIE` |
@@ -57,11 +58,15 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 19:48 | sharp\_lane | KXEPLGAME-26DEC13SUNNFO-NFO — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4000 | +0.0058 | 25 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13SUNNFO-NFO |
+| 2026-12-05 20:18 | sharp\_lane | KXUCLGAME-26DEC09SLOSHA-SLO — NO: Kalshi says 81%, we say 82%; placed order at 81¢ | no | 0.8100 | 0.8184 | +0.0057 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SLO |
+| 2026-12-05 20:18 | sharp\_lane | KXUCLGAME-26DEC09ARSRMA-RMA — NO: Kalshi says 65%, we say 67%; placed order at 65¢ | no | 0.6500 | 0.6650 | +0.0110 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09ARSRMA-RMA |
+| 2026-12-05 20:18 | sharp\_lane | KXUCLGAME-26DEC08AVLPSG-TIE — YES: Kalshi says 22%, we say 23%; placed order at 22¢ | yes | 0.2200 | 0.2294 | +0.0064 | 45 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08AVLPSG-TIE |
+| 2026-12-05 20:18 | underdog\_value | KXUCLGAME-26DEC08VILSBH-VIL — NO: Kalshi says 17%, we say 20%; bought at 17¢ | no | 0.1700 | 0.1965 | +0.0165 | 100 | yes | open | underdog \(5.9x payout\); Villarreal consensus 0.803 from 4 books \(Villarreal vs Sabah FK\) | KXUCLGAME-26DEC08VILSBH-VIL |
+| 2026-12-05 19:48 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4000 | +0.0058 | 25 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13SUNNFO-NFO |
 | 2026-12-05 19:48 | sharp\_lane | Aston Villa wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4920 | +0.0076 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC13COVAVL-AVL |
-| 2026-12-05 19:48 | sharp\_lane | KXEPLGAME-26DEC12FULBRE-TIE — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7316 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC12FULBRE-TIE |
+| 2026-12-05 19:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7316 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC12FULBRE-TIE |
 | 2026-12-05 19:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7289 | +0.0054 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC06TOTARS-TIE |
-| 2026-12-05 19:48 | underdog\_value | KXEPLGAME-26DEC19BOUCOV-COV — YES: Kalshi says 13%, we say 16%; placed order at 13¢ | yes | 0.1300 | 0.1580 | +0.0180 | 100 | yes | open | underdog \(7.7x payout\); Coventry City consensus 0.158 from 1 books \(Bournemouth vs Coventry City\) | KXEPLGAME-26DEC19BOUCOV-COV |
+| 2026-12-05 19:48 | underdog\_value | Coventry wins — YES: Kalshi says 13%, we say 16%; placed order at 13¢ | yes | 0.1300 | 0.1580 | +0.0180 | 100 | yes | open | underdog \(7.7x payout\); Coventry City consensus 0.158 from 1 books \(Bournemouth vs Coventry City\) | KXEPLGAME-26DEC19BOUCOV-COV |
 | 2026-12-05 14:48 | sharp\_lane | Manchester United wins — NO: Kalshi says 53%, we say 55%; placed order at 53¢ | no | 0.5300 | 0.5463 | +0.0119 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13CRYMUN-MUN |
 | 2026-12-05 14:48 | sharp\_lane | Aston Villa wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5097 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13COVAVL-AVL |
 | 2026-12-05 14:48 | sharp\_lane | Bournemouth wins — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1686 | +0.0062 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC13ARSBOU-BOU |

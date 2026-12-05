@@ -1,33 +1,29 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=5 cash=1472.62
- scanned=1164 signals=0 filled=0 orders_placed=5 settled=0 cash=1472.62
-underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=4 bought_at_ask=0 pulled=3 
-skipped=[sharp_lane_edge=19, sharp_lane_game=5, sharp_lane_resting=4]
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1472.62
+ scanned=1150 signals=0 filled=1 orders_placed=3 settled=0 cash=1454.63
+underdog lane: orders_placed=0 bought_at_ask=1 pulled=0 skipped=[]
+sharp lane: orders_placed=3 bought_at_ask=0 pulled=1 skipped=[sharp_lane_band=1,
+sharp_lane_edge=28, sharp_lane_game=6, sharp_lane_held=3, sharp_lane_resting=6]
 ┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
 ┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ underdog_… │ KXEPLGAME… │ yes  │ 0.1300 │ 0.1580 │ 0.0180 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (7.7x     │
+│ underdog_… │ KXUCLGAME… │ no   │ 0.1700 │ 0.1965 │ 0.0165 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.9x     │
 │            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ Coventry  │
-│            │            │      │        │        │        │      │ City      │
+│            │            │      │        │        │        │      │ Villarre… │
 │            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.158     │
-│            │            │      │        │        │        │      │ from 1    │
-│ sharp_lane │ KXEPLGAME… │ no   │ 0.7200 │ 0.7289 │ 0.0054 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ 0.803     │
+│            │            │      │        │        │        │      │ from 4 bo │
+│ sharp_lane │ KXUCLGAME… │ yes  │ 0.2200 │ 0.2294 │ 0.0064 │ 45   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUCLGAME… │ no   │ 0.6500 │ 0.6650 │ 0.0110 │ 15   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXEPLGAME… │ no   │ 0.7200 │ 0.7316 │ 0.0080 │ 13   │ sharp     │
+│ sharp_lane │ KXUCLGAME… │ no   │ 0.8100 │ 0.8184 │ 0.0057 │ 12   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXEPLGAME… │ yes  │ 0.4800 │ 0.4920 │ 0.0076 │ 20   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
-│ sharp_lane │ KXEPLGAME… │ yes  │ 0.3900 │ 0.4000 │ 0.0058 │ 25   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
 └────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
