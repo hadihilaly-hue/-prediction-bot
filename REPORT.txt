@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1410.82 │
+│ cash                 │ 1418.80 │
 │ open positions       │      24 │
-│ open cost            │  295.70 │
-│ settled fills        │     141 │
-│ wins                 │      47 │
-│ realized pnl         │  706.52 │
-│ fees paid            │   84.33 │
-│ brier (strategy)     │  0.2151 │
+│ open cost            │  295.74 │
+│ settled fills        │     142 │
+│ wins                 │      48 │
+│ realized pnl         │  714.54 │
+│ fees paid            │   84.45 │
+│ brier (strategy)     │  0.2150 │
 │ brier (market price) │  0.2169 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      16 │   10 │        34.27 │  2.50 │ 0.2023 │       0.2041 │
+│ sharp_lane   │      17 │   11 │        42.29 │  2.62 │ 0.2016 │       0.2040 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       5 │    3 │       -34.79 │  3.45 │ 0.2977 │       0.2760 │
 │ underdog_va… │      58 │   16 │       530.14 │ 36.29 │ 0.2292 │       0.2327 │
@@ -28,11 +28,11 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    3 │       4 │    1 │       -17.19 │ 0.2180 │       0.2140 │
-│ KXLALIGAGAME  │    5 │       5 │    1 │        22.19 │ 0.1952 │       0.1936 │
+│ KXLALIGAGAME  │    6 │       5 │    1 │        22.19 │ 0.1952 │       0.1936 │
 │ KXLIGUE1GAME  │    1 │       5 │    0 │       -41.07 │ 0.0239 │       0.0179 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    5 │      63 │   22 │       545.37 │ 0.1934 │       0.2003 │
+│ KXNCAAFGAME   │    4 │      64 │   23 │       553.39 │ 0.1934 │       0.2003 │
 │ KXNFLGAME     │    3 │      36 │    8 │      -422.34 │ 0.1820 │       0.1657 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
@@ -58,6 +58,10 @@
 │ Barcelona    │ Barcelona vs │ no   │ 100   │ 13.80 │ 0.150    │ KXLALIGAGAM… │
 │ does NOT win │ Celta Vigo   │      │       │       │          │              │
 │              │ (Dec 5)      │      │       │       │          │              │
+│ Deportivo De │ Santander vs │ yes  │ 30    │ 10.02 │ 0.343    │ KXLALIGAGAM… │
+│ La Coruna    │ Deportivo De │      │       │       │          │              │
+│ wins         │ La Coruna    │      │       │       │          │              │
+│              │ (Dec 5)      │      │       │       │          │              │
 │ Bilbao wins  │ Bilbao vs    │ yes  │ 52    │ 10.03 │ 0.204    │ KXLALIGAGAM… │
 │              │ Real Madrid  │      │       │       │          │              │
 │              │ (Dec 6)      │      │       │       │          │              │
@@ -80,11 +84,6 @@
 │              │ St. vs New   │      │       │       │          │              │
 │              │ Mexico (Dec  │      │       │       │          │              │
 │              │ 4)           │      │       │       │          │              │
-│ Utah wins    │ Big 12       │ yes  │ 18    │ 9.98  │ 0.566    │ KXNCAAFGAME… │
-│              │ Championshi… │      │       │       │          │              │
-│              │ Utah vs      │      │       │       │          │              │
-│              │ Texas Tech   │      │       │       │          │              │
-│              │ (Dec 4)      │      │       │       │          │              │
 │ Indiana wins │ Big Ten      │ yes  │ 12    │ 9.99  │ 0.845    │ KXNCAAFGAME… │
 │              │ Championshi… │      │       │       │          │              │
 │              │ Indiana vs   │      │       │       │          │              │
