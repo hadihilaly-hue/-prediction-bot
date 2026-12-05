@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-05 00:48 UTC. Cash **$1399.82** (started $1000.00), realized PnL **$717.09**, fees $84.33, settled 139, wins 46, open positions 26.
+Updated 2026-12-05 01:19 UTC. Cash **$1399.82** (started $1000.00), realized PnL **$717.09**, fees $84.33, settled 139, wins 46, open positions 26.
 
 Brier (lower is better): strategy 0.2173 vs market price 0.2192.
 
@@ -60,6 +60,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-05 01:18 | sharp\_lane | Seattle wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7233 | +0.0097 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-SEA |
+| 2026-12-05 01:18 | sharp\_lane | Tennessee wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6593 | +0.0053 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06WASTEN-TEN |
+| 2026-12-05 01:18 | sharp\_lane | Philadelphia wins — NO: Kalshi says 33%, we say 34%; placed order at 33¢ | no | 0.3300 | 0.3431 | +0.0092 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06PHIARI-PHI |
+| 2026-12-05 01:18 | sharp\_lane | Detroit wins — NO: Kalshi says 25%, we say 27%; placed order at 25¢ | no | 0.2500 | 0.2670 | +0.0137 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC06DETATL-DET |
 | 2026-12-05 00:48 | sharp\_lane | Toledo wins — YES: Kalshi says 72%, we say 75%; placed order at 72¢ | yes | 0.7200 | 0.7451 | +0.0215 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05TOLBUFF-TOL |
 | 2026-12-04 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7453 | +0.0053 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10SKBBRA-TIE |
 | 2026-12-04 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 21%; bought at 19¢ | yes | 0.1900 | 0.2147 | +0.0247 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10IBECZV-TIE |
