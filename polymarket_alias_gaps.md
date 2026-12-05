@@ -110,8 +110,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `OGC Nice` (29 events)
 - `Ohio State` (34 events)
 - `Oklahoma State` (38 events)
-- `Olympique Lyonnais` (14 events)
-- `Olympique de Marseille` (13 events)
+- `Olympique Lyonnais` (15 events)
+- `Olympique de Marseille` (14 events)
 - `Oregon State` (30 events)
 - `PSV` (58 events)
 - `Paris Saint-Germain FC` (79 events)
@@ -269,6 +269,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC12NICRCL` | no_market | 2 | 2026-12-05T00:17 |
 | `KXLIGUE1GAME-26DEC12STBEST` | no_market | 2 | 2026-12-05T00:17 |
 | `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 1 | 2026-12-05T17:48 |
+| `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 1 | 2026-12-05T23:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 1 | 2026-12-05T19:47 |
 | `KXLIGUE1GAME-26NOV27STBPAR` | no_market | 4 | 2026-11-26T00:17 |
 | `KXLIGUE1GAME-26NOV28ANGRCL` | no_market | 4 | 2026-11-26T00:17 |
