@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1456.86 │
-│ open positions       │      24 │
-│ open cost            │  271.18 │
-│ settled fills        │     144 │
-│ wins                 │      50 │
-│ realized pnl         │  728.04 │
+│ cash                 │ 1486.86 │
+│ open positions       │      23 │
+│ open cost            │  261.16 │
+│ settled fills        │     145 │
+│ wins                 │      51 │
+│ realized pnl         │  748.02 │
 │ fees paid            │   84.53 │
-│ brier (strategy)     │  0.2143 │
-│ brier (market price) │  0.2163 │
+│ brier (strategy)     │  0.2150 │
+│ brier (market price) │  0.2170 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      18 │   12 │        46.43 │  2.70 │ 0.1975 │       0.2001 │
+│ sharp_lane   │      19 │   13 │        66.41 │  2.70 │ 0.2136 │       0.2172 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       6 │    4 │       -25.43 │  3.45 │ 0.2583 │       0.2425 │
 │ underdog_va… │      58 │   16 │       530.14 │ 36.29 │ 0.2292 │       0.2327 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    3 │       4 │    1 │       -17.19 │ 0.2180 │       0.2140 │
-│ KXLALIGAGAME  │    6 │       5 │    1 │        22.19 │ 0.1952 │       0.1936 │
+│ KXLALIGAGAME  │    5 │       6 │    2 │        42.17 │ 0.2106 │       0.2102 │
 │ KXLIGUE1GAME  │    1 │       5 │    0 │       -41.07 │ 0.0239 │       0.0179 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -57,10 +57,6 @@
 │              │ (Dec 5)      │      │       │       │          │              │
 │ Barcelona    │ Barcelona vs │ no   │ 100   │ 13.80 │ 0.150    │ KXLALIGAGAM… │
 │ does NOT win │ Celta Vigo   │      │       │       │          │              │
-│              │ (Dec 5)      │      │       │       │          │              │
-│ Deportivo De │ Santander vs │ yes  │ 30    │ 10.02 │ 0.343    │ KXLALIGAGAM… │
-│ La Coruna    │ Deportivo De │      │       │       │          │              │
-│ wins         │ La Coruna    │      │       │       │          │              │
 │              │ (Dec 5)      │      │       │       │          │              │
 │ Bilbao wins  │ Bilbao vs    │ yes  │ 52    │ 10.03 │ 0.204    │ KXLALIGAGAM… │
 │              │ Real Madrid  │      │       │       │          │              │
