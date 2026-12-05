@@ -1,4 +1,4 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1486.86
- scanned=1237 signals=0 filled=0 orders_placed=0 settled=0 cash=1486.86
+ scanned=3000 signals=0 filled=3 orders_placed=0 settled=10 cash=1457.62
+ scanned=1218 signals=0 filled=0 orders_placed=0 settled=0 cash=1457.62
 underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[sharp_lane_edge=4]

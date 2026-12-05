@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1486.86 │
-│ open positions       │      23 │
-│ open cost            │  261.16 │
+│ cash                 │ 1457.62 │
+│ open positions       │      26 │
+│ open cost            │  290.40 │
 │ settled fills        │     145 │
 │ wins                 │      51 │
 │ realized pnl         │  748.02 │
@@ -37,7 +37,7 @@
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    2 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
-│ KXUELGAME     │    1 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
+│ KXUELGAME     │    4 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -125,7 +125,16 @@
 │ result       │ Crvena       │      │       │       │          │              │
 │              │ Zvezda (Dec  │      │       │       │          │              │
 │              │ 10)          │      │       │       │          │              │
+│ Bournemouth  │ Bournemouth  │ yes  │ 12    │ 9.60  │ 0.817    │ KXUELGAME-2… │
+│ wins         │ vs Plzen     │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
 │ Be'er Sheva  │ Be'er Sheva  │ yes  │ 100   │ 10.00 │ 0.120    │ KXUELGAME-2… │
 │ wins         │ vs Juventus  │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
+│ Leverkusen   │ Leverkusen   │ yes  │ 16    │ 9.76  │ 0.619    │ KXUELGAME-2… │
+│ wins         │ vs Besiktas  │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
+│ Marseille    │ Marseille vs │ yes  │ 26    │ 9.88  │ 0.396    │ KXUELGAME-2… │
+│ wins         │ Celta Vigo   │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
 └──────────────┴──────────────┴──────┴───────┴───────┴──────────┴──────────────┘
