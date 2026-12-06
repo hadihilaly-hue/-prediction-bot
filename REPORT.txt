@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1444.28 │
-│ open positions       │      19 │
-│ open cost            │  234.61 │
+│ cash                 │ 1411.28 │
+│ open positions       │      21 │
+│ open cost            │  267.61 │
 │ settled fills        │     157 │
 │ wins                 │      55 │
 │ realized pnl         │  678.89 │
@@ -37,7 +37,7 @@
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    6 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    2 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
-│ KXUELGAME     │    6 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
+│ KXUELGAME     │    8 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -89,6 +89,9 @@
 │ result       │ Crvena       │      │       │       │          │              │
 │              │ Zvezda (Dec  │      │       │       │          │              │
 │              │ 10)          │      │       │       │          │              │
+│ SL Benfica   │ SL Benfica   │ no   │ 100   │ 14.00 │ 0.167    │ KXUELGAME-2… │
+│ does NOT win │ vs OFI Crete │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
 │ Bournemouth  │ Bournemouth  │ no   │ 100   │ 19.00 │ 0.203    │ KXUELGAME-2… │
 │ does NOT win │ vs Plzen     │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
@@ -103,6 +106,10 @@
 │              │ (Dec 10)     │      │       │       │          │              │
 │ Marseille    │ Marseille vs │ yes  │ 26    │ 9.88  │ 0.396    │ KXUELGAME-2… │
 │ wins         │ Celta Vigo   │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
+│ Real         │ Real         │ no   │ 100   │ 19.00 │ 0.220    │ KXUELGAME-2… │
+│ Sociedad     │ Sociedad vs  │      │       │       │          │              │
+│ does NOT win │ Torreense    │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
 │ Tie is the   │ Real         │ yes  │ 76    │ 10.49 │ 0.145    │ KXUELGAME-2… │
 │ result       │ Sociedad vs  │      │       │       │          │              │
