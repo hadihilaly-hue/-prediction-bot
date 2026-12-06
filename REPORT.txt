@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1469.80 │
-│ open positions       │      20 │
-│ open cost            │  235.29 │
-│ settled fills        │     153 │
-│ wins                 │      54 │
-│ realized pnl         │  705.09 │
+│ cash                 │ 1483.80 │
+│ open positions       │      19 │
+│ open cost            │  225.29 │
+│ settled fills        │     154 │
+│ wins                 │      55 │
+│ realized pnl         │  709.09 │
 │ fees paid            │   85.63 │
-│ brier (strategy)     │  0.2117 │
-│ brier (market price) │  0.2135 │
+│ brier (strategy)     │  0.2115 │
+│ brier (market price) │  0.2133 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      26 │   16 │        37.28 │  2.81 │ 0.1902 │       0.1917 │
+│ sharp_lane   │      27 │   17 │        41.28 │  2.81 │ 0.1875 │       0.1893 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       6 │    4 │       -25.43 │  3.45 │ 0.2583 │       0.2425 │
 │ underdog_va… │      59 │   16 │       516.34 │ 37.28 │ 0.2253 │       0.2287 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       6 │    0 │       -51.16 │ 0.0235 │       0.0182 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    1 │      69 │   27 │       562.29 │ 0.1920 │       0.1988 │
+│ KXNCAAFGAME   │    0 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
 │ KXNFLGAME     │    3 │      36 │    8 │      -422.34 │ 0.1820 │       0.1657 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    6 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
@@ -56,12 +56,6 @@
 │ Real Madrid  │ Real Madrid  │ yes  │ 11    │ 9.60  │ 0.877    │ KXLALIGAGAM… │
 │ wins         │ vs Osasuna   │      │       │       │          │              │
 │              │ (Dec 13)     │      │       │       │          │              │
-│ North Texas  │ American     │ no   │ 14    │ 10.00 │ 0.731    │ KXNCAAFGAME… │
-│ does NOT win │ Conference   │      │       │       │          │              │
-│              │ Championshi… │      │       │       │          │              │
-│              │ North Texas  │      │       │       │          │              │
-│              │ vs UTSA (Dec │      │       │       │          │              │
-│              │ 5)           │      │       │       │          │              │
 │ Green Bay    │ Green Bay vs │ yes  │ 33    │ 24.55 │ 0.751    │ KXNFLGAME-2… │
 │ wins         │ New Orleans  │      │       │       │          │              │
 │              │ (Dec 6)      │      │       │       │          │              │
