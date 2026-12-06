@@ -151,7 +151,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Villarreal CF` (105 events)
 - `Wake Forest` (21 events)
 - `Washington State` (41 events)
-- `arkansas-razorbacks:0.14-0.2` (2 events)
+- `arkansas-razorbacks:0.14-0.2` (1 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
 - `north-texas-mean-green:0.08-0.52` (1 events)
@@ -308,7 +308,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26NOV28KSUISU` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28KSUISU` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28LIBMOSU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28LSUARK` | wide_book | 2 | 2026-11-23T00:17 |
+| `KXNCAAFGAME-26NOV28LSUARK` | wide_book | 1 | 2026-11-23T00:17 |
 | `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28MSURUTG` | no_market | 4 | 2026-11-26T00:17 |
