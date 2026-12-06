@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-06 16:18 UTC. Cash **$1444.28** (started $1000.00), realized PnL **$688.92**, fees $86.37, settled 156, wins 55, open positions 20.
+Updated 2026-12-06 16:48 UTC. Cash **$1444.28** (started $1000.00), realized PnL **$688.92**, fees $86.37, settled 156, wins 55, open positions 20.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2124.
 
@@ -378,7 +378,7 @@ Per league (Kalshi series):
 | 2026-12-02 16:18 | sharp\_lane | Leipzig wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5276 | +0.0132 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC12KOERBL-RBL |
 | 2026-12-02 16:18 | sharp\_lane | M´gladbach wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3478 | +0.0139 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-BMG |
 | 2026-12-02 16:18 | sharp\_lane | Elversberg wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7287 | +0.0052 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SVEVFB-SVE |
-| 2026-12-02 16:18 | sharp\_lane | Schalke wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1864 | +0.0139 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-SCH |
+| 2026-12-02 16:18 | sharp\_lane | Schalke wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1864 | +0.0139 | 58 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-SCH |
 | 2026-12-02 16:18 | sharp\_lane | Frankfurt wins — NO: Kalshi says 52%, we say 54%; placed order at 52¢ | no | 0.5200 | 0.5363 | +0.0120 | 19 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SGESVW-SGE |
 | 2026-12-02 16:18 | underdog\_value | Tie is the result — YES: Kalshi says 21%, we say 24%; placed order at 21¢ | yes | 0.2100 | 0.2363 | +0.0163 | 100 | yes | open | underdog \(4.8x payout\); Draw consensus 0.236 from 3 books \(Werder Bremen vs Bayer Leverkusen\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-TIE |
 | 2026-12-02 14:18 | sharp\_lane | Liberty wins — YES: Kalshi says 81%, we say 82%; placed order at 81¢ | yes | 0.8100 | 0.8217 | +0.0090 | 12 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC04JVSTLIB-LIB |
@@ -493,7 +493,7 @@ Per league (Kalshi series):
 | 2026-12-01 10:18 | sharp\_lane | M´gladbach wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3478 | +0.0139 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-BMG |
 | 2026-12-01 10:18 | sharp\_lane | Hamburg wins — YES: Kalshi says 41%, we say 43%; placed order at 41¢ | yes | 0.4100 | 0.4297 | +0.0155 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC11HSVSCH-HSV |
 | 2026-12-01 10:18 | sharp\_lane | Elversberg wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7310 | +0.0075 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SVEVFB-SVE |
-| 2026-12-01 10:18 | sharp\_lane | Schalke wins — YES: Kalshi says 18%, we say 19%; placed order at 18¢ | yes | 0.1800 | 0.1877 | +0.0051 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-SCH |
+| 2026-12-01 10:18 | sharp\_lane | Schalke wins — YES: Kalshi says 18%, we say 19%; placed order at 18¢ | yes | 0.1800 | 0.1877 | +0.0051 | 55 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-SCH |
 | 2026-12-01 10:18 | sharp\_lane | Union Berlin wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3913 | +0.0072 | 26 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05UNIHSV-UNI |
 | 2026-12-01 10:18 | sharp\_lane | Bremen wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3049 | +0.0113 | 34 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SGESVW-SVW |
 | 2026-12-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7762 | +0.0130 | 13 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SCFTSG-TIE |
@@ -526,7 +526,7 @@ Per league (Kalshi series):
 | 2026-12-01 02:17 | sharp\_lane | M´gladbach wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3478 | +0.0139 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-BMG |
 | 2026-12-01 02:17 | sharp\_lane | Hamburg wins — YES: Kalshi says 41%, we say 43%; placed order at 41¢ | yes | 0.4100 | 0.4297 | +0.0155 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC11HSVSCH-HSV |
 | 2026-12-01 02:17 | sharp\_lane | Elversberg wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7310 | +0.0075 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SVEVFB-SVE |
-| 2026-12-01 02:17 | sharp\_lane | Dortmund wins — YES: Kalshi says 58%, we say 59%; placed order at 58¢ | yes | 0.5800 | 0.5932 | +0.0090 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-BVB |
+| 2026-12-01 02:17 | sharp\_lane | Dortmund wins — YES: Kalshi says 58%, we say 59%; placed order at 58¢ | yes | 0.5800 | 0.5932 | +0.0090 | 17 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-BVB |
 | 2026-12-01 02:17 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2795 | +0.0060 | 37 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05UNIHSV-TIE |
 | 2026-12-01 02:17 | sharp\_lane | Bremen wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3049 | +0.0113 | 34 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SGESVW-SVW |
 | 2026-12-01 02:17 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7753 | +0.0122 | 13 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC05SCFTSG-TIE |
@@ -741,7 +741,7 @@ Per league (Kalshi series):
 | 2026-11-26 00:48 | sharp\_lane | Washington wins — NO: Kalshi says 23%, we say 24%; placed order at 23¢ | no | 0.2300 | 0.2444 | +0.0113 | 43 | yes | lost (yes) | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26NOV29WASARI-WAS |
 | 2026-11-25 02:48 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2514 | +0.0114 | 100 | yes | lost (no) | underdog \(4.2x payout\); Draw consensus 0.251 from 4 books \(Charlotte FC vs Chicago Fire\) | KXMLSGAME-26NOV28CLTCHI-TIE |
 | 2026-11-25 02:18 | underdog\_value | Barcelona wins — NO: Kalshi says 21%, we say 24%; bought at 21¢ | no | 0.2100 | 0.2412 | +0.0112 | 100 | yes | lost (yes) | underdog \(4.8x payout\); Barcelona consensus 0.759 from 4 books \(Deportivo La Coruña vs Barcelona\) | KXLALIGAGAME-26NOV29DEPBAR-BAR |
-| 2026-11-24 08:18 | underdog\_value | Schalke wins — YES: Kalshi says 19%, we say 22%; placed order at 19¢ | yes | 0.1900 | 0.2184 | +0.0184 | 100 | yes | open | underdog \(5.3x payout\); FC Schalke 04 consensus 0.218 from 3 books \(FC Schalke 04 vs Borussia Dortmund\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-SCH |
+| 2026-11-24 08:18 | underdog\_value | Schalke wins — YES: Kalshi says 19%, we say 22%; placed order at 19¢ | yes | 0.1900 | 0.2184 | +0.0184 | 100 | yes | lost (no) | underdog \(5.3x payout\); FC Schalke 04 consensus 0.218 from 3 books \(FC Schalke 04 vs Borussia Dortmund\) | KXBUNDESLIGAGAME-26DEC06SCHBVB-SCH |
 | 2026-11-24 04:48 | underdog\_value | Real Madrid wins — NO: Kalshi says 15%, we say 17%; bought at 15¢ | no | 0.1500 | 0.1732 | +0.0132 | 100 | yes | WON (no) | underdog \(6.7x payout\); Real Madrid consensus 0.827 from 4 books \(Real Madrid vs Alavés\) | KXLALIGAGAME-26NOV28RMAALA-RMA |
 | 2026-11-24 00:48 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 24%; bought at 23¢ | yes | 0.2300 | 0.2424 | +0.0124 | 100 | yes | lost (no) | underdog \(4.3x payout\); Draw consensus 0.242 from 4 books \(Columbus Crew SC vs Inter Miami CF\) | KXMLSGAME-26NOV27CLBMIA-TIE |
 | 2026-11-24 00:18 | underdog\_value | Auxerre wins — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1524 | +0.0124 | 100 | yes | lost (no) | underdog \(7.7x payout\); Auxerre consensus 0.152 from 2 books \(Lille vs Auxerre\) | KXLIGUE1GAME-26DEC05LILAUX-AUX |
