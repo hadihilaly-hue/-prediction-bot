@@ -1,1 +1,103 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1483.80
+ scanned=1060 signals=0 filled=1 orders_placed=16 settled=0 cash=1473.31
+underdog lane: orders_placed=6 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=10 bought_at_ask=1 pulled=1 
+skipped=[sharp_lane_band=2, sharp_lane_edge=18, sharp_lane_game=13, 
+sharp_lane_held=3, sharp_lane_resting=2]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.1300 │ 0.1453 │ 0.0073 │ 76   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ taker     │
+│            │            │      │        │        │        │      │ (ask)     │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1400 │ 0.1527 │ 0.0127 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.1x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FC        │
+│            │            │      │        │        │        │      │ Ararat-A… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.153 fr  │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1200 │ 0.1337 │ 0.0137 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (8.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ SK Sturm  │
+│            │            │      │        │        │        │      │ Graz      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.134     │
+│            │            │      │        │        │        │      │ from 4    │
+│ underdog_… │ KXUELGAME… │ no   │ 0.1400 │ 0.1672 │ 0.0272 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.1x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Benfica   │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.833     │
+│            │            │      │        │        │        │      │ from 4    │
+│            │            │      │        │        │        │      │ books     │
+│ underdog_… │ KXUELGAME… │ no   │ 0.1900 │ 0.2031 │ 0.0131 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Bournemo… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.797     │
+│            │            │      │        │        │        │      │ from 4 b  │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2500 │ 0.2804 │ 0.0304 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Sparta    │
+│            │            │      │        │        │        │      │ Prague    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.280     │
+│            │            │      │        │        │        │      │ from 4    │
+│ underdog_… │ KXUELGAME… │ no   │ 0.1900 │ 0.2204 │ 0.0304 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Real      │
+│            │            │      │        │        │        │      │ Sociedad  │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.780     │
+│            │            │      │        │        │        │      │ from 4    │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.7400 │ 0.7519 │ 0.0119 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.8300 │ 0.8369 │ 0.0069 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.3700 │ 0.3799 │ 0.0099 │ 27   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.7400 │ 0.7527 │ 0.0127 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.2000 │ 0.2160 │ 0.0160 │ 50   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.5500 │ 0.5645 │ 0.0145 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.2600 │ 0.2655 │ 0.0055 │ 38   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.7000 │ 0.7065 │ 0.0065 │ 14   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.2500 │ 0.2771 │ 0.0271 │ 40   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.7600 │ 0.7666 │ 0.0066 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
