@@ -6,8 +6,8 @@ them as `polymarket_names` in `teams.json` once checked.
 
 ## Unresolved Polymarket names
 
-- `1. FC Union Berlin` (34 events)
-- `1. FSV Mainz 05` (35 events)
+- `1. FC Union Berlin` (32 events)
+- `1. FSV Mainz 05` (32 events)
 - `AEK` (52 events)
 - `AFC Bournemouth` (161 events)
 - `AJ Auxerre` (17 events)
@@ -20,9 +20,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Aston Villa FC` (188 events)
 - `Athletic Club` (32 events)
 - `Austin Peay` (22 events)
-- `BV Borussia 09 Dortmund` (76 events)
+- `BV Borussia 09 Dortmund` (74 events)
 - `Ball State` (34 events)
-- `Bayer 04 Leverkusen` (34 events)
+- `Bayer 04 Leverkusen` (32 events)
 - `Boise State` (57 events)
 - `Brentford FC` (117 events)
 - `Brighton & Hove Albion FC` (162 events)
@@ -41,9 +41,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `ES Troyes AC` (40 events)
 - `East Carolina` (22 events)
 - `Everton FC` (143 events)
-- `FC Augsburg` (35 events)
+- `FC Augsburg` (32 events)
 - `FC Barcelona` (112 events)
-- `FC Bayern München` (72 events)
+- `FC Bayern München` (70 events)
 - `FC Internazionale Milano` (64 events)
 - `FC Lorient` (35 events)
 - `FC Porto` (58 events)
@@ -60,7 +60,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Georgia State` (48 events)
 - `Getafe CF` (31 events)
 - `Grambling State` (48 events)
-- `Hamburger SV` (11 events)
+- `Hamburger SV` (8 events)
 - `Harvard` (16 events)
 - `Hull City AFC` (153 events)
 - `Idaho State` (40 events)
@@ -121,11 +121,11 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Madrid CF` (99 events)
 - `Real Racing Club` (23 events)
 - `Real Sociedad de Fútbol` (48 events)
-- `SC Paderborn 07` (14 events)
+- `SC Paderborn 07` (12 events)
 - `SK Slavia Praha` (58 events)
 - `SSC Napoli` (52 events)
-- `SV 07 Elversberg` (18 events)
-- `SV Werder Bremen` (25 events)
+- `SV 07 Elversberg` (16 events)
+- `SV Werder Bremen` (24 events)
 - `Sacramento State` (26 events)
 - `San Diego State` (61 events)
 - `San Jose State` (7 events)
@@ -137,7 +137,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Stade Brestois 29` (28 events)
 - `Stade Rennais FC 1901` (24 events)
 - `Sunderland AFC` (149 events)
-- `TSG 1899 Hoffenheim` (34 events)
+- `TSG 1899 Hoffenheim` (32 events)
 - `Temple` (4 events)
 - `Texas State` (34 events)
 - `Tottenham Hotspur FC` (78 events)
@@ -171,11 +171,10 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXBUNDESLIGAGAME-26DEC05UNIHSV` | no_market | 4 | 2026-12-04T00:17 |
 | `KXBUNDESLIGAGAME-26DEC06SCHBVB` | no_market | 4 | 2026-12-04T00:17 |
 | `KXBUNDESLIGAGAME-26DEC06SVEVFB` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26NOV22FCAM05` | no_market | 1 | 2026-11-22T08:47 |
-| `KXBUNDESLIGAGAME-26NOV28KOESVE` | no_market | 5 | 2026-11-26T00:17 |
-| `KXBUNDESLIGAGAME-26NOV28M05UNI` | no_market | 5 | 2026-11-26T00:17 |
-| `KXBUNDESLIGAGAME-26NOV29BVBLEV` | no_market | 5 | 2026-11-26T00:17 |
-| `KXBUNDESLIGAGAME-26NOV29TSGFCA` | no_market | 5 | 2026-11-26T00:17 |
+| `KXBUNDESLIGAGAME-26NOV28KOESVE` | no_market | 4 | 2026-11-26T00:17 |
+| `KXBUNDESLIGAGAME-26NOV28M05UNI` | no_market | 4 | 2026-11-26T00:17 |
+| `KXBUNDESLIGAGAME-26NOV29BVBLEV` | no_market | 4 | 2026-11-26T00:17 |
+| `KXBUNDESLIGAGAME-26NOV29TSGFCA` | no_market | 4 | 2026-11-26T00:17 |
 | `KXEPLGAME-26DEC01COVIPS` | no_market | 9 | 2026-12-01T00:17 |
 | `KXEPLGAME-26DEC02AVLEVE` | no_market | 9 | 2026-12-02T00:17 |
 | `KXEPLGAME-26DEC02BOUBRI` | no_market | 9 | 2026-12-02T00:17 |
