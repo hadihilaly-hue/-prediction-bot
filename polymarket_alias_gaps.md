@@ -156,7 +156,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `indiana-hoosiers:0.75-0.98` (1 events)
 - `north-texas-mean-green:0.08-0.52` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
-- `texas-a-m-aggies:0.25-0.37` (1 events)
 
 ## Unmatched events
 
@@ -296,7 +295,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26NOV27MSSTMISS` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV27NDSUSJSU` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV27NDSUSJSU` | no_market | 1 | 2026-11-27T01:17 |
-| `KXNCAAFGAME-26NOV27TEXTXAM` | wide_book | 1 | 2026-11-22T14:47 |
 | `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 1 | 2026-11-29T00:17 |
 | `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 2 | 2026-11-28T00:17 |
