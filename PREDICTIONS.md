@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-06 01:48 UTC. Cash **$1457.80** (started $1000.00), realized PnL **$703.08**, fees $85.63, settled 152, wins 53, open positions 21.
+Updated 2026-12-06 02:19 UTC. Cash **$1457.80** (started $1000.00), realized PnL **$703.08**, fees $85.63, settled 152, wins 53, open positions 21.
 
 Brier (lower is better): strategy 0.2119 vs market price 0.2137.
 
@@ -55,6 +55,18 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7479 | +0.0079 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10SKBBRA-TIE |
+| 2026-12-06 02:18 | sharp\_lane | Lugano wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2070 | +0.0070 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10FCCLUG-LUG |
+| 2026-12-06 02:18 | sharp\_lane | KXUECLGAME-26DEC10BRIASM-BRI — YES: Kalshi says 59%, we say 60%; placed order at 59¢ | yes | 0.5900 | 0.5981 | +0.0081 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10BRIASM-BRI |
+| 2026-12-06 02:18 | sharp\_lane | KXUECLGAME-26DEC10ALMCSU-ALM — YES: Kalshi says 30%, we say 32%; placed order at 30¢ | yes | 0.3000 | 0.3185 | +0.0185 | 33 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10ALMCSU-ALM |
+| 2026-12-06 02:18 | underdog\_value | Jablonec wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1907 | +0.0207 | 100 | yes | open | underdog \(5.9x payout\); FK Jablonec consensus 0.191 from 3 books \(Trabzonspor vs FK Jablonec\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
+| 2026-12-06 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2530 | +0.0230 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 3 books \(FC Thun vs Gent\) | KXUECLGAME-26DEC10THUKAA-TIE |
+| 2026-12-06 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2255 | +0.0155 | 100 | yes | open | underdog \(4.8x payout\); Draw consensus 0.225 from 3 books \(Riga FC vs Atalanta BC\) | KXUECLGAME-26DEC10RFCATA-TIE |
+| 2026-12-06 02:18 | underdog\_value | Lincoln Red Imps wins — YES: Kalshi says 12%, we say 14%; placed order at 12¢ | yes | 0.1200 | 0.1370 | +0.0170 | 100 | yes | open | underdog \(8.3x payout\); Lincoln Red Imps FC consensus 0.137 from 3 books \(Lincoln Red Imps FC vs FC Midtjylland\) | KXUECLGAME-26DEC10LINFCM-LIN |
+| 2026-12-06 02:18 | underdog\_value | Banja Luka wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1884 | +0.0184 | 100 | yes | open | underdog \(5.9x payout\); FK Borac Banja Luka consensus 0.188 from 3 books \(Hearts vs FK Borac Banja Luka\) | KXUECLGAME-26DEC10HOMBBL-BBL |
+| 2026-12-06 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2784 | +0.0284 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.278 from 3 books \(Hajduk Split vs FC Nordsjaelland\) | KXUECLGAME-26DEC10HAJNJA-TIE |
+| 2026-12-06 02:18 | underdog\_value | Lugano wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2126 | +0.0126 | 100 | yes | open | underdog \(5.0x payout\); FC Lugano consensus 0.213 from 3 books \(FC Copenhagen vs FC Lugano\) | KXUECLGAME-26DEC10FCCLUG-LUG |
+| 2026-12-06 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2489 | +0.0189 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.249 from 3 books \(AGF Aarhus vs FC Twente Enschede\) | KXUECLGAME-26DEC10AGFTWE-TIE |
 | 2026-12-06 01:15 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2540 | +0.0140 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10RSCTSG-TIE |
 | 2026-12-06 01:15 | sharp\_lane | Omonia Nicosia wins — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6880 | +0.0080 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OMOCEL-OMO |
 | 2026-12-06 01:15 | sharp\_lane | Alkmaar wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2959 | +0.0059 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10AZASTU-AZA |
