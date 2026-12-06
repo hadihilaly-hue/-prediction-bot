@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1463.28 │
-│ open positions       │      20 │
-│ open cost            │  235.67 │
+│ cash                 │ 1444.28 │
+│ open positions       │      21 │
+│ open cost            │  254.67 │
 │ settled fills        │     155 │
 │ wins                 │      55 │
 │ realized pnl         │  698.95 │
@@ -37,7 +37,7 @@
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    6 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    2 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
-│ KXUELGAME     │    5 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
+│ KXUELGAME     │    6 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -95,6 +95,9 @@
 │ result       │ Crvena       │      │       │       │          │              │
 │              │ Zvezda (Dec  │      │       │       │          │              │
 │              │ 10)          │      │       │       │          │              │
+│ Bournemouth  │ Bournemouth  │ no   │ 100   │ 19.00 │ 0.203    │ KXUELGAME-2… │
+│ does NOT win │ vs Plzen     │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
 │ Bournemouth  │ Bournemouth  │ yes  │ 12    │ 9.60  │ 0.817    │ KXUELGAME-2… │
 │ wins         │ vs Plzen     │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
