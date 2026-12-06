@@ -1,4 +1,36 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1457.80
- scanned=1031 signals=0 filled=0 orders_placed=0 settled=0 cash=1457.80
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=1 cash=1469.80
+ scanned=1029 signals=0 filled=0 orders_placed=6 settled=0 cash=1469.80
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=2]
+sharp lane: orders_placed=6 bought_at_ask=0 pulled=0 skipped=[sharp_lane_band=2,
+sharp_lane_edge=21, sharp_lane_game=6, sharp_lane_held=2]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.2000 │ 0.2147 │ 0.0119 │ 50   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.1100 │ 0.1216 │ 0.0099 │ 90   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.2700 │ 0.2809 │ 0.0075 │ 37   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.1300 │ 0.1372 │ 0.0053 │ 76   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ no   │ 0.7700 │ 0.7810 │ 0.0079 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.2900 │ 0.3001 │ 0.0065 │ 34   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
