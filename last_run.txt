@@ -1,1 +1,76 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1444.36
+ scanned=1018 signals=0 filled=0 orders_placed=13 settled=0 cash=1444.36
+underdog lane: orders_placed=4 bought_at_ask=0 pulled=0 skipped=[lane_held=2, 
+lane_mapping=1]
+sharp lane: orders_placed=9 bought_at_ask=0 pulled=1 skipped=[sharp_lane_band=1,
+sharp_lane_edge=16, sharp_lane_game=12, sharp_lane_held=5, sharp_lane_resting=2]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2000 │ 0.2117 │ 0.0117 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Sunderla… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.212     │
+│            │            │      │        │        │        │      │ from 4 bo │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1400 │ 0.1531 │ 0.0131 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.1x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FC        │
+│            │            │      │        │        │        │      │ Ararat-A… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.153 fr  │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1200 │ 0.1340 │ 0.0140 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (8.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ SK Sturm  │
+│            │            │      │        │        │        │      │ Graz      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.134     │
+│            │            │      │        │        │        │      │ from 4    │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2100 │ 0.2210 │ 0.0110 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.8x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Jagiello… │
+│            │            │      │        │        │        │      │ Białystok │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.22      │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.5400 │ 0.5523 │ 0.0123 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.8300 │ 0.8369 │ 0.0069 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.1600 │ 0.1738 │ 0.0138 │ 62   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.8500 │ 0.8551 │ 0.0051 │ 11   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.7700 │ 0.7816 │ 0.0116 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.7500 │ 0.7565 │ 0.0065 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.3400 │ 0.3504 │ 0.0104 │ 29   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.4300 │ 0.4379 │ 0.0079 │ 23   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.2600 │ 0.2771 │ 0.0171 │ 38   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
