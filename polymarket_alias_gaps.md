@@ -6,8 +6,8 @@ them as `polymarket_names` in `teams.json` once checked.
 
 ## Unresolved Polymarket names
 
-- `1. FC Union Berlin` (30 events)
-- `1. FSV Mainz 05` (30 events)
+- `1. FC Union Berlin` (33 events)
+- `1. FSV Mainz 05` (32 events)
 - `AEK` (58 events)
 - `AFC Bournemouth` (153 events)
 - `AJ Auxerre` (15 events)
@@ -20,9 +20,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Aston Villa FC` (193 events)
 - `Athletic Club` (35 events)
 - `Austin Peay` (15 events)
-- `BV Borussia 09 Dortmund` (79 events)
+- `BV Borussia 09 Dortmund` (82 events)
 - `Ball State` (28 events)
-- `Bayer 04 Leverkusen` (30 events)
+- `Bayer 04 Leverkusen` (32 events)
 - `Boise State` (50 events)
 - `Brentford FC` (113 events)
 - `Brighton & Hove Albion FC` (154 events)
@@ -41,9 +41,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `ES Troyes AC` (36 events)
 - `East Carolina` (15 events)
 - `Everton FC` (135 events)
-- `FC Augsburg` (30 events)
+- `FC Augsburg` (33 events)
 - `FC Barcelona` (122 events)
-- `FC Bayern München` (75 events)
+- `FC Bayern München` (78 events)
 - `FC Internazionale Milano` (72 events)
 - `FC Lorient` (31 events)
 - `FC Porto` (65 events)
@@ -121,11 +121,11 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Madrid CF` (108 events)
 - `Real Racing Club` (25 events)
 - `Real Sociedad de Fútbol` (51 events)
-- `SC Paderborn 07` (10 events)
+- `SC Paderborn 07` (13 events)
 - `SK Slavia Praha` (65 events)
 - `SSC Napoli` (58 events)
-- `SV 07 Elversberg` (14 events)
-- `SV Werder Bremen` (24 events)
+- `SV 07 Elversberg` (17 events)
+- `SV Werder Bremen` (26 events)
 - `Sacramento State` (24 events)
 - `San Diego State` (54 events)
 - `San Jose State` (6 events)
@@ -137,7 +137,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Stade Brestois 29` (27 events)
 - `Stade Rennais FC 1901` (22 events)
 - `Sunderland AFC` (141 events)
-- `TSG 1899 Hoffenheim` (30 events)
+- `TSG 1899 Hoffenheim` (33 events)
 - `Temple` (3 events)
 - `Texas State` (29 events)
 - `Tottenham Hotspur FC` (67 events)
@@ -169,6 +169,12 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXBUNDESLIGAGAME-26DEC05UNIHSV` | no_market | 4 | 2026-12-04T00:17 |
 | `KXBUNDESLIGAGAME-26DEC06SCHBVB` | no_market | 4 | 2026-12-04T00:17 |
 | `KXBUNDESLIGAGAME-26DEC06SVEVFB` | no_market | 4 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC12BVBFCA` | no_market | 1 | 2026-12-07T04:48 |
+| `KXBUNDESLIGAGAME-26DEC12PADSVE` | no_market | 1 | 2026-12-07T04:48 |
+| `KXBUNDESLIGAGAME-26DEC12VFBUNI` | no_market | 1 | 2026-12-07T04:48 |
+| `KXBUNDESLIGAGAME-26DEC13M05SCF` | no_market | 1 | 2026-12-07T04:48 |
+| `KXBUNDESLIGAGAME-26DEC13SVWLEV` | no_market | 1 | 2026-12-07T04:48 |
+| `KXBUNDESLIGAGAME-26DEC13TSGBMU` | no_market | 1 | 2026-12-07T04:48 |
 | `KXBUNDESLIGAGAME-26NOV28KOESVE` | no_market | 3 | 2026-11-26T00:17 |
 | `KXBUNDESLIGAGAME-26NOV28M05UNI` | no_market | 3 | 2026-11-26T00:17 |
 | `KXBUNDESLIGAGAME-26NOV29BVBLEV` | no_market | 3 | 2026-11-26T00:17 |
@@ -387,6 +393,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26DEC13NYGSEA` | no_market | 2 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13TBBAL` | no_market | 3 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13TENDET` | no_market | 3 | 2026-12-07T00:07 |
+| `KXNFLGAME-26DEC14PITJAC` | no_market | 1 | 2026-12-07T04:48 |
 | `KXNFLGAME-26NOV23CINWAS` | no_market | 1 | 2026-11-24T00:07 |
 | `KXNFLGAME-26NOV25GBLAR` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNFLGAME-26NOV26CHIDET` | no_market | 3 | 2026-11-26T00:17 |
@@ -400,7 +407,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26NOV29NYJMIA` | no_market | 6 | 2026-11-29T04:17 |
 | `KXNFLGAME-26NOV29SEASF` | no_market | 6 | 2026-11-29T04:17 |
 | `KXNFLGAME-26NOV29WASARI` | no_market | 6 | 2026-11-29T04:17 |
-| `KXNFLGAME-26NOV30CARTB` | no_market | 9 | 2026-12-01T00:17 |
+| `KXNFLGAME-26NOV30CARTB` | no_market | 8 | 2026-12-01T00:17 |
 | `KXUCLGAME-26DEC08AEKGAL` | no_market | 7 | 2026-12-07T00:07 |
 | `KXUCLGAME-26DEC08AVLPSG` | no_market | 7 | 2026-12-07T00:07 |
 | `KXUCLGAME-26DEC08BARMCI` | no_market | 7 | 2026-12-07T00:07 |
