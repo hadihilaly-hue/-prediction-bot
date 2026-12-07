@@ -1,1 +1,87 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1473.28
+ scanned=1025 signals=0 filled=0 orders_placed=17 settled=0 cash=1473.28
+underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=16 bought_at_ask=0 pulled=0 
+skipped=[sharp_lane_edge=33, sharp_lane_game=3]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXEPLGAME… │ yes  │ 0.1300 │ 0.1535 │ 0.0135 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.7x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Coventry  │
+│            │            │      │        │        │        │      │ City      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.154     │
+│            │            │      │        │        │        │      │ from 3    │
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.7200 │ 0.7312 │ 0.0077 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.7500 │ 0.7585 │ 0.0052 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.1600 │ 0.1710 │ 0.0087 │ 62   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.1500 │ 0.1651 │ 0.0128 │ 66   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.7600 │ 0.7698 │ 0.0066 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.4900 │ 0.5005 │ 0.0061 │ 20   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.2400 │ 0.2515 │ 0.0083 │ 41   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.3900 │ 0.4005 │ 0.0063 │ 25   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.1300 │ 0.1439 │ 0.0119 │ 76   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.5300 │ 0.5422 │ 0.0078 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.5000 │ 0.5124 │ 0.0080 │ 20   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.2200 │ 0.2342 │ 0.0112 │ 45   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.8800 │ 0.8869 │ 0.0051 │ 11   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.6600 │ 0.6712 │ 0.0073 │ 15   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.7200 │ 0.7384 │ 0.0148 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.2300 │ 0.2420 │ 0.0089 │ 43   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
