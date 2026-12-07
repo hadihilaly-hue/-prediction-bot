@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1415.12 │
-│ open positions       │      24 │
-│ open cost            │  281.82 │
+│ cash                 │ 1405.36 │
+│ open positions       │      25 │
+│ open cost            │  291.58 │
 │ settled fills        │     160 │
 │ wins                 │      58 │
 │ realized pnl         │  696.94 │
-│ fees paid            │   86.62 │
+│ fees paid            │   86.66 │
 │ brier (strategy)     │  0.2090 │
 │ brier (market price) │  0.2108 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      32 │   19 │        20.68 │  3.80 │ 0.1646 │       0.1652 │
+│ sharp_lane   │      32 │   19 │        20.68 │  3.84 │ 0.1646 │       0.1652 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      59 │   16 │       516.34 │ 37.28 │ 0.2253 │       0.2287 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │    0 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
-│ KXNFLGAME     │    3 │      39 │   11 │      -404.29 │ 0.1795 │       0.1638 │
+│ KXNFLGAME     │    4 │      39 │   11 │      -404.29 │ 0.1795 │       0.1638 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    6 │       3 │    0 │       -32.04 │ 0.0280 │       0.0203 │
 │ KXUECLGAME    │    2 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
@@ -62,6 +62,9 @@
 │ Los Angeles  │ Los Angeles  │ no   │ 15    │ 9.67  │ 0.650    │ KXNFLGAME-2… │
 │ C does NOT   │ C vs Las     │      │       │       │          │              │
 │ win          │ Vegas (Dec   │      │       │       │          │              │
+│              │ 13)          │      │       │       │          │              │
+│ Detroit wins │ Tennessee vs │ yes  │ 12    │ 9.76  │ 0.827    │ KXNFLGAME-2… │
+│              │ Detroit (Dec │      │       │       │          │              │
 │              │ 13)          │      │       │       │          │              │
 │ Bayern       │ Bayern       │ no   │ 100   │ 18.26 │ 0.217    │ KXUCLGAME-2… │
 │ Munich does  │ Munich vs    │      │       │       │          │              │
