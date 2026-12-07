@@ -13,33 +13,33 @@ them as `polymarket_names` in `teams.json` once checked.
 - `AJ Auxerre` (15 events)
 - `AS Monaco FC` (22 events)
 - `Angers SCO` (30 events)
-- `Appalachian State` (12 events)
-- `Arizona State` (40 events)
-- `Arkansas State` (52 events)
+- `Appalachian State` (10 events)
+- `Arizona State` (34 events)
+- `Arkansas State` (45 events)
 - `Arsenal FC` (196 events)
 - `Aston Villa FC` (188 events)
 - `Athletic Club` (35 events)
-- `Austin Peay` (22 events)
+- `Austin Peay` (15 events)
 - `BV Borussia 09 Dortmund` (79 events)
-- `Ball State` (32 events)
+- `Ball State` (28 events)
 - `Bayer 04 Leverkusen` (30 events)
-- `Boise State` (57 events)
+- `Boise State` (50 events)
 - `Brentford FC` (109 events)
 - `Brighton & Hove Albion FC` (150 events)
-- `Charlotte` (16 events)
+- `Charlotte` (12 events)
 - `Chelsea FC` (113 events)
 - `Chicago Fire FC` (3 events)
 - `Club Atlético de Madrid` (119 events)
 - `Club Brugge KV` (65 events)
-- `Coastal Carolina` (24 events)
-- `Colorado State` (37 events)
+- `Coastal Carolina` (18 events)
+- `Colorado State` (30 events)
 - `Columbus Crew` (4 events)
 - `Como 1907` (65 events)
 - `Coventry City FC` (67 events)
 - `Crystal Palace FC` (145 events)
 - `Deportivo Alavés` (26 events)
 - `ES Troyes AC` (36 events)
-- `East Carolina` (20 events)
+- `East Carolina` (15 events)
 - `Everton FC` (131 events)
 - `FC Augsburg` (30 events)
 - `FC Barcelona` (122 events)
@@ -51,66 +51,66 @@ them as `polymarket_names` in `teams.json` once checked.
 - `FK Shakhtar Donetsk` (72 events)
 - `Fenerbahçe SK` (72 events)
 - `Feyenoord Rotterdam` (58 events)
-- `Florida International` (24 events)
-- `Florida State` (7 events)
-- `Fresno State` (27 events)
+- `Florida International` (18 events)
+- `Florida State` (6 events)
+- `Fresno State` (24 events)
 - `Fulham FC` (76 events)
 - `Galatasaray SK` (58 events)
-- `Georgia Southern` (16 events)
-- `Georgia State` (46 events)
+- `Georgia Southern` (12 events)
+- `Georgia State` (40 events)
 - `Getafe CF` (34 events)
-- `Grambling State` (46 events)
+- `Grambling State` (40 events)
 - `Hamburger SV` (6 events)
-- `Harvard` (16 events)
+- `Harvard` (12 events)
 - `Hull City AFC` (141 events)
-- `Idaho State` (40 events)
-- `Illinois State` (42 events)
-- `Iowa State` (46 events)
+- `Idaho State` (35 events)
+- `Illinois State` (35 events)
+- `Iowa State` (40 events)
 - `Ipswich Town FC` (67 events)
-- `Jacksonville State` (61 events)
-- `James Madison` (24 events)
-- `Kansas State` (46 events)
-- `Kennesaw State` (40 events)
-- `Kent State` (2 events)
+- `Jacksonville State` (55 events)
+- `James Madison` (18 events)
+- `Kansas State` (40 events)
+- `Kennesaw State` (35 events)
+- `Kent State` (1 events)
 - `LASK Linz` (65 events)
 - `Le Havre AC` (39 events)
 - `Leeds United FC` (130 events)
-- `Lehigh` (16 events)
+- `Lehigh` (12 events)
 - `Levante UD` (32 events)
-- `Liberty` (24 events)
+- `Liberty` (18 events)
 - `Lille OSC` (93 events)
 - `Liverpool FC` (211 events)
-- `Louisiana` (46 events)
-- `Louisiana-Monroe` (40 events)
-- `Louisville` (16 events)
+- `Louisiana` (40 events)
+- `Louisiana-Monroe` (35 events)
+- `Louisville` (12 events)
 - `Manchester City FC` (182 events)
 - `Manchester United FC` (189 events)
-- `Marshall` (20 events)
-- `Maryland` (21 events)
-- `Memphis` (4 events)
-- `Michigan State` (40 events)
-- `Middle Tennessee` (24 events)
-- `Mississippi State` (6 events)
-- `Missouri State` (46 events)
-- `Monmouth` (16 events)
+- `Marshall` (15 events)
+- `Maryland` (15 events)
+- `Memphis` (3 events)
+- `Michigan State` (33 events)
+- `Middle Tennessee` (18 events)
+- `Mississippi State` (5 events)
+- `Missouri State` (40 events)
+- `Monmouth` (12 events)
 - `Montana` (4 events)
 - `Málaga CF` (35 events)
-- `NC State` (32 events)
-- `New Mexico State` (46 events)
+- `NC State` (28 events)
+- `New Mexico State` (40 events)
 - `Newcastle United FC` (139 events)
-- `North Dakota` (40 events)
-- `North Dakota State` (24 events)
+- `North Dakota` (35 events)
+- `North Dakota State` (23 events)
 - `Nottingham Forest FC` (118 events)
 - `OGC Nice` (30 events)
-- `Ohio State` (32 events)
-- `Oklahoma State` (35 events)
+- `Ohio State` (28 events)
+- `Oklahoma State` (28 events)
 - `Olympique Lyonnais` (17 events)
 - `Olympique de Marseille` (14 events)
-- `Oregon State` (27 events)
+- `Oregon State` (24 events)
 - `PSV` (65 events)
 - `Paris Saint-Germain FC` (81 events)
-- `Penn State` (41 events)
-- `Purdue` (24 events)
+- `Penn State` (35 events)
+- `Purdue` (18 events)
 - `RC Celta de Vigo` (34 events)
 - `RC Deportivo A Coruña` (35 events)
 - `RC Strasbourg Alsace` (39 events)
@@ -126,31 +126,31 @@ them as `polymarket_names` in `teams.json` once checked.
 - `SSC Napoli` (58 events)
 - `SV 07 Elversberg` (14 events)
 - `SV Werder Bremen` (24 events)
-- `Sacramento State` (26 events)
-- `San Diego State` (61 events)
-- `San Jose State` (7 events)
+- `Sacramento State` (24 events)
+- `San Diego State` (54 events)
+- `San Jose State` (6 events)
 - `Sevilla FC` (23 events)
-- `South Alabama` (8 events)
-- `South Florida` (21 events)
-- `Southern Miss` (40 events)
-- `Southern University` (24 events)
+- `South Alabama` (6 events)
+- `South Florida` (15 events)
+- `Southern Miss` (35 events)
+- `Southern University` (18 events)
 - `Stade Brestois 29` (27 events)
 - `Stade Rennais FC 1901` (22 events)
 - `Sunderland AFC` (137 events)
 - `TSG 1899 Hoffenheim` (30 events)
-- `Temple` (4 events)
-- `Texas State` (34 events)
+- `Temple` (3 events)
+- `Texas State` (29 events)
 - `Tottenham Hotspur FC` (66 events)
 - `Toulouse FC` (14 events)
-- `Troy` (28 events)
-- `UAB` (22 events)
-- `UNLV` (24 events)
-- `UTEP` (21 events)
-- `Utah State` (34 events)
+- `Troy` (21 events)
+- `UAB` (15 events)
+- `UNLV` (18 events)
+- `UTEP` (15 events)
+- `Utah State` (29 events)
 - `Valencia CF` (37 events)
 - `Villarreal CF` (115 events)
-- `Wake Forest` (21 events)
-- `Washington State` (41 events)
+- `Wake Forest` (15 events)
+- `Washington State` (34 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
 - `north-texas-mean-green:0.08-0.52` (1 events)
@@ -287,45 +287,43 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC05INDUCLA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-12-01T20:47 |
-| `KXNCAAFGAME-26NOV24KENTEMU` | no_market | 2 | 2026-11-24T00:07 |
+| `KXNCAAFGAME-26NOV24KENTEMU` | no_market | 1 | 2026-11-24T00:07 |
 | `KXNCAAFGAME-26NOV27APPUSA` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV27FLAFSU` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV27MSSTMISS` | no_market | 1 | 2026-11-27T01:17 |
-| `KXNCAAFGAME-26NOV27MSSTMISS` | no_market | 4 | 2026-11-26T00:17 |
-| `KXNCAAFGAME-26NOV27NDSUSJSU` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV27MSSTMISS` | no_market | 3 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV27NDSUSJSU` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV27NDSUSJSU` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 1 | 2026-11-29T00:17 |
-| `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28ASUARIZ` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28BSUCSU` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28BSUCSU` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28BSUCSU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28CMUBALL` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28CMUBALL` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28CMUBALL` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28JVSTDEL` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28JVSTDEL` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28JVSTDEL` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28KENNWKU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28KSUISU` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28KSUISU` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28KSUISU` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28LIBMOSU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28MSURUTG` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28MSURUTG` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28MSURUTG` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28NCSTUNC` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28NCSTUNC` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28NCSTUNC` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28NMSUMTU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28ORSTFRES` | no_market | 1 | 2026-11-23T02:49 |
 | `KXNCAAFGAME-26NOV28ORSTFRES` | no_market | 1 | 2026-11-29T00:17 |
 | `KXNCAAFGAME-26NOV28ORSTFRES` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28ORSTFRES` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28PSUMD` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28SACHAW` | no_market | 1 | 2026-11-29T00:17 |
-| `KXNCAAFGAME-26NOV28SACHAW` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28SACHAW` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28SACHAW` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28SDSUWSU` | no_market | 4 | 2026-11-26T00:17 |
+| `KXNCAAFGAME-26NOV28SDSUWSU` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28SDSUWSU` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28TROYARST` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28TXSTUSU` | no_market | 1 | 2026-11-23T02:49 |
 | `KXNCAAFGAME-26NOV28TXSTUSU` | no_market | 1 | 2026-11-29T00:17 |
 | `KXNCAAFGAME-26NOV28TXSTUSU` | no_market | 3 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28TXSTUSU` | no_market | 2 | 2026-11-28T00:17 |
