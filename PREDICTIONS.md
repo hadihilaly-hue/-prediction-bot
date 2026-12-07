@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 09:48 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
+Updated 2026-12-07 10:18 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -55,6 +55,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 10:18 | sharp\_lane | KXNFLGAME-26DEC13TENDET-DET — YES: Kalshi says 81%, we say 83%; placed order at 81¢ | yes | 0.8100 | 0.8268 | +0.0141 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13TENDET-DET |
+| 2026-12-07 10:18 | sharp\_lane | KXNFLGAME-26DEC13TBBAL-TB — NO: Kalshi says 53%, we say 55%; placed order at 53¢ | no | 0.5300 | 0.5473 | +0.0129 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13TBBAL-TB |
+| 2026-12-07 10:18 | sharp\_lane | KXNFLGAME-26DEC13LARSF-LAR — NO: Kalshi says 67%, we say 68%; placed order at 67¢ | no | 0.6700 | 0.6789 | +0.0050 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13LARSF-LAR |
+| 2026-12-07 10:18 | sharp\_lane | KXNFLGAME-26DEC13LACLV-LAC — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6502 | +0.0062 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13LACLV-LAC |
+| 2026-12-07 10:18 | sharp\_lane | KXNFLGAME-26DEC13BUFGB-GB — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5812 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13BUFGB-GB |
+| 2026-12-07 10:18 | sharp\_lane | KXNFLGAME-26DEC13ATLCLE-ATL — NO: Kalshi says 64%, we say 66%; placed order at 64¢ | no | 0.6400 | 0.6557 | +0.0117 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13ATLCLE-ATL |
 | 2026-12-07 08:18 | sharp\_lane | Braga wins — NO: Kalshi says 50%, we say 51%; placed order at 50¢ | no | 0.5000 | 0.5050 | +0.0050 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10SKBBRA-BRA |
 | 2026-12-07 08:18 | sharp\_lane | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2243 | +0.0143 | 47 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10BRIASM-TIE |
 | 2026-12-07 08:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 37%, we say 38%; placed order at 37¢ | yes | 0.3700 | 0.3824 | +0.0124 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10ALMCSU-CSU |
