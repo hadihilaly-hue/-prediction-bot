@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 06:48 UTC. Cash **$1453.88** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 20.
+Updated 2026-12-07 07:18 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -22,10 +22,10 @@ Per league (Kalshi series):
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 6, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
 - `KXUECLGAME`: open 2, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
-- `KXUELGAME`: open 9, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
+- `KXUELGAME`: open 10, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (20)
+## Open positions (21)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@ Per league (Kalshi series):
 | Be'er Sheva wins | Be'er Sheva vs Juventus \(Dec 10\) | 100 | $10.00 | 12% | `KXUELGAME-26DEC10HBSJUV-HBS` |
 | Leverkusen wins | Leverkusen vs Besiktas \(Dec 10\) | 16 | $9.76 | 62% | `KXUELGAME-26DEC10LEVBES-LEV` |
 | Marseille wins | Marseille vs Celta Vigo \(Dec 10\) | 26 | $9.88 | 40% | `KXUELGAME-26DEC10OLMRCC-OLM` |
+| Omonia Nicosia does NOT win | Omonia Nicosia vs Celtic \(Dec 10\) | 14 | $9.52 | 69% | `KXUELGAME-26DEC10OMOCEL-OMO` |
 | Real Sociedad does NOT win | Real Sociedad vs Torreense \(Dec 10\) | 100 | $19.00 | 22% | `KXUELGAME-26DEC10RSOTOR-RSO` |
 | Tie is the result | Real Sociedad vs Torreense \(Dec 10\) | 76 | $10.49 | 15% | `KXUELGAME-26DEC10RSOTOR-TIE` |
 
@@ -87,7 +88,7 @@ Per league (Kalshi series):
 | 2026-12-07 03:48 | underdog\_value | Coventry wins — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1535 | +0.0135 | 100 | yes | open | underdog \(7.7x payout\); Coventry City consensus 0.154 from 3 books \(Bournemouth vs Coventry City\) | KXEPLGAME-26DEC19BOUCOV-COV |
 | 2026-12-07 02:18 | sharp\_lane | Anderlecht wins — NO: Kalshi says 62%, we say 64%; placed order at 62¢ | no | 0.6200 | 0.6353 | +0.0153 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RSCTSG-RSC |
 | 2026-12-07 02:18 | sharp\_lane | Stade Rennais wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5580 | +0.0080 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RENDIN-REN |
-| 2026-12-07 02:18 | sharp\_lane | Omonia Nicosia wins — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6880 | +0.0080 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OMOCEL-OMO |
+| 2026-12-07 02:18 | sharp\_lane | Omonia Nicosia wins — NO: Kalshi says 68%, we say 69%; bought at 68¢ | no | 0.6800 | 0.6880 | +0.0080 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OMOCEL-OMO |
 | 2026-12-07 02:18 | sharp\_lane | Alkmaar wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2959 | +0.0059 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10AZASTU-AZA |
 | 2026-12-07 02:18 | underdog\_value | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2804 | +0.0304 | 100 | yes | open | underdog \(4.0x payout\); Sparta Prague consensus 0.280 from 4 books \(Salzburg vs Sparta Prague\) | KXUELGAME-26DEC10RBSSPA-SPA |
 | 2026-12-07 02:18 | underdog\_value | Sturm Graz wins — YES: Kalshi says 12%, we say 13%; placed order at 12¢ | yes | 0.1200 | 0.1337 | +0.0137 | 100 | yes | open | underdog \(8.3x payout\); SK Sturm Graz consensus 0.134 from 4 books \(AZ Alkmaar vs SK Sturm Graz\) | KXUELGAME-26DEC10AZASTU-STU |
@@ -185,7 +186,7 @@ Per league (Kalshi series):
 | 2026-12-06 02:18 | underdog\_value | Lugano wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2126 | +0.0126 | 100 | yes | open | underdog \(5.0x payout\); FC Lugano consensus 0.213 from 3 books \(FC Copenhagen vs FC Lugano\) | KXUECLGAME-26DEC10FCCLUG-LUG |
 | 2026-12-06 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2489 | +0.0189 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.249 from 3 books \(AGF Aarhus vs FC Twente Enschede\) | KXUECLGAME-26DEC10AGFTWE-TIE |
 | 2026-12-06 01:15 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2540 | +0.0140 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10RSCTSG-TIE |
-| 2026-12-06 01:15 | sharp\_lane | Omonia Nicosia wins — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6880 | +0.0080 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OMOCEL-OMO |
+| 2026-12-06 01:15 | sharp\_lane | Omonia Nicosia wins — NO: Kalshi says 68%, we say 69%; bought at 68¢ | no | 0.6800 | 0.6880 | +0.0080 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OMOCEL-OMO |
 | 2026-12-06 01:15 | sharp\_lane | Alkmaar wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2959 | +0.0059 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10AZASTU-AZA |
 | 2026-12-06 01:16 | underdog\_value | Real Sociedad wins — NO: Kalshi says 19%, we say 22%; bought at 19¢ | no | 0.1900 | 0.2246 | +0.0346 | 100 | yes | open | underdog \(5.3x payout\); Real Sociedad consensus 0.775 from 3 books \(Real Sociedad vs Torreense\) | KXUELGAME-26DEC10RSOTOR-RSO |
 | 2026-12-06 01:16 | underdog\_value | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2804 | +0.0304 | 100 | yes | open | underdog \(4.0x payout\); Sparta Prague consensus 0.280 from 3 books \(Salzburg vs Sparta Prague\) | KXUELGAME-26DEC10RBSSPA-SPA |
