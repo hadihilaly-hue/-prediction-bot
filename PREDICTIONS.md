@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 05:18 UTC. Cash **$1463.29** (started $1000.00), realized PnL **$696.94**, fees $86.37, settled 160, wins 58, open positions 19.
+Updated 2026-12-07 05:48 UTC. Cash **$1453.88** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 20.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -18,19 +18,20 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 0, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
-- `KXNFLGAME`: open 0, settled 39, wins 11, realized PnL $-404.29, Brier 0.1795 vs market 0.1638
+- `KXNFLGAME`: open 1, settled 39, wins 11, realized PnL $-404.29, Brier 0.1795 vs market 0.1638
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 6, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
 - `KXUECLGAME`: open 2, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
 - `KXUELGAME`: open 9, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (19)
+## Open positions (20)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Real Madrid does NOT win | Real Madrid vs Osasuna \(Dec 13\) | 100 | $16.95 | 18% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | Real Madrid wins | Real Madrid vs Osasuna \(Dec 13\) | 11 | $9.60 | 88% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
+| Dallas does NOT win | Dallas vs Seattle \(Dec 7\) | 13 | $9.41 | 74% | `KXNFLGAME-26DEC07DALSEA-DAL` |
 | Bayern Munich does NOT win | Bayern Munich vs Slavia Prague \(Dec 8\) | 100 | $18.26 | 22% | `KXUCLGAME-26DEC08BMUSLA-BMU` |
 | Manchester United wins | Manchester United vs Leipzig \(Dec 8\) | 20 | $9.69 | 49% | `KXUCLGAME-26DEC08MUNRBL-MUN` |
 | Roma does NOT win | Roma vs Sporting CP \(Dec 8\) | 27 | $9.83 | 37% | `KXUCLGAME-26DEC08ROMSPO-ROM` |
@@ -134,7 +135,7 @@ Per league (Kalshi series):
 | 2026-12-06 18:18 | underdog\_value | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2210 | +0.0110 | 100 | yes | open | underdog \(4.8x payout\); Draw consensus 0.221 from 4 books \(Hearts vs FK Borac Banja Luka\) | KXUECLGAME-26DEC10HOMBBL-TIE |
 | 2026-12-06 18:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2793 | +0.0293 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.279 from 4 books \(Hajduk Split vs FC Nordsjaelland\) | KXUECLGAME-26DEC10HAJNJA-TIE |
 | 2026-12-06 18:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2547 | +0.0147 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.255 from 4 books \(AGF Aarhus vs FC Twente Enschede\) | KXUECLGAME-26DEC10AGFTWE-TIE |
-| 2026-12-06 17:48 | sharp\_lane | Dallas wins — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7351 | +0.0116 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-DAL |
+| 2026-12-06 17:48 | sharp\_lane | Dallas wins — NO: Kalshi says 72%, we say 74%; bought at 72¢ | no | 0.7200 | 0.7351 | +0.0116 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-DAL |
 | 2026-12-06 14:57 | sharp\_lane | Real Betis wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1477 | +0.0056 | 71 | yes | WON (yes) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC06ATMRBB-RBB |
 | 2026-12-06 12:48 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3025 | +0.0089 | 34 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-DEP |
 | 2026-12-06 12:48 | sharp\_lane | Vallecano wins — YES: Kalshi says 18%, we say 19%; placed order at 18¢ | yes | 0.1800 | 0.1899 | +0.0073 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC12VILRVC-RVC |
@@ -469,7 +470,7 @@ Per league (Kalshi series):
 | 2026-12-02 14:18 | sharp\_lane | PSG wins — NO: Kalshi says 32%, we say 34%; placed order at 32¢ | no | 0.3200 | 0.3434 | +0.0195 | 31 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC04TFCPSG-PSG |
 | 2026-12-02 12:18 | sharp\_lane | Shakhtar wins — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4172 | +0.0130 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SHA |
 | 2026-12-02 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.1957 | +0.0131 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08BARMCI-TIE |
-| 2026-12-02 12:18 | sharp\_lane | Dallas wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7290 | +0.0055 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-DAL |
+| 2026-12-02 12:18 | sharp\_lane | Dallas wins — NO: Kalshi says 72%, we say 73%; bought at 72¢ | no | 0.7200 | 0.7290 | +0.0055 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC07DALSEA-DAL |
 | 2026-12-02 12:18 | sharp\_lane | Philadelphia wins — YES: Kalshi says 66%, we say 67%; placed order at 66¢ | yes | 0.6600 | 0.6736 | +0.0097 | 15 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06PHIARI-PHI |
 | 2026-12-02 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.2999 | +0.0063 | 34 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC14ESPRCC-TIE |
 | 2026-12-02 12:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2793 | +0.0058 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-TIE |
