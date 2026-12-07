@@ -1,4 +1,32 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1473.28
- scanned=947 signals=0 filled=0 orders_placed=0 settled=0 cash=1473.28
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=2 cash=1473.28
+ scanned=957 signals=0 filled=0 orders_placed=5 settled=0 cash=1473.28
 underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[sharp_lane_edge=4]
+sharp lane: orders_placed=5 bought_at_ask=0 pulled=4 
+skipped=[sharp_lane_edge=29, sharp_lane_game=5, sharp_lane_held=4, 
+sharp_lane_resting=3]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXUCLGAME… │ yes  │ 0.2000 │ 0.2091 │ 0.0063 │ 50   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUCLGAME… │ yes  │ 0.8500 │ 0.8583 │ 0.0061 │ 11   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUCLGAME… │ yes  │ 0.4200 │ 0.4353 │ 0.0110 │ 23   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUCLGAME… │ no   │ 0.5800 │ 0.5901 │ 0.0058 │ 17   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUCLGAME… │ yes  │ 0.2300 │ 0.2388 │ 0.0057 │ 43   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘

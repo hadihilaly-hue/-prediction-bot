@@ -151,7 +151,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Villarreal CF` (115 events)
 - `Wake Forest` (21 events)
 - `Washington State` (41 events)
-- `arkansas-razorbacks:0.14-0.2` (1 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
 - `north-texas-mean-green:0.08-0.52` (1 events)
@@ -308,7 +307,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26NOV28KSUISU` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28KSUISU` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28LIBMOSU` | no_market | 2 | 2026-11-28T00:17 |
-| `KXNCAAFGAME-26NOV28LSUARK` | wide_book | 1 | 2026-11-23T00:17 |
 | `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 4 | 2026-11-26T00:17 |
 | `KXNCAAFGAME-26NOV28MICHOSU` | no_market | 2 | 2026-11-28T00:17 |
 | `KXNCAAFGAME-26NOV28MSURUTG` | no_market | 4 | 2026-11-26T00:17 |
@@ -385,24 +383,24 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26DEC13HOUWAS` | no_market | 3 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13INDPHI` | no_market | 3 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13LACLV` | no_market | 2 | 2026-12-07T00:07 |
+| `KXNFLGAME-26DEC13LARSF` | no_market | 1 | 2026-12-07T00:17 |
 | `KXNFLGAME-26DEC13NOCAR` | no_market | 3 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13NYGSEA` | no_market | 2 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13TBBAL` | no_market | 3 | 2026-12-07T00:07 |
 | `KXNFLGAME-26DEC13TENDET` | no_market | 3 | 2026-12-07T00:07 |
-| `KXNFLGAME-26NOV22MINSF` | no_market | 1 | 2026-11-23T00:17 |
-| `KXNFLGAME-26NOV23CINWAS` | no_market | 2 | 2026-11-24T00:07 |
-| `KXNFLGAME-26NOV25GBLAR` | no_market | 4 | 2026-11-26T00:17 |
-| `KXNFLGAME-26NOV26CHIDET` | no_market | 4 | 2026-11-26T00:17 |
-| `KXNFLGAME-26NOV26KCBUF` | no_market | 5 | 2026-11-27T00:17 |
-| `KXNFLGAME-26NOV26PHIDAL` | no_market | 4 | 2026-11-26T00:17 |
-| `KXNFLGAME-26NOV27DENPIT` | no_market | 5 | 2026-11-27T00:17 |
+| `KXNFLGAME-26NOV23CINWAS` | no_market | 1 | 2026-11-24T00:07 |
+| `KXNFLGAME-26NOV25GBLAR` | no_market | 3 | 2026-11-26T00:17 |
+| `KXNFLGAME-26NOV26CHIDET` | no_market | 3 | 2026-11-26T00:17 |
+| `KXNFLGAME-26NOV26KCBUF` | no_market | 4 | 2026-11-27T00:17 |
+| `KXNFLGAME-26NOV26PHIDAL` | no_market | 3 | 2026-11-26T00:17 |
+| `KXNFLGAME-26NOV27DENPIT` | no_market | 4 | 2026-11-27T00:17 |
 | `KXNFLGAME-26NOV29ATLMIN` | no_market | 6 | 2026-11-29T00:17 |
-| `KXNFLGAME-26NOV29BALHOU` | no_market | 7 | 2026-11-29T04:17 |
+| `KXNFLGAME-26NOV29BALHOU` | no_market | 6 | 2026-11-29T04:17 |
 | `KXNFLGAME-26NOV29NOCIN` | no_market | 6 | 2026-11-29T00:17 |
-| `KXNFLGAME-26NOV29NYGIND` | no_market | 7 | 2026-11-29T00:17 |
-| `KXNFLGAME-26NOV29NYJMIA` | no_market | 7 | 2026-11-29T04:17 |
-| `KXNFLGAME-26NOV29SEASF` | no_market | 7 | 2026-11-29T04:17 |
-| `KXNFLGAME-26NOV29WASARI` | no_market | 7 | 2026-11-29T04:17 |
+| `KXNFLGAME-26NOV29NYGIND` | no_market | 6 | 2026-11-29T00:17 |
+| `KXNFLGAME-26NOV29NYJMIA` | no_market | 6 | 2026-11-29T04:17 |
+| `KXNFLGAME-26NOV29SEASF` | no_market | 6 | 2026-11-29T04:17 |
+| `KXNFLGAME-26NOV29WASARI` | no_market | 6 | 2026-11-29T04:17 |
 | `KXNFLGAME-26NOV30CARTB` | no_market | 9 | 2026-12-01T00:17 |
 | `KXUCLGAME-26DEC08AEKGAL` | no_market | 7 | 2026-12-07T00:07 |
 | `KXUCLGAME-26DEC08AVLPSG` | no_market | 7 | 2026-12-07T00:07 |
