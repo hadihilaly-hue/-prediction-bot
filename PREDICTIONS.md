@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 11:48 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
+Updated 2026-12-07 12:19 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -55,6 +55,15 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 12:19 | sharp\_lane | KXUCLGAME-26DEC09VFBLIL-VFB — YES: Kalshi says 52%, we say 54%; placed order at 52¢ | yes | 0.5200 | 0.5369 | +0.0125 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09VFBLIL-VFB |
+| 2026-12-07 12:19 | sharp\_lane | Slovan Bratislava wins — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1819 | +0.0094 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SLO |
+| 2026-12-07 12:19 | sharp\_lane | Como wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6007 | +0.0065 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09RBBCOM-COM |
+| 2026-12-07 12:19 | sharp\_lane | Eindhoven wins — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2904 | +0.0170 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09PSVATM-PSV |
+| 2026-12-07 12:19 | sharp\_lane | Porto wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1503 | +0.0082 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09LFCFCP-FCP |
+| 2026-12-07 12:19 | sharp\_lane | KXUCLGAME-26DEC09ASKFEN-TIE — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2533 | +0.0101 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09ASKFEN-TIE |
+| 2026-12-07 12:19 | sharp\_lane | Tie is the result — NO: Kalshi says 89%, we say 90%; placed order at 89¢ | no | 0.8900 | 0.8988 | +0.0071 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08VILSBH-TIE |
+| 2026-12-07 12:19 | sharp\_lane | Tie is the result — YES: Kalshi says 22%, we say 23%; placed order at 22¢ | yes | 0.2200 | 0.2297 | +0.0067 | 45 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08AVLPSG-TIE |
+| 2026-12-07 12:19 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2657 | +0.0124 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08AEKGAL-TIE |
 | 2026-12-07 10:18 | sharp\_lane | Detroit wins — YES: Kalshi says 81%, we say 83%; placed order at 81¢ | yes | 0.8100 | 0.8268 | +0.0141 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13TENDET-DET |
 | 2026-12-07 10:18 | sharp\_lane | Tampa Bay wins — NO: Kalshi says 53%, we say 55%; placed order at 53¢ | no | 0.5300 | 0.5473 | +0.0129 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13TBBAL-TB |
 | 2026-12-07 10:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 67%, we say 68%; placed order at 67¢ | no | 0.6700 | 0.6789 | +0.0050 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13LARSF-LAR |
