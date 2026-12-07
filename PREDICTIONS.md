@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 07:48 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
+Updated 2026-12-07 08:18 UTC. Cash **$1444.36** (started $1000.00), realized PnL **$696.94**, fees $86.42, settled 160, wins 58, open positions 21.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -55,6 +55,16 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 08:18 | sharp\_lane | KXUECLGAME-26DEC10SKBBRA-BRA — NO: Kalshi says 50%, we say 51%; placed order at 50¢ | no | 0.5000 | 0.5050 | +0.0050 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10SKBBRA-BRA |
+| 2026-12-07 08:18 | sharp\_lane | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2243 | +0.0143 | 47 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10BRIASM-TIE |
+| 2026-12-07 08:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 37%, we say 38%; placed order at 37¢ | yes | 0.3700 | 0.3824 | +0.0124 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10ALMCSU-CSU |
+| 2026-12-07 08:18 | underdog\_value | Jablonec wins — YES: Kalshi says 16%, we say 18%; placed order at 16¢ | yes | 0.1600 | 0.1848 | +0.0248 | 100 | yes | open | underdog \(6.2x payout\); FK Jablonec consensus 0.185 from 4 books \(Trabzonspor vs FK Jablonec\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
+| 2026-12-07 08:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2530 | +0.0130 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.253 from 4 books \(FC Thun vs Gent\) | KXUECLGAME-26DEC10THUKAA-TIE |
+| 2026-12-07 08:18 | underdog\_value | Tie is the result — YES: Kalshi says 22%, we say 23%; placed order at 22¢ | yes | 0.2200 | 0.2304 | +0.0104 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.230 from 4 books \(Riga FC vs Atalanta BC\) | KXUECLGAME-26DEC10RFCATA-TIE |
+| 2026-12-07 08:18 | underdog\_value | Lincoln Red Imps wins — YES: Kalshi says 12%, we say 14%; placed order at 12¢ | yes | 0.1200 | 0.1397 | +0.0197 | 100 | yes | open | underdog \(8.3x payout\); Lincoln Red Imps FC consensus 0.140 from 4 books \(Lincoln Red Imps FC vs FC Midtjylland\) | KXUECLGAME-26DEC10LINFCM-LIN |
+| 2026-12-07 08:18 | underdog\_value | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2210 | +0.0110 | 100 | yes | open | underdog \(4.8x payout\); Draw consensus 0.221 from 4 books \(Hearts vs FK Borac Banja Luka\) | KXUECLGAME-26DEC10HOMBBL-TIE |
+| 2026-12-07 08:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2793 | +0.0293 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.279 from 4 books \(Hajduk Split vs FC Nordsjaelland\) | KXUECLGAME-26DEC10HAJNJA-TIE |
+| 2026-12-07 08:18 | underdog\_value | Monaco wins — YES: Kalshi says 18%, we say 19%; placed order at 18¢ | yes | 0.1800 | 0.1946 | +0.0146 | 100 | yes | open | underdog \(5.6x payout\); AS Monaco consensus 0.195 from 4 books \(Brighton and Hove Albion vs AS Monaco\) | KXUECLGAME-26DEC10BRIASM-ASM |
 | 2026-12-07 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2185 | +0.0157 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
 | 2026-12-07 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2543 | +0.0111 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-TIE |
 | 2026-12-07 04:18 | sharp\_lane | Elversberg wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4703 | +0.0060 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE |
