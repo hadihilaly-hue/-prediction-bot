@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 04:48 UTC. Cash **$1473.28** (started $1000.00), realized PnL **$696.94**, fees $86.37, settled 160, wins 58, open positions 18.
+Updated 2026-12-07 05:18 UTC. Cash **$1463.29** (started $1000.00), realized PnL **$696.94**, fees $86.37, settled 160, wins 58, open positions 19.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -22,10 +22,10 @@ Per league (Kalshi series):
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 6, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
 - `KXUECLGAME`: open 2, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
-- `KXUELGAME`: open 8, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
+- `KXUELGAME`: open 9, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (18)
+## Open positions (19)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@ Per league (Kalshi series):
 | SL Benfica does NOT win | SL Benfica vs OFI Crete \(Dec 10\) | 100 | $14.00 | 17% | `KXUELGAME-26DEC10BENOFI-BEN` |
 | Bournemouth does NOT win | Bournemouth vs Plzen \(Dec 10\) | 100 | $19.00 | 20% | `KXUELGAME-26DEC10BOUVIK-BOU` |
 | Bournemouth wins | Bournemouth vs Plzen \(Dec 10\) | 12 | $9.60 | 82% | `KXUELGAME-26DEC10BOUVIK-BOU` |
+| Olympiacos does NOT win | NK Celje vs Olympiacos \(Dec 10\) | 27 | $9.99 | 38% | `KXUELGAME-26DEC10CELOLY-OLY` |
 | Be'er Sheva wins | Be'er Sheva vs Juventus \(Dec 10\) | 100 | $10.00 | 12% | `KXUELGAME-26DEC10HBSJUV-HBS` |
 | Leverkusen wins | Leverkusen vs Besiktas \(Dec 10\) | 16 | $9.76 | 62% | `KXUELGAME-26DEC10LEVBES-LEV` |
 | Marseille wins | Marseille vs Celta Vigo \(Dec 10\) | 26 | $9.88 | 40% | `KXUELGAME-26DEC10OLMRCC-OLM` |
@@ -147,7 +148,7 @@ Per league (Kalshi series):
 | 2026-12-06 12:18 | sharp\_lane | Levski Sofia wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5645 | +0.0145 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10LEVLSK-LEV |
 | 2026-12-06 12:18 | sharp\_lane | Jagiellonia wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2160 | +0.0160 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10JAGCRY-JAG |
 | 2026-12-06 12:18 | sharp\_lane | Juventus wins — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7527 | +0.0127 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10HBSJUV-JUV |
-| 2026-12-06 12:18 | sharp\_lane | Olympiacos wins — NO: Kalshi says 37%, we say 38%; placed order at 37¢ | no | 0.3700 | 0.3799 | +0.0099 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10CELOLY-OLY |
+| 2026-12-06 12:18 | sharp\_lane | Olympiacos wins — NO: Kalshi says 37%, we say 38%; bought at 37¢ | no | 0.3700 | 0.3799 | +0.0099 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10CELOLY-OLY |
 | 2026-12-06 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8369 | +0.0069 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10ARANIJ-TIE |
 | 2026-12-06 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7519 | +0.0119 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10ACMSUN-TIE |
 | 2026-12-06 12:18 | underdog\_value | Real Sociedad wins — NO: Kalshi says 19%, we say 22%; bought at 19¢ | no | 0.1900 | 0.2204 | +0.0304 | 100 | yes | open | underdog \(5.3x payout\); Real Sociedad consensus 0.780 from 4 books \(Real Sociedad vs Torreense\) | KXUELGAME-26DEC10RSOTOR-RSO |
