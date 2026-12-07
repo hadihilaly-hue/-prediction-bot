@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 01:48 UTC. Cash **$1473.28** (started $1000.00), realized PnL **$696.94**, fees $86.37, settled 160, wins 58, open positions 18.
+Updated 2026-12-07 02:18 UTC. Cash **$1473.28** (started $1000.00), realized PnL **$696.94**, fees $86.37, settled 160, wins 58, open positions 18.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -52,6 +52,13 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 02:18 | sharp\_lane | Anderlecht wins — NO: Kalshi says 62%, we say 64%; placed order at 62¢ | no | 0.6200 | 0.6353 | +0.0153 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RSCTSG-RSC |
+| 2026-12-07 02:18 | sharp\_lane | Stade Rennais wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5580 | +0.0080 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RENDIN-REN |
+| 2026-12-07 02:18 | sharp\_lane | Omonia Nicosia wins — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6880 | +0.0080 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10OMOCEL-OMO |
+| 2026-12-07 02:18 | sharp\_lane | Alkmaar wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2959 | +0.0059 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10AZASTU-AZA |
+| 2026-12-07 02:18 | underdog\_value | Sparta Prague wins — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2804 | +0.0304 | 100 | yes | open | underdog \(4.0x payout\); Sparta Prague consensus 0.280 from 4 books \(Salzburg vs Sparta Prague\) | KXUELGAME-26DEC10RBSSPA-SPA |
+| 2026-12-07 02:18 | underdog\_value | Sturm Graz wins — YES: Kalshi says 12%, we say 13%; placed order at 12¢ | yes | 0.1200 | 0.1337 | +0.0137 | 100 | yes | open | underdog \(8.3x payout\); SK Sturm Graz consensus 0.134 from 4 books \(AZ Alkmaar vs SK Sturm Graz\) | KXUELGAME-26DEC10AZASTU-STU |
+| 2026-12-07 02:18 | underdog\_value | Ararat-Armenia wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1527 | +0.0127 | 100 | yes | open | underdog \(7.1x payout\); FC Ararat-Armenia consensus 0.153 from 4 books \(FC Ararat-Armenia vs NEC Nijmegen\) | KXUELGAME-26DEC10ARANIJ-ARA |
 | 2026-12-07 00:48 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 26%; placed order at 19¢ | yes | 0.1900 | 0.2596 | +0.0669 | 52 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
 | 2026-12-07 00:48 | sharp\_lane | Malaga wins — YES: Kalshi says 16%, we say 18%; placed order at 16¢ | yes | 0.1600 | 0.1774 | +0.0150 | 62 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RVCMCF-MCF |
 | 2026-12-07 00:48 | sharp\_lane | Celta Vigo wins — YES: Kalshi says 20%, we say 23%; placed order at 20¢ | yes | 0.2000 | 0.2257 | +0.0229 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RCCATM-RCC |

@@ -1,1 +1,49 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1473.28
+ scanned=958 signals=0 filled=0 orders_placed=7 settled=0 cash=1473.28
+underdog lane: orders_placed=3 bought_at_ask=0 pulled=0 skipped=[lane_held=2, 
+lane_mapping=2]
+sharp lane: orders_placed=4 bought_at_ask=0 pulled=1 skipped=[sharp_lane_band=2,
+sharp_lane_edge=19, sharp_lane_game=10, sharp_lane_held=4, sharp_lane_resting=9]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1400 │ 0.1527 │ 0.0127 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (7.1x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FC        │
+│            │            │      │        │        │        │      │ Ararat-A… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.153 fr  │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.1200 │ 0.1337 │ 0.0137 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (8.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ SK Sturm  │
+│            │            │      │        │        │        │      │ Graz      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.134     │
+│            │            │      │        │        │        │      │ from 4    │
+│ underdog_… │ KXUELGAME… │ yes  │ 0.2500 │ 0.2804 │ 0.0304 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Sparta    │
+│            │            │      │        │        │        │      │ Prague    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.280     │
+│            │            │      │        │        │        │      │ from 4    │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.2900 │ 0.2959 │ 0.0059 │ 34   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.6800 │ 0.6880 │ 0.0080 │ 14   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ yes  │ 0.5500 │ 0.5580 │ 0.0080 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUELGAME… │ no   │ 0.6200 │ 0.6353 │ 0.0153 │ 16   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
