@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-07 23:48 UTC. Cash **$1405.36** (started $1000.00), realized PnL **$696.94**, fees $86.66, settled 160, wins 58, open positions 25.
+Updated 2026-12-08 00:08 UTC. Cash **$1405.36** (started $1000.00), realized PnL **$696.94**, fees $86.66, settled 160, wins 58, open positions 25.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -59,6 +59,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13NOCAR-CAR — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.3041 | +0.0105 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NOCAR-CAR |
+| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13INDPHI-PHI — NO: Kalshi says 39%, we say 41%; placed order at 39¢ | no | 0.3900 | 0.4067 | +0.0126 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-PHI |
+| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13HOUWAS-WAS — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5802 | +0.0059 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13HOUWAS-WAS |
+| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13DENNYJ-DEN — NO: Kalshi says 39%, we say 40%; placed order at 39¢ | no | 0.3900 | 0.4039 | +0.0097 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13DENNYJ-DEN |
 | 2026-12-07 20:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1539 | +0.0139 | 71 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
 | 2026-12-07 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7585 | +0.0185 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10THUKAA-TIE |
 | 2026-12-07 20:18 | sharp\_lane | Ajax wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4874 | +0.0174 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10STTAJA-AJA |
