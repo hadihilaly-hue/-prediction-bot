@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 00:08 UTC. Cash **$1405.36** (started $1000.00), realized PnL **$696.94**, fees $86.66, settled 160, wins 58, open positions 25.
+Updated 2026-12-08 00:18 UTC. Cash **$1405.36** (started $1000.00), realized PnL **$696.94**, fees $86.66, settled 160, wins 58, open positions 25.
 
 Brier (lower is better): strategy 0.2090 vs market price 0.2108.
 
@@ -59,10 +59,17 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13NOCAR-CAR — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.3041 | +0.0105 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NOCAR-CAR |
-| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13INDPHI-PHI — NO: Kalshi says 39%, we say 41%; placed order at 39¢ | no | 0.3900 | 0.4067 | +0.0126 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-PHI |
-| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13HOUWAS-WAS — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5802 | +0.0059 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13HOUWAS-WAS |
-| 2026-12-08 00:08 | sharp\_lane | KXNFLGAME-26DEC13DENNYJ-DEN — NO: Kalshi says 39%, we say 40%; placed order at 39¢ | no | 0.3900 | 0.4039 | +0.0097 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13DENNYJ-DEN |
+| 2026-12-08 00:18 | sharp\_lane | KXLALIGAGAME-26DEC19OSAVIL-TIE — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2613 | +0.0181 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
+| 2026-12-08 00:18 | sharp\_lane | KXLALIGAGAME-26DEC19BARRSO-BAR — YES: Kalshi says 85%, we say 87%; placed order at 85¢ | yes | 0.8500 | 0.8733 | +0.0211 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19BARRSO-BAR |
+| 2026-12-08 00:18 | sharp\_lane | KXLALIGAGAME-26DEC14ESPRCC-RCC — YES: Kalshi says 33%, we say 34%; placed order at 33¢ | yes | 0.3300 | 0.3411 | +0.0072 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC14ESPRCC-RCC |
+| 2026-12-08 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7794 | +0.0063 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12VILRVC-TIE |
+| 2026-12-08 00:18 | sharp\_lane | Barcelona wins — NO: Kalshi says 14%, we say 15%; placed order at 14¢ | no | 0.1400 | 0.1477 | +0.0056 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC12MCFBAR-BAR |
+| 2026-12-08 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7190 | +0.0054 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12LEVALA-TIE |
+| 2026-12-08 00:18 | underdog\_value | KXLALIGAGAME-26DEC19OSAVIL-TIE — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2628 | +0.0128 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.263 from 3 books \(CA Osasuna vs Villarreal\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
+| 2026-12-08 00:08 | sharp\_lane | Carolina wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.3041 | +0.0105 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NOCAR-CAR |
+| 2026-12-08 00:08 | sharp\_lane | Philadelphia wins — NO: Kalshi says 39%, we say 41%; placed order at 39¢ | no | 0.3900 | 0.4067 | +0.0126 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-PHI |
+| 2026-12-08 00:08 | sharp\_lane | Washington wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5802 | +0.0059 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13HOUWAS-WAS |
+| 2026-12-08 00:08 | sharp\_lane | Denver wins — NO: Kalshi says 39%, we say 40%; placed order at 39¢ | no | 0.3900 | 0.4039 | +0.0097 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13DENNYJ-DEN |
 | 2026-12-07 20:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1539 | +0.0139 | 71 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
 | 2026-12-07 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7585 | +0.0185 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10THUKAA-TIE |
 | 2026-12-07 20:18 | sharp\_lane | Ajax wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4874 | +0.0174 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10STTAJA-AJA |

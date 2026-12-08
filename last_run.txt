@@ -1,25 +1,44 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1405.36
- scanned=1018 signals=0 filled=0 orders_placed=4 settled=0 cash=1405.36
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=4 bought_at_ask=0 pulled=1 skipped=[sharp_lane_edge=7,
-sharp_lane_game=7, sharp_lane_held=4, sharp_lane_resting=2]
+ scanned=1026 signals=0 filled=0 orders_placed=7 settled=0 cash=1405.36
+underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
+sharp lane: orders_placed=6 bought_at_ask=0 pulled=4 
+skipped=[sharp_lane_budget=1, sharp_lane_edge=31, sharp_lane_game=4, 
+sharp_lane_measure_only=22, sharp_lane_resting=6]
 ┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
 ┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXNFLGAME… │ no   │ 0.3900 │ 0.4039 │ 0.0097 │ 25   │ sharp     │
+│ underdog_… │ KXLALIGAG… │ yes  │ 0.2400 │ 0.2628 │ 0.0128 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.2x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.263     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (C  │
+│ sharp_lane │ KXLALIGAG… │ no   │ 0.7100 │ 0.7190 │ 0.0054 │ 14   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNFLGAME… │ no   │ 0.5700 │ 0.5802 │ 0.0059 │ 17   │ sharp     │
+│ sharp_lane │ KXLALIGAG… │ no   │ 0.1400 │ 0.1477 │ 0.0056 │ 71   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ no   │ 0.7700 │ 0.7794 │ 0.0063 │ 12   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNFLGAME… │ no   │ 0.3900 │ 0.4067 │ 0.0126 │ 25   │ sharp     │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.3300 │ 0.3411 │ 0.0072 │ 30   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.8500 │ 0.8733 │ 0.0211 │ 11   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNFLGAME… │ no   │ 0.2900 │ 0.3041 │ 0.0105 │ 34   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.2400 │ 0.2613 │ 0.0181 │ 41   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
 │            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
+│            │            │      │        │        │        │      │ (bid_plu… │
 └────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
