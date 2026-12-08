@@ -70,7 +70,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Jacksonville State` (50 events)
 - `James Madison` (12 events)
 - `Kansas State` (34 events)
-- `Kennesaw State` (30 events)
+- `Kennesaw State` (31 events)
 - `LASK Linz` (72 events)
 - `Le Havre AC` (43 events)
 - `Leeds United FC` (135 events)
@@ -287,6 +287,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC05INDUCLA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-12-01T20:47 |
+| `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 1 | 2026-12-08T02:17 |
 | `KXNCAAFGAME-26NOV27APPUSA` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV27FLAFSU` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV27MSSTMISS` | no_market | 1 | 2026-11-27T01:17 |
