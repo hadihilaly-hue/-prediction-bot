@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 06:18 UTC. Cash **$1369.30** (started $1000.00), realized PnL **$700.53**, fees $87.08, settled 161, wins 59, open positions 29.
+Updated 2026-12-08 06:48 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
 
 Brier (lower is better): strategy 0.2088 vs market price 0.2106.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 6, wins 0, realized PnL $-51.16, Brier 0.0235 vs market 0.0182
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 3, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
+- `KXNCAAFGAME`: open 4, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
 - `KXNFLGAME`: open 3, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 6, settled 3, wins 0, realized PnL $-32.04, Brier 0.0280 vs market 0.0203
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 10, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (29)
+## Open positions (30)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@ Per league (Kalshi series):
 | Real Madrid wins | Real Madrid vs Osasuna \(Dec 13\) | 11 | $9.60 | 88% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | Barcelona wins | Barcelona vs Real Sociedad \(Dec 19\) | 11 | $9.38 | 87% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
 | Army wins | Navy vs Army \(Dec 12\) | 21 | $9.97 | 49% | `KXNCAAFGAME-26DEC12NAVYARMY-ARMY` |
+| North Texas wins | North Texas vs Buffalo \(Dec 15\) | 12 | $9.40 | 80% | `KXNCAAFGAME-26DEC15UNTBUFF-UNT` |
 | Delaware does NOT win | Delaware vs Miami \(OH\) \(Dec 22\) | 18 | $9.62 | 54% | `KXNCAAFGAME-26DEC22DELMOH-DEL` |
 | Georgia Southern wins | Toledo vs Georgia Southern \(Dec 22\) | 14 | $10.00 | 72% | `KXNCAAFGAME-26DEC22TOLGASO-GASO` |
 | Green Bay does NOT win | Buffalo vs Green Bay \(Dec 13\) | 17 | $9.77 | 58% | `KXNFLGAME-26DEC13BUFGB-GB` |
@@ -79,7 +80,7 @@ Per league (Kalshi series):
 | 2026-12-08 04:49 | sharp\_lane | Texas St. wins — YES: Kalshi says 74%, we say 76%; placed order at 74¢ | yes | 0.7400 | 0.7607 | +0.0173 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21WMUTXST-TXST |
 | 2026-12-08 04:49 | sharp\_lane | Tennessee wins — NO: Kalshi says 34%, we say 35%; placed order at 34¢ | no | 0.3400 | 0.3494 | +0.0055 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC19IOWATENN-TENN |
 | 2026-12-08 04:49 | sharp\_lane | Cincinnati wins — NO: Kalshi says 81%, we say 82%; placed order at 81¢ | no | 0.8100 | 0.8238 | +0.0111 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-CIN |
-| 2026-12-08 04:49 | sharp\_lane | North Texas wins — YES: Kalshi says 78%, we say 80%; placed order at 78¢ | yes | 0.7800 | 0.7978 | +0.0148 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC15UNTBUFF-UNT |
+| 2026-12-08 04:49 | sharp\_lane | North Texas wins — YES: Kalshi says 78%, we say 80%; bought at 78¢ | yes | 0.7800 | 0.7978 | +0.0148 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC15UNTBUFF-UNT |
 | 2026-12-08 04:18 | sharp\_lane | Leipzig wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4356 | +0.0113 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-RBL |
 | 2026-12-08 04:18 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 78%, we say 79%; placed order at 78¢ | yes | 0.7800 | 0.7943 | +0.0113 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC18BMUSVW-BMU |
 | 2026-12-08 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1781 | +0.0056 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13TSGBMU-TIE |
