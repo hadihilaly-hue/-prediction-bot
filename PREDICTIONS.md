@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 12:18 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
+Updated 2026-12-08 12:48 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
 
 Brier (lower is better): strategy 0.2088 vs market price 0.2106.
 
@@ -65,7 +65,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-08 12:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 69%, we say 71%; placed order at 69¢ | no | 0.6900 | 0.7070 | +0.0133 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13LARSF-LAR |
-| 2026-12-08 12:18 | sharp\_lane | KXNFLGAME-26DEC13ATLCLE-CLE — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3242 | +0.0104 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13ATLCLE-CLE |
+| 2026-12-08 12:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3242 | +0.0104 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13ATLCLE-CLE |
 | 2026-12-08 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2532 | +0.0132 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10FCCLUG-TIE |
 | 2026-12-08 10:18 | sharp\_lane | Brighton wins — NO: Kalshi says 35%, we say 36%; placed order at 35¢ | no | 0.3500 | 0.3605 | +0.0105 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10BRIASM-BRI |
 | 2026-12-08 10:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.4004 | +0.0204 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10ALMCSU-CSU |
