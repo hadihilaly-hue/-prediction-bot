@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 08:19 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
+Updated 2026-12-08 08:48 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
 
 Brier (lower is better): strategy 0.2088 vs market price 0.2106.
 
@@ -65,7 +65,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-08 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7696 | +0.0096 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RENDIN-TIE |
-| 2026-12-08 08:18 | sharp\_lane | KXUELGAME-26DEC10RBSSPA-RBS — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4866 | +0.0066 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RBSSPA-RBS |
+| 2026-12-08 08:18 | sharp\_lane | Salzburg wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4866 | +0.0066 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RBSSPA-RBS |
 | 2026-12-08 08:18 | sharp\_lane | Lyon wins — NO: Kalshi says 56%, we say 57%; placed order at 56¢ | no | 0.5600 | 0.5657 | +0.0057 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10OLUSG-OL |
 | 2026-12-08 08:18 | sharp\_lane | Levski Sofia wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5645 | +0.0145 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10LEVLSK-LEV |
 | 2026-12-08 08:18 | sharp\_lane | Alkmaar wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2959 | +0.0059 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10AZASTU-AZA |
