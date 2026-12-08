@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 09:48 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
+Updated 2026-12-08 10:18 UTC. Cash **$1359.90** (started $1000.00), realized PnL **$700.53**, fees $87.12, settled 161, wins 59, open positions 30.
 
 Brier (lower is better): strategy 0.2088 vs market price 0.2106.
 
@@ -64,6 +64,17 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2532 | +0.0132 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10FCCLUG-TIE |
+| 2026-12-08 10:18 | sharp\_lane | Brighton wins — NO: Kalshi says 35%, we say 36%; placed order at 35¢ | no | 0.3500 | 0.3605 | +0.0105 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10BRIASM-BRI |
+| 2026-12-08 10:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.4004 | +0.0204 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10ALMCSU-CSU |
+| 2026-12-08 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2406 | +0.0106 | 43 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10AGFTWE-TIE |
+| 2026-12-08 10:18 | underdog\_value | Jablonec wins — YES: Kalshi says 15%, we say 17%; placed order at 15¢ | yes | 0.1500 | 0.1674 | +0.0174 | 100 | yes | open | underdog \(6.7x payout\); FK Jablonec consensus 0.167 from 4 books \(Trabzonspor vs FK Jablonec\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
+| 2026-12-08 10:18 | underdog\_value | Panathinaikos wins — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2235 | +0.0135 | 100 | yes | open | underdog \(4.8x payout\); Panathinaikos FC consensus 0.224 from 4 books \(SC Freiburg vs Panathinaikos FC\) | KXUECLGAME-26DEC10SCFPAN-PAN |
+| 2026-12-08 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2241 | +0.0141 | 100 | yes | open | underdog \(4.8x payout\); Draw consensus 0.224 from 4 books \(Riga FC vs Atalanta BC\) | KXUECLGAME-26DEC10RFCATA-TIE |
+| 2026-12-08 10:18 | underdog\_value | Lincoln Red Imps wins — YES: Kalshi says 11%, we say 13%; placed order at 11¢ | yes | 0.1100 | 0.1338 | +0.0238 | 100 | yes | open | underdog \(9.1x payout\); Lincoln Red Imps FC consensus 0.134 from 4 books \(Lincoln Red Imps FC vs FC Midtjylland\) | KXUECLGAME-26DEC10LINFCM-LIN |
+| 2026-12-08 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2560 | +0.0160 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.256 from 4 books \(FC Copenhagen vs FC Lugano\) | KXUECLGAME-26DEC10FCCLUG-TIE |
+| 2026-12-08 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2124 | +0.0124 | 100 | yes | open | underdog \(5.0x payout\); Draw consensus 0.212 from 4 books \(Brighton and Hove Albion vs AS Monaco\) | KXUECLGAME-26DEC10BRIASM-TIE |
+| 2026-12-08 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2466 | +0.0166 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.247 from 4 books \(AGF Aarhus vs FC Twente Enschede\) | KXUECLGAME-26DEC10AGFTWE-TIE |
 | 2026-12-08 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7696 | +0.0096 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RENDIN-TIE |
 | 2026-12-08 08:18 | sharp\_lane | Salzburg wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4866 | +0.0066 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10RBSSPA-RBS |
 | 2026-12-08 08:18 | sharp\_lane | Lyon wins — NO: Kalshi says 56%, we say 57%; placed order at 56¢ | no | 0.5600 | 0.5657 | +0.0057 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10OLUSG-OL |
