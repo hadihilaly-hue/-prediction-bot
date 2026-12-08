@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 17:18 UTC. Cash **$1330.53** (started $1000.00), realized PnL **$700.53**, fees $87.40, settled 161, wins 59, open positions 33.
+Updated 2026-12-08 17:29 UTC. Cash **$1330.53** (started $1000.00), realized PnL **$700.53**, fees $87.40, settled 161, wins 59, open positions 33.
 
 Brier (lower is better): strategy 0.2088 vs market price 0.2106.
 
@@ -67,6 +67,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 17:28 | sharp\_lane | Villarreal wins — NO: Kalshi says 17%, we say 18%; placed order at 17¢ | no | 0.1700 | 0.1811 | +0.0086 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC08VILSBH-VIL |
+| 2026-12-08 17:28 | sharp\_lane | KXUCLGAME-26DEC08NAPBRU-NAP — NO: Kalshi says 47%, we say 49%; placed order at 47¢ | no | 0.4700 | 0.4881 | +0.0137 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08NAPBRU-NAP |
+| 2026-12-08 17:28 | sharp\_lane | Manchester City wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.2995 | +0.0059 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08BARMCI-MCI |
+| 2026-12-08 17:28 | sharp\_lane | Galatasaray wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6619 | +0.0079 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC08AEKGAL-GAL |
 | 2026-12-08 16:18 | sharp\_lane | Lille wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2600 | +0.0067 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09VFBLIL-LIL |
 | 2026-12-08 16:18 | sharp\_lane | Slovan Bratislava wins — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1811 | +0.0086 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUCLGAME-26DEC09SLOSHA-SLO |
 | 2026-12-08 16:18 | sharp\_lane | Bodoe/Glimt wins — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6545 | +0.0105 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXUCLGAME-26DEC09RCLBOG-BOG |
