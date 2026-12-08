@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1427.90 │
-│ open positions       │      29 │
-│ open cost            │  313.87 │
+│ cash                 │ 1417.91 │
+│ open positions       │      30 │
+│ open cost            │  323.86 │
 │ settled fills        │     168 │
 │ wins                 │      61 │
 │ realized pnl         │  741.77 │
-│ fees paid            │   87.70 │
+│ fees paid            │   87.80 │
 │ brier (strategy)     │  0.2106 │
 │ brier (market price) │  0.2127 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      38 │   21 │         1.76 │  4.88 │ 0.1657 │       0.1656 │
+│ sharp_lane   │      38 │   21 │         1.76 │  4.98 │ 0.1657 │       0.1656 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      61 │   17 │       580.09 │ 37.28 │ 0.2289 │       0.2331 │
@@ -35,7 +35,7 @@
 │ KXNCAAFGAME   │    6 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
 │ KXNFLGAME     │    4 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
-│ KXUCLGAME     │    2 │      10 │    2 │         9.20 │ 0.1728 │       0.1773 │
+│ KXUCLGAME     │    3 │      10 │    2 │         9.20 │ 0.1728 │       0.1773 │
 │ KXUECLGAME    │    2 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
 │ KXUELGAME     │   10 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
@@ -90,6 +90,9 @@
 │ Detroit wins │ Tennessee vs │ yes  │ 12    │ 9.76  │ 0.827    │ KXNFLGAME-2… │
 │              │ Detroit (Dec │      │       │       │          │              │
 │              │ 13)          │      │       │       │          │              │
+│ Arsenal wins │ Arsenal vs   │ yes  │ 23    │ 9.99  │ 0.443    │ KXUCLGAME-2… │
+│              │ Real Madrid  │      │       │       │          │              │
+│              │ (Dec 9)      │      │       │       │          │              │
 │ Tie is the   │ Dortmund vs  │ yes  │ 41    │ 9.98  │ 0.251    │ KXUCLGAME-2… │
 │ result       │ Inter (Dec   │      │       │       │          │              │
 │              │ 9)           │      │       │       │          │              │
