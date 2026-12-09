@@ -1358,14 +1358,14 @@ def render_dashboard(ledger: Ledger, settings: Settings | None = None) -> str:
     # A closing </script> inside market text must not terminate the data block.
     payload = payload.replace("</", "<\\/")
     return (
-        _front_page(_TEMPLATE, ledger)
+        _front_page(_TEMPLATE, ledger, settings)
         .replace("__FAKE_BOOKS__", _fake_books_html(ledger))
         .replace("__DATA__", payload)
         .replace("__TITLE__", html.escape("Paper-trading dashboard"))
     )
 
 
-def _front_page(template: str, ledger: Ledger) -> str:
+def _front_page(template: str, ledger: Ledger, settings: Settings | None = None) -> str:
     """The plain-words front page (front_page.py) above the diagnosing details."""
     from prediction_bot import front_page as fp
 
@@ -1375,7 +1375,7 @@ def _front_page(template: str, ledger: Ledger) -> str:
         .replace("__FRONT_JS__", fp.FRONT_JS)
         .replace("__LAST_RUN__", fp.last_run_html(ledger.conn, now))
         .replace("__FRONT_TOP__", fp.front_top(ledger.conn, ledger.starting_cash, now))
-        .replace("__FRONT_REST__", fp.front_rest(ledger.conn))
+        .replace("__FRONT_REST__", fp.front_rest(ledger.conn, settings or Settings()))
     )
 
 

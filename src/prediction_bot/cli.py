@@ -422,6 +422,10 @@ def paper(
     s = _settings()
     client = _client(s)
     ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
+    # Label this run and every row it writes with the betting settings it runs under.
+    from prediction_bot import settings_versions
+
+    settings_versions.record(ledger.conn, s)
     odds = _odds_client(s)
     unknown = set(strategy) - set(STRATEGIES)
     if unknown:
@@ -1078,12 +1082,22 @@ def clv_report_command(
     by_source: bool = typer.Option(
         False, "--by-source", help="Also break each cohort down by why the odds pull ran"
     ),
+    settings_version: str = typer.Option(
+        "all", "--settings-version", help="Only rows of this settings version: <id>|current|all"
+    ),
 ) -> None:
     """CLV evidence by cohort: n, mean, sd, se, 95% CI, share beating the close, verdict."""
+    from prediction_bot import settings_versions
+
     s = _settings()
     ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
     data = clv_report(
-        ledger.conn, since=since, by_source=by_source if isinstance(by_source, bool) else False
+        ledger.conn,
+        since=since,
+        by_source=by_source if isinstance(by_source, bool) else False,
+        settings_version=settings_versions.resolve(
+            ledger.conn, settings_version if isinstance(settings_version, str) else "all", s
+        ),
     )
     if as_json:
         typer.echo(json.dumps(data, indent=2))
@@ -1836,13 +1850,20 @@ def paths_sync_command(
 @app.command("traders")
 def traders_command(
     as_json: bool = typer.Option(False, "--json", help="Print the scoreboard as JSON"),
+    settings_version: str = typer.Option(
+        "all", "--settings-version", help="Only bets of this settings version: <id>|current|all"
+    ),
 ) -> None:
     """The two traders (Underdog under 27c, Edge 27c and up) by league and league group."""
+    from prediction_bot import settings_versions
     from prediction_bot.traders import format_traders, scoreboard
 
     s = _settings()
     ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
-    board = scoreboard(ledger.conn)
+    wanted = settings_version if isinstance(settings_version, str) else "all"
+    board = scoreboard(
+        ledger.conn, settings_version=settings_versions.resolve(ledger.conn, wanted, s)
+    )
     typer.echo(json.dumps(board, indent=2) if as_json else format_traders(board))
 
 
