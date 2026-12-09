@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1328.12 │
-│ open positions       │      39 │
-│ open cost            │  413.65 │
+│ cash                 │ 1318.46 │
+│ open positions       │      40 │
+│ open cost            │  423.31 │
 │ settled fills        │     168 │
 │ wins                 │      61 │
 │ realized pnl         │  741.77 │
@@ -37,7 +37,7 @@
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │      10 │    2 │         9.20 │ 0.1728 │       0.1773 │
 │ KXUECLGAME    │    4 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
-│ KXUELGAME     │   10 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
+│ KXUELGAME     │   11 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -154,6 +154,10 @@
 │              │ (Dec 10)     │      │       │       │          │              │
 │ Marseille    │ Marseille vs │ yes  │ 26    │ 9.88  │ 0.396    │ KXUELGAME-2… │
 │ wins         │ Celta Vigo   │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
+│ Union        │ Lyon vs      │ no   │ 14    │ 9.66  │ 0.698    │ KXUELGAME-2… │
+│ Gilloise     │ Union        │      │       │       │          │              │
+│ does NOT win │ Gilloise     │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
 │ Omonia       │ Omonia       │ no   │ 14    │ 9.52  │ 0.688    │ KXUELGAME-2… │
 │ Nicosia does │ Nicosia vs   │      │       │       │          │              │
