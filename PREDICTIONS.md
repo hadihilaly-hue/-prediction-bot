@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-09 16:18 UTC. Cash **$1279.21** (started $1000.00), realized PnL **$741.77**, fees $89.29, settled 168, wins 61, open positions 44.
+Updated 2026-12-09 16:48 UTC. Cash **$1279.21** (started $1000.00), realized PnL **$741.77**, fees $89.29, settled 168, wins 61, open positions 44.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2127.
 
@@ -79,7 +79,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-09 16:18 | sharp\_lane | Stade Rennais wins — YES: Kalshi says 54%, we say 55%; placed order at 54¢ | yes | 0.5400 | 0.5545 | +0.0145 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RENDIN-REN |
-| 2026-12-09 16:18 | sharp\_lane | KXUELGAME-26DEC10RBSSPA-TIE — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7647 | +0.0147 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RBSSPA-TIE |
+| 2026-12-09 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7647 | +0.0147 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RBSSPA-TIE |
 | 2026-12-09 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7565 | +0.0065 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10LEVLSK-TIE |
 | 2026-12-09 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7605 | +0.0105 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10ACMSUN-TIE |
 | 2026-12-09 16:18 | underdog\_value | Ararat-Armenia wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1504 | +0.0104 | 100 | yes | open | underdog \(7.1x payout\); FC Ararat-Armenia consensus 0.150 from 4 books \(FC Ararat-Armenia vs NEC Nijmegen\) | KXUELGAME-26DEC10ARANIJ-ARA |
