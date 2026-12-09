@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-09 12:19 UTC. Cash **$1308.58** (started $1000.00), realized PnL **$741.77**, fees $89.02, settled 168, wins 61, open positions 41.
+Updated 2026-12-09 12:48 UTC. Cash **$1308.58** (started $1000.00), realized PnL **$741.77**, fees $89.02, settled 168, wins 61, open positions 41.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2127.
 
@@ -75,8 +75,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 12:18 | sharp\_lane | KXNFLGAME-26DEC13LARSF-SF — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2993 | +0.0057 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13LARSF-SF |
-| 2026-12-09 12:18 | sharp\_lane | KXNFLGAME-26DEC13INDPHI-IND — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-IND |
+| 2026-12-09 12:18 | sharp\_lane | San Francisco wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2993 | +0.0057 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13LARSF-SF |
+| 2026-12-09 12:18 | sharp\_lane | Indianapolis wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-IND |
 | 2026-12-09 08:18 | sharp\_lane | Brighton wins — YES: Kalshi says 69%, we say 71%; placed order at 69¢ | yes | 0.6900 | 0.7076 | +0.0139 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC20BRIIPS-BRI |
 | 2026-12-09 08:18 | sharp\_lane | Manchester United wins — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8613 | +0.0091 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20ARSMUN-MUN |
 | 2026-12-09 08:18 | sharp\_lane | Manchester City wins — YES: Kalshi says 82%, we say 83%; placed order at 82¢ | yes | 0.8200 | 0.8300 | +0.0074 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19MCIHUL-MCI |
