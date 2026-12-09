@@ -29,8 +29,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Charlotte` (4 events)
 - `Chelsea FC` (107 events)
 - `Chicago Fire FC` (2 events)
-- `Club Atlético de Madrid` (127 events)
-- `Club Brugge KV` (71 events)
+- `Club Atlético de Madrid` (120 events)
+- `Club Brugge KV` (64 events)
 - `Coastal Carolina` (6 events)
 - `Colorado State` (20 events)
 - `Columbus Crew` (3 events)
@@ -42,14 +42,14 @@ them as `polymarket_names` in `teams.json` once checked.
 - `East Carolina` (5 events)
 - `Everton FC` (117 events)
 - `FC Augsburg` (35 events)
-- `FC Barcelona` (122 events)
-- `FC Bayern München` (86 events)
-- `FC Internazionale Milano` (88 events)
+- `FC Barcelona` (115 events)
+- `FC Bayern München` (79 events)
+- `FC Internazionale Milano` (81 events)
 - `FC Lorient` (27 events)
 - `FC Porto` (81 events)
 - `FK Bodø/Glimt` (81 events)
-- `FK Shakhtar Donetsk` (88 events)
-- `Fenerbahçe SK` (88 events)
+- `FK Shakhtar Donetsk` (81 events)
+- `Fenerbahçe SK` (81 events)
 - `Feyenoord Rotterdam` (64 events)
 - `Florida International` (6 events)
 - `Florida State` (4 events)
@@ -77,13 +77,13 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Lehigh` (4 events)
 - `Levante UD` (32 events)
 - `Liberty` (6 events)
-- `Lille OSC` (105 events)
-- `Liverpool FC` (213 events)
+- `Lille OSC` (98 events)
+- `Liverpool FC` (206 events)
 - `Louisiana` (28 events)
 - `Louisiana-Monroe` (25 events)
 - `Louisville` (4 events)
 - `Manchester City FC` (174 events)
-- `Manchester United FC` (179 events)
+- `Manchester United FC` (172 events)
 - `Marshall` (5 events)
 - `Maryland` (5 events)
 - `Memphis` (1 events)
@@ -107,7 +107,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Olympique de Marseille` (12 events)
 - `Oregon State` (16 events)
 - `PSV` (81 events)
-- `Paris Saint-Germain FC` (79 events)
+- `Paris Saint-Germain FC` (72 events)
 - `Penn State` (25 events)
 - `Purdue` (6 events)
 - `RC Celta de Vigo` (27 events)
@@ -121,7 +121,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Racing Club` (26 events)
 - `Real Sociedad de Fútbol` (48 events)
 - `SC Paderborn 07` (15 events)
-- `SK Slavia Praha` (71 events)
+- `SK Slavia Praha` (64 events)
 - `SSC Napoli` (64 events)
 - `SV 07 Elversberg` (19 events)
 - `SV Werder Bremen` (30 events)
@@ -147,7 +147,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `UTEP` (5 events)
 - `Utah State` (19 events)
 - `Valencia CF` (35 events)
-- `Villarreal CF` (118 events)
+- `Villarreal CF` (111 events)
 - `Wake Forest` (5 events)
 - `Washington State` (22 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
@@ -416,10 +416,3 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXUCLGAME-26DEC09RCLBOG` | no_market | 9 | 2026-12-09T00:17 |
 | `KXUCLGAME-26DEC09SLOSHA` | no_market | 9 | 2026-12-09T00:17 |
 | `KXUCLGAME-26DEC09VFBLIL` | no_market | 9 | 2026-12-09T00:17 |
-| `KXUCLGAME-26NOV25ATMVIK` | no_market | 1 | 2026-11-25T17:57 |
-| `KXUCLGAME-26NOV25BRULFC` | no_market | 1 | 2026-11-25T17:57 |
-| `KXUCLGAME-26NOV25INTVFB` | no_market | 1 | 2026-11-25T17:57 |
-| `KXUCLGAME-26NOV25LILBMU` | no_market | 1 | 2026-11-25T17:57 |
-| `KXUCLGAME-26NOV25PSGROM` | no_market | 1 | 2026-11-25T17:57 |
-| `KXUCLGAME-26NOV25SHAFEN` | no_market | 1 | 2026-11-25T17:57 |
-| `KXUCLGAME-26NOV25SPOMUN` | no_market | 1 | 2026-11-25T17:57 |
