@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-09 02:19 UTC. Cash **$1358.59** (started $1000.00), realized PnL **$741.77**, fees $88.23, settled 168, wins 61, open positions 36.
+Updated 2026-12-09 02:48 UTC. Cash **$1348.64** (started $1000.00), realized PnL **$741.77**, fees $88.34, settled 168, wins 61, open positions 37.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2127.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 6, wins 0, realized PnL $-51.16, Brier 0.0235 vs market 0.0182
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 10, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
+- `KXNCAAFGAME`: open 11, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
 - `KXNFLGAME`: open 4, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 4, settled 10, wins 2, realized PnL $9.20, Brier 0.1728 vs market 0.1773
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 10, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (36)
+## Open positions (37)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@ Per league (Kalshi series):
 | Pittsburgh wins | James Madison vs Pittsburgh \(Dec 26\) | 23 | $9.76 | 44% | `KXNCAAFGAME-26DEC26JMUPITT-PITT` |
 | UCF wins | Minnesota vs UCF \(Dec 26\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-UCF` |
 | Louisville wins | Louisville vs Auburn \(Dec 30\) | 35 | $9.93 | 30% | `KXNCAAFGAME-26DEC30LOUAUB-LOU` |
+| Florida does NOT win | Florida vs Nebraska \(Dec 31\) | 24 | $9.95 | 42% | `KXNCAAFGAME-26DEC31FLANEB-FLA` |
 | Green Bay does NOT win | Buffalo vs Green Bay \(Dec 13\) | 17 | $9.77 | 58% | `KXNFLGAME-26DEC13BUFGB-GB` |
 | Washington does NOT win | Houston vs Washington \(Dec 13\) | 17 | $9.77 | 58% | `KXNFLGAME-26DEC13HOUWAS-WAS` |
 | Los Angeles C does NOT win | Los Angeles C vs Las Vegas \(Dec 13\) | 15 | $9.67 | 65% | `KXNFLGAME-26DEC13LACLV-LAC` |
@@ -74,7 +75,7 @@ Per league (Kalshi series):
 | 2026-12-09 00:48 | sharp\_lane | Louisiana Tech wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5658 | +0.0115 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02MEMLT-LT |
 | 2026-12-09 00:48 | sharp\_lane | Iowa St. wins — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3118 | +0.0082 | 33 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-ISU |
 | 2026-12-09 00:48 | sharp\_lane | USC wins — YES: Kalshi says 49%, we say 51%; placed order at 49¢ | yes | 0.4900 | 0.5053 | +0.0109 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31USCMISS-USC |
-| 2026-12-09 00:48 | sharp\_lane | Florida wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4197 | +0.0054 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31FLANEB-FLA |
+| 2026-12-09 00:48 | sharp\_lane | Florida wins — NO: Kalshi says 41%, we say 42%; bought at 41¢ | no | 0.4100 | 0.4197 | +0.0054 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31FLANEB-FLA |
 | 2026-12-09 00:48 | sharp\_lane | Baylor wins — YES: Kalshi says 43%, we say 44%; placed order at 43¢ | yes | 0.4300 | 0.4436 | +0.0093 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31BAYMIZZ-BAY |
 | 2026-12-09 00:48 | sharp\_lane | Houston wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6332 | +0.0190 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC29HOUORE-HOU |
 | 2026-12-09 00:48 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 42%, we say 44%; bought at 42¢ | yes | 0.4200 | 0.4371 | +0.0129 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC26JMUPITT-PITT |
