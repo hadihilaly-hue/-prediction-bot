@@ -316,11 +316,10 @@ def front_rest(conn: sqlite3.Connection) -> str:
         "since": SINCE.isoformat(),
         "underdog_below": float(UNDERDOG_BELOW),
     }
-    meta_json = json.dumps(meta, separators=(",", ":")).replace("</", "<\\/")
+    meta_attr = html.escape(json.dumps(meta, separators=(",", ":")), quote=True)
     more = (
-        '<details class="more" id="showall"><summary>Show all ('
-        f'{len(done)})</summary><div class="frs" id="showallrows"></div>'
-        f'<script type="application/json" id="showallmeta">{meta_json}</script></details>'
+        f'<details class="more" id="showall" data-meta="{meta_attr}"><summary>Show all ('
+        f'{len(done)})</summary><div class="frs" id="showallrows"></div></details>'
         if len(done) > LAST_RESULTS
         else ""
     )
@@ -430,7 +429,7 @@ FRONT_JS = """
   if (all) all.addEventListener('toggle', function () {
     var box = document.getElementById('showallrows');
     if (!all.open || box.childElementCount) return;
-    var meta = JSON.parse(document.getElementById('showallmeta').textContent);
+    var meta = JSON.parse(all.getAttribute('data-meta'));
     var data = JSON.parse(document.getElementById('data').textContent);
     var esc = function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
     var money = function (v) { return (v < 0 ? '-' : '+') + '$' + Math.abs(v).toFixed(2); };

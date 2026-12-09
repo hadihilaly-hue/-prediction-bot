@@ -2154,8 +2154,8 @@ __FRONT_CSS__
   table('v5reject', 'Gate rejections (the blocks table) in the last 7 days, all strategies, by UTC day.', ['Reason', 'Code', '#7 days'].concat(rejDays.map(d => '#' + d.slice(5))), rejRows.map(([reason, total, byDay]) => [blockLabel(reason), {v: reason, cls: 'why'}, String(total)].concat(rejDays.map(d => String(byDay[d] || 0)))), 'No rejections in the last 7 days.');
   renderVerdicts();
 })();
+__FRONT_JS__
 </script>
-<script>__FRONT_JS__</script>
 </body>
 </html>
 """
