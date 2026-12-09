@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-08 23:48 UTC. Cash **$1417.91** (started $1000.00), realized PnL **$741.77**, fees $87.80, settled 168, wins 61, open positions 30.
+Updated 2026-12-09 00:19 UTC. Cash **$1417.91** (started $1000.00), realized PnL **$741.77**, fees $87.80, settled 168, wins 61, open positions 30.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2127.
 
@@ -64,6 +64,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 00:19 | sharp\_lane | KXNFLGAME-26DEC14PITJAC-JAC — NO: Kalshi says 26%, we say 28%; placed order at 26¢ | no | 0.2600 | 0.2790 | +0.0156 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC14PITJAC-JAC |
+| 2026-12-09 00:19 | sharp\_lane | Tampa Bay wins — NO: Kalshi says 54%, we say 56%; placed order at 54¢ | no | 0.5400 | 0.5601 | +0.0157 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13TBBAL-TB |
+| 2026-12-09 00:19 | sharp\_lane | KXNFLGAME-26DEC13NYGSEA-NYG — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7564 | +0.0130 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NYGSEA-NYG |
+| 2026-12-09 00:19 | sharp\_lane | Carolina wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.3041 | +0.0105 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NOCAR-CAR |
+| 2026-12-09 00:19 | sharp\_lane | KXNFLGAME-26DEC13DENNYJ-NYJ — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13DENNYJ-NYJ |
 | 2026-12-08 22:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2540 | +0.0140 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10RSCTSG-TIE |
 | 2026-12-08 22:18 | sharp\_lane | Union Gilloise wins — NO: Kalshi says 69%, we say 70%; placed order at 69¢ | no | 0.6900 | 0.6982 | +0.0082 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10OLUSG-USG |
 | 2026-12-08 22:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7798 | +0.0098 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10JAGCRY-TIE |
