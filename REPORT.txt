@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1348.64 │
-│ open positions       │      37 │
-│ open cost            │  393.13 │
+│ cash                 │ 1338.10 │
+│ open positions       │      38 │
+│ open cost            │  403.67 │
 │ settled fills        │     168 │
 │ wins                 │      61 │
 │ realized pnl         │  741.77 │
-│ fees paid            │   88.34 │
+│ fees paid            │   88.94 │
 │ brier (strategy)     │  0.2106 │
 │ brier (market price) │  0.2127 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      38 │   21 │         1.76 │  5.52 │ 0.1657 │       0.1656 │
+│ sharp_lane   │      38 │   21 │         1.76 │  6.12 │ 0.1657 │       0.1656 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      61 │   17 │       580.09 │ 37.28 │ 0.2289 │       0.2331 │
@@ -36,7 +36,7 @@
 │ KXNFLGAME     │    4 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │      10 │    2 │         9.20 │ 0.1728 │       0.1773 │
-│ KXUECLGAME    │    3 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
+│ KXUECLGAME    │    4 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
 │ KXUELGAME     │   10 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
@@ -128,6 +128,9 @@
 │ result       │ Crvena       │      │       │       │          │              │
 │              │ Zvezda (Dec  │      │       │       │          │              │
 │              │ 10)          │      │       │       │          │              │
+│ Jablonec     │ Trabzonspor  │ yes  │ 71    │ 10.54 │ 0.157    │ KXUECLGAME-… │
+│ wins         │ vs Jablonec  │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
 │ SL Benfica   │ SL Benfica   │ no   │ 100   │ 14.00 │ 0.167    │ KXUELGAME-2… │
 │ does NOT win │ vs OFI Crete │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │

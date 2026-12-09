@@ -53,7 +53,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Feyenoord Rotterdam` (64 events)
 - `Florida International` (6 events)
 - `Florida State` (4 events)
-- `Fresno State` (16 events)
+- `Fresno State` (17 events)
 - `Fulham FC` (76 events)
 - `Galatasaray SK` (64 events)
 - `Georgia Southern` (4 events)
@@ -286,6 +286,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-12-01T20:47 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 2 | 2026-12-09T00:17 |
+| `KXNCAAFGAME-26DEC16USAFRES` | no_market | 1 | 2026-12-09T04:17 |
 | `KXNCAAFGAME-26NOV27APPUSA` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV27FLAFSU` | no_market | 1 | 2026-11-27T01:17 |
 | `KXNCAAFGAME-26NOV27MSSTMISS` | no_market | 1 | 2026-11-27T01:17 |
