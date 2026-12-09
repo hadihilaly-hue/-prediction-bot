@@ -237,6 +237,7 @@ jobs:
           # Compact in-game / pre-game price paths of settled games (capped calls).
           pbot paths-sync || echo "::warning::pbot paths-sync failed"
           pbot report | tee ledger/REPORT.txt || echo "::warning::pbot report failed"
+          pbot traders || true
           pbot predictions --limit 0 --markdown ledger/PREDICTIONS.md >/dev/null \
             || echo "::warning::pbot predictions failed"
           pbot dashboard --out ledger/index.html >/dev/null \

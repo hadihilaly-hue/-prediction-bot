@@ -1358,9 +1358,24 @@ def render_dashboard(ledger: Ledger, settings: Settings | None = None) -> str:
     # A closing </script> inside market text must not terminate the data block.
     payload = payload.replace("</", "<\\/")
     return (
-        _TEMPLATE.replace("__FAKE_BOOKS__", _fake_books_html(ledger))
+        _front_page(_TEMPLATE, ledger)
+        .replace("__FAKE_BOOKS__", _fake_books_html(ledger))
         .replace("__DATA__", payload)
         .replace("__TITLE__", html.escape("Paper-trading dashboard"))
+    )
+
+
+def _front_page(template: str, ledger: Ledger) -> str:
+    """The plain-words front page (front_page.py) above the diagnosing details."""
+    from prediction_bot import front_page as fp
+
+    now = datetime.now(timezone.utc)
+    return (
+        template.replace("__FRONT_CSS__", fp.FRONT_CSS)
+        .replace("__FRONT_JS__", fp.FRONT_JS)
+        .replace("__LAST_RUN__", fp.last_run_html(ledger.conn, now))
+        .replace("__FRONT_TOP__", fp.front_top(ledger.conn, ledger.starting_cash, now))
+        .replace("__FRONT_REST__", fp.front_rest(ledger.conn))
     )
 
 
@@ -1452,14 +1467,26 @@ _TEMPLATE = """<!doctype html>
   .filter { width:100%; max-width:360px; padding:8px 12px; border:1px solid var(--line);
             border-radius:8px; font:inherit; margin-bottom:10px; }
   footer { text-align:center; color:var(--muted); font-size:12px; padding:0 0 30px; }
+__FRONT_CSS__
 </style>
 </head>
 <body>
 <header>
+  __LAST_RUN__
   <h1>Kalshi bot <span class="badge">paper money only</span></h1>
   <div class="sub">No real orders are ever placed. <span id="generated"></span></div>
 </header>
 <main>
+  __FRONT_TOP__
+  <section class="block">
+    <h2>Account value over time</h2>
+    <p class="hint">Cash plus what open bets cost. The dashed line is the starting balance.</p>
+    <svg id="equity"></svg>
+    <p class="hint" id="last-run"></p>
+  </section>
+  __FRONT_REST__
+  <details class="diagnose" id="diagnose">
+  <summary>Details for diagnosing the bot</summary>
   <section class="block">
     <h2>Right now</h2>
     <p class="story" id="story"></p>
@@ -1515,12 +1542,6 @@ _TEMPLATE = """<!doctype html>
       <h2>Recent results</h2>
       <p class="hint">The latest bets that have finished.</p>
       <div class="tablewrap"><table id="recent"></table></div>
-    </section>
-    <section class="block">
-      <h2>Account value over time</h2>
-      <p class="hint">Cash plus what open bets cost. The dashed line is the starting balance.</p>
-      <svg id="equity"></svg>
-      <p class="hint" id="last-run"></p>
     </section>
   </div>
 
@@ -1603,6 +1624,7 @@ _TEMPLATE = """<!doctype html>
       <div class="tablewrap"><table id="predictions"></table></div>
     </details>
   </section>
+  </details>
 </main>
 <footer>Paper-trading dashboard. Times are shown in your local time zone.</footer>
 <script id="data" type="application/json">__DATA__</script>
@@ -2133,6 +2155,7 @@ _TEMPLATE = """<!doctype html>
   renderVerdicts();
 })();
 </script>
+<script>__FRONT_JS__</script>
 </body>
 </html>
 """
