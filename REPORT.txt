@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1308.58 │
-│ open positions       │      41 │
-│ open cost            │  433.19 │
+│ cash                 │ 1298.44 │
+│ open positions       │      42 │
+│ open cost            │  443.33 │
 │ settled fills        │     168 │
 │ wins                 │      61 │
 │ realized pnl         │  741.77 │
-│ fees paid            │   89.02 │
+│ fees paid            │   89.16 │
 │ brier (strategy)     │  0.2106 │
 │ brier (market price) │  0.2127 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      38 │   21 │         1.76 │  6.20 │ 0.1657 │       0.1656 │
+│ sharp_lane   │      38 │   21 │         1.76 │  6.34 │ 0.1657 │       0.1656 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      61 │   17 │       580.09 │ 37.28 │ 0.2289 │       0.2331 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    1 │       8 │    2 │       -41.66 │ 0.2029 │       0.1968 │
-│ KXLALIGAGAME  │    4 │       9 │    2 │         8.20 │ 0.1597 │       0.1578 │
+│ KXLALIGAGAME  │    5 │       9 │    2 │         8.20 │ 0.1597 │       0.1578 │
 │ KXLIGUE1GAME  │    0 │       6 │    0 │       -51.16 │ 0.0235 │       0.0182 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -47,6 +47,9 @@
 │ NOT: Tie is  │ Liverpool vs │ no   │ 13    │ 9.80  │ 0.759    │ KXEPLGAME-2… │
 │ the result   │ Leeds United │      │       │       │          │              │
 │              │ (Dec 12)     │      │       │       │          │              │
+│ Elche wins   │ Elche vs     │ yes  │ 40    │ 10.14 │ 0.260    │ KXLALIGAGAM… │
+│              │ Sevilla (Dec │      │       │       │          │              │
+│              │ 11)          │      │       │       │          │              │
 │ Barcelona    │ Malaga vs    │ no   │ 71    │ 10.09 │ 0.148    │ KXLALIGAGAM… │
 │ does NOT win │ Barcelona    │      │       │       │          │              │
 │              │ (Dec 12)     │      │       │       │          │              │
