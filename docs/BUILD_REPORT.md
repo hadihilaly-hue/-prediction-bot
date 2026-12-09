@@ -284,7 +284,7 @@ is an upper bound for the budget guard.
 
 | Daily loss / open fraction | Entries blocked (of 1,128) | Real cash bets that would not have happened (of 121) |
 |---|---|---|
-| **$50 / 0.30 (brief defaults)** | **372** (370 budget: 259 Edge, 111 Underdog; 2 daily loss, Underdog) | **40** (2 bought at the ask, 38 resting orders that later filled) |
+| **$50 / 0.30 (brief defaults)** | **372** (370 budget: 260 Edge, 110 Underdog; 2 daily loss, Underdog) | **40** (2 bought at the ask, 38 resting orders that later filled) |
 | $50 / 0.45 | 25 | 6 |
 | $50 / 0.60 | 2 (daily loss only) | 0 |
 | $50 / 1.00 | 2 (daily loss only) | 0 |
