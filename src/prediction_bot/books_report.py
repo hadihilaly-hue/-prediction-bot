@@ -471,12 +471,12 @@ def _ci(ci: Sequence[float] | None) -> str:
 
 def _book_line(group: str, s: dict[str, Any]) -> str:
     return (
-        f"    {group:<16}{s['rows']:>6}{s['games']:>6}{_f(s['mean']):>8}{_ci(s['ci95']):>18}  "
+        f"    {group:<26}{s['rows']:>6}{s['games']:>6}{_f(s['mean']):>8}{_ci(s['ci95']):>18}  "
         f"{s['label']}"
     )
 
 
-_BOOK_HEAD = f"    {'group':<16}{'rows':>6}{'games':>6}{'mean':>8}{'95% interval':>18}  verdict"
+_BOOK_HEAD = f"    {'group':<26}{'rows':>6}{'games':>6}{'mean':>8}{'95% interval':>18}  verdict"
 
 
 def format_books(report: dict[str, Any]) -> str:

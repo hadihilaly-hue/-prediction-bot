@@ -12,7 +12,8 @@ Kalshi serves at most 5,000 candles a call, so windows are paged in `PAGE_MINUTE
 chunks; `max_calls` caps the calls per run (a ticker is only started when all its calls
 fit). Raw candles are not stored. Per phase, `price_paths` keeps one `mark` row per
 clock-aligned 5 minutes (yes bid and ask at the mark, carried forward from the last
-candle at or before it, and the traded high/low inside those 5 minutes), plus one
+candle at or before it; an empty side, which Kalshi reports as bid 0 / ask 1, is stored
+as no quote; and the traded high/low inside those 5 minutes), plus one
 `max_bid` and one `min_ask` row with their times. `price_path_fetches` records what was
 fetched, so nothing is fetched twice; the daily archive moves old `price_paths` rows out
 like other snapshots (`pbot ledger-archive-fetch` brings them back for analysis).
@@ -88,6 +89,14 @@ def _dec(value: object) -> Decimal | None:
 # --------------------------------------------------------------------------- compact
 
 
+def _bid(value: Decimal | None) -> Decimal | None:
+    return value if value is not None and value > 0 else None
+
+
+def _ask(value: Decimal | None) -> Decimal | None:
+    return value if value is not None and value < 1 else None
+
+
 def _floor_mark(at: datetime) -> datetime:
     seconds = int(at.timestamp())
     return datetime.fromtimestamp(seconds - seconds % 300, timezone.utc)
@@ -119,10 +128,15 @@ def compact(
     while mark <= last_mark:
         while i < len(rows) and rows[i][0] <= mark:
             at, c = rows[i]
-            bid = candle_value(c, "yes_bid", "close") or bid
-            ask = candle_value(c, "yes_ask", "close") or ask
-            bh = candle_value(c, "yes_bid", "high")
-            al = candle_value(c, "yes_ask", "low")
+            # Kalshi reports an empty side as bid 0 / ask 1: no quote (as parse_market).
+            close_bid = candle_value(c, "yes_bid", "close")
+            close_ask = candle_value(c, "yes_ask", "close")
+            if close_bid is not None:
+                bid = _bid(close_bid)
+            if close_ask is not None:
+                ask = _ask(close_ask)
+            bh = _bid(candle_value(c, "yes_bid", "high"))
+            al = _ask(candle_value(c, "yes_ask", "low"))
             if bh is not None and (max_bid is None or bh > max_bid[0]):
                 max_bid = (bh, at)
             if al is not None and (min_ask is None or al < min_ask[0]):
@@ -326,7 +340,7 @@ def _marks(
         when = _utc(at)
         if when is not None:
             out.setdefault(str(ticker), []).append(
-                (when, _dec(bid), _dec(ask), _dec(high), _dec(low))
+                (when, _bid(_dec(bid)), _ask(_dec(ask)), _dec(high), _dec(low))
             )
     return out
 

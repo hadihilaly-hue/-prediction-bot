@@ -117,13 +117,17 @@ def tracked_kickoffs(conn: sqlite3.Connection) -> dict[str, tuple[datetime | Non
 
 def seed_from_settlements(conn: sqlite3.Connection, now: datetime) -> int:
     """Copy the results the bot already settled (they came from the same Kalshi call)."""
-    cur = conn.execute(
+    rows = conn.execute(
+        "SELECT ticker,result FROM settlements WHERE result IN ('yes','no') "
+        "AND ticker NOT IN (SELECT ticker FROM market_results)"
+    ).fetchall()
+    conn.executemany(
         "INSERT OR IGNORE INTO market_results (ticker,event_ticker,result,recorded_at) "
-        "SELECT s.ticker, NULL, s.result, ? FROM settlements s WHERE s.result IN ('yes','no')",
-        (now.isoformat(),),
+        "VALUES (?,?,?,?)",
+        [(str(t), str(t).rsplit("-", 1)[0], str(r), now.isoformat()) for t, r in rows],
     )
     conn.commit()
-    return cur.rowcount
+    return len(rows)
 
 
 def due_tickers(conn: sqlite3.Connection, now: datetime) -> list[str]:

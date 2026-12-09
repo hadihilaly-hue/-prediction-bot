@@ -102,6 +102,25 @@ def test_compact_keeps_five_minute_marks_and_the_extremes() -> None:
     assert (min_ask["yes_ask"], min_ask["at"]) == (Decimal("0.31"), KICK + timedelta(minutes=8))
 
 
+def test_an_empty_book_side_is_no_quote_and_never_fakes_a_stop() -> None:
+    """Kalshi reports an empty ask as 1.00: that is no quote, not a NO bid of 0."""
+    rows = pp.compact(
+        [
+            candle(KICK + timedelta(minutes=2), "0.70", "0.72"),
+            candle(KICK + timedelta(minutes=7), "0.71", "1.0000"),
+        ],
+        KICK,
+        KICK + timedelta(minutes=10),
+    )
+    marks = [r for r in rows if r["kind"] == "mark"]
+    assert [m["yes_ask"] for m in marks] == [Decimal("0.72"), None]
+    [min_ask] = [r for r in rows if r["kind"] == "min_ask"]
+    assert min_ask["yes_ask"] == Decimal("0.72")
+    path = [(m["at"], m["yes_bid"], m["yes_ask"], None, None) for m in marks]
+    # NO bought at 28c: its bid is 1 - yes_ask, unknown at the second mark.
+    assert pp.exit_at("no", Decimal("0.28"), path, "stop_half") is None
+
+
 # --- fetch ------------------------------------------------------------------------------
 
 

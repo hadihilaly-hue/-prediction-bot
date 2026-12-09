@@ -172,6 +172,9 @@ def test_sync_copies_settlements_uses_every_source_and_stops_on_an_error(
     result = sync_results(led.conn, KalshiClient(BASE), max_batches=3, now=NOW)
     assert result.seeded == 1 and result.error is not None and result.batches == 0
     assert results_map(led.conn) == {"KXNFLGAME-26NOV01SETTLD-A": "no"}
+    assert led.conn.execute("SELECT event_ticker FROM market_results").fetchone() == (
+        "KXNFLGAME-26NOV01SETTLD",
+    )
 
 
 def test_results_sync_setting_default() -> None:
