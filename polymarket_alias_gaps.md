@@ -54,7 +54,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Florida International` (6 events)
 - `Florida State` (4 events)
 - `Fresno State` (17 events)
-- `Fulham FC` (76 events)
+- `Fulham FC` (75 events)
 - `Galatasaray SK` (64 events)
 - `Georgia Southern` (4 events)
 - `Georgia State` (28 events)
@@ -139,7 +139,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `TSG 1899 Hoffenheim` (35 events)
 - `Temple` (1 events)
 - `Texas State` (19 events)
-- `Tottenham Hotspur FC` (57 events)
+- `Tottenham Hotspur FC` (56 events)
 - `Toulouse FC` (12 events)
 - `Troy` (7 events)
 - `UAB` (5 events)
@@ -187,7 +187,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC02LFCSUN` | no_market | 7 | 2026-12-02T00:17 |
 | `KXEPLGAME-26DEC02MCILEE` | no_market | 7 | 2026-12-02T00:17 |
 | `KXEPLGAME-26DEC02NEWMUN` | no_market | 7 | 2026-12-02T00:17 |
-| `KXEPLGAME-26DEC03TOTFUL` | no_market | 9 | 2026-12-03T00:17 |
+| `KXEPLGAME-26DEC03TOTFUL` | no_market | 8 | 2026-12-03T00:17 |
 | `KXEPLGAME-26DEC05AVLCRY` | no_market | 6 | 2026-12-05T00:17 |
 | `KXEPLGAME-26DEC05BOUHUL` | no_market | 5 | 2026-12-04T00:17 |
 | `KXEPLGAME-26DEC05BREMCI` | no_market | 6 | 2026-12-05T00:17 |
