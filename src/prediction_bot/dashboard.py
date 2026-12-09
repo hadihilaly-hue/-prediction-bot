@@ -1357,9 +1357,21 @@ def render_dashboard(ledger: Ledger, settings: Settings | None = None) -> str:
     payload = json.dumps(dashboard_data(ledger, settings), separators=(",", ":"))
     # A closing </script> inside market text must not terminate the data block.
     payload = payload.replace("</", "<\\/")
-    return _TEMPLATE.replace("__DATA__", payload).replace(
-        "__TITLE__", html.escape("Paper-trading dashboard")
+    return (
+        _TEMPLATE.replace("__FAKE_BOOKS__", _fake_books_html(ledger))
+        .replace("__DATA__", payload)
+        .replace("__TITLE__", html.escape("Paper-trading dashboard"))
     )
+
+
+def _fake_books_html(ledger: Ledger) -> str:
+    """The "Fake books" section (books_report.py); a failure only blanks the section."""
+    from prediction_bot.books_report import books_html, books_report
+
+    try:
+        return books_html(books_report(ledger.conn))
+    except Exception as exc:  # noqa: BLE001 - measurement must never break the page
+        return f'<p class="hint">Fake books unavailable: {html.escape(str(exc))}</p>'
 
 
 _TEMPLATE = """<!doctype html>
@@ -1580,6 +1592,10 @@ _TEMPLATE = """<!doctype html>
     <details>
       <summary>Results by league</summary>
       <div class="tablewrap"><table id="byleague"></table></div>
+    </details>
+    <details>
+      <summary>Fake books (what other ways of trading would have earned)</summary>
+      __FAKE_BOOKS__
     </details>
     <details>
       <summary>Everything the bot considered</summary>

@@ -574,6 +574,23 @@ CREATE TABLE IF NOT EXISTS shadow_decisions (
     commence_source TEXT,
     tags TEXT
 );
+-- Final yes/no result of every tracked market, settled or not by the bot
+-- (`pbot results-sync`, src/prediction_bot/results.py). Measurement only.
+CREATE TABLE IF NOT EXISTS market_results (
+    ticker TEXT PRIMARY KEY,
+    event_ticker TEXT,
+    result TEXT NOT NULL CHECK (result IN ('yes','no')),
+    recorded_at TEXT NOT NULL
+);
+-- Lookups that gave no result yet: pending (not settled), void (finalized without a
+-- yes/no result) or unavailable (Kalshi no longer serves the ticker). Never retried
+-- once void or unavailable.
+CREATE TABLE IF NOT EXISTS market_result_checks (
+    ticker TEXT PRIMARY KEY,
+    status TEXT NOT NULL,
+    misses INTEGER NOT NULL DEFAULT 0,
+    last_checked_at TEXT NOT NULL
+);
 """
 
 

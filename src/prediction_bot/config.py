@@ -340,6 +340,9 @@ class Settings(BaseSettings):
     # current month), so a mid-month ODDS_ENTRY_SHARE change is not applied to the
     # credits the plan already spent. Ignored in other months.
     plan_allowance_since: date | None = None
+    # `pbot results-sync`: at most this many Kalshi lookups of 50 tickers per run
+    # (measurement only; results.py).
+    results_sync_max_batches: int = 10
 
     # Fees come from each series' Kalshi schedule (fees.fee_for_ticker); only the
     # rounding (`fee_rounding`) is configurable.
