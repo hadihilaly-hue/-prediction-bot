@@ -1,89 +1,70 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1348.64
- scanned=1115 signals=0 filled=1 orders_placed=14 settled=0 cash=1338.10
-underdog lane: orders_placed=3 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=11 bought_at_ask=1 pulled=1 
-skipped=[sharp_lane_edge=9, sharp_lane_game=23, sharp_lane_held=3, 
-sharp_lane_resting=2]
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1338.10
+ scanned=1111 signals=0 filled=0 orders_placed=13 settled=0 cash=1338.10
+underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=12 bought_at_ask=0 pulled=0 
+skipped=[sharp_lane_edge=26, sharp_lane_game=9]
 ┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
 ┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.1400 │ 0.1571 │ 0.0086 │ 71   │ sharp     │
-│            │            │      │        │        │        │      │ lane      │
-│            │            │      │        │        │        │      │ longshot  │
-│            │            │      │        │        │        │      │ taker     │
-│            │            │      │        │        │        │      │ (ask)     │
-│ underdog_… │ KXUECLGAM… │ yes  │ 0.1300 │ 0.1475 │ 0.0175 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (7.7x     │
-│            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ FK Borac  │
-│            │            │      │        │        │        │      │ Banja     │
-│            │            │      │        │        │        │      │ Luka      │
-│            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.147     │
-│ underdog_… │ KXUECLGAM… │ yes  │ 0.1600 │ 0.1758 │ 0.0158 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (6.2x     │
+│ underdog_… │ KXBUNDESL… │ yes  │ 0.2000 │ 0.2243 │ 0.0143 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
 │            │            │      │        │        │        │      │ payout);  │
 │            │            │      │        │        │        │      │ Draw      │
 │            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.176     │
-│            │            │      │        │        │        │      │ from 4    │
-│            │            │      │        │        │        │      │ books (L  │
-│ underdog_… │ KXUECLGAM… │ yes  │ 0.2100 │ 0.2234 │ 0.0134 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (4.8x     │
-│            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ Draw      │
-│            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.223     │
-│            │            │      │        │        │        │      │ from 4    │
-│            │            │      │        │        │        │      │ books (R  │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.5400 │ 0.5501 │ 0.0101 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ 0.224     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (U  │
+│ sharp_lane │ KXBUNDESL… │ no   │ 0.6600 │ 0.6701 │ 0.0061 │ 15   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.5200 │ 0.5308 │ 0.0108 │ 19   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
-│ sharp_lane │ KXUECLGAM… │ no   │ 0.6800 │ 0.6892 │ 0.0092 │ 14   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.1800 │ 0.1924 │ 0.0124 │ 55   │ sharp     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.1700 │ 0.1827 │ 0.0102 │ 58   │ sharp     │
 │            │            │      │        │        │        │      │ lane      │
 │            │            │      │        │        │        │      │ longshot  │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2100 │ 0.2218 │ 0.0118 │ 47   │ sharp     │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.2400 │ 0.2492 │ 0.0060 │ 41   │ sharp     │
 │            │            │      │        │        │        │      │ lane      │
 │            │            │      │        │        │        │      │ longshot  │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUECLGAM… │ no   │ 0.2600 │ 0.2727 │ 0.0127 │ 38   │ sharp     │
+│ sharp_lane │ KXBUNDESL… │ no   │ 0.7300 │ 0.7415 │ 0.0080 │ 13   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2700 │ 0.2805 │ 0.0105 │ 37   │ sharp     │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.5700 │ 0.5824 │ 0.0082 │ 17   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2100 │ 0.2170 │ 0.0070 │ 47   │ sharp     │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.7800 │ 0.7999 │ 0.0169 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.1700 │ 0.1790 │ 0.0065 │ 58   │ sharp     │
 │            │            │      │        │        │        │      │ lane      │
 │            │            │      │        │        │        │      │ longshot  │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (bid_plu… │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2100 │ 0.2187 │ 0.0087 │ 47   │ sharp     │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.5200 │ 0.5329 │ 0.0085 │ 19   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.2300 │ 0.2393 │ 0.0062 │ 43   │ sharp     │
 │            │            │      │        │        │        │      │ lane      │
 │            │            │      │        │        │        │      │ longshot  │
 │            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2300 │ 0.2467 │ 0.0167 │ 43   │ sharp     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.4700 │ 0.4847 │ 0.0103 │ 21   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.4300 │ 0.4505 │ 0.0162 │ 23   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXBUNDESL… │ yes  │ 0.2000 │ 0.2186 │ 0.0158 │ 50   │ sharp     │
 │            │            │      │        │        │        │      │ lane      │
 │            │            │      │        │        │        │      │ longshot  │
 │            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2500 │ 0.2602 │ 0.0102 │ 40   │ sharp     │
-│            │            │      │        │        │        │      │ lane      │
-│            │            │      │        │        │        │      │ longshot  │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
+│            │            │      │        │        │        │      │ (bid_plu… │
 └────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘

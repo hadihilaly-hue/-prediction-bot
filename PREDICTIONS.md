@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-09 04:18 UTC. Cash **$1338.10** (started $1000.00), realized PnL **$741.77**, fees $88.94, settled 168, wins 61, open positions 38.
+Updated 2026-12-09 04:48 UTC. Cash **$1338.10** (started $1000.00), realized PnL **$741.77**, fees $88.94, settled 168, wins 61, open positions 38.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2127.
 
@@ -72,6 +72,19 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2186 | +0.0158 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
+| 2026-12-09 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC20SCFVFB-SCF — YES: Kalshi says 43%, we say 45%; placed order at 43¢ | yes | 0.4300 | 0.4505 | +0.0162 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-SCF |
+| 2026-12-09 04:48 | sharp\_lane | Elversberg wins — YES: Kalshi says 47%, we say 48%; placed order at 47¢ | yes | 0.4700 | 0.4847 | +0.0103 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE |
+| 2026-12-09 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC19RBLBVB-TIE — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2393 | +0.0062 | 43 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-TIE |
+| 2026-12-09 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC19M05KOE-M05 — YES: Kalshi says 52%, we say 53%; placed order at 52¢ | yes | 0.5200 | 0.5329 | +0.0085 | 19 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19M05KOE-M05 |
+| 2026-12-09 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC19LEVSGE-TIE — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1790 | +0.0065 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19LEVSGE-TIE |
+| 2026-12-09 04:48 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 78%, we say 80%; placed order at 78¢ | yes | 0.7800 | 0.7999 | +0.0169 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC18BMUSVW-BMU |
+| 2026-12-09 04:48 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 57%, we say 58%; placed order at 57¢ | yes | 0.5700 | 0.5824 | +0.0082 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13TSGBMU-BMU |
+| 2026-12-09 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC13M05SCF-TIE — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7415 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13M05SCF-TIE |
+| 2026-12-09 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2492 | +0.0060 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12PADSVE-TIE |
+| 2026-12-09 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1827 | +0.0102 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-TIE |
+| 2026-12-09 04:48 | sharp\_lane | M´gladbach wins — NO: Kalshi says 66%, we say 67%; placed order at 66¢ | no | 0.6600 | 0.6701 | +0.0061 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-BMG |
+| 2026-12-09 04:48 | underdog\_value | Tie is the result — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2243 | +0.0143 | 100 | yes | open | underdog \(5.0x payout\); Draw consensus 0.224 from 3 books \(Union Berlin vs TSG Hoffenheim\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
 | 2026-12-09 04:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 14%, we say 16%; bought at 14¢ | yes | 0.1400 | 0.1571 | +0.0086 | 71 | yes | open | sharp lane longshot taker \(ask\) | KXUECLGAME-26DEC10TRAFKJ-FKJ |
 | 2026-12-09 04:18 | sharp\_lane | Thun wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2602 | +0.0102 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10THUKAA-THU |
 | 2026-12-09 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2467 | +0.0167 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10STTAJA-TIE |
