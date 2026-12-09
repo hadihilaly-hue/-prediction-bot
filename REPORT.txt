@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1318.46 │
-│ open positions       │      40 │
-│ open cost            │  423.31 │
+│ cash                 │ 1308.58 │
+│ open positions       │      41 │
+│ open cost            │  433.19 │
 │ settled fills        │     168 │
 │ wins                 │      61 │
 │ realized pnl         │  741.77 │
@@ -36,7 +36,7 @@
 │ KXNFLGAME     │    4 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    4 │      10 │    2 │         9.20 │ 0.1728 │       0.1773 │
-│ KXUECLGAME    │    4 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
+│ KXUECLGAME    │    5 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
 │ KXUELGAME     │   11 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
@@ -124,6 +124,9 @@
 │ Brighton     │ Brighton vs  │ no   │ 28    │ 9.80  │ 0.360    │ KXUECLGAME-… │
 │ does NOT win │ Monaco (Dec  │      │       │       │          │              │
 │              │ 10)          │      │       │       │          │              │
+│ Copenhagen   │ Copenhagen   │ yes  │ 19    │ 9.88  │ 0.531    │ KXUECLGAME-… │
+│ wins         │ vs Lugano    │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
 │ Getafe wins  │ Getafe vs IC │ yes  │ 12    │ 9.72  │ 0.825    │ KXUECLGAME-… │
 │              │ Escaldes     │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
