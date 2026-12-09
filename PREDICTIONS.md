@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-09 22:48 UTC. Cash **$1274.57** (started $1000.00), realized PnL **$717.01**, fees $89.37, settled 172, wins 62, open positions 42.
+Updated 2026-12-09 23:18 UTC. Cash **$1264.69** (started $1000.00), realized PnL **$717.01**, fees $89.37, settled 172, wins 62, open positions 43.
 
 Brier (lower is better): strategy 0.2095 vs market price 0.2115.
 
@@ -21,11 +21,11 @@ Per league (Kalshi series):
 - `KXNFLGAME`: open 5, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
-- `KXUECLGAME`: open 5, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
+- `KXUECLGAME`: open 6, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
 - `KXUELGAME`: open 12, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (42)
+## Open positions (43)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@ Per league (Kalshi series):
 | Copenhagen wins | Copenhagen vs Lugano \(Dec 10\) | 19 | $9.88 | 53% | `KXUECLGAME-26DEC10FCCLUG-FCC` |
 | Getafe wins | Getafe vs IC Escaldes \(Dec 10\) | 12 | $9.72 | 83% | `KXUECLGAME-26DEC10GETESC-GET` |
 | Tie is the result | Iberia vs Crvena Zvezda \(Dec 10\) | 52 | $9.88 | 21% | `KXUECLGAME-26DEC10IBECZV-TIE` |
+| Midtjylland does NOT win | Lincoln Red Imps vs Midtjylland \(Dec 10\) | 38 | $9.88 | 27% | `KXUECLGAME-26DEC10LINFCM-FCM` |
 | Jablonec wins | Trabzonspor vs Jablonec \(Dec 10\) | 71 | $10.54 | 16% | `KXUECLGAME-26DEC10TRAFKJ-FKJ` |
 | SL Benfica does NOT win | SL Benfica vs OFI Crete \(Dec 10\) | 100 | $14.00 | 17% | `KXUELGAME-26DEC10BENOFI-BEN` |
 | Bournemouth does NOT win | Bournemouth vs Plzen \(Dec 10\) | 100 | $19.00 | 20% | `KXUELGAME-26DEC10BOUVIK-BOU` |
@@ -127,7 +128,7 @@ Per league (Kalshi series):
 | 2026-12-09 04:18 | sharp\_lane | Panathinaikos wins — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2187 | +0.0087 | 47 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10SCFPAN-PAN |
 | 2026-12-09 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2170 | +0.0070 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10RFCATA-TIE |
 | 2026-12-09 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2805 | +0.0105 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10MJAPAF-TIE |
-| 2026-12-09 04:18 | sharp\_lane | Midtjylland wins — NO: Kalshi says 26%, we say 27%; placed order at 26¢ | no | 0.2600 | 0.2727 | +0.0127 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10LINFCM-FCM |
+| 2026-12-09 04:18 | sharp\_lane | Midtjylland wins — NO: Kalshi says 26%, we say 27%; bought at 26¢ | no | 0.2600 | 0.2727 | +0.0127 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10LINFCM-FCM |
 | 2026-12-09 04:18 | sharp\_lane | Kuopion Palloseura wins — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2218 | +0.0118 | 47 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10KUPSCSK-KUPS |
 | 2026-12-09 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 18%, we say 19%; placed order at 18¢ | yes | 0.1800 | 0.1924 | +0.0124 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC10HOMBBL-TIE |
 | 2026-12-09 04:18 | sharp\_lane | Nordsjaelland wins — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6892 | +0.0092 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC10HAJNJA-NJA |
