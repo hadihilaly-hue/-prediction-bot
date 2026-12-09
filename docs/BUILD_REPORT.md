@@ -118,3 +118,74 @@ Branch `feat/results-fake-books` (from `main` at 6979f94). Measurement only.
   `pbot ledger-archive-fetch` gives the full history.
 - Part 3 needed `api.elections.kalshi.com` from this build environment (allowed for this
   session); in Actions the bot already reaches it.
+
+## Phase 2: clear dashboard front page and two traders
+
+Branch `feat/clear-dashboard-two-traders` (from phase 1's tip). Display only.
+
+### What was built
+
+- `traders.py`: one league mapping (`LEAGUES`, 17 series, 5 groups; unknown series under
+  its ticker in Other), the trader split by entry price (Underdog under 27c, Edge 27c and
+  up, unreadable price "Unassigned") of every cash fill since 2026-11-11 UTC, cards
+  (fake $1,000 bankroll + settled profit, bets/open/settled, wins vs implied, settled
+  profit with the settlement arithmetic, "Price moved after we bought" = mean clv_kalshi
+  with the game-clustered range, the clv-report verdict rule, profit line) and league
+  tables with group subtotals. Wins and losses read the final result through phase 1's
+  `results_map` (market_results, falling back to settlements). `pbot traders [--json]`,
+  in `paper.yml` after `pbot report` with `|| true`.
+- `front_page.py` and the dashboard template: "Last run" (local time, warning style when
+  more than 90 minutes old, re-checked in the browser), four big numbers, the existing
+  account chart moved up, the two trader cards, open bets and the last 10 results in plain
+  words (team names from teams.json, game title from event_titles, local times), "Show all"
+  built in the browser from the bets already in the page data. Every existing section moved
+  unchanged, in order, into one collapsed block "Details for diagnosing the bot".
+- `docs/CHANGES_dashboard_front_page.md`.
+
+### Gate
+
+| Item | Result |
+|---|---|
+| `ruff check src tests` | pass |
+| `ruff format --check src tests` | pass (119 files) |
+| `mypy` | pass (55 source files) |
+| `pytest -q` | pass: 880 passed, 1 skipped |
+| Brief's tests (`tests/test_traders.py`): 26c Underdog / 27c Edge and trader totals add up to all fills since 2026-11-11; one case per league and per group, unknown series in Other, league rows add up to group subtotals; verdict wording at 29, at 30 spanning zero, at 30 fully below; render and `pbot traders` write nothing; every old heading still on the page inside the Details block | present and passing (28 tests) |
+| Existing dashboard tests (`test_dashboard_measurements.py`, `test_dashboard_script.py`, `test_v5_dashboard.py`) | pass, **not modified** |
+| Real-ledger run: `pbot traders`, `pbot dashboard`, phone (380px) and desktop (1280px) rendering in Chromium | pass: no script errors, no horizontal scroll at 380px, "Show all" builds all 168 results |
+| No-betting-change proof | pass: fixture golden file byte-identical; real-ledger output byte-identical to phase 1 (and main) |
+| Self-review | done; see the notes below |
+
+### Real-ledger numbers
+
+- 121 cash fills since 2026-11-11: Underdog 53 (42 old underdog lane + 11 sharp-lane
+  longshot), Edge 68 (66 sharp-lane main + 2 strict v3), unassigned 0. 53 + 68 = 121.
+- Settled profit: Underdog +$113.91, Edge +$69.95; sum +$183.86 = the settlements total of
+  those markets ($183.86). Wins: Underdog 8 vs 7.3 implied, Edge 23 vs 19.7 implied.
+- Price moved after we bought: Underdog −0.5c (range −1.6 to +0.7) over 42 graded games,
+  Edge −0.4c (−1.6 to +0.7) over 34: both "Too early to tell (… range crosses zero)".
+  No league or group has 30 graded games yet.
+- Front page: account value $1,741.77 (up $6.91 this week), settled profit +$741.77,
+  44 open bets with $462.56 at stake, record 61–107 (prices implied 52.8 wins).
+- Page size: main 1,867,423 bytes (306,603 gzipped); phase 1 1,919,639 (313,482);
+  phase 2 1,978,643 (322,834). Phase 2 adds 59 KB (+3.1%, +9 KB gzipped).
+
+### Unsure about / reading choices
+
+- **"Do not make the page heavier"** is not fully met: the front page adds 59 KB raw
+  (9 KB gzipped). I cut what I could: "Show all" is built in the browser from data the page
+  already carries (it was 79 KB as server-written rows). Rendering the Details tables only
+  when opened was not cheap: one script renders every section, so I left it.
+- **Money signs:** profit and loss always carry a sign; balances and stakes (account value,
+  fake bankroll, dollars at stake) are shown as plain dollar amounts, since "+$1,741.77"
+  for a balance reads like a gain.
+- **Verdict at 30+ games with a range crossing zero** reads "Too early to tell (N games,
+  range crosses zero)" rather than "(N of 30 games)", which would be wrong at N ≥ 30.
+  League tables use the short form "Too early (7/30)".
+- **Front-page record and account value** cover all fills since September; the trader
+  cards cover cash fills since 2026-11-11 as the brief says. Open bets and results from
+  before 2026-11-11 show "Before the traders" as their trader.
+- **"Write nothing to the ledger"** is tested on content (every row of every table). Opening
+  a `Ledger` already changes the SQLite file header bytes on main too; that is unchanged.
+- The old "Open bets" and "Recent results" tables are kept inside the Details block
+  ("nothing is removed"), so those two headings appear twice on the page.
