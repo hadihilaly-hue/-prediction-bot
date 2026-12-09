@@ -343,6 +343,8 @@ class Settings(BaseSettings):
     # `pbot results-sync`: at most this many Kalshi lookups of 50 tickers per run
     # (measurement only; results.py).
     results_sync_max_batches: int = 10
+    # `pbot paths-sync`: at most this many Kalshi candle calls per run (price_paths.py).
+    price_paths_max_calls: int = 40
 
     # Fees come from each series' Kalshi schedule (fees.fee_for_ticker); only the
     # rounding (`fee_rounding`) is configurable.

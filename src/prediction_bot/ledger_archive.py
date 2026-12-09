@@ -9,6 +9,8 @@ Once per UTC day (`pbot ledger-archive`, run by paper.yml before `pbot ledger-sa
      and has no open fill, paper order or maker shadow. Blocks with no ticker go by age.
    - orderbook_snapshots: older than `orderbook_days` (1), any ticker. No live reader
      looks back more than 25 minutes (queue at placement 5 min, refresh check 25 min).
+   - price_paths: fetched more than `keep_days` ago (fetched only after a market has
+     its final result, so the market is closed).
    - injury_snapshots: rows last seen more than `keep_days` ago that repeat the
      athlete's previous row unchanged (written before the change-only injury writer).
      The first row of each unchanged run stays and its last_seen_at moves forward.
@@ -69,6 +71,7 @@ TABLES: dict[str, str] = {
     "blocks": "COALESCE(last_seen_at,created_at)",
     "orderbook_snapshots": "fetched_at",
     "injury_snapshots": "COALESCE(last_seen_at,fetched_at)",
+    "price_paths": "fetched_at",
 }
 
 # Value columns that make an injury row equal to the athlete's previous one.
@@ -165,6 +168,8 @@ def select_archivable(
             + " ORDER BY fetched_at,id)) WHERE repeat) "
             f"AND {TABLES['injury_snapshots']} < :cut"
         ),
+        # Price paths are only fetched once a market has its result: closed by then.
+        "price_paths": "fetched_at < :cut",
     }
     out: dict[str, list[int]] = {}
     for table, condition in where.items():

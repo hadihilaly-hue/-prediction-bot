@@ -43,6 +43,18 @@ from prediction_bot.clv_report import (
 from prediction_bot.fees import FeeStyle
 from prediction_bot.results import results_map
 
+
+def paths_books(
+    conn: sqlite3.Connection,
+    results: dict[str, str],
+    quotes: dict[str, tuple[Decimal, Decimal, datetime]],
+    schedule: _Schedule,
+) -> dict[str, Any]:
+    from prediction_bot import price_paths
+
+    return price_paths.paths_books(conn, results, quotes, schedule)
+
+
 GAP_BUCKETS = ("<0", "0-1c", "1-2c", "2-3c", "3c+", "unknown")
 BANDS = tuple(f"{lo}-{lo + 10}c" for lo in range(0, 100, 10))
 # clv.SHARP_CLOSE_METHODS keys -> the names shown (multiplicative = proportional).
@@ -444,6 +456,7 @@ def books_report(conn: sqlite3.Connection) -> dict[str, Any]:
         "cashout": cashout_book(conn, schedule, results),
         "entry": entry_book(sides, sharp, schedule),
         "calibration": calibration(sides, sharp),
+        "paths": paths_books(conn, results, quotes, schedule),
         "methods": METHODS,
     }
 
@@ -512,7 +525,46 @@ def format_books(report: dict[str, Any]) -> str:
             f"(Kalshi on the same markets {_b(c['kalshi_brier_same_markets'])})"
         )
         lines.extend(_cal_lines(c["by_band"]))
+    lines.extend(_paths_lines(report.get("paths", {})))
     return "\n".join(lines)
+
+
+def _paths_lines(paths: dict[str, Any]) -> list[str]:
+    from prediction_bot.price_paths import EXIT_LABELS
+
+    if not paths.get("stored_rows"):
+        return ["", "== 4-6. Price-path books: no price paths stored yet (pbot paths-sync)"]
+    lines = ["", f"== 4. In-game replay (price-path rows stored: {paths['stored_rows']})"]
+    for book, label in (
+        ("fills", "the bot's real fills"),
+        ("kickoff_mid", "every tracked side entered at the kickoff mid"),
+    ):
+        data = paths["replay"][book]
+        lines.append(f"  {label}:")
+        lines.append(_BOOK_HEAD)
+        for rule, s in data["all"].items():
+            lines.append(_book_line(EXIT_LABELS[rule], s))
+        for band, rules in data["by_band"].items():
+            lines.append(f"    entry {band}:")
+            for rule, s in rules.items():
+                lines.append(_book_line(f"  {EXIT_LABELS[rule]}", s))
+    cal = paths["ingame_calibration"]
+    lines.append("")
+    lines.append(
+        f"== 5. In-game calibration: {cal['marks']} 5-minute marks, {cal['games']} games "
+        "(both sides)"
+    )
+    lines.extend(_cal_lines(cal["by_band"]))
+    lines.append("")
+    lines.append("== 6. Resting exit (practice resting orders with a fill)")
+    lines.append(_BOOK_HEAD + "  fill rate")
+    rest = paths["resting_exit"]
+    lines.append(_book_line("sell at T-5 bid", rest["kickoff_bid"]))
+    for offset in (1, 2, 3):
+        s = rest[f"plus{offset}"]
+        rate = "–" if s["fill_rate"] is None else f"{s['fill_rate']:.0%}"
+        lines.append(_book_line(f"rest at +{offset}c", s) + f"  {rate}")
+    return lines
 
 
 def _b(value: float | None) -> str:
@@ -634,7 +686,58 @@ def books_html(report: dict[str, Any]) -> str:
             "3. Calibration: how often sides at each price won (both sides of each market).",
         )
     )
+    parts.append(_paths_html(report.get("paths", {})))
     return "".join(parts)
+
+
+def _paths_html(paths: dict[str, Any]) -> str:
+    from prediction_bot.price_paths import EXIT_LABELS
+
+    if not paths.get("stored_rows"):
+        return '<p class="hint">Price-path books: no price paths stored yet.</p>'
+    rows: list[list[str]] = []
+    for book, label in (("fills", "Real fills"), ("kickoff_mid", "Tracked sides at kickoff mid")):
+        data = paths["replay"][book]
+        rows += [_row(f"{label}: {EXIT_LABELS[r]}", s) for r, s in data["all"].items()]
+        for band, rules in data["by_band"].items():
+            rows += [_row(f"   entry {band}: {EXIT_LABELS[r]}", s) for r, s in rules.items()]
+    out = _table(
+        _HEAD,
+        rows,
+        "4. In-game replay: hold vs selling at the first 5-minute mark where the bid reaches "
+        "2x entry, entry +10c, entry +20c, or falls to half the entry. Sales pay the taker fee.",
+    )
+    cal = paths["ingame_calibration"]
+    out += _table(
+        ("Band", "Rows", "Games", "Forecast", "Won", "Won − forecast 95% ¢"),
+        [
+            [
+                _cell(band),
+                _cell(b["rows"], True),
+                _cell(b["games"], True),
+                _cell(f"{b['forecast']:.1f}%", True),
+                _cell(f"{b['won']:.1f}%", True),
+                _cell(_ci(b["ci95"]), True),
+            ]
+            for band, b in cal["by_band"].items()
+        ],
+        f"5. In-game calibration: 5-minute in-game mids against the result "
+        f"({cal['marks']} marks, {cal['games']} games).",
+    )
+    rest = paths["resting_exit"]
+    rows = [_row("Sell at the bid 5 min before kickoff", rest["kickoff_bid"])]
+    for offset in (1, 2, 3):
+        s = rest[f"plus{offset}"]
+        rate = "–" if s["fill_rate"] is None else f"{s['fill_rate']:.0%}"
+        rows.append(_row(f"Rest a sell at entry +{offset}c (filled {rate})", s))
+    out += _table(
+        _HEAD,
+        rows,
+        "6. Resting exit: practice resting orders with a fill, with a sell parked above the "
+        "entry until the kickoff buffer (fills only on a trade through it, maker fee), "
+        "otherwise sold at the kickoff bid.",
+    )
+    return out
 
 
 def dumps(report: dict[str, Any]) -> str:

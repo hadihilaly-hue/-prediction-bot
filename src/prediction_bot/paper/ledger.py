@@ -591,6 +591,31 @@ CREATE TABLE IF NOT EXISTS market_result_checks (
     misses INTEGER NOT NULL DEFAULT 0,
     last_checked_at TEXT NOT NULL
 );
+-- Compact Kalshi price paths of settled games (`pbot paths-sync`, price_paths.py):
+-- per phase (pre, in) one `mark` row per 5 minutes and one `max_bid` / `min_ask` row.
+-- Moved out by the daily archive like other snapshots.
+CREATE TABLE IF NOT EXISTS price_paths (
+    id INTEGER PRIMARY KEY,
+    ticker TEXT NOT NULL,
+    phase TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    at TEXT NOT NULL,
+    yes_bid TEXT,
+    yes_ask TEXT,
+    trade_high TEXT,
+    trade_low TEXT,
+    fetched_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS price_paths_ticker_phase ON price_paths(ticker, phase, at);
+CREATE TABLE IF NOT EXISTS price_path_fetches (
+    ticker TEXT NOT NULL,
+    phase TEXT NOT NULL,
+    status TEXT NOT NULL,
+    attempts INTEGER NOT NULL,
+    fetched_at TEXT NOT NULL,
+    rows INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (ticker, phase)
+);
 """
 
 

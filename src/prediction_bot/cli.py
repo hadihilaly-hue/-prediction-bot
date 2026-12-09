@@ -1814,5 +1814,24 @@ def books_report_command(
     typer.echo(dumps(data) if as_json else format_books(data))
 
 
+@app.command("paths-sync")
+def paths_sync_command(
+    max_calls: int | None = typer.Option(
+        None, help="Candle calls this run (default PBOT_PRICE_PATHS_MAX_CALLS)"
+    ),
+) -> None:
+    """Store compact Kalshi price paths of settled games (measurement only, no cash)."""
+    from prediction_bot.price_paths import format_paths, sync_paths
+
+    s = _settings()
+    ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
+    result = sync_paths(
+        ledger.conn,
+        _client(s),
+        max_calls=s.price_paths_max_calls if max_calls is None else max_calls,
+    )
+    typer.echo(format_paths(result))
+
+
 if __name__ == "__main__":
     app()
