@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-09 19:48 UTC. Cash **$1279.21** (started $1000.00), realized PnL **$741.77**, fees $89.29, settled 168, wins 61, open positions 44.
+Updated 2026-12-09 20:20 UTC. Cash **$1279.21** (started $1000.00), realized PnL **$741.77**, fees $89.29, settled 168, wins 61, open positions 44.
 
 Brier (lower is better): strategy 0.2106 vs market price 0.2127.
 
@@ -78,6 +78,17 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 20:20 | sharp\_lane | Levante wins — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3130 | +0.0093 | 33 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20GETLEV-LEV |
+| 2026-12-09 20:20 | sharp\_lane | KXLALIGAGAME-26DEC20DEPRMA-TIE — NO: Kalshi says 84%, we say 85%; placed order at 84¢ | no | 0.8400 | 0.8483 | +0.0059 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20DEPRMA-TIE |
+| 2026-12-09 20:20 | sharp\_lane | KXLALIGAGAME-26DEC20ALAELC-ALA — YES: Kalshi says 53%, we say 54%; placed order at 53¢ | yes | 0.5300 | 0.5429 | +0.0085 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20ALAELC-ALA |
+| 2026-12-09 20:20 | sharp\_lane | KXLALIGAGAME-26DEC19VCFESP-TIE — YES: Kalshi says 27%, we say 29%; placed order at 27¢ | yes | 0.2700 | 0.2900 | +0.0165 | 37 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19VCFESP-TIE |
+| 2026-12-09 20:20 | sharp\_lane | KXLALIGAGAME-26DEC19SEVSAN-TIE — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7991 | +0.0062 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-TIE |
+| 2026-12-09 20:20 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2613 | +0.0080 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
+| 2026-12-09 20:20 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3034 | +0.0098 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13DEPATH-DEP |
+| 2026-12-09 20:20 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7807 | +0.0076 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12VILRVC-TIE |
+| 2026-12-09 20:20 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8405 | +0.0080 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12RBBSAN-TIE |
+| 2026-12-09 20:20 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2612 | +0.0112 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.261 from 3 books \(Athletic Bilbao vs Real Betis\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
+| 2026-12-09 20:20 | underdog\_value | KXLALIGAGAME-26DEC20DEPRMA-DEP — YES: Kalshi says 10%, we say 12%; placed order at 10¢ | yes | 0.1000 | 0.1207 | +0.0107 | 100 | yes | open | underdog \(10.0x payout\); Deportivo La Coruña consensus 0.121 from 3 books \(Deportivo La Coruña vs Real Madrid\) | KXLALIGAGAME-26DEC20DEPRMA-DEP |
 | 2026-12-09 16:18 | sharp\_lane | Stade Rennais wins — YES: Kalshi says 54%, we say 55%; placed order at 54¢ | yes | 0.5400 | 0.5545 | +0.0145 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RENDIN-REN |
 | 2026-12-09 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7647 | +0.0147 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RBSSPA-TIE |
 | 2026-12-09 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7565 | +0.0065 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUELGAME-26DEC10LEVLSK-TIE |
