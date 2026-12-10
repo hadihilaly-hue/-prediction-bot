@@ -277,7 +277,8 @@ def test_go_live_section_on_the_page_writes_nothing(tmp_path: Path) -> None:
     front = page[: page.index('<details class="diagnose"')]
     assert "Is anything ready for real money?" in front
     assert "live trading stays off" in front and "PBOT_GOLIVE_MIN_GAMES=100" in front
-    assert front.index('id="traders"') < front.index('id="golive"') < front.index('id="frontopen"')
+    assert front.index('id="frontopen"') < front.index('id="traders"') < front.index('id="golive"')
+    assert '<details class="golivebox">' in front  # collapsed, headline still visible
     assert "SETTINGS_HISTORY.md" in front
     assert json.loads(json.dumps(table))  # serialisable
     assert s.golive_min_games == 100 and s.golive_min_settled == 60

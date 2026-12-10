@@ -4,6 +4,32 @@ A display change. It does not change which bets are placed, their size, fills, c
 budgets, limits or any threshold, and rendering the page or running `pbot traders` writes
 nothing to the ledger (tested).
 
+## Update, Dec 10 2026: every bet's size and what it could pay
+
+A display change only, like the rest of this page: no bet, setting or ledger row changes.
+
+- **Order of the front page** is now: last run, the four big numbers, account value over
+  time, **Open bets**, **Last 10 results**, **Two traders**, then "Is anything ready for
+  real money?", which is collapsed to its one-line answer (tap it for the checklist).
+- **Open bets** opens with four numbers: how many bets are open, what they cost in total
+  (what is lost if they all lose), what they pay if they all win, and the profit if they all
+  win. A line explains that each contract pays $1 if its bet wins and nothing if it loses,
+  and says when some games hold bets on different outcomes (so not every bet can win).
+- Each open bet shows: the bet in plain words, with its league and game under it; the game
+  time (with "Started, waiting for result" once kickoff has passed); **Bought** ("12 at
+  80¢": contracts and the price of each); **Cost** (contracts times price plus the fee, with
+  the fee shown when there is one); **Pays if it wins** (contracts times $1); **Profit if it
+  wins** (pays minus cost); and the trader. A total row closes the table.
+- Each result shows the same, then **Won** or **Lost**, **Paid out** ($1 per contract on a
+  win, $0 on a loss) and **Profit**. A line above sums up the last 10 (won, lost, total
+  profit). "Show all" uses the same columns.
+- The big **Open bets** number adds "pays $X if all win", and each trader card adds an
+  **Open now** line: that trader's open bets, their cost, and what they pay if all win.
+
+The arithmetic is the bot's own (`Ledger.settle`): cost = price x contracts + fee, a win pays
+$1 per contract, profit = payout - cost. Tests in `tests/test_front_page_bets.py` check it
+against `Ledger.settle`.
+
 ## What you see first
 
 1. **Last run** time, small, at the very top of the header, in your local time. It turns
