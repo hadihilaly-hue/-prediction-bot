@@ -34,7 +34,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Como 1907` (81 events)
 - `Coventry City FC` (74 events)
 - `Crystal Palace FC` (111 events)
-- `Deportivo Alavés` (24 events)
+- `Deportivo Alavés` (23 events)
 - `ES Troyes AC` (32 events)
 - `Everton FC` (108 events)
 - `FC Augsburg` (36 events)
@@ -95,7 +95,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Celta de Vigo` (25 events)
 - `RC Deportivo A Coruña` (32 events)
 - `RC Strasbourg Alsace` (35 events)
-- `RCD Espanyol de Barcelona` (14 events)
+- `RCD Espanyol de Barcelona` (13 events)
 - `Racing Club de Lens` (116 events)
 - `Rayo Vallecano de Madrid` (41 events)
 - `Real Betis Balompié` (111 events)
@@ -190,7 +190,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26NOV29SUNTOT` | no_market | 3 | 2026-11-29T00:17 |
 | `KXLALIGAGAME-26DEC02BARATM` | no_market | 4 | 2026-12-02T00:17 |
 | `KXLALIGAGAME-26DEC02RSORMA` | no_market | 4 | 2026-12-02T00:17 |
-| `KXLALIGAGAME-26DEC04ALAESP` | no_market | 7 | 2026-12-04T00:17 |
+| `KXLALIGAGAME-26DEC04ALAESP` | no_market | 6 | 2026-12-04T00:17 |
 | `KXLALIGAGAME-26DEC05BARRCC` | no_market | 9 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC05RVCLEV` | no_market | 6 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC05SANDEP` | no_market | 6 | 2026-12-05T00:17 |
