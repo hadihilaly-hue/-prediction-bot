@@ -3,24 +3,24 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1219.98 │
-│ open positions       │      43 │
-│ open cost            │  451.50 │
-│ settled fills        │     182 │
-│ wins                 │      65 │
-│ realized pnl         │  671.48 │
+│ cash                 │ 1407.98 │
+│ open positions       │      31 │
+│ open cost            │  311.12 │
+│ settled fills        │     194 │
+│ wins                 │      71 │
+│ realized pnl         │  719.10 │
 │ fees paid            │   89.87 │
-│ brier (strategy)     │  0.2059 │
-│ brier (market price) │  0.2077 │
+│ brier (strategy)     │  0.2063 │
+│ brier (market price) │  0.2080 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      51 │   25 │       -58.53 │  7.05 │ 0.1531 │       0.1516 │
+│ sharp_lane   │      60 │   30 │       -58.91 │  7.05 │ 0.1577 │       0.1562 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
-│ underdog_va… │      62 │   17 │       570.09 │ 37.28 │ 0.2252 │       0.2291 │
+│ underdog_va… │      65 │   18 │       618.09 │ 37.28 │ 0.2258 │       0.2295 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -36,8 +36,8 @@
 │ KXNFLGAME     │    6 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
-│ KXUECLGAME    │    3 │       7 │    3 │       -22.31 │ 0.0848 │       0.0809 │
-│ KXUELGAME     │    9 │      12 │    6 │       123.08 │ 0.2367 │       0.2421 │
+│ KXUECLGAME    │    0 │      10 │    5 │        -6.68 │ 0.1266 │       0.1245 │
+│ KXUELGAME     │    0 │      21 │   10 │       155.07 │ 0.2259 │       0.2288 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -143,46 +143,4 @@
 │ Detroit wins │ Tennessee vs │ yes  │ 12    │ 9.76  │ 0.827    │ KXNFLGAME-2… │
 │              │ Detroit (Dec │      │       │       │          │              │
 │              │ 13)          │      │       │       │          │              │
-│ Enschede     │ Aarhus vs    │ no   │ 17    │ 9.69  │ 0.583    │ KXUECLGAME-… │
-│ does NOT win │ Enschede     │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Brighton     │ Brighton vs  │ no   │ 28    │ 9.80  │ 0.360    │ KXUECLGAME-… │
-│ does NOT win │ Monaco (Dec  │      │       │       │          │              │
-│              │ 10)          │      │       │       │          │              │
-│ Heart of     │ Heart of     │ no   │ 26    │ 9.88  │ 0.395    │ KXUECLGAME-… │
-│ Midlothian   │ Midlothian   │      │       │       │          │              │
-│ does NOT win │ vs Banja     │      │       │       │          │              │
-│              │ Luka (Dec    │      │       │       │          │              │
-│              │ 10)          │      │       │       │          │              │
-│ NOT: Tie is  │ Milan vs     │ no   │ 13    │ 9.75  │ 0.760    │ KXUELGAME-2… │
-│ the result   │ Sunderland   │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ SL Benfica   │ SL Benfica   │ no   │ 100   │ 14.00 │ 0.167    │ KXUELGAME-2… │
-│ does NOT win │ vs OFI Crete │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Bournemouth  │ Bournemouth  │ no   │ 100   │ 19.00 │ 0.203    │ KXUELGAME-2… │
-│ does NOT win │ vs Plzen     │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Bournemouth  │ Bournemouth  │ yes  │ 12    │ 9.60  │ 0.817    │ KXUELGAME-2… │
-│ wins         │ vs Plzen     │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Leverkusen   │ Leverkusen   │ yes  │ 16    │ 9.76  │ 0.619    │ KXUELGAME-2… │
-│ wins         │ vs Besiktas  │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ NOT: Tie is  │ Levski Sofia │ no   │ 13    │ 9.75  │ 0.756    │ KXUELGAME-2… │
-│ the result   │ vs           │      │       │       │          │              │
-│              │ Lillestroem  │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Union        │ Lyon vs      │ no   │ 14    │ 9.66  │ 0.698    │ KXUELGAME-2… │
-│ Gilloise     │ Union        │      │       │       │          │              │
-│ does NOT win │ Gilloise     │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Real         │ Real         │ no   │ 100   │ 19.00 │ 0.220    │ KXUELGAME-2… │
-│ Sociedad     │ Sociedad vs  │      │       │       │          │              │
-│ does NOT win │ Torreense    │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
-│ Tie is the   │ Real         │ yes  │ 76    │ 10.49 │ 0.145    │ KXUELGAME-2… │
-│ result       │ Sociedad vs  │      │       │       │          │              │
-│              │ Torreense    │      │       │       │          │              │
-│              │ (Dec 10)     │      │       │       │          │              │
 └──────────────┴──────────────┴──────┴───────┴───────┴──────────┴──────────────┘
