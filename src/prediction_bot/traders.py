@@ -29,6 +29,8 @@ from typing import Any
 
 from prediction_bot.clv_report import MIN_GAMES, clustered_mean, event_of, verdict
 from prediction_bot.results import results_map
+from prediction_bot.settings_versions import coverage_line
+from prediction_bot.settings_versions import label as version_label
 
 SINCE = datetime(2026, 11, 11, tzinfo=timezone.utc)
 UNDERDOG_BELOW = Decimal("0.27")
@@ -126,6 +128,7 @@ class Bet:
     trader: str
     league: str
     group: str
+    settings_version: str = "before versions"
 
     @property
     def event(self) -> str:
@@ -179,9 +182,11 @@ def load_bets(conn: sqlite3.Connection, since: datetime | None = SINCE) -> list[
     out: list[Bet] = []
     for row in conn.execute(
         f"SELECT id,created_at,strategy,ticker,side,price,count,fee,{col('tags')},{commence},"
-        f"{col('clv_kalshi')},{col('clv_status')} FROM fills ORDER BY id"
+        f"{col('clv_kalshi')},{col('clv_status')},{col('settings_version')} FROM fills ORDER BY id"
     ):
-        (fid, created, strategy, ticker, side, price, count, fee, tags, start, clv, status) = row
+        (fid, created, strategy, ticker, side, price, count, fee, tags, start, clv, status, ver) = (
+            row
+        )
         created_at = _utc(created)
         if since is not None and (created_at is None or created_at < since):
             continue
@@ -212,6 +217,7 @@ def load_bets(conn: sqlite3.Connection, since: datetime | None = SINCE) -> list[
                 trader=trader_of(price_d),
                 league=league,
                 group=group,
+                settings_version=version_label(ver),
             )
         )
     return out
@@ -287,8 +293,16 @@ def _leagues(bets: Sequence[Bet]) -> list[dict[str, Any]]:
     return groups
 
 
-def scoreboard(conn: sqlite3.Connection, since: datetime | None = SINCE) -> dict[str, Any]:
+def scoreboard(
+    conn: sqlite3.Connection,
+    since: datetime | None = SINCE,
+    settings_version: str | None = None,
+) -> dict[str, Any]:
+    """`settings_version`: only bets of that version ("before versions" for unstamped
+    ones); None keeps every bet. `versions` says how many bets each version holds."""
     bets = load_bets(conn, since)
+    if settings_version is not None:
+        bets = [b for b in bets if b.settings_version == settings_version]
     traders: dict[str, Any] = {}
     for trader in (*TRADERS, UNASSIGNED):
         mine = [b for b in bets if b.trader == trader]
@@ -306,6 +320,11 @@ def scoreboard(conn: sqlite3.Connection, since: datetime | None = SINCE) -> dict
     return {
         "since": None if since is None else since.date().isoformat(),
         "min_games": MIN_GAMES,
+        "settings_version": settings_version or "all",
+        "versions": {
+            v: sum(1 for b in bets if b.settings_version == v)
+            for v in sorted({b.settings_version for b in bets})
+        },
         "all": summarize(bets),
         "traders": traders,
     }
@@ -344,6 +363,8 @@ def format_traders(board: dict[str, Any]) -> str:
         f"Cash paper fills since {board['since']}. Price move = Kalshi price 5 minutes before "
         f"kickoff minus ours, cents, game-clustered 95% range; Working / Not working only at "
         f"{board['min_games']}+ graded games with the whole range above / below zero.",
+        f"Settings version: {board.get('settings_version', 'all')}. "
+        + coverage_line(board.get("versions", {})),
         "",
     ]
     for t in board["traders"].values():

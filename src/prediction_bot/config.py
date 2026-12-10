@@ -345,6 +345,9 @@ class Settings(BaseSettings):
     results_sync_max_batches: int = 10
     # `pbot paths-sync`: at most this many Kalshi candle calls per run (price_paths.py).
     price_paths_max_calls: int = 40
+    # Go-live checklist on the dashboard (display only; never enables anything).
+    golive_min_games: int = 100
+    golive_min_settled: int = 60
 
     # Fees come from each series' Kalshi schedule (fees.fee_for_ticker); only the
     # rounding (`fee_rounding`) is configurable.

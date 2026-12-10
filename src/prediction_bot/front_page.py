@@ -17,6 +17,7 @@ from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from typing import Any
 
+from prediction_bot.config import Settings
 from prediction_bot.teams import _TEAMS, _sport_for_series, team_for_code
 from prediction_bot.traders import (
     LEAGUES,
@@ -288,7 +289,51 @@ def front_top(conn: sqlite3.Connection, starting_cash: Decimal, now: datetime) -
     )
 
 
-def front_rest(conn: sqlite3.Connection) -> str:
+HISTORY_URL = "https://github.com/hadihilaly-hue/-prediction-bot/blob/main/docs/SETTINGS_HISTORY.md"
+
+
+def golive_html(conn: sqlite3.Connection, settings: Settings) -> str:
+    """'Is anything ready for real money?': a checklist per trader and league."""
+    from prediction_bot.golive import CHECK_LABELS, READY, golive_table
+
+    table = golive_table(conn, settings)
+    head = (
+        '<div class="gr fh"><span>Trader and league</span>'
+        + "".join(f"<span>{_e(label)}</span>" for label in CHECK_LABELS.values())
+        + "<span>Verdict</span></div>"
+    )
+    rows = ""
+    for r in table["rows"]:
+        cls = "good" if r["status"] == READY else "bad" if r["status"] == "Not working" else "muted"
+        cells = "".join(
+            f'<span data-l="{_e(label)}" class="{"good" if r["checks"][k]["ok"] else ""}">'
+            f"{'✓' if r['checks'][k]['ok'] else '✗'} {_e(r['checks'][k]['text'])}</span>"
+            for k, label in CHECK_LABELS.items()
+        )
+        rows += (
+            f'<div class="gr{" sub" if r["league"] == "All leagues" else ""}">'
+            f'<span class="what" data-l="Row">{_e(r["name"])} · {_e(r["league"])}</span>'
+            f'{cells}<span data-l="Verdict" class="{cls}"><b>{_e(r["status"])}</b></span></div>'
+        )
+    return (
+        '<section class="block" id="golive"><h2>Is anything ready for real money?</h2>'
+        f'<p class="story"><b>{_e(table["headline"])}</b></p>'
+        '<p class="hint">This checklist never turns anything on: live trading stays off. '
+        f"A row is ready only with {table['min_games']}+ graded games, all under the current "
+        "settings (or under settings whose changes do not touch that trader), the whole 95% "
+        "range of the price move after fees above zero, "
+        f"{table['min_settled']}+ settled bets with wins at or above what the prices implied, "
+        "and its cash not switched off. Thresholds: PBOT_GOLIVE_MIN_GAMES="
+        f"{table['min_games']}, PBOT_GOLIVE_MIN_SETTLED={table['min_settled']}. Current "
+        f"settings version: {_e(table['current_version'])} "
+        f'(<a href="{HISTORY_URL}">settings history</a>).</p>'
+        f'<div class="golive">{head}{rows}</div></section>'
+    )
+
+
+def front_rest(conn: sqlite3.Connection, settings: Settings | None = None) -> str:
+    from prediction_bot.settings_versions import coverage_line
+
     board = scoreboard(conn)
     traders = "".join(_trader_card(t) for t in board["traders"].values())
     bets = load_bets(conn, since=None)
@@ -327,8 +372,11 @@ def front_rest(conn: sqlite3.Connection) -> str:
         '<section class="block" id="traders"><h2>Two traders</h2>'
         f'<p class="hint">Every bet with paper cash since {board["since"]} belongs to one '
         "trader, by the price paid.</p>"
+        f'<p class="hint">Settings version: all. {_e(coverage_line(board["versions"]))} '
+        f'See the <a href="{HISTORY_URL}">settings history</a>.</p>'
         f'<div class="traders">{traders}</div></section>'
-        '<section class="block" id="frontopen"><h2>Open bets</h2>'
+        + (golive_html(conn, settings) if settings is not None else "")
+        + '<section class="block" id="frontopen"><h2>Open bets</h2>'
         '<p class="hint">Sorted by game time, shown in your local time.</p>'
         + (
             f'<div class="frs">{_bet_head(False)}{open_rows}</div>'
@@ -398,6 +446,11 @@ FRONT_CSS = """
   details.grp[open] > summary .what::before { content:"▾ "; }
   details.grp .lr .what { padding-left:14px; }
   details.more { border:0; padding:0; }
+  .golive { font-size:13px; }
+  .gr { display:grid; gap:6px; padding:6px 4px; border-bottom:1px solid var(--line);
+        grid-template-columns:1.3fr .8fr 1.6fr 1.3fr 1.3fr .5fr .7fr; align-items:start; }
+  .gr.sub { font-weight:600; }
+  .gr span { min-width:0; overflow-wrap:anywhere; }
   details.diagnose { background:var(--card); border:1px solid var(--line); border-radius:14px;
                      padding:0 16px; }
   details.diagnose > summary { font-size:18px; padding:16px 0; }
@@ -406,6 +459,8 @@ FRONT_CSS = """
     .big4 { grid-template-columns:repeat(2,1fr); }
     .fh { display:none; }
     .lr, .fr, #frontresults .fr { grid-template-columns:1fr 1fr; }
+    .gr { grid-template-columns:1fr; }
+    .gr span[data-l]:not(.what)::before { content:attr(data-l) ": "; color:var(--muted); font-size:12px; }
     .lr .what, .fr .what { grid-column:1 / -1; }
     .lr span[data-l]:not(.what)::before, .fr span[data-l]:not(.what)::before {
       content:attr(data-l) ": "; color:var(--muted); font-size:12px; }

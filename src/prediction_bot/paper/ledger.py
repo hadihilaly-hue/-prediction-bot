@@ -944,6 +944,10 @@ class Ledger:
         self.conn.commit()
         self._migrate_kickoffs()
         self._migrate_scoreboard()
+        # Settings versions (settings_versions.py): additive column and stamping triggers.
+        from prediction_bot import settings_versions
+
+        settings_versions.ensure_schema(self.conn)
         self.starting_cash = starting_cash
         row = self.conn.execute("SELECT balance FROM cash WHERE id = 1").fetchone()
         if row is None:

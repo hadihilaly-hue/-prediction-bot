@@ -189,3 +189,139 @@ Branch `feat/clear-dashboard-two-traders` (from phase 1's tip). Display only.
   a `Ledger` already changes the SQLite file header bytes on main too; that is unchanged.
 - The old "Open bets" and "Recent results" tables are kept inside the Details block
   ("nothing is removed"), so those two headings appear twice on the page.
+
+## Phase 3: data plan (settings versions and the go-live test)
+
+Branch `feat/data-plan` (from phase 2's tip). Recording and display only.
+
+### What was built
+
+- `settings_versions.py`: `betting_settings()` (every Settings field is classified as
+  betting or not; a test fails on an unclassified one; secrets never included), a 10-char
+  hash id, table `settings_versions` (id, first_seen, last_seen, settings_json, one-line
+  diff) and `settings_current`. `pbot paper` records the version at the start of each run;
+  SQLite triggers stamp `settings_version` on every new row of runs, fills, paper_orders,
+  shadow_decisions and maker_shadow (nullable column; old rows read "before versions").
+  The Ledger adds the column and triggers additively on open.
+- `docs/SETTINGS_HISTORY.md`: the eight betting-setting changes since 2026-11-11 from git
+  history, with the UTC time each reached `main`; linked from the dashboard.
+- `--settings-version <id|current|all>` (default all) on `pbot clv-report` and
+  `pbot traders`; both print which versions the numbers cover and how many rows/bets each
+  holds; the scoreboard function takes the same filter and the front page shows the
+  coverage line.
+- `golive.py` and the front-page section "Is anything ready for real money?" under the two
+  traders: one row per trader (all leagues) and per trader and league, five items with
+  where each stands, Ready / Not yet / Not working, the headline sentence, the thresholds
+  (`golive_min_games` 100, `golive_min_settled` 60, new settings) and "live trading stays
+  off". It reuses phase 2's trader split, league mapping and `load_bets`.
+- `docs/CHANGES_data_plan.md`.
+
+### Gate
+
+| Item | Result |
+|---|---|
+| `ruff check src tests` | pass |
+| `ruff format --check src tests` | pass (122 files) |
+| `mypy` | pass (57 source files) |
+| `pytest -q` | pass: 890 passed, 1 skipped |
+| Brief's tests (`tests/test_data_plan.py`): betting change changes the id, path / odds pacing do not; new fills, orders and shadow rows carry the id, old rows read "before versions"; diff names key and both values; go-live 99 games Not yet, 100 spanning Not yet, 100 above with 60 settled Ready, fully below Not working; rendering writes nothing and no secret is stored | present and passing (10 tests) |
+| Real-ledger run: `pbot clv-report` (all / current), `pbot traders` (all / current), `pbot dashboard`, go-live table | pass, no errors |
+| No-betting-change proof | pass: fixture golden byte-identical; real ledger byte-identical to phase 2, both with no version recorded and with a version recorded first (so the triggers fire); the new `settings_version` column is the only difference and is excluded by name in the harness |
+| Self-review | done; see the notes below |
+
+### Real-ledger numbers
+
+- All 212 existing fills (121 since 2026-11-11) and every other row read "before
+  versions"; `--settings-version current` gives empty reports until the first run.
+- The workflow's settings (workflow defaults, without repository Variables) hash to
+  `84e49e872a` (94 betting settings). The code defaults hash to `209a9d64ce`.
+- Go-live: 18 rows (Underdog and Edge, all leagues plus 7 and 6 leagues), all
+  **Not yet**; headline "Nothing is ready yet." Largest: Underdog all leagues 42 of 100
+  games, range after fees −2.0c to +0.3c, 42 of 60 settled (8 wins vs 7.3 implied); Edge
+  all leagues 34 of 100 games. Every row also fails item 2 until bets made under a
+  recorded version accumulate.
+
+### Unsure about / reading choices
+
+- **Which settings count as betting.** I included everything that can change a pick,
+  price, size, timing or cash, including the kickoff buffers, in-play guards, maker-gate
+  thresholds, the bookmaker list (it defines the fair price) and `paper_starting_cash`
+  (sizing uses bankroll fractions). Odds-pull pacing is out, as the brief says, even
+  though which games get priced can indirectly change bets.
+- **"Versions whose diffs do not touch that trader":** only the old underdog lane's own
+  settings are treated as Underdog-only; everything else (including the sharp lane's
+  settings) can touch both traders, because both lanes and strict v3 can buy across the
+  27c line. That makes item 2 strict.
+- **Stamping via SQLite triggers** keeps betting code untouched. Rows written by other
+  commands (not `pbot paper`) also get the last recorded version.
+- **The dashboard does not record a version** (so rendering writes nothing); the go-live
+  "current version" is the last one a run recorded, or the hash of the settings the
+  dashboard runs with if none was recorded yet.
+- **Item 5 (cash switched off)** always passes until phase 4 adds the switch.
+- **Settings history** covers workflow and code defaults only; repository Variables are
+  not in git.
+
+## Phase 4: per-league cash switch and per-trader limits — stopped, not built
+
+Phase 4 was not built and no PR was opened for it. Its brief says: "With the defaults,
+show (by replaying the current ledger) how many past entries these guards would have
+blocked. If the answer is more than a handful, stop and report before merging anything,
+because the owner wants the bet rate kept." The replay was run first, and the answer is
+far more than a handful. For the same reason **nothing has been merged** (phases 1-3
+included); the four-phase task granted merge permission only after all checks pass, and
+this check says to stop before merging anything.
+
+### Replay of the per-trader guards (brief defaults: $50 daily loss, 30% open budget)
+
+Method: every cash entry since 2026-11-11 in time order (taker fills, and cash resting
+orders when placed; no-cash orders left out), each classified by the phase 2 trader split.
+An entry is blocked when its trader's settled profit that UTC day had already reached
+−$50 at its worst point (`trader_daily_loss`), or when the trader's open cost (unsettled
+fills plus open cash resting orders) plus the entry's cost would exceed 30% of the
+bankroll (cash plus open cost from the last `runs` row before the entry,
+`trader_budget`). Past entries are not removed when an earlier one is blocked, so this
+is an upper bound for the budget guard.
+
+| Daily loss / open fraction | Entries blocked (of 1,128) | Real cash bets that would not have happened (of 121) |
+|---|---|---|
+| **$50 / 0.30 (brief defaults)** | **372** (370 budget: 260 Edge, 110 Underdog; 2 daily loss, Underdog) | **40** (2 bought at the ask, 38 resting orders that later filled) |
+| $50 / 0.45 | 25 | 6 |
+| $50 / 0.60 | 2 (daily loss only) | 0 |
+| $50 / 1.00 | 2 (daily loss only) | 0 |
+| $100 / 0.60 | 0 | 0 |
+
+The budget guard is what bites: the sharp lane alone may use 60% of the bankroll today
+(`PBOT_SHARP_LANE_MAX_OPEN_FRACTION`, raised on 2026-12-02), and most of it is the Edge
+trader, so a 30% cap per trader would cut its entries roughly in half from 2026-12-02 on.
+
+### What the cohort switch would do on its first run
+
+No cohort has 30 graded games, so with `PBOT_COHORT_SWITCH=auto` nothing would be switched
+off on the first run (grades are clv_kalshi of placed cash fills, game-clustered 95%
+range, from the real ledger):
+
+| Trader | League group | Graded games | Grade (mean ¢) | 95% range ¢ | Verdict | Off on first run |
+|---|---|---|---|---|---|---|
+| Underdog | NFL | 7 | +1.07 | −2.73 to +4.87 | none | no |
+| Underdog | College football | 15 | −1.17 | −2.96 to +0.62 | none | no |
+| Underdog | College basketball | 0 | – | – | none | no |
+| Underdog | Soccer | 20 | −0.50 | −1.99 to +0.99 | none | no |
+| Underdog | Other | 0 | – | – | none | no |
+| Edge | NFL | 5 | −0.70 | −3.88 to +2.48 | none | no |
+| Edge | College football | 11 | +0.00 | −2.26 to +2.26 | none | no |
+| Edge | College basketball | 0 | – | – | none | no |
+| Edge | Soccer | 18 | −0.61 | −2.05 to +0.83 | none | no |
+| Edge | Other | 0 | – | – | none | no |
+
+### What the owner needs to decide before phase 4 can be built
+
+1. The per-trader open budget default: 0.30 blocks a third of real bets; 0.60 (the sharp
+   lane's current budget) blocks none in the replay; or leave the per-trader budget guard
+   out and keep only the daily loss guard.
+2. Whether to merge phases 1-3 now (they change no bets: each passed the byte-identical
+   orders/fills/cash proof on the real ledger) and build phase 4 later with the chosen
+   default.
+
+The cohort switch part of phase 4 (no-cash path for the sharp lane and strict v3, the
+`cohort_switch` table, `PBOT_COHORT_FORCE_CASH`) was not started either, since the
+brief's stop applies to the whole phase.

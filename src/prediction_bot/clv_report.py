@@ -193,6 +193,7 @@ _COLUMNS: tuple[tuple[str, dict[str, str]], ...] = (
     *((metric, {}) for metric in METRICS),
     ("pull_source", {}),
     ("tags", {}),
+    ("settings_version", {}),
 )
 
 # (fair - mid) buckets in cents for the dose-response table: (label, upper bound).
@@ -415,8 +416,16 @@ def _tag_value(tags: set[str], prefix: str) -> str:
 
 
 def _rows(
-    conn: sqlite3.Connection, cohort: Cohort, since: str | None, schedule: _Schedule
+    conn: sqlite3.Connection,
+    cohort: Cohort,
+    since: str | None,
+    schedule: _Schedule,
+    version: str | None = None,
 ) -> list[dict[str, Any]]:
+    """`version`: only rows stamped with this settings version ("before versions" for
+    rows written before versions existed); None keeps every row."""
+    from prediction_bot.settings_versions import label
+
     rows = []
     names = [name for name, _ in _COLUMNS]
     sources = ((cohort.table, cohort.where), *cohort.also)
@@ -429,6 +438,8 @@ def _rows(
         record = dict(zip(names, raw, strict=True))
         created_at = record["created_at"]
         if since and str(created_at) < since:
+            continue
+        if version is not None and label(record["settings_version"]) != version:
             continue
         ticker = str(record["ticker"])
         price = _decimal(record["price"])
@@ -475,6 +486,7 @@ def _rows(
                 "band": _tag_value(tags, "band_"),
                 "price_rule": _tag_value(tags, "rule_"),
                 "sharp_gap": _tag_value(tags, "gap_"),
+                "settings_version": label(record["settings_version"]),
                 **metrics,
             }
         )
@@ -550,7 +562,10 @@ def _breakdowns(rows: list[dict[str, Any]], keys: tuple[str, ...]) -> dict[str, 
 
 
 def clv_report(
-    conn: sqlite3.Connection, since: str | None = None, by_source: bool = False
+    conn: sqlite3.Connection,
+    since: str | None = None,
+    by_source: bool = False,
+    settings_version: str | None = None,
 ) -> dict[str, Any]:
     """CLV by cohort. `by_source` adds a breakdown by why the odds pull ran
     (`pull_source`: release, kickoff, close, default, grid, rotation, move, measure;
@@ -565,7 +580,7 @@ def clv_report(
         ("pull_source",) if by_source else ()
     )
     for name, cohort in COHORTS.items():
-        rows = _rows(conn, cohort, since, schedule)
+        rows = _rows(conn, cohort, since, schedule, settings_version)
         cohort_keys = keys + cohort.keys
         entry: dict[str, Any] = {
             "label": cohort.label,
@@ -573,6 +588,10 @@ def clv_report(
             "rows": len(rows),
             "positions": len({r["position_key"] or r["event"] for r in rows}),
             "games": len({r["event"] for r in rows}),
+            "versions": {
+                v: sum(1 for r in rows if r["settings_version"] == v)
+                for v in sorted({r["settings_version"] for r in rows})
+            },
         }
         if cohort.favoured_headline:
             favoured = [r for r in rows if r["model_side"] == 1]
@@ -595,6 +614,7 @@ def clv_report(
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "since": since,
+        "settings_version": settings_version or "all",
         "rule": {
             "min_games": MIN_GAMES,
             "verdict": VERDICT_RULE,
@@ -637,7 +657,9 @@ def _line(group: str, s: dict[str, Any]) -> str:
 
 
 def format_report(report: dict[str, Any]) -> str:
-    lines = [f"Verdict rule: {report['rule']['verdict']}", ""]
+    lines = [f"Verdict rule: {report['rule']['verdict']}"]
+    lines.append(f"Settings version: {report.get('settings_version', 'all')}")
+    lines.append("")
     since = report.get("since")
     for name, cohort in report["cohorts"].items():
         lines.append(
@@ -646,6 +668,9 @@ def format_report(report: dict[str, Any]) -> str:
             + f": {cohort['rows']} rows, {cohort['positions']} positions, "
             f"{cohort['games']} games"
         )
+        if cohort.get("versions"):
+            covered = "; ".join(f"{v} {n} rows" for v, n in cohort["versions"].items())
+            lines.append(f"  settings versions covered: {covered}")
         if "headline" in cohort:
             lines.append(
                 f"  headline: {cohort['headline']} ({cohort['favoured_rows']} rows; "

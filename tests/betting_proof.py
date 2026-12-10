@@ -49,6 +49,9 @@ VOLATILE = {
     "paper_orders": {"created_at", "status_at", "expires_at", "commence_time"},
 }
 TABLES = ("fills", "paper_orders")
+# Columns added on purpose after main (phase 3 stamps each row with its settings version);
+# left out so everything main stored is still compared byte for byte.
+ADDED_COLUMNS = {"settings_version"}
 
 
 def _settings(path: Path, **overrides: Any) -> Settings:
@@ -193,6 +196,7 @@ def run_scenario(path: Path) -> dict[str, Any]:
             {
                 name: (WALL_CLOCK if name in VOLATILE[table] and value is not None else value)
                 for name, value in zip(names, row, strict=True)
+                if name not in ADDED_COLUMNS
             }
             for row in cur.fetchall()
         ]
