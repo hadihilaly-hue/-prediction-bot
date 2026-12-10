@@ -14,6 +14,7 @@ from prediction_bot.config import Settings
 from prediction_bot.devig import devig_all
 from prediction_bot.odds import BOOK_WEIGHTS, KALSHI_SERIES_TO_SPORT
 from prediction_bot.paper.ledger import (
+    COHORT_NOCASH_REASON,
     SHARP_LANE_REASON,
     UNDERDOG_LANE_NOCASH_REASON,
     UNDERDOG_LANE_REASON,
@@ -285,10 +286,15 @@ def record_clv(
         "COALESCE(d.commence_time,d.commence_time_backfill),"
         "'',s.ticker,d.fair,COALESCE(d.rules_version,'v1') "
         "FROM shadow_decisions d LEFT JOIN settlements s ON s.ticker=d.ticker "
-        "WHERE d.reason IN (?,?,?) AND d.would_trade=1 "
+        "WHERE d.reason IN (?,?,?,?) AND d.would_trade=1 "
         "AND COALESCE(d.commence_time,d.commence_time_backfill) IS NOT NULL "
         "AND d.clv_kalshi IS NULL ORDER BY d.id",
-        (UNDERDOG_LANE_REASON, UNDERDOG_LANE_NOCASH_REASON, SHARP_LANE_REASON),
+        (
+            UNDERDOG_LANE_REASON,
+            UNDERDOG_LANE_NOCASH_REASON,
+            SHARP_LANE_REASON,
+            COHORT_NOCASH_REASON,
+        ),
     ).fetchall()
     commenced_shadow_decisions = []
     for row in [*line_move_rows, *entry_window_rows, *lane_rows]:

@@ -325,3 +325,74 @@ range, from the real ledger):
 The cohort switch part of phase 4 (no-cash path for the sharp lane and strict v3, the
 `cohort_switch` table, `PBOT_COHORT_FORCE_CASH`) was not started either, since the
 brief's stop applies to the whole phase.
+
+## Phase 4: per-league cash switch and per-trader limits (built after the owner's decision)
+
+Branch `feat/cohort-switch` from `main` after PRs 116-118 were merged (2026-12-10). The
+owner chose a per-trader open budget of 0.60 after the stop above; everything else follows
+the brief. **This phase changes betting** (paper only).
+
+### What was built
+
+- `cohort_switch.py`: verdicts per trader x league group from placed cash fills only
+  (phase 2's `load_bets`, trader split and league groups; clv_report's clustered range and
+  verdict rule), the `cohort_switch` table recording the first rejection, the switch
+  (`PBOT_COHORT_SWITCH` off | auto, code default off, workflow default auto), the override
+  (`PBOT_COHORT_FORCE_CASH`, documented, not set), the per-trader limits
+  (`PBOT_TRADER_MAX_DAILY_LOSS` 50, `PBOT_TRADER_MAX_OPEN_FRACTION` 0.60) and a per-cycle
+  `CycleGate` the engine builds at the start of each paper cycle (never in live mode).
+- No-cash paths: the old lane sends a switched-off cohort's pick down its existing no-cash
+  path; the sharp lane and strict v3 book the same pick at the same price under the same
+  fill rule in `shadow_decisions` with reason `cohort_nocash` (resting orders become
+  no-cash orders whose fill is booked there); all tagged `no_cash,cohort_nocash`, each
+  with a `cohort_rejected` block; no re-entry in the same game/position; graded by
+  `record_clv` like the lanes' other no-cash rows.
+- Per-trader limits applied after each lane's own guards (so existing block reasons are
+  unchanged), with `trader_daily_loss` / `trader_budget` blocks; one trader tripping does
+  not affect the other.
+- Dashboard: a Cash column on each trader card's league table ("On", "Off since <date>
+  (rejected: N games, grade X)", "Forced on") and a "since switched off" line per
+  switched-off cohort; the go-live "Cash" item reads the switch.
+- `scripts/replay_trader_guards.py`, `docs/CHANGES_cohort_switch.md`, workflow settings.
+
+### Gate
+
+| Item | Result |
+|---|---|
+| `ruff check src tests` | pass |
+| `ruff format --check src tests` | pass (124 files) |
+| `mypy` | pass (58 source files) |
+| `pytest -q` | pass: 905 passed, 1 skipped |
+| Brief's tests (`tests/test_cohort_switch.py`): 29 games below zero not switched, 30 switched, 40 spanning not; verdicts ignore no-cash rows and looks; a rejected cohort's entry moves no cash and opens no position but is recorded and graded, while another cohort's entry in the same cycle is unchanged; `PBOT_COHORT_FORCE_CASH` restores only the named cohort; off (and auto with nothing rejected) byte-identical to the golden file; one trader tripping does not block the other | present and passing (15 tests) |
+| `PBOT_COHORT_SWITCH=off`, default limits: byte-identical proof | pass on the fixture ledger (golden) and the real ledger (`cmp` against phase 3) |
+| `auto` on the real ledger | pass: also byte-identical; no cohort recorded; dashboard shows "On" for all 18 league rows |
+| Replay of the per-trader limits at the defaults | 2 of 1,128 entries blocked (2 Underdog resting orders on 2026-11-28, daily loss); 0 of 121 real bets |
+| Self-review | done; one bug found and fixed (below) |
+
+### Real-ledger numbers
+
+Every cohort's verdict on the current ledger (placed cash fills since 2026-11-11, graded
+by clv_kalshi): Underdog NFL 7 games (+1.07c, −2.73 to +4.87), College football 15 (−1.17,
+−2.96 to +0.62), Soccer 20 (−0.50, −1.99 to +0.99), College basketball and Other 0; Edge
+NFL 5 (−0.70, −3.88 to +2.48), College football 11 (+0.00, −2.26 to +2.26), Soccer 18
+(−0.61, −2.05 to +0.83), College basketball and Other 0. All "no verdict": **nothing is
+switched off on the first run.**
+
+### Fixed during the gate
+
+The first real-ledger proof differed from phase 3: the daily-loss limit counted every
+settlement since the start of "today" with no end, so with the proof's clock frozen in
+October it summed weeks of losses and skipped the strict v3 fill. "Today" is now 00:00 to
+24:00 UTC, and only fills since 2026-11-11 (the trader definition) count. With a real
+clock the old behaviour could not trigger, but it was wrong.
+
+### Unsure about / reading choices
+
+- **Old-lane no-cash rows** keep that lane's own reason `underdog_lane_nocash` ("apply
+  that path"), so once an Underdog cohort is switched off they also appear in clv-report's
+  `underdog_lane` cohort, which already pools that lane's no-cash rows by design. They are
+  tagged `cohort_nocash` and never feed a cohort verdict.
+- The **per-trader daily loss** uses the lanes' worst-point rule over the trader's
+  settlements today; the **budget** uses the lanes' bankroll (cash plus open position cost).
+- **Grouped batches** (book-scanner arbitrage legs) are outside the switch and the
+  per-trader limits; only single strict-v3 signals and the two lanes are gated.

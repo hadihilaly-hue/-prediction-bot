@@ -12,7 +12,8 @@ league mapping of traders.py. A row is **Ready** only when all of these hold:
    range above zero;
 4. at least `golive_min_settled` (60) settled bets, with wins not below what the entry
    prices implied;
-5. its cash is not switched off (`cash_switched_off`; no switch exists yet, so on).
+5. its cash is not switched off (`cash_switched_off`, the cohort switch of
+   cohort_switch.py; a cohort forced back on counts as on).
 
 **Not working**: 30+ graded games (the clv-report rule) and the whole range after fees
 below zero. Otherwise **Not yet**.
@@ -41,10 +42,13 @@ if TYPE_CHECKING:
 READY, NOT_YET, NOT_WORKING = "Ready", "Not yet", "Not working"
 
 
-def cash_switched_off(conn: sqlite3.Connection, trader: str, group: str) -> bool:
-    """Whether paper cash is switched off for this trader and league group. No switch
-    exists yet; a later change fills this in."""
-    return False
+def cash_switched_off(
+    conn: sqlite3.Connection, trader: str, group: str, settings: Settings
+) -> bool:
+    """Whether paper cash is switched off for this trader and league group."""
+    from prediction_bot.cohort_switch import cash_state
+
+    return bool(cash_state(conn, settings, trader, group)["state"] == "off")
 
 
 def _net(bet: Bet, schedule: _Schedule) -> float | None:
@@ -148,7 +152,7 @@ def golive_table(conn: sqlite3.Connection, settings: Settings) -> dict[str, Any]
         for league in (None, *ordered):
             subset = mine if league is None else [b for b in mine if b.league == league]
             group = None if league is None else league_of(subset[0].ticker)[1]
-            off = group is not None and cash_switched_off(conn, trader, group)
+            off = group is not None and cash_switched_off(conn, trader, group, settings)
             rows.append(
                 {
                     "trader": trader,

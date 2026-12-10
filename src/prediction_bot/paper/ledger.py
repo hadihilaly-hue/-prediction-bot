@@ -48,6 +48,10 @@ UNDERDOG_LANE_KEY_PREFIX = "ud:"
 # `shadow_decisions` under this reason instead of `fills`; picks at the ask go there too.
 NO_CASH_TAG = "no_cash"
 UNDERDOG_LANE_NOCASH_REASON = "underdog_lane_nocash"
+# A switched-off cohort's entries (cohort_switch.py): booked without cash under this
+# reason (sharp lane, strict v3) and tagged so in every case.
+COHORT_NOCASH_REASON = "cohort_nocash"
+COHORT_NOCASH_TAG = "cohort_nocash"
 
 # Sharp lane (`prediction_bot.sharp_lane`): v3's sharp-backed sides as real paper entries.
 # Its own strategy and rules version keep it out of every v3 cap, gate and cohort; the
@@ -1746,8 +1750,15 @@ class Ledger:
         net_edge: Decimal | None,
     ) -> bool:
         """Book a no-cash order's fill in `shadow_decisions`: graded like a fill, but it
-        moves no cash, opens no position and never counts toward PnL."""
+        moves no cash, opens no position and never counts toward PnL. The underdog lane's
+        orders keep its own reason; any other strategy's (a switched-off cohort's, see
+        cohort_switch.py) are booked under `cohort_nocash`."""
         stamp = self._utc(filled_at).isoformat()
+        reason = (
+            UNDERDOG_LANE_NOCASH_REASON
+            if order.strategy == UNDERDOG_LANE_STRATEGY
+            else COHORT_NOCASH_REASON
+        )
         try:
             self.conn.execute("BEGIN IMMEDIATE")
             self.conn.execute(
@@ -1763,7 +1774,7 @@ class Ledger:
                     order.side.value,
                     order.position_key,
                     1,
-                    UNDERDOG_LANE_NOCASH_REASON,
+                    reason,
                     str(order.fair),
                     str(order.price),
                     str(order.size),
@@ -1814,6 +1825,48 @@ class Ledger:
         )
         self.conn.commit()
 
+    def record_cohort_nocash_fill(
+        self, sig: Signal, price: Decimal, fee: Decimal, rules_version: str
+    ) -> None:
+        """A switched-off cohort's entry bought at `price` (cohort_switch.py): booked in
+        `shadow_decisions` under `cohort_nocash`, graded like a fill, no cash moves."""
+        if sig.size <= 0:
+            raise ValueError("a no-cash entry needs a size")
+        tags = ",".join(sorted({*(sig.tags or ()), NO_CASH_TAG, COHORT_NOCASH_TAG}))
+        self.conn.execute(
+            "INSERT INTO shadow_decisions (created_at,rules_version,window,strategy,ticker,side,"
+            "position_key,would_trade,reason,fair,price,size,commence_time,net_edge,tags,"
+            "mid,model_side,devig_json) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                self._utc(sig.created_at).isoformat(),
+                rules_version,
+                decision_window(sig.created_at, sig.commence_time),
+                sig.strategy,
+                sig.ticker,
+                sig.side.value,
+                sig.position_key,
+                1,
+                COHORT_NOCASH_REASON,
+                str(sig.fair_prob),
+                str(price),
+                str(sig.size),
+                self._utc(sig.commence_time).isoformat() if sig.commence_time else None,
+                str(sig.fair_prob - price - fee / sig.size),
+                tags,
+                *self._model_side_values(sig),
+                sig.devig_json,
+            ),
+        )
+        self.conn.commit()
+
+    def cohort_nocash_held(self, position_key: str) -> bool:
+        """Whether a switched-off cohort's entry for this position was already booked."""
+        row = self.conn.execute(
+            "SELECT 1 FROM shadow_decisions WHERE reason=? AND position_key=? LIMIT 1",
+            (COHORT_NOCASH_REASON, position_key),
+        ).fetchone()
+        return row is not None
+
     def underdog_lane_nocash_held(self, event_ticker: str) -> bool:
         """Whether the lane's no-cash book already filled in this game."""
         prefix = self.underdog_lane_key(event_ticker, "")
@@ -1839,6 +1892,18 @@ class Ledger:
             f"SELECT 1 FROM fills WHERE event_ticker=? AND {sharp_lane_sql()} LIMIT 1",
             (event_ticker,),
         ).fetchone()
+        if held is None:
+            # A switched-off cohort's no-cash entry holds the game too (no re-entry).
+            held = self.conn.execute(
+                "SELECT 1 FROM shadow_decisions WHERE reason=? AND strategy=? "
+                "AND substr(ticker,1,?)=? LIMIT 1",
+                (
+                    COHORT_NOCASH_REASON,
+                    SHARP_LANE_STRATEGY,
+                    len(event_ticker) + 1,
+                    f"{event_ticker}-",
+                ),
+            ).fetchone()
         if held is not None:
             return "held"
         resting = self.conn.execute(
@@ -1859,7 +1924,11 @@ class Ledger:
             Decimal(0),
         )
         return total + sum(
-            (o.price * o.size + o.maker_fee for o in self.open_sharp_lane_orders()),
+            (
+                o.price * o.size + o.maker_fee
+                for o in self.open_sharp_lane_orders()
+                if NO_CASH_TAG not in (o.tags or ())
+            ),
             Decimal(0),
         )
 

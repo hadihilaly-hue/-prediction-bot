@@ -348,6 +348,22 @@ class Settings(BaseSettings):
     # Go-live checklist on the dashboard (display only; never enables anything).
     golive_min_games: int = 100
     golive_min_settled: int = 60
+    # Per-league cash switch (cohort_switch.py): off, or auto = a cohort (trader x league
+    # group) proven to lose (30+ graded games, whole range below zero) stops using paper
+    # cash. Workflow default auto. PBOT_COHORT_FORCE_CASH (e.g. underdog:soccer,edge:nfl)
+    # puts named cohorts back on cash.
+    cohort_switch: Literal["off", "auto"] = "off"
+    cohort_force_cash: Annotated[list[str], NoDecode] = Field(default_factory=list)
+    # Per-trader limits across every lane feeding the trader (on top of the lane limits).
+    trader_max_daily_loss: Decimal | None = Decimal("50")
+    trader_max_open_fraction: Decimal = Decimal("0.60")
+
+    @field_validator("cohort_force_cash", mode="before")
+    @classmethod
+    def parse_cohort_force_cash(cls, value: object) -> object:
+        if isinstance(value, str):
+            return [part.strip() for part in value.split(",") if part.strip()]
+        return value
 
     # Fees come from each series' Kalshi schedule (fees.fee_for_ticker); only the
     # rounding (`fee_rounding`) is configurable.

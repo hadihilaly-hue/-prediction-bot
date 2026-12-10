@@ -123,6 +123,10 @@ BETTING = frozenset(
         "min_lead_hours",
         "entry_window_min_hours",
         "entry_window_max_hours",
+        "cohort_switch",
+        "cohort_force_cash",
+        "trader_max_daily_loss",
+        "trader_max_open_fraction",
     }
 )
 
