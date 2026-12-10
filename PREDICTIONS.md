@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-10 18:13 UTC. Cash **$1196.33** (started $1000.00), realized PnL **$717.01**, fees $89.78, settled 172, wins 62, open positions 50.
+Updated 2026-12-10 18:18 UTC. Cash **$1196.33** (started $1000.00), realized PnL **$717.01**, fees $89.78, settled 172, wins 62, open positions 50.
 
 Brier (lower is better): strategy 0.2095 vs market price 0.2115.
 
@@ -84,6 +84,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 18:18 | sharp\_lane | KXLALIGAGAME-26DEC21ATHRBB-ATH — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4727 | +0.0083 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-ATH |
+| 2026-12-10 18:18 | sharp\_lane | KXLALIGAGAME-26DEC20RVCMCF-RVC — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.5996 | +0.0153 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RVCMCF-RVC |
+| 2026-12-10 18:18 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 10%, we say 11%; placed order at 10¢ | yes | 0.1000 | 0.1080 | +0.0065 | 100 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC20DEPRMA-DEP |
+| 2026-12-10 18:18 | sharp\_lane | Deportivo De La Coruna wins — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7241 | +0.0105 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13DEPATH-DEP |
+| 2026-12-10 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7195 | +0.0059 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12LEVALA-TIE |
+| 2026-12-10 18:18 | underdog\_value | Elche wins — YES: Kalshi says 19%, we say 21%; placed order at 19¢ | yes | 0.1900 | 0.2120 | +0.0120 | 100 | yes | open | underdog \(5.3x payout\); Elche CF consensus 0.212 from 3 books \(Alavés vs Elche CF\) | KXLALIGAGAME-26DEC20ALAELC-ELC |
 | 2026-12-10 17:38 | sharp\_lane | Salzburg wins — NO: Kalshi says 50%, we say 51%; placed order at 50¢ | no | 0.5000 | 0.5076 | +0.0076 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RBSSPA-RBS |
 | 2026-12-10 17:38 | sharp\_lane | Lech Poznan wins — YES: Kalshi says 32%, we say 33%; placed order at 32¢ | yes | 0.3200 | 0.3334 | +0.0134 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10LPOFTC-LPO |
 | 2026-12-10 17:38 | sharp\_lane | SL Benfica wins — YES: Kalshi says 88%, we say 89%; placed order at 88¢ | yes | 0.8800 | 0.8925 | +0.0125 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10BENOFI-BEN |
