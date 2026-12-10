@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1254.93 │
-│ open positions       │      44 │
-│ open cost            │  462.08 │
+│ cash                 │ 1245.18 │
+│ open positions       │      45 │
+│ open cost            │  471.83 │
 │ settled fills        │     172 │
 │ wins                 │      62 │
 │ realized pnl         │  717.01 │
@@ -37,7 +37,7 @@
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
 │ KXUECLGAME    │    6 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
-│ KXUELGAME     │   12 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
+│ KXUELGAME     │   13 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
                                  Open positions                                 
@@ -146,6 +146,9 @@
 │              │ (Dec 10)     │      │       │       │          │              │
 │ Jablonec     │ Trabzonspor  │ yes  │ 71    │ 10.54 │ 0.157    │ KXUECLGAME-… │
 │ wins         │ vs Jablonec  │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
+│ NOT: Tie is  │ Milan vs     │ no   │ 13    │ 9.75  │ 0.760    │ KXUELGAME-2… │
+│ the result   │ Sunderland   │      │       │       │          │              │
 │              │ (Dec 10)     │      │       │       │          │              │
 │ SL Benfica   │ SL Benfica   │ no   │ 100   │ 14.00 │ 0.167    │ KXUELGAME-2… │
 │ does NOT win │ vs OFI Crete │      │       │       │          │              │
