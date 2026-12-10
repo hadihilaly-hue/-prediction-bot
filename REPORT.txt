@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1196.33 │
-│ open positions       │      50 │
-│ open cost            │  520.68 │
+│ cash                 │ 1186.64 │
+│ open positions       │      51 │
+│ open cost            │  530.37 │
 │ settled fills        │     172 │
 │ wins                 │      62 │
 │ realized pnl         │  717.01 │
@@ -36,7 +36,7 @@
 │ KXNFLGAME     │    6 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
-│ KXUECLGAME    │    6 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
+│ KXUECLGAME    │    7 │       2 │    2 │        15.59 │ 0.1874 │       0.1986 │
 │ KXUELGAME     │   14 │       7 │    4 │       130.71 │ 0.2695 │       0.2777 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
@@ -141,6 +141,9 @@
 │ Detroit wins │ Tennessee vs │ yes  │ 12    │ 9.76  │ 0.827    │ KXNFLGAME-2… │
 │              │ Detroit (Dec │      │       │       │          │              │
 │              │ 13)          │      │       │       │          │              │
+│ Enschede     │ Aarhus vs    │ no   │ 17    │ 9.69  │ 0.583    │ KXUECLGAME-… │
+│ does NOT win │ Enschede     │      │       │       │          │              │
+│              │ (Dec 10)     │      │       │       │          │              │
 │ Brighton     │ Brighton vs  │ no   │ 28    │ 9.80  │ 0.360    │ KXUECLGAME-… │
 │ does NOT win │ Monaco (Dec  │      │       │       │          │              │
 │              │ 10)          │      │       │       │          │              │

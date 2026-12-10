@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-10 18:48 UTC. Cash **$1196.33** (started $1000.00), realized PnL **$717.01**, fees $89.78, settled 172, wins 62, open positions 50.
+Updated 2026-12-10 19:18 UTC. Cash **$1186.64** (started $1000.00), realized PnL **$717.01**, fees $89.78, settled 172, wins 62, open positions 51.
 
 Brier (lower is better): strategy 0.2095 vs market price 0.2115.
 
@@ -21,11 +21,11 @@ Per league (Kalshi series):
 - `KXNFLGAME`: open 6, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
-- `KXUECLGAME`: open 6, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
+- `KXUECLGAME`: open 7, settled 2, wins 2, realized PnL $15.59, Brier 0.1874 vs market 0.1986
 - `KXUELGAME`: open 14, settled 7, wins 4, realized PnL $130.71, Brier 0.2695 vs market 0.2777
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (50)
+## Open positions (51)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@ Per league (Kalshi series):
 | Los Angeles C does NOT win | Los Angeles C vs Las Vegas \(Dec 13\) | 15 | $9.67 | 65% | `KXNFLGAME-26DEC13LACLV-LAC` |
 | San Francisco does NOT win | Los Angeles R vs San Francisco \(Dec 13\) | 34 | $9.99 | 30% | `KXNFLGAME-26DEC13LARSF-SF` |
 | Detroit wins | Tennessee vs Detroit \(Dec 13\) | 12 | $9.76 | 83% | `KXNFLGAME-26DEC13TENDET-DET` |
+| Enschede does NOT win | Aarhus vs Enschede \(Dec 10\) | 17 | $9.69 | 58% | `KXUECLGAME-26DEC10AGFTWE-TWE` |
 | Brighton does NOT win | Brighton vs Monaco \(Dec 10\) | 28 | $9.80 | 36% | `KXUECLGAME-26DEC10BRIASM-BRI` |
 | Copenhagen wins | Copenhagen vs Lugano \(Dec 10\) | 19 | $9.88 | 53% | `KXUECLGAME-26DEC10FCCLUG-FCC` |
 | Getafe wins | Getafe vs IC Escaldes \(Dec 10\) | 12 | $9.72 | 83% | `KXUECLGAME-26DEC10GETESC-GET` |
@@ -103,7 +104,7 @@ Per league (Kalshi series):
 | 2026-12-10 17:27 | sharp\_lane | Heart of Midlothian wins — NO: Kalshi says 38%, we say 40%; placed order at 38¢ | no | 0.3800 | 0.3951 | +0.0151 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10HOMBBL-HOM |
 | 2026-12-10 17:27 | sharp\_lane | Nordsjaelland wins — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6483 | +0.0083 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10HAJNJA-NJA |
 | 2026-12-10 17:27 | sharp\_lane | Egnatia Rrogozhine wins — YES: Kalshi says 58%, we say 59%; placed order at 58¢ | yes | 0.5800 | 0.5898 | +0.0098 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10EGRKAZ-EGR |
-| 2026-12-10 17:27 | sharp\_lane | Enschede wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5830 | +0.0130 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10AGFTWE-TWE |
+| 2026-12-10 17:27 | sharp\_lane | Enschede wins — NO: Kalshi says 57%, we say 58%; bought at 57¢ | no | 0.5700 | 0.5830 | +0.0130 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10AGFTWE-TWE |
 | 2026-12-10 10:18 | sharp\_lane | Chelsea wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4918 | +0.0174 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC21CFCAVL-CFC |
 | 2026-12-10 10:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2748 | +0.0114 | 38 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC20SUNCRY-CRY |
 | 2026-12-10 10:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4727 | +0.0084 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC20NFOEVE-NFO |
