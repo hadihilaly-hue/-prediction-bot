@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1206.10 │
-│ open positions       │      49 │
-│ open cost            │  510.91 │
+│ cash                 │ 1196.33 │
+│ open positions       │      50 │
+│ open cost            │  520.68 │
 │ settled fills        │     172 │
 │ wins                 │      62 │
 │ realized pnl         │  717.01 │
-│ fees paid            │   89.70 │
+│ fees paid            │   89.78 │
 │ brier (strategy)     │  0.2095 │
 │ brier (market price) │  0.2115 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      42 │   22 │       -23.00 │  6.88 │ 0.1586 │       0.1580 │
+│ sharp_lane   │      42 │   22 │       -23.00 │  6.96 │ 0.1586 │       0.1580 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      61 │   17 │       580.09 │ 37.28 │ 0.2289 │       0.2331 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       6 │    0 │       -51.16 │ 0.0235 │       0.0182 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   15 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
+│ KXNCAAFGAME   │   16 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
 │ KXNFLGAME     │    6 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -92,6 +92,9 @@
 │ Southern     │ Georgia      │      │       │       │          │              │
 │ wins         │ Southern     │      │       │       │          │              │
 │              │ (Dec 22)     │      │       │       │          │              │
+│ Liberty wins │ Liberty vs   │ yes  │ 17    │ 9.77  │ 0.586    │ KXNCAAFGAME… │
+│              │ New Mexico   │      │       │       │          │              │
+│              │ (Dec 23)     │      │       │       │          │              │
 │ Pittsburgh   │ James        │ yes  │ 23    │ 9.76  │ 0.437    │ KXNCAAFGAME… │
 │ wins         │ Madison vs   │      │       │       │          │              │
 │              │ Pittsburgh   │      │       │       │          │              │
