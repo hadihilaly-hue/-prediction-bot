@@ -1,1 +1,33 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1245.18
+ scanned=1089 signals=0 filled=0 orders_placed=5 settled=0 cash=1245.18
+underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=4 bought_at_ask=0 pulled=2 skipped=[sharp_lane_band=1,
+sharp_lane_edge=23, sharp_lane_game=9, sharp_lane_resting=9]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXBUNDESL… │ yes  │ 0.2000 │ 0.2243 │ 0.0143 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.224     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (U  │
+│ sharp_lane │ KXBUNDESL… │ no   │ 0.7200 │ 0.7311 │ 0.0076 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXBUNDESL… │ no   │ 0.8200 │ 0.8367 │ 0.0141 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXBUNDESL… │ no   │ 0.7400 │ 0.7515 │ 0.0081 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXBUNDESL… │ no   │ 0.7400 │ 0.7537 │ 0.0104 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
