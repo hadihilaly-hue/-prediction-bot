@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-10 17:28 UTC. Cash **$1196.33** (started $1000.00), realized PnL **$717.01**, fees $89.78, settled 172, wins 62, open positions 50.
+Updated 2026-12-10 17:38 UTC. Cash **$1196.33** (started $1000.00), realized PnL **$717.01**, fees $89.78, settled 172, wins 62, open positions 50.
 
 Brier (lower is better): strategy 0.2095 vs market price 0.2115.
 
@@ -84,6 +84,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 17:38 | sharp\_lane | Salzburg wins — NO: Kalshi says 50%, we say 51%; placed order at 50¢ | no | 0.5000 | 0.5076 | +0.0076 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10RBSSPA-RBS |
+| 2026-12-10 17:38 | sharp\_lane | Lech Poznan wins — YES: Kalshi says 32%, we say 33%; placed order at 32¢ | yes | 0.3200 | 0.3334 | +0.0134 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10LPOFTC-LPO |
+| 2026-12-10 17:38 | sharp\_lane | SL Benfica wins — YES: Kalshi says 88%, we say 89%; placed order at 88¢ | yes | 0.8800 | 0.8925 | +0.0125 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10BENOFI-BEN |
 | 2026-12-10 17:27 | sharp\_lane | Thun wins — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3077 | +0.0077 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10THUKAA-THU |
 | 2026-12-10 17:27 | sharp\_lane | St. Truidense wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3019 | +0.0119 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10STTAJA-STT |
 | 2026-12-10 17:27 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7821 | +0.0121 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC10SKBBRA-TIE |
