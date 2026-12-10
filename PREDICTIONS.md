@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-10 04:17 UTC. Cash **$1225.49** (started $1000.00), realized PnL **$717.01**, fees $89.66, settled 172, wins 62, open positions 47.
+Updated 2026-12-10 04:19 UTC. Cash **$1225.49** (started $1000.00), realized PnL **$717.01**, fees $89.66, settled 172, wins 62, open positions 47.
 
 Brier (lower is better): strategy 0.2095 vs market price 0.2115.
 
@@ -81,12 +81,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 04:17 | sharp\_lane | KXNFLGAME-26DEC14PITJAC-PIT — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2721 | +0.0088 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC14PITJAC-PIT |
-| 2026-12-10 04:17 | sharp\_lane | KXNFLGAME-26DEC13NYGSEA-SEA — YES: Kalshi says 75%, we say 76%; placed order at 75¢ | yes | 0.7500 | 0.7637 | +0.0104 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NYGSEA-SEA |
+| 2026-12-10 04:17 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2721 | +0.0088 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC14PITJAC-PIT |
+| 2026-12-10 04:17 | sharp\_lane | Seattle wins — YES: Kalshi says 75%, we say 76%; placed order at 75¢ | yes | 0.7500 | 0.7637 | +0.0104 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NYGSEA-SEA |
 | 2026-12-10 04:17 | sharp\_lane | Carolina wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2993 | +0.0057 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NOCAR-CAR |
 | 2026-12-10 04:17 | sharp\_lane | Indianapolis wins — NO: Kalshi says 55%, we say 57%; placed order at 55¢ | no | 0.5500 | 0.5665 | +0.0122 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-IND |
 | 2026-12-10 04:17 | sharp\_lane | Atlanta wins — YES: Kalshi says 37%, we say 39%; placed order at 37¢ | yes | 0.3700 | 0.3884 | +0.0143 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13ATLCLE-ATL |
-| 2026-12-10 04:17 | sharp\_lane | KXNFLGAME-26DEC10MINNE-MIN — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6811 | +0.0072 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC10MINNE-MIN |
+| 2026-12-10 04:17 | sharp\_lane | Minnesota wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6811 | +0.0072 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC10MINNE-MIN |
 | 2026-12-10 02:18 | sharp\_lane | Paderborn wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7537 | +0.0104 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19FCAPAD-PAD |
 | 2026-12-10 02:18 | sharp\_lane | Bremen wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7515 | +0.0081 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-SVW |
 | 2026-12-10 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 82%, we say 84%; placed order at 82¢ | no | 0.8200 | 0.8367 | +0.0141 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12VFBUNI-TIE |
