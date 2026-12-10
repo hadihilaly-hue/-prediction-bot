@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-10 10:19 UTC. Cash **$1215.85** (started $1000.00), realized PnL **$717.01**, fees $89.70, settled 172, wins 62, open positions 48.
+Updated 2026-12-10 10:48 UTC. Cash **$1215.85** (started $1000.00), realized PnL **$717.01**, fees $89.70, settled 172, wins 62, open positions 48.
 
 Brier (lower is better): strategy 0.2095 vs market price 0.2115.
 
@@ -82,13 +82,13 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 10:18 | sharp\_lane | KXEPLGAME-26DEC21CFCAVL-CFC — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4918 | +0.0174 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC21CFCAVL-CFC |
+| 2026-12-10 10:18 | sharp\_lane | Chelsea wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4918 | +0.0174 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC21CFCAVL-CFC |
 | 2026-12-10 10:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2748 | +0.0114 | 38 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC20SUNCRY-CRY |
 | 2026-12-10 10:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4727 | +0.0084 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC20NFOEVE-NFO |
 | 2026-12-10 10:18 | sharp\_lane | Brighton wins — YES: Kalshi says 69%, we say 71%; placed order at 69¢ | yes | 0.6900 | 0.7076 | +0.0139 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC20BRIIPS-BRI |
 | 2026-12-10 10:18 | sharp\_lane | Coventry wins — NO: Kalshi says 86%, we say 87%; placed order at 86¢ | no | 0.8600 | 0.8704 | +0.0083 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BOUCOV-COV |
 | 2026-12-10 10:18 | sharp\_lane | Crystal Palace wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7118 | +0.0082 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13CRYMUN-CRY |
-| 2026-12-10 10:18 | sharp\_lane | KXEPLGAME-26DEC13COVAVL-TIE — YES: Kalshi says 26%, we say 28%; placed order at 26¢ | yes | 0.2600 | 0.2797 | +0.0164 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13COVAVL-TIE |
+| 2026-12-10 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 26%, we say 28%; placed order at 26¢ | yes | 0.2600 | 0.2797 | +0.0164 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13COVAVL-TIE |
 | 2026-12-10 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7695 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13BRIEVE-TIE |
 | 2026-12-10 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7291 | +0.0056 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC12FULBRE-TIE |
 | 2026-12-10 04:17 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2721 | +0.0088 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC14PITJAC-PIT |
