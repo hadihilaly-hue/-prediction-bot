@@ -121,6 +121,16 @@ jobs:
           PBOT_SHARP_LANE_TTL_MINUTES: ${{ vars.PBOT_SHARP_LANE_TTL_MINUTES || '1440' }}
           # Lane fills plus resting lane orders may tie up at most this share of the bankroll.
           PBOT_SHARP_LANE_MAX_OPEN_FRACTION: ${{ vars.PBOT_SHARP_LANE_MAX_OPEN_FRACTION || '0.60' }}
+          # Per-league cash switch (docs/CHANGES_cohort_switch.md): a trader in a league group
+          # proven to lose (30+ graded games, whole range below zero) stops using paper cash;
+          # its picks are still booked and graded without cash. off turns it off. A comma
+          # list such as underdog:soccer,edge:nfl in PBOT_COHORT_FORCE_CASH puts cohorts back
+          # on cash.
+          PBOT_COHORT_SWITCH: ${{ vars.PBOT_COHORT_SWITCH || 'auto' }}
+          PBOT_COHORT_FORCE_CASH: ${{ vars.PBOT_COHORT_FORCE_CASH || '' }}
+          # Per-trader limits (Underdog under 27c, Edge 27c and up) across every lane.
+          PBOT_TRADER_MAX_DAILY_LOSS: ${{ vars.PBOT_TRADER_MAX_DAILY_LOSS || '50' }}
+          PBOT_TRADER_MAX_OPEN_FRACTION: ${{ vars.PBOT_TRADER_MAX_OPEN_FRACTION || '0.60' }}
           PBOT_KALSHI_API_BASE: https://api.elections.kalshi.com/trade-api/v2
           PBOT_PAPER_DB_PATH: ledger/paper.sqlite
           # v1 strategies only (book_scanner and the sportsbook_arb/underdog_value

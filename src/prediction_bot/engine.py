@@ -8,12 +8,18 @@ from decimal import Decimal
 from typing import Literal
 
 from prediction_bot.candles import fetch_candles
+from prediction_bot.cohort_switch import BLOCK_REJECTED, CycleGate
 from prediction_bot.config import Settings
 from prediction_bot.fees import DEFAULT_FEE_SCHEDULE, FEE_MODEL_VERSION, FixedFee, fee_for_ticker
 from prediction_bot.maker_fill import trade_through_fill
 from prediction_bot.models import Block, Market, OutcomeSide, Signal
 from prediction_bot.odds import KALSHI_SERIES_TO_SPORT, ConsensusOdds
-from prediction_bot.paper.ledger import UNDERDOG_LANE_STRATEGY, Ledger
+from prediction_bot.paper.ledger import (
+    COHORT_NOCASH_TAG,
+    NO_CASH_TAG,
+    UNDERDOG_LANE_STRATEGY,
+    Ledger,
+)
 from prediction_bot.sharp_lane import SharpLaneResult, run_sharp_lane
 from prediction_bot.strategies.base import Strategy
 from prediction_bot.underdog_lane import LaneResult, run_underdog_lane
@@ -91,6 +97,12 @@ class Engine:
 
     def run_cycle(self, markets: Sequence[Market]) -> CycleResult:
         res = CycleResult(markets_scanned=len(markets))
+        # Per-league cash switch and per-trader limits (cohort_switch.py); paper only.
+        self._gate = (
+            None
+            if self.live or self.settings.is_live
+            else CycleGate.start(self.settings, self.ledger, self.clock())
+        )
         gate_candidate_keys: dict[str, set[str]] = {}
         line_moves: dict[str, Signal] = {}
         # road_dog / devig_power_only would-trade shadows: one per (reason, position).
@@ -332,6 +344,8 @@ class Engine:
                     self.ledger.record_signal(s, acted=False)
                 continue
             for sig in batch:
+                if len(batch) == 1 and self._cohort_gate(sig):
+                    continue
                 if self._act(sig, res, grouped=len(batch) > 1):
                     if sig not in res.orders_placed:
                         res.acted.append(sig)
@@ -385,6 +399,7 @@ class Engine:
             now=self.clock(),
             fee_amount=self._fee_amount,
             shadow=self.settings.underdog_lane == "shadow",
+            gate=self._gate,
         )
         res.lane = lane
         if self.settings.underdog_lane == "shadow":
@@ -409,11 +424,75 @@ class Engine:
         if not fed:
             return
         lane = run_sharp_lane(
-            self.settings, self.ledger, candidates, priced_events=priced, now=self.clock()
+            self.settings,
+            self.ledger,
+            candidates,
+            priced_events=priced,
+            now=self.clock(),
+            gate=self._gate,
         )
         res.sharp_lane = lane
         res.acted.extend(lane.filled)
         res.orders_placed.extend(lane.orders_placed)
+
+    def _cohort_gate(self, sig: Signal) -> bool:
+        """Strict v3 entries only: True when the cohort switch or a per-trader limit took
+        the signal (booked without cash, or skipped); False to act on it as before."""
+        gate = getattr(self, "_gate", None)
+        if gate is None or self.live or sig.rules_version != "v3":
+            return False
+        action = self._v3_paper_action(sig)
+        if action not in ("taker", "maker"):
+            return False
+        maker = action == "maker"
+        price = sig.maker_price if maker else sig.limit_price
+        if price is None:
+            return False
+        try:
+            fee = self._fee_amount(sig, price, sig.size, "maker" if maker else "taker")
+        except ValueError:
+            return False  # _act records the fee block as before
+
+        def block(reason: str, detail: str) -> None:
+            self.ledger.record_blocks(
+                [
+                    Block(
+                        reason=reason,
+                        strategy=sig.strategy,
+                        ticker=sig.ticker,
+                        event_ticker=sig.event_ticker or "",
+                        detail=detail,
+                        rules_version="v3",
+                        created_at=sig.created_at,
+                        position_key=sig.position_key,
+                    )
+                ]
+            )
+
+        if gate.cash_off(sig.ticker, price):
+            tagged = replace(
+                sig, tags=tuple(sorted({*(sig.tags or ()), NO_CASH_TAG, COHORT_NOCASH_TAG}))
+            )
+            if sig.position_key is not None and self.ledger.cohort_nocash_held(sig.position_key):
+                block(BLOCK_REJECTED, "already entered without cash")
+            else:
+                try:
+                    if maker:
+                        expiry = self._paper_order_expiry(sig)
+                        self.ledger.record_paper_order(tagged, price, fee, expiry)
+                    else:
+                        self.ledger.record_cohort_nocash_fill(tagged, price, fee, "v3")
+                except Exception as exc:
+                    log.warning("no-cash entry skipped %s: %s", sig.ticker, exc)
+                block(BLOCK_REJECTED, f"{action} at {price}")
+            self.ledger.record_signal(tagged, acted=False)
+            return True
+        stop = gate.trader_block(sig.ticker, price, price * sig.size + fee)
+        if stop is not None:
+            block(*stop)
+            self.ledger.record_signal(sig, acted=False)
+            return True
+        return False
 
     def _maker_first_enabled(self) -> bool:
         return (

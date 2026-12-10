@@ -51,20 +51,27 @@ from __future__ import annotations
 
 import logging
 from collections.abc import Sequence
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
 from decimal import ROUND_DOWN, Decimal
+from typing import TYPE_CHECKING
 
+from prediction_bot.cohort_switch import BLOCK_REJECTED
 from prediction_bot.config import Settings
 from prediction_bot.fees import FEE_MODEL_VERSION, FeeStyle, FixedFee, fee_for_ticker
 from prediction_bot.models import Block, SharpLaneCandidate, Signal
 from prediction_bot.paper.ledger import (
+    COHORT_NOCASH_TAG,
+    NO_CASH_TAG,
     SHARP_LANE_RULES,
     SHARP_LANE_STRATEGY,
     SHARP_LANE_TAG,
     Ledger,
     PaperOrder,
 )
+
+if TYPE_CHECKING:
+    from prediction_bot.cohort_switch import CycleGate
 
 log = logging.getLogger(__name__)
 
@@ -82,6 +89,7 @@ class SharpLaneResult:
     cancelled: int = 0
     blocked: dict[str, int] = field(default_factory=dict)
     halted: str | None = None
+    nocash: int = 0  # entries of a switched-off cohort, booked without cash
 
 
 @dataclass(frozen=True)
@@ -247,8 +255,11 @@ def run_sharp_lane(
     *,
     priced_events: set[str],
     now: datetime,
+    gate: CycleGate | None = None,
 ) -> SharpLaneResult:
-    """Act on one cycle of sharp-lane candidates. Paper only; the caller checks that."""
+    """Act on one cycle of sharp-lane candidates. Paper only; the caller checks that.
+    `gate` (cohort_switch.py) makes a switched-off cohort's entry no-cash and applies the
+    per-trader limits after the lane's own."""
     result = SharpLaneResult()
     now = _utc(now)
 
@@ -349,13 +360,21 @@ def run_sharp_lane(
             block(candidate, "sharp_lane_fee", str(exc))
             continue
         cost = entry.price * size + fee
+        nocash = gate is not None and gate.cash_off(candidate.ticker, entry.price)
         bankroll = ledger.cash + sum((p.cost for p in ledger.positions()), Decimal(0))
-        if ledger.sharp_lane_open_cost() + cost > bankroll * settings.sharp_lane_max_open_fraction:
+        if not nocash and (
+            ledger.sharp_lane_open_cost() + cost > bankroll * settings.sharp_lane_max_open_fraction
+        ):
             block(candidate, "sharp_lane_budget", detail)
             continue
-        if cost > ledger.available_cash(include_v3=True):
+        if not nocash and cost > ledger.available_cash(include_v3=True):
             block(candidate, "sharp_lane_cash", detail)
             continue
+        if not nocash and gate is not None:
+            stop = gate.trader_block(candidate.ticker, entry.price, cost)
+            if stop is not None:
+                block(candidate, *stop)
+                continue
         base = candidate.signal
         lane_sig = Signal(
             strategy=SHARP_LANE_STRATEGY,
@@ -378,6 +397,26 @@ def run_sharp_lane(
             mid=candidate.mid,
             devig_json=base.devig_json if base is not None else None,
         )
+        if nocash:
+            # A switched-off cohort: the same pick, price and fill rule, without cash.
+            lane_sig = replace(
+                lane_sig,
+                tags=tuple(sorted({*(lane_sig.tags or ()), NO_CASH_TAG, COHORT_NOCASH_TAG})),
+            )
+            try:
+                if entry.style == "taker":
+                    ledger.record_cohort_nocash_fill(lane_sig, entry.price, fee, SHARP_LANE_RULES)
+                else:
+                    ledger.record_paper_order(lane_sig, entry.price, fee, expires_at)
+            except ValueError as exc:
+                log.warning("sharp lane no-cash entry skipped %s: %s", candidate.ticker, exc)
+                ledger.record_signal(lane_sig, acted=False)
+                continue
+            block(candidate, BLOCK_REJECTED, detail)
+            result.nocash += 1
+            ledger.record_sharp_lane_entry(lane_sig, fee)
+            ledger.record_signal(lane_sig, acted=False)
+            continue
         try:
             if entry.style == "taker":
                 ledger.record_fill(

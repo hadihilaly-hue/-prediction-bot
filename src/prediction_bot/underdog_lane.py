@@ -51,11 +51,14 @@ from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
+from typing import TYPE_CHECKING
 
+from prediction_bot.cohort_switch import BLOCK_REJECTED
 from prediction_bot.config import Settings
 from prediction_bot.fees import FEE_MODEL_VERSION, FeeStyle
 from prediction_bot.models import Block, Signal
 from prediction_bot.paper.ledger import (
+    COHORT_NOCASH_TAG,
     NO_CASH_TAG,
     UNDERDOG_LANE_RULES,
     UNDERDOG_LANE_STRATEGY,
@@ -63,6 +66,9 @@ from prediction_bot.paper.ledger import (
     Ledger,
 )
 from prediction_bot.strategies.sportsbook_arb import GamePick
+
+if TYPE_CHECKING:
+    from prediction_bot.cohort_switch import CycleGate
 
 log = logging.getLogger(__name__)
 
@@ -76,6 +82,7 @@ class LaneResult:
     cancelled: int = 0
     blocked: dict[str, int] = field(default_factory=dict)
     halted: str | None = None
+    nocash: int = 0  # picks of a switched-off cohort, booked without cash
 
 
 def _utc(value: datetime) -> datetime:
@@ -158,9 +165,12 @@ def run_underdog_lane(
     now: datetime,
     fee_amount: FeeAmount,
     shadow: bool = False,
+    gate: CycleGate | None = None,
 ) -> LaneResult:
     """Act on one cycle of `underdog_value` picks. Paper only; the caller checks that.
-    `shadow` books everything without cash (see the module docstring)."""
+    `shadow` books everything without cash (see the module docstring). `gate`
+    (cohort_switch.py) sends a switched-off cohort's pick down that same no-cash path, and
+    applies the per-trader limits after the lane's own."""
     result = LaneResult()
     now = _utc(now)
 
@@ -213,13 +223,18 @@ def run_underdog_lane(
             block(pick, stopped[0], stopped[1], key)
             continue
         style: FeeStyle = "taker" if sig.taker else "maker"
+        cohort_off = not shadow and gate is not None and gate.cash_off(sig.ticker, sig.limit_price)
+        nocash = shadow or cohort_off
+        extra = (NO_CASH_TAG, COHORT_NOCASH_TAG) if cohort_off else ()
         lane_sig = replace(
             sig,
             rules_version=UNDERDOG_LANE_RULES,
             position_key=key,
             event_ticker=event_ticker,
             commence_time=pick.commence_time,
-            tags=tuple(sorted({UNDERDOG_LANE_TAG, style, *((NO_CASH_TAG,) if shadow else ())})),
+            tags=tuple(
+                sorted({UNDERDOG_LANE_TAG, style, *((NO_CASH_TAG,) if shadow else ()), *extra})
+            ),
         )
         try:
             fee = fee_amount(lane_sig, sig.limit_price, sig.size, style)
@@ -228,19 +243,25 @@ def run_underdog_lane(
             continue
         cost = sig.limit_price * sig.size + fee
         bankroll = ledger.cash + sum((p.cost for p in ledger.positions()), Decimal(0))
-        if not shadow and (
+        if not nocash and (
             ledger.underdog_lane_open_cost() + cost
             > bankroll * settings.underdog_lane_max_open_fraction
         ):
             block(pick, "lane_budget", f"cost={cost:.2f}", key)
             continue
-        if not shadow and cost > ledger.available_cash(include_v3=True):
+        if not nocash and cost > ledger.available_cash(include_v3=True):
             block(pick, "lane_cash", f"cost={cost:.2f}", key)
             continue
+        if not nocash and gate is not None:
+            stop = gate.trader_block(sig.ticker, sig.limit_price, cost)
+            if stop is not None:
+                block(pick, stop[0], stop[1], key)
+                continue
         try:
-            if sig.taker and shadow:
+            if sig.taker and nocash:
                 ledger.record_underdog_lane_nocash_fill(lane_sig, fee)
-                result.filled.append(lane_sig)
+                if not cohort_off:
+                    result.filled.append(lane_sig)
             elif sig.taker:
                 ledger.record_fill(
                     UNDERDOG_LANE_STRATEGY,
@@ -267,13 +288,17 @@ def run_underdog_lane(
                     fee,
                     _expiry(settings, pick, _utc(lane_sig.created_at)),
                 )
-                result.orders_placed.append(lane_sig)
+                if not cohort_off:
+                    result.orders_placed.append(lane_sig)
         except ValueError as exc:
             log.warning("underdog lane skipped %s: %s", sig.ticker, exc)
             ledger.record_signal(lane_sig, acted=False)
             continue
+        if cohort_off:
+            block(pick, BLOCK_REJECTED, f"cost={cost:.2f}", key)
+            result.nocash += 1
         ledger.record_underdog_lane_entry(lane_sig, fee)
-        ledger.record_signal(lane_sig, acted=not shadow)
+        ledger.record_signal(lane_sig, acted=not nocash)
     if blocks:
         ledger.record_blocks(blocks)
     return result

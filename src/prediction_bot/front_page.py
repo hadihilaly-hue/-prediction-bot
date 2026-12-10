@@ -176,6 +176,7 @@ _LEAGUE_LABELS = (
     "Graded games",
     PRICE_MOVE_LABEL,
     "Verdict",
+    "Cash",
 )
 
 
@@ -202,6 +203,7 @@ def _league_cells(name: str, s: dict[str, Any]) -> str:
         move,
         f'<span class="{_verdict_cls(s["verdict"])}" title="{_e(s["verdict"])}">'
         f"{_e(short_verdict(s['verdict']))}</span>",
+        _e(s.get("cash", "On")),
     )
     return f'<span class="what" data-l="League">{_e(name)}</span>' + "".join(
         f'<span data-l="{label}">{value}</span>'
@@ -251,8 +253,33 @@ def _trader_card(t: dict[str, Any]) -> str:
         f'graded games. <span class="{_verdict_cls(t["verdict"])}"><b>{_e(t["verdict"])}</b>'
         f'</span><br><span class="hint">{PRICE_MOVE_NOTE}</span></p>'
         f"{_sparkline(t['profit_line'])}"
-        f"{_league_table(t['groups'])}</div>"
+        f"{_league_table(t['groups'])}{''.join(t.get('since_off', []))}</div>"
     )
+
+
+def _add_cash(conn: sqlite3.Connection, settings: Settings, board: dict[str, Any]) -> None:
+    """The Cash column (cohort_switch.py) and, for a switched-off cohort, the grade of
+    its no-cash entries since ("since switched off"), which never feeds a verdict."""
+    from prediction_bot.cohort_switch import cash_label, cash_state, nocash_since_off
+
+    since_off = nocash_since_off(conn)
+    for trader, t in board["traders"].items():
+        lines = []
+        for g in t["groups"]:
+            state = cash_state(conn, settings, trader, g["group"])
+            label = cash_label(state)
+            g["subtotal"]["cash"] = label
+            for league in g["leagues"]:
+                league["cash"] = label
+            if state["state"] != "on":
+                c = since_off.get((trader, g["group"]))
+                grade = "–" if c is None or c["mean"] is None else f"{c['mean']:+.1f}¢"
+                games = 0 if c is None else c["games"]
+                lines.append(
+                    f'<p class="hint">{_e(g["group"])}, since switched off: {games} games, '
+                    f"grade {grade} (bets made without cash; not part of any verdict).</p>"
+                )
+        t["since_off"] = lines
 
 
 def front_top(conn: sqlite3.Connection, starting_cash: Decimal, now: datetime) -> str:
@@ -335,6 +362,7 @@ def front_rest(conn: sqlite3.Connection, settings: Settings | None = None) -> st
     from prediction_bot.settings_versions import coverage_line
 
     board = scoreboard(conn)
+    _add_cash(conn, settings or Settings(), board)
     traders = "".join(_trader_card(t) for t in board["traders"].values())
     bets = load_bets(conn, since=None)
     subtitles = _subtitles(conn)
@@ -430,7 +458,7 @@ FRONT_CSS = """
   .leagues { font-size:13px; }
   .lr, .fr { display:grid; gap:6px; padding:6px 4px; border-bottom:1px solid var(--line);
              align-items:center; }
-  .lr { grid-template-columns:1.4fr repeat(4,minmax(0,.55fr)) minmax(0,1fr) minmax(0,.6fr) minmax(0,.75fr) minmax(0,1.15fr); }
+  .lr { grid-template-columns:1.4fr repeat(4,minmax(0,.55fr)) minmax(0,1fr) minmax(0,.6fr) minmax(0,.75fr) minmax(0,1.15fr) minmax(0,.9fr); }
   .lr span:not(.what) { white-space:nowrap; }
   .lr.fh span { white-space:normal; }
   .lr.sub { font-weight:600; }
