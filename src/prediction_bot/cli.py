@@ -1780,5 +1780,58 @@ def _print_signals(signals: list[Signal]) -> None:
     console.print(t)
 
 
+@app.command("results-sync")
+def results_sync_command(
+    max_batches: int | None = typer.Option(
+        None, help="Kalshi lookups of 50 tickers this run (default PBOT_RESULTS_SYNC_MAX_BATCHES)"
+    ),
+) -> None:
+    """Record the final yes/no of every tracked market (measurement only, no cash)."""
+    from prediction_bot.results import format_sync, sync_results
+
+    s = _settings()
+    ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
+    result = sync_results(
+        ledger.conn,
+        _client(s),
+        max_batches=s.results_sync_max_batches if max_batches is None else max_batches,
+    )
+    typer.echo(format_sync(result))
+    if result.error:
+        raise typer.Exit(1)
+
+
+@app.command("books-report")
+def books_report_command(
+    as_json: bool = typer.Option(False, "--json", help="Print the report as JSON"),
+) -> None:
+    """Fake books: kickoff cash-out, kickoff entry and calibration (measurement only)."""
+    from prediction_bot.books_report import books_report, dumps, format_books
+
+    s = _settings()
+    ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
+    data = books_report(ledger.conn)
+    typer.echo(dumps(data) if as_json else format_books(data))
+
+
+@app.command("paths-sync")
+def paths_sync_command(
+    max_calls: int | None = typer.Option(
+        None, help="Candle calls this run (default PBOT_PRICE_PATHS_MAX_CALLS)"
+    ),
+) -> None:
+    """Store compact Kalshi price paths of settled games (measurement only, no cash)."""
+    from prediction_bot.price_paths import format_paths, sync_paths
+
+    s = _settings()
+    ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
+    result = sync_paths(
+        ledger.conn,
+        _client(s),
+        max_calls=s.price_paths_max_calls if max_calls is None else max_calls,
+    )
+    typer.echo(format_paths(result))
+
+
 if __name__ == "__main__":
     app()

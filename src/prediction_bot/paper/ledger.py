@@ -574,6 +574,48 @@ CREATE TABLE IF NOT EXISTS shadow_decisions (
     commence_source TEXT,
     tags TEXT
 );
+-- Final yes/no result of every tracked market, settled or not by the bot
+-- (`pbot results-sync`, src/prediction_bot/results.py). Measurement only.
+CREATE TABLE IF NOT EXISTS market_results (
+    ticker TEXT PRIMARY KEY,
+    event_ticker TEXT,
+    result TEXT NOT NULL CHECK (result IN ('yes','no')),
+    recorded_at TEXT NOT NULL
+);
+-- Lookups that gave no result yet: pending (not settled), void (finalized without a
+-- yes/no result) or unavailable (Kalshi no longer serves the ticker). Never retried
+-- once void or unavailable.
+CREATE TABLE IF NOT EXISTS market_result_checks (
+    ticker TEXT PRIMARY KEY,
+    status TEXT NOT NULL,
+    misses INTEGER NOT NULL DEFAULT 0,
+    last_checked_at TEXT NOT NULL
+);
+-- Compact Kalshi price paths of settled games (`pbot paths-sync`, price_paths.py):
+-- per phase (pre, in) one `mark` row per 5 minutes and one `max_bid` / `min_ask` row.
+-- Moved out by the daily archive like other snapshots.
+CREATE TABLE IF NOT EXISTS price_paths (
+    id INTEGER PRIMARY KEY,
+    ticker TEXT NOT NULL,
+    phase TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    at TEXT NOT NULL,
+    yes_bid TEXT,
+    yes_ask TEXT,
+    trade_high TEXT,
+    trade_low TEXT,
+    fetched_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS price_paths_ticker_phase ON price_paths(ticker, phase, at);
+CREATE TABLE IF NOT EXISTS price_path_fetches (
+    ticker TEXT NOT NULL,
+    phase TEXT NOT NULL,
+    status TEXT NOT NULL,
+    attempts INTEGER NOT NULL,
+    fetched_at TEXT NOT NULL,
+    rows INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (ticker, phase)
+);
 """
 
 

@@ -232,6 +232,10 @@ jobs:
           fi
           # Reports never fail the step: a failure here would skip Save ledger and lose
           # this cycle's fills and spent odds credits.
+          # Final results of every tracked market (measurement only; capped lookups).
+          pbot results-sync || echo "::warning::pbot results-sync failed"
+          # Compact in-game / pre-game price paths of settled games (capped calls).
+          pbot paths-sync || echo "::warning::pbot paths-sync failed"
           pbot report | tee ledger/REPORT.txt || echo "::warning::pbot report failed"
           pbot predictions --limit 0 --markdown ledger/PREDICTIONS.md >/dev/null \
             || echo "::warning::pbot predictions failed"
