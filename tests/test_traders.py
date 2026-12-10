@@ -291,9 +291,9 @@ def test_front_page_is_plain_words_and_in_the_right_order(tmp_path: Path) -> Non
         for x in (
             'id="front"',
             'id="equity"',
-            'id="traders"',
             'id="frontopen"',
             'id="frontresults"',
+            'id="traders"',
         )
     ]
     assert marks == sorted(marks)

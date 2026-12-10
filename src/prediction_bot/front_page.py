@@ -99,29 +99,77 @@ def _trader(bet: Bet) -> str:
     return TRADER_NAMES[bet.trader] if bet.trader != UNASSIGNED else TRADER_NAMES[UNASSIGNED]
 
 
+def contracts(count: Decimal | float) -> str:
+    v = float(count)
+    return f"{v:,.0f}" if v == int(v) else f"{v:,.2f}"
+
+
+def price_cents(price: Decimal | float | None) -> str:
+    """Price of one contract in cents, with a decimal only when it has one."""
+    if price is None:
+        return "–"
+    c = float(price) * 100
+    return f"{c:.0f}¢" if abs(c - round(c)) < 1e-9 else f"{c:.1f}¢"
+
+
+def bought(bet: Bet) -> str:
+    """'12 at 80¢': how many contracts, at what price each."""
+    return f"{contracts(bet.count)} at {price_cents(bet.price)}"
+
+
+def payout_if_win(bet: Bet) -> Decimal:
+    """Each winning contract pays $1 (Ledger.settle); a loss pays nothing."""
+    return bet.count
+
+
+def profit_if_win(bet: Bet) -> Decimal:
+    return bet.count - bet.cost
+
+
+def _cost_cell(bet: Bet) -> str:
+    cell = f"${float(bet.cost):,.2f}"
+    if bet.fee:
+        cell += f'<br><small class="muted">incl. ${float(bet.fee):,.2f} fee</small>'
+    return cell
+
+
+def _what_cell(bet: Bet, subtitles: dict[str, str], games: dict[str, str] | None) -> str:
+    what = f"<b>{_e(outcome_name(bet.ticker, bet.side, subtitles.get(bet.ticker)))}</b>"
+    game = (games or {}).get(bet.event)
+    under = _e(bet.league) + (f" · {_e(game)}" if game else "")
+    return what + f'<br><small class="muted">{under}</small>'
+
+
+def _start_attr(bet: Bet) -> str:
+    if bet.commence is None:
+        return ""
+    return f' data-start="{bet.commence.astimezone(timezone.utc).isoformat()}"'
+
+
 def _bet_row(
     bet: Bet, subtitles: dict[str, str], *, result: bool, games: dict[str, str] | None = None
 ) -> str:
-    what = _e(outcome_name(bet.ticker, bet.side, subtitles.get(bet.ticker)))
-    game = (games or {}).get(bet.event)
-    if game:
-        what += f'<br><small class="muted">{_e(game)}</small>'
     cells = [
-        ("What", what, "what"),
-        ("League", _e(bet.league), ""),
-        ("Paid", cents(bet.price), "num"),
-        ("At stake", money(bet.cost)[1:], "num"),
-        ("Game", _time(bet.commence), ""),
-        ("Trader", _e(_trader(bet)), ""),
+        ("Bet", _what_cell(bet, subtitles, games), "what"),
+        ("Game time", _time(bet.commence), "when"),
+        ("Bought", bought(bet), "num"),
+        ("Cost", _cost_cell(bet), "num"),
     ]
     if result:
-        won = bet.won
+        won = bool(bet.won)
         pill = '<span class="pill won">Won</span>' if won else '<span class="pill lost">Lost</span>'
         cells.append(("Result", pill, ""))
+        cells.append(("Paid out", f"${float(bet.count if won else 0):,.2f}", "num"))
         pnl = float(bet.pnl or 0)
-        cells.append(("Profit", f'<span class="{_cls(pnl)}">{money(pnl)}</span>', "num"))
+        cells.append(("Profit", f'<b class="{_cls(pnl)}">{money(pnl)}</b>', "num"))
+    else:
+        cells.append(("Pays if it wins", f"${float(payout_if_win(bet)):,.2f}", "num"))
+        win = float(profit_if_win(bet))
+        cells.append(("Profit if it wins", f'<b class="{_cls(win)}">{money(win)}</b>', "num"))
+    cells.append(("Trader", f'<small class="muted">{_e(_trader(bet))}</small>', ""))
+    start = "" if result else _start_attr(bet)
     return (
-        '<div class="fr">'
+        f'<div class="fr"{start}>'
         + "".join(
             f'<span class="{cls}" data-l="{label}">{value}</span>' for label, value, cls in cells
         )
@@ -129,11 +177,85 @@ def _bet_row(
     )
 
 
+OPEN_LABELS = (
+    "Bet",
+    "Game time",
+    "Bought",
+    "Cost",
+    "Pays if it wins",
+    "Profit if it wins",
+    "Trader",
+)
+RESULT_LABELS = ("Bet", "Game time", "Bought", "Cost", "Result", "Paid out", "Profit", "Trader")
+
+
 def _bet_head(result: bool) -> str:
-    labels = ["What", "League", "Paid", "At stake", "Game", "Trader"]
-    if result:
-        labels += ["Result", "Profit"]
+    labels = RESULT_LABELS if result else OPEN_LABELS
     return '<div class="fr fh">' + "".join(f"<span>{lab}</span>" for lab in labels) + "</div>"
+
+
+def open_totals(open_bets: Sequence[Bet]) -> dict[str, Any]:
+    """Totals of the open bets, with the same arithmetic as each row."""
+    cost = sum((b.cost for b in open_bets), Decimal(0))
+    payout = sum((payout_if_win(b) for b in open_bets), Decimal(0))
+    per_game: dict[str, int] = {}
+    for b in open_bets:
+        per_game[b.event] = per_game.get(b.event, 0) + 1
+    return {
+        "bets": len(open_bets),
+        "cost": cost,
+        "payout": payout,
+        "profit": payout - cost,
+        "shared_games": sum(1 for n in per_game.values() if n > 1),
+    }
+
+
+def _open_summary(totals: dict[str, Any]) -> str:
+    n = totals["bets"]
+    shared = totals["shared_games"]
+    note = (
+        f" {shared} {'game has' if shared == 1 else 'games have'} more than one bet on "
+        "different outcomes, so not every bet can win."
+        if shared
+        else ""
+    )
+    return (
+        '<div class="opensum">'
+        f'<div><div class="k">Open bets</div><div class="v">{n}</div></div>'
+        f'<div><div class="k">Cost</div><div class="v">${float(totals["cost"]):,.2f}</div>'
+        '<div class="d">lost if they all lose</div></div>'
+        f'<div><div class="k">Pay if they all win</div>'
+        f'<div class="v">${float(totals["payout"]):,.2f}</div></div>'
+        f'<div><div class="k">Profit if they all win</div>'
+        f'<div class="v {_cls(float(totals["profit"]))}">{money(totals["profit"])}</div></div>'
+        "</div>"
+        '<p class="hint">Each contract pays $1 if its bet wins and nothing if it loses, so a '
+        "bet of 12 contracts at 80¢ costs $9.60 (plus any fee) and pays $12.00 if it wins. "
+        f"Sorted by game time, shown in your local time.{note}</p>"
+    )
+
+
+def _open_row_totals(totals: dict[str, Any]) -> str:
+    cells = [
+        ("Bet", f"<b>Total, {totals['bets']} open bets</b>", "what"),
+        ("Game time", "", "when"),
+        ("Bought", "", "num"),
+        ("Cost", f"<b>${float(totals['cost']):,.2f}</b>", "num"),
+        ("Pays if it wins", f"<b>${float(totals['payout']):,.2f}</b>", "num"),
+        (
+            "Profit if it wins",
+            f'<b class="{_cls(float(totals["profit"]))}">{money(totals["profit"])}</b>',
+            "num",
+        ),
+        ("Trader", "", ""),
+    ]
+    return (
+        '<div class="fr total">'
+        + "".join(
+            f'<span class="{cls}" data-l="{label}">{value}</span>' for label, value, cls in cells
+        )
+        + "</div>"
+    )
 
 
 def _sparkline(points: Sequence[tuple[str, float]]) -> str:
@@ -236,6 +358,17 @@ def _league_table(groups: Sequence[dict[str, Any]]) -> str:
     return f'<div class="leagues">{head}{body}</div>'
 
 
+def _trader_open_line(totals: dict[str, Any] | None) -> str:
+    if not totals or not totals["bets"]:
+        return '<p class="openline">No open bets right now.</p>'
+    n = totals["bets"]
+    return (
+        f'<p class="openline"><b>Open now:</b> {n} {"bet" if n == 1 else "bets"} costing '
+        f"${float(totals['cost']):,.2f}, paying ${float(totals['payout']):,.2f} if all win "
+        f'(<span class="{_cls(float(totals["profit"]))}">{money(totals["profit"])}</span>).</p>'
+    )
+
+
 def _trader_card(t: dict[str, Any]) -> str:
     profit = t["profit"]
     return (
@@ -249,6 +382,7 @@ def _trader_card(t: dict[str, Any]) -> str:
         f'<div><div class="k">Wins</div><div class="v">{t["wins"]}</div>'
         f'<div class="d">prices implied {t["implied_wins"]:.1f} wins</div></div>'
         f"</div>"
+        f"{_trader_open_line(t.get('open_money'))}"
         f'<p class="move"><b>{PRICE_MOVE_LABEL}:</b> {_move(t)} over {t["graded_games"]} '
         f'graded games. <span class="{_verdict_cls(t["verdict"])}"><b>{_e(t["verdict"])}</b>'
         f'</span><br><span class="hint">{PRICE_MOVE_NOTE}</span></p>'
@@ -296,7 +430,8 @@ def front_top(conn: sqlite3.Connection, starting_cash: Decimal, now: datetime) -
         0.0,
     )
     open_bets = [b for b in bets if not b.settled]
-    stake = sum((float(b.cost) for b in open_bets), 0.0)
+    totals = open_totals(open_bets)
+    stake = float(totals["cost"])
     wins = sum(1 for b in settled if b.won)
     implied = sum((float(b.price or 0) for b in settled), 0.0)
     value = float(starting_cash) + profit
@@ -309,7 +444,8 @@ def front_top(conn: sqlite3.Connection, starting_cash: Decimal, now: datetime) -
         f'<div class="v {_cls(profit)}">{money(profit)}</div>'
         f'<div class="d">starting cash ${float(starting_cash):,.2f}</div></div>'
         f'<div class="stat"><div class="k">Open bets</div><div class="v">{len(open_bets)}</div>'
-        f'<div class="d">${stake:,.2f} at stake</div></div>'
+        f'<div class="d">${stake:,.2f} at stake, pays ${float(totals["payout"]):,.2f} '
+        f"if all win</div></div>"
         f'<div class="stat"><div class="k">Record</div><div class="v">{wins}–{len(settled) - wins}'
         f'</div><div class="d">prices implied {implied:.1f} wins</div></div>'
         "</div></section>"
@@ -343,8 +479,10 @@ def golive_html(conn: sqlite3.Connection, settings: Settings) -> str:
             f'{cells}<span data-l="Verdict" class="{cls}"><b>{_e(r["status"])}</b></span></div>'
         )
     return (
-        '<section class="block" id="golive"><h2>Is anything ready for real money?</h2>'
-        f'<p class="story"><b>{_e(table["headline"])}</b></p>'
+        '<section class="block" id="golive"><details class="golivebox"><summary>'
+        "<h2>Is anything ready for real money?</h2>"
+        f'<p class="story"><b>{_e(table["headline"])}</b> '
+        '<span class="hint">Tap for the checklist.</span></p></summary>'
         '<p class="hint">This checklist never turns anything on: live trading stays off. '
         f"A row is ready only with {table['min_games']}+ graded games, all under the current "
         "settings (or under settings whose changes do not touch that trader), the whole 95% "
@@ -354,7 +492,7 @@ def golive_html(conn: sqlite3.Connection, settings: Settings) -> str:
         f"{table['min_games']}, PBOT_GOLIVE_MIN_SETTLED={table['min_settled']}. Current "
         f"settings version: {_e(table['current_version'])} "
         f'(<a href="{HISTORY_URL}">settings history</a>).</p>'
-        f'<div class="golive">{head}{rows}</div></section>'
+        f'<div class="golive">{head}{rows}</div></details></section>'
     )
 
 
@@ -363,28 +501,47 @@ def front_rest(conn: sqlite3.Connection, settings: Settings | None = None) -> st
 
     board = scoreboard(conn)
     _add_cash(conn, settings or Settings(), board)
-    traders = "".join(_trader_card(t) for t in board["traders"].values())
     bets = load_bets(conn, since=None)
     subtitles = _subtitles(conn)
     far = datetime.max.replace(tzinfo=timezone.utc)
     open_bets = sorted((b for b in bets if not b.settled), key=lambda b: (b.commence or far, b.id))
+    for key, t in board["traders"].items():
+        t["open_money"] = open_totals(
+            [
+                b
+                for b in open_bets
+                if b.trader == key and b.created_at is not None and b.created_at >= SINCE
+            ]
+        )
+    traders = "".join(_trader_card(t) for t in board["traders"].values())
     done = sorted(
         (b for b in bets if b.settled),
         key=lambda b: (b.settled_at or SINCE, b.id),
         reverse=True,
     )
     games = _event_titles(conn)
+    totals = open_totals(open_bets)
     open_rows = "".join(_bet_row(b, subtitles, result=False, games=games) for b in open_bets)
-    first = "".join(_bet_row(b, subtitles, result=True, games=games) for b in done[:LAST_RESULTS])
+    last = done[:LAST_RESULTS]
+    first = "".join(_bet_row(b, subtitles, result=True, games=games) for b in last)
+    last_wins = sum(1 for b in last if b.won)
+    last_profit = sum((b.pnl or Decimal(0) for b in last), Decimal(0))
+    last_line = (
+        f'<p class="hint">Newest first. Of these {len(last)}: {last_wins} won, '
+        f"{len(last) - last_wins} lost, "
+        f'<b class="{_cls(float(last_profit))}">{money(last_profit)}</b> in total.</p>'
+        if last
+        else ""
+    )
     # The full list is built by the page script from the bets already in the page's
-    # data (D.trades) when it is opened; only the outcome names are added here.
+    # data (D.trades) when it is opened; only the outcome names and games are added here.
     names = {
         b.ticker + ":" + b.side: outcome_name(b.ticker, b.side, subtitles.get(b.ticker))
-        + (f" ({games[b.event]})" if b.event in games else "")
         for b in done
     }
     meta = {
         "names": names,
+        "games": {b.event: games[b.event] for b in done if b.event in games},
         "leagues": {series: name for series, (name, _g) in LEAGUES.items()},
         "since": SINCE.isoformat(),
         "underdog_below": float(UNDERDOG_BELOW),
@@ -397,6 +554,21 @@ def front_rest(conn: sqlite3.Connection, settings: Settings | None = None) -> st
         else ""
     )
     return (
+        '<section class="block" id="frontopen"><h2>Open bets</h2>'
+        + (
+            _open_summary(totals)
+            + f'<div class="frs">{_bet_head(False)}{open_rows}{_open_row_totals(totals)}</div>'
+            if open_rows
+            else '<p class="hint">No open bets.</p>'
+        )
+        + "</section>"
+        '<section class="block" id="frontresults"><h2>Last 10 results</h2>'
+        + (
+            f'{last_line}<div class="frs">{_bet_head(True)}{first}</div>{more}'
+            if first
+            else '<p class="hint">No results yet.</p>'
+        )
+        + "</section>"
         '<section class="block" id="traders"><h2>Two traders</h2>'
         f'<p class="hint">Every bet with paper cash since {board["since"]} belongs to one '
         "trader, by the price paid.</p>"
@@ -404,21 +576,6 @@ def front_rest(conn: sqlite3.Connection, settings: Settings | None = None) -> st
         f'See the <a href="{HISTORY_URL}">settings history</a>.</p>'
         f'<div class="traders">{traders}</div></section>'
         + (golive_html(conn, settings) if settings is not None else "")
-        + '<section class="block" id="frontopen"><h2>Open bets</h2>'
-        '<p class="hint">Sorted by game time, shown in your local time.</p>'
-        + (
-            f'<div class="frs">{_bet_head(False)}{open_rows}</div>'
-            if open_rows
-            else '<p class="hint">No open bets.</p>'
-        )
-        + "</section>"
-        '<section class="block" id="frontresults"><h2>Last 10 results</h2>'
-        + (
-            f'<div class="frs">{_bet_head(True)}{first}</div>{more}'
-            if first
-            else '<p class="hint">No results yet.</p>'
-        )
-        + "</section>"
     )
 
 
@@ -462,8 +619,22 @@ FRONT_CSS = """
   .lr span:not(.what) { white-space:nowrap; }
   .lr.fh span { white-space:normal; }
   .lr.sub { font-weight:600; }
-  .fr { grid-template-columns:2fr 1.1fr .6fr .8fr 1.3fr 1.1fr; }
-  #frontresults .fr { grid-template-columns:2fr 1.1fr .6fr .8fr 1.3fr 1.1fr .7fr .9fr; }
+  .fr { grid-template-columns:2.3fr 1.25fr .9fr .9fr .9fr .95fr .9fr; }
+  #frontresults .fr { grid-template-columns:2.3fr 1.25fr .9fr .9fr .65fr .8fr .85fr .9fr; }
+  .fr .what b { font-weight:600; }
+  .fr.total { border-top:2px solid var(--fg); border-bottom:0; background:#f8f9fb; }
+  .opensum { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:10px 0 6px; }
+  .opensum .k { color:var(--muted); font-size:13px; }
+  .opensum .v { font-size:22px; font-weight:700; }
+  .opensum .d { color:var(--muted); font-size:12px; }
+  .openline { font-size:14px; margin:6px 0; }
+  .pill.live { background:#fff4d6; color:#8a5a00; margin-left:4px; }
+  details.golivebox { border:0; padding:0; margin:0; }
+  details.golivebox > summary { list-style:none; padding:0; font-weight:400; }
+  details.golivebox > summary::-webkit-details-marker { display:none; }
+  details.golivebox > summary h2 { margin:0 0 4px; font-size:18px; }
+  details.golivebox > summary h2::before { content:"▸ "; color:var(--muted); }
+  details.golivebox[open] > summary h2::before { content:"▾ "; }
   .fh { color:var(--muted); font-weight:600; font-size:12px; }
   .lr span, .fr span { min-width:0; overflow-wrap:anywhere; }
   .fr .num { text-align:right; }
@@ -484,7 +655,8 @@ FRONT_CSS = """
   details.diagnose > summary { font-size:18px; padding:16px 0; }
   details.diagnose > section, details.diagnose > div { margin-bottom:20px; }
   @media (max-width: 640px) {
-    .big4 { grid-template-columns:repeat(2,1fr); }
+    .big4, .opensum { grid-template-columns:repeat(2,1fr); }
+    .fr.total span:empty { display:none; }
     .fh { display:none; }
     .lr, .fr, #frontresults .fr { grid-template-columns:1fr 1fr; }
     .gr { grid-template-columns:1fr; }
@@ -508,6 +680,12 @@ FRONT_JS = """
     var age = (Date.now() - new Date(lr.getAttribute('data-ts')).getTime()) / 60000;
     if (age > 90) lr.parentNode.classList.add('stale');
   }
+  document.querySelectorAll('#frontopen .fr[data-start]').forEach(function (row) {
+    var start = new Date(row.getAttribute('data-start')).getTime();
+    var cell = row.querySelector('.when');
+    if (cell && !isNaN(start) && start <= Date.now())
+      cell.insertAdjacentHTML('beforeend', '<br><span class="pill live">Started, waiting for result</span>');
+  });
   var all = document.getElementById('showall');
   if (all) all.addEventListener('toggle', function () {
     var box = document.getElementById('showallrows');
@@ -521,16 +699,25 @@ FRONT_JS = """
     var rows = (data.trades || []).filter(function (t) { return t.result; });
     rows.sort(function (a, b) { return String(b.settled_at).localeCompare(String(a.settled_at)); });
     var cells = function (label, value, cls) { return '<span class="' + (cls || '') + '" data-l="' + label + '">' + value + '</span>'; };
-    box.innerHTML = '<div class="fr fh"><span>What</span><span>League</span><span>Paid</span><span>At stake</span><span>Game</span><span>Trader</span><span>Result</span><span>Profit</span></div>' + rows.map(function (t) {
+    var dollars = function (v) { return '$' + Number(v || 0).toFixed(2); };
+    var head = ['Bet', 'Game time', 'Bought', 'Cost', 'Result', 'Paid out', 'Profit', 'Trader'];
+    box.innerHTML = '<div class="fr fh">' + head.map(function (h) { return '<span>' + h + '</span>'; }).join('') + '</div>' + rows.map(function (t) {
       var series = String(t.ticker).split('-')[0];
+      var event = String(t.ticker).slice(0, String(t.ticker).lastIndexOf('-'));
       var created = new Date(String(t.when).indexOf('+') > 0 || /Z$/.test(t.when) ? t.when : t.when + 'Z').getTime();
       var trader = created < since ? 'Before the traders' : (t.price < meta.underdog_below ? 'Underdog trader' : 'Edge trader');
       var won = t.result === t.side;
-      return '<div class="fr">' + cells('What', esc(meta.names[t.ticker + ':' + t.side] || t.ticker), 'what') +
-        cells('League', esc(meta.leagues[series] || series)) + cells('Paid', Math.round(t.price * 100) + '¢', 'num') +
-        cells('At stake', '$' + Number(t.cost).toFixed(2), 'num') + cells('Game', t.commence ? when(t.commence) : '–') +
-        cells('Trader', trader) + cells('Result', won ? '<span class="pill won">Won</span>' : '<span class="pill lost">Lost</span>') +
-        cells('Profit', '<span class="' + (t.pnl > 0 ? 'good' : t.pnl < 0 ? 'bad' : '') + '">' + money(t.pnl) + '</span>', 'num') + '</div>';
+      var under = esc(meta.leagues[series] || series) + (meta.games[event] ? ' · ' + esc(meta.games[event]) : '');
+      var cents = Math.round(t.price * 1000) / 10;
+      var cost = dollars(t.cost) + (Number(t.fee) > 0 ? '<br><small class="muted">incl. ' + dollars(t.fee) + ' fee</small>' : '');
+      return '<div class="fr">' + cells('Bet', '<b>' + esc(meta.names[t.ticker + ':' + t.side] || t.ticker) + '</b><br><small class="muted">' + under + '</small>', 'what') +
+        cells('Game time', t.commence ? when(t.commence) : '–', 'when') +
+        cells('Bought', Number(t.count).toLocaleString() + ' at ' + cents + '¢', 'num') +
+        cells('Cost', cost, 'num') +
+        cells('Result', won ? '<span class="pill won">Won</span>' : '<span class="pill lost">Lost</span>') +
+        cells('Paid out', dollars(won ? t.count : 0), 'num') +
+        cells('Profit', '<b class="' + (t.pnl > 0 ? 'good' : t.pnl < 0 ? 'bad' : '') + '">' + money(t.pnl) + '</b>', 'num') +
+        cells('Trader', '<small class="muted">' + trader + '</small>') + '</div>';
     }).join('');
   });
   if (window.matchMedia && window.matchMedia('(min-width: 641px)').matches) {
