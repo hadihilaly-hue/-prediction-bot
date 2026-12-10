@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1229.76 │
-│ open positions       │      42 │
-│ open cost            │  441.72 │
+│ cash                 │ 1219.98 │
+│ open positions       │      43 │
+│ open cost            │  451.50 │
 │ settled fills        │     182 │
 │ wins                 │      65 │
 │ realized pnl         │  671.48 │
-│ fees paid            │   89.78 │
+│ fees paid            │   89.87 │
 │ brier (strategy)     │  0.2059 │
 │ brier (market price) │  0.2077 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      51 │   25 │       -58.53 │  6.96 │ 0.1531 │       0.1516 │
+│ sharp_lane   │      51 │   25 │       -58.53 │  7.05 │ 0.1531 │       0.1516 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      62 │   17 │       570.09 │ 37.28 │ 0.2252 │       0.2291 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       6 │    0 │       -51.16 │ 0.0235 │       0.0182 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   16 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
+│ KXNCAAFGAME   │   17 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
 │ KXNFLGAME     │    6 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -79,6 +79,8 @@
 │ North Texas  │ North Texas  │ yes  │ 12    │ 9.40  │ 0.798    │ KXNCAAFGAME… │
 │ wins         │ vs Buffalo   │      │       │       │          │              │
 │              │ (Dec 15)     │      │       │       │          │              │
+│ Indiana does │ Indiana vs   │ no   │ 19    │ 9.78  │ 0.535    │ KXNCAAFGAME… │
+│ NOT win      │ BYU (Dec 18) │      │       │       │          │              │
 │ Boise St.    │ Boise St. vs │ no   │ 11    │ 9.97  │ 0.912    │ KXNCAAFGAME… │
 │ does NOT win │ Texas (Dec   │      │       │       │          │              │
 │              │ 19)          │      │       │       │          │              │
