@@ -4,6 +4,25 @@ A display change. It does not change which bets are placed, their size, fills, c
 budgets, limits or any threshold, and rendering the page or running `pbot traders` writes
 nothing to the ledger (tested).
 
+## Update, Dec 10 2026: live scores on open bets
+
+Each open bet's "Game time" cell now shows the game's live score once it starts:
+a "Live" tag with both teams' scores and the clock (for example "2nd 0:31" or "67'"),
+then "Final" with the final score until the bot settles the bet.
+
+- Source: ESPN's free public scoreboard (`site.api.espn.com/apis/site/v2/sports/<league>/scoreboard`),
+  fetched by the page itself in the browser. No key, no account, no server change, and the
+  bot's betting logic, settings and ledger are untouched.
+- When: only for games that started (or start within 10 minutes) in the last 12 hours,
+  refreshed every minute while the page is open and visible.
+- Matching: the page looks for a game on that league's scoreboard within 3 hours of the
+  bet's kickoff whose teams match the game's title (and the bet's own team).
+- Leagues: NFL, college football (FBS), NBA, WNBA, men's college basketball (D-I), NHL, MLB, UFC,
+  Premier League, La Liga, Ligue 1, Bundesliga, Serie A, Champions League, Europa League,
+  Conference League, MLS and Liga MX. Golf (the majors) has no game score, so it shows none.
+- If ESPN can't be reached from the browser, or refuses the request, the row just keeps its
+  game time and the "Started, waiting for result" tag, as before.
+
 ## Update, Dec 10 2026: every bet's size and what it could pay
 
 A display change only, like the rest of this page: no bet, setting or ledger row changes.

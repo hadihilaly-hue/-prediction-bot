@@ -3,6 +3,8 @@ what it pays and the profit if it wins, the totals, and the results. Display onl
 
 from __future__ import annotations
 
+import html
+import json
 import re
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
@@ -11,6 +13,7 @@ from pathlib import Path
 from prediction_bot.config import Settings
 from prediction_bot.dashboard import render_dashboard
 from prediction_bot.front_page import (
+    _score_attrs,
     bought,
     open_totals,
     payout_if_win,
@@ -19,7 +22,7 @@ from prediction_bot.front_page import (
 )
 from prediction_bot.models import OutcomeSide
 from prediction_bot.paper.ledger import Ledger
-from prediction_bot.traders import SINCE, load_bets
+from prediction_bot.traders import SINCE, Bet, load_bets
 
 AFTER = SINCE + timedelta(days=2)
 
@@ -149,3 +152,47 @@ def test_results_show_paid_out_and_profit(tmp_path: Path) -> None:
     assert "5 at 40¢" in res and "$2.05" in res and "$0.00" in res and "-$2.05" in res
     assert "Paid out" in res
     assert "No open bets." in _visible(_section(page, "frontopen"))
+
+
+def _bet(ticker: str, *, commence: datetime | None) -> Bet:
+    return Bet(
+        id=1,
+        created_at=AFTER,
+        strategy="sharp_lane",
+        ticker=ticker,
+        side="yes",
+        price=Decimal("0.5"),
+        count=Decimal("10"),
+        fee=Decimal("0"),
+        tags=(),
+        commence=commence,
+        clv_kalshi=None,
+        result=None,
+        settled_at=None,
+        trader="edge",
+        league="NFL",
+        group="",
+    )
+
+
+def test_open_bets_carry_what_the_live_score_needs() -> None:
+    kick = datetime(2026, 12, 13, 21, 5, tzinfo=timezone.utc)
+    bet = _bet("KXNFLGAME-26DEC13LACLV-LAC", commence=kick)
+    attrs = _score_attrs(bet, {}, {bet.event: "Los Angeles C vs Las Vegas"})
+    info = json.loads(html.unescape(re.search(r'data-score="([^"]+)"', attrs).group(1)))  # type: ignore[union-attr]
+    assert info["path"] == "football/nfl"
+    assert info["sides"] == ["Los Angeles C", "Las Vegas"]
+    assert "Los Angeles Chargers" in info["team"]
+    # A draw names no team; the game title still finds the game.
+    draw = _bet("KXEPLGAME-26DEC12LIVLEE-TIE", commence=kick)
+    info = json.loads(
+        html.unescape(
+            re.search(  # type: ignore[union-attr]
+                r'data-score="([^"]+)"', _score_attrs(draw, {}, {draw.event: "Liverpool vs Leeds"})
+            ).group(1)
+        )
+    )
+    assert info == {"path": "soccer/eng.1", "sides": ["Liverpool", "Leeds"], "team": []}
+    # No kickoff time, or a league ESPN's scoreboard does not cover: no live score.
+    assert _score_attrs(_bet("KXNFLGAME-26DEC13LACLV-LAC", commence=None), {}, {}) == ""
+    assert _score_attrs(_bet("KXPGATOUR-26DEC13-SCH", commence=kick), {}, {}) == ""
