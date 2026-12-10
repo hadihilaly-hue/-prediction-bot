@@ -140,6 +140,52 @@ def _what_cell(bet: Bet, subtitles: dict[str, str], games: dict[str, str] | None
     return what + f'<br><small class="muted">{under}</small>'
 
 
+# Kalshi series -> ESPN's public scoreboard path (site.api.espn.com/apis/site/v2/sports/
+# <path>/scoreboard). Free and needs no key; the page script fetches it in the browser.
+ESPN_PATHS = {
+    "KXNFLGAME": "football/nfl",
+    "KXNCAAFGAME": "football/college-football",
+    "KXNCAAMBGAME": "basketball/mens-college-basketball",
+    "KXNBAGAME": "basketball/nba",
+    "KXWNBAGAME": "basketball/wnba",
+    "KXNHLGAME": "hockey/nhl",
+    "KXMLBGAME": "baseball/mlb",
+    "KXUFCFIGHT": "mma/ufc",
+    "KXEPLGAME": "soccer/eng.1",
+    "KXLALIGAGAME": "soccer/esp.1",
+    "KXLIGUE1GAME": "soccer/fra.1",
+    "KXBUNDESLIGAGAME": "soccer/ger.1",
+    "KXSERIEAGAME": "soccer/ita.1",
+    "KXUCLGAME": "soccer/uefa.champions",
+    "KXUELGAME": "soccer/uefa.europa",
+    "KXUECLGAME": "soccer/uefa.europa.conf",
+    "KXMLSGAME": "soccer/usa.1",
+    "KXLIGAMXGAME": "soccer/mex.1",
+}
+
+
+def _team_names(bet: Bet, subtitles: dict[str, str]) -> list[str]:
+    """Every known name of the bet's own team (empty for a draw or an unmapped team)."""
+    event, _, code = bet.ticker.rpartition("-")
+    series = event.split("-", 1)[0]
+    sport = _sport_for_series(series)
+    team_id = team_for_code(series, code, subtitles.get(bet.ticker))
+    if sport is None or team_id is None or code.upper() in {"TIE", "DRAW"}:
+        return []
+    return list(_TEAMS[sport][team_id].get("odds_names", []))
+
+
+def _score_attrs(bet: Bet, subtitles: dict[str, str], games: dict[str, str] | None) -> str:
+    """What the page script needs to find this bet's game on ESPN's scoreboard."""
+    path = ESPN_PATHS.get(bet.ticker.split("-", 1)[0])
+    if path is None or bet.commence is None:
+        return ""
+    title = (games or {}).get(bet.event, "")
+    sides = [side.strip() for side in title.split(" vs ")] if " vs " in title else []
+    info = {"path": path, "sides": sides, "team": _team_names(bet, subtitles)}
+    return f' data-score="{html.escape(json.dumps(info, separators=(",", ":")), quote=True)}"'
+
+
 def _start_attr(bet: Bet) -> str:
     if bet.commence is None:
         return ""
@@ -167,7 +213,7 @@ def _bet_row(
         win = float(profit_if_win(bet))
         cells.append(("Profit if it wins", f'<b class="{_cls(win)}">{money(win)}</b>', "num"))
     cells.append(("Trader", f'<small class="muted">{_e(_trader(bet))}</small>', ""))
-    start = "" if result else _start_attr(bet)
+    start = "" if result else _start_attr(bet) + _score_attrs(bet, subtitles, games)
     return (
         f'<div class="fr"{start}>'
         + "".join(
@@ -231,7 +277,8 @@ def _open_summary(totals: dict[str, Any]) -> str:
         "</div>"
         '<p class="hint">Each contract pays $1 if its bet wins and nothing if it loses, so a '
         "bet of 12 contracts at 80¢ costs $9.60 (plus any fee) and pays $12.00 if it wins. "
-        f"Sorted by game time, shown in your local time.{note}</p>"
+        "Sorted by game time, shown in your local time. Scores of games under way come "
+        f"from ESPN and update every minute while this page is open.{note}</p>"
     )
 
 
@@ -628,7 +675,8 @@ FRONT_CSS = """
   .opensum .v { font-size:22px; font-weight:700; }
   .opensum .d { color:var(--muted); font-size:12px; }
   .openline { font-size:14px; margin:6px 0; }
-  .pill.live { background:#fff4d6; color:#8a5a00; margin-left:4px; }
+  .pill.live { background:#fff4d6; color:#8a5a00; }
+  .fr .score { margin-top:3px; font-size:13px; font-weight:600; }
   details.golivebox { border:0; padding:0; margin:0; }
   details.golivebox > summary { list-style:none; padding:0; font-weight:400; }
   details.golivebox > summary::-webkit-details-marker { display:none; }
@@ -684,8 +732,119 @@ FRONT_JS = """
     var start = new Date(row.getAttribute('data-start')).getTime();
     var cell = row.querySelector('.when');
     if (cell && !isNaN(start) && start <= Date.now())
-      cell.insertAdjacentHTML('beforeend', '<br><span class="pill live">Started, waiting for result</span>');
+      cell.insertAdjacentHTML('beforeend', '<span class="started"><br><span class="pill live">Started, waiting for result</span></span>');
   });
+  // Live scores: ESPN's free public scoreboard, fetched in the browser for games that have
+  // started (or start within 10 minutes) in the last 12 hours, every minute while visible.
+  var ESPN = 'https://site.api.espn.com/apis/site/v2/sports/';
+  var GROUPS = {'football/college-football': '80', 'basketball/mens-college-basketball': '50'};
+  var STOP = ['fc', 'cf', 'sc', 'afc', 'ac', 'club', 'de', 'the', 'st', 'saint', 'cd', 'ud', 'sd',
+              'sv', 'ss', 'fk', 'sk', 'bk', 'if', 'vs', 'and', 'of'];
+  var words = function (s) {
+    return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+      .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ß/g, 'ss')
+      .replace(/oe/g, 'o').replace(/ae/g, 'a').replace(/ue/g, 'u')
+      .replace(/[^a-z0-9]+/g, ' ').split(' ')
+      .filter(function (w) { return w.length > 1 && STOP.indexOf(w) < 0; });
+  };
+  var overlap = function (a, b) { return a.filter(function (w) { return b.indexOf(w) >= 0; }).length; };
+  var compWords = function (c) {
+    var t = c.team || c.athlete || {};
+    return words([t.displayName, t.shortDisplayName, t.name, t.location, t.fullName].join(' '));
+  };
+  var esc2 = function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+  var ymd = function (ms) { return new Date(ms).toISOString().slice(0, 10).replace(/-/g, ''); };
+  var scoreRows = Array.prototype.slice.call(document.querySelectorAll('#frontopen .fr[data-score]'));
+  // Finds the bet's game among one scoreboard's events: within 3 hours of our kickoff, both
+  // sides of the game title matched (or, with no title, the bet's own team).
+  var findGame = function (info, start, events) {
+    var best = null, bestScore = 0;
+    (events || []).forEach(function (ev) {
+      var comp = (ev.competitions || [])[0] || {};
+      var cs = comp.competitors || [];
+      var when = new Date(comp.date || ev.date).getTime();
+      if (!cs.length || isNaN(when) || Math.abs(when - start) > 3 * 3600 * 1000) return;
+      var cw = cs.map(compWords);
+      var team = words(info.team.join(' '));
+      var teamHit = team.length && cw.some(function (w) { return overlap(team, w) > 0; });
+      var sideHits = info.sides.map(function (side) {
+        var sw = words(side);
+        return Math.max.apply(null, cw.map(function (w) { return overlap(sw, w); }));
+      });
+      var matched = sideHits.filter(function (n) { return n > 0; }).length;
+      var ok = info.sides.length === 2 ? (matched === 2 || (matched === 1 && teamHit)) : teamHit;
+      var score = sideHits.reduce(function (a, b) { return a + b; }, 0) + (teamHit ? 1 : 0);
+      if (ok && score > bestScore) { best = {ev: ev, comp: comp, cw: cw}; bestScore = score; }
+    });
+    return best;
+  };
+  var showScore = function (row, game, info) {
+    var cell = row.querySelector('.when');
+    var old = cell.querySelector('.score');
+    if (old) old.remove();
+    var status = (game.comp.status || game.ev.status || {}).type || {};
+    var state = status.state;
+    if (state !== 'in' && state !== 'post') return;
+    var cs = game.comp.competitors;
+    var parts;
+    if (info.sides.length === 2) {
+      parts = info.sides.map(function (side) {
+        var sw = words(side), at = 0, top = -1;
+        game.cw.forEach(function (w, i) { var n = overlap(sw, w); if (n > top) { top = n; at = i; } });
+        var c = cs[at] || {}, t = c.team || c.athlete || {}, sc = c.score;
+        return esc2(t.shortDisplayName || t.displayName || side) +
+          (sc == null || sc === '' ? '' : ' ' + esc2(typeof sc === 'object' ? sc.displayValue : sc));
+      });
+    } else {
+      parts = cs.map(function (c) {
+        var t = c.team || c.athlete || {};
+        var sc = c.score;
+        return esc2(t.shortDisplayName || t.displayName) +
+          (sc == null || sc === '' ? '' : ' ' + esc2(typeof sc === 'object' ? sc.displayValue : sc));
+      });
+    }
+    var label = state === 'in' ? '<span class="pill live">Live</span> ' : '<span class="pill">Final</span> ';
+    var detail = state === 'in' && status.shortDetail ? ' · ' + esc2(status.shortDetail) : '';
+    var started = cell.querySelector('.started');
+    if (started) started.remove();
+    cell.insertAdjacentHTML('beforeend', '<div class="score">' + label + parts.join(', ') + detail + '</div>');
+  };
+  var refresh = function () {
+    var now = Date.now(), urls = {}, due = [];
+    scoreRows.forEach(function (row) {
+      var start = new Date(row.getAttribute('data-start')).getTime();
+      if (isNaN(start) || start > now + 10 * 60000 || start < now - 12 * 3600000) return;
+      var info = JSON.parse(row.getAttribute('data-score'));
+      // ESPN's dates are US dates: ask for the UTC day and the day before.
+      [start, start - 6 * 3600000].forEach(function (ms) {
+        var url = ESPN + info.path + '/scoreboard?limit=300&dates=' + ymd(ms) +
+          (GROUPS[info.path] ? '&groups=' + GROUPS[info.path] : '');
+        urls[url] = urls[url] || [];
+        urls[url].push(row);
+      });
+      due.push(row);
+    });
+    if (!due.length) return false;
+    var found = {};
+    Object.keys(urls).forEach(function (url) {
+      fetch(url).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+        if (!data) return;
+        urls[url].forEach(function (row) {
+          if (found[row.getAttribute('data-score') + row.getAttribute('data-start')] === url) return;
+          var info = JSON.parse(row.getAttribute('data-score'));
+          var game = findGame(info, new Date(row.getAttribute('data-start')).getTime(), data.events);
+          if (game) { found[row.getAttribute('data-score') + row.getAttribute('data-start')] = url; showScore(row, game, info); }
+        });
+      }).catch(function () { /* no score: the row keeps its game time */ });
+    });
+    return true;
+  };
+  if (window.fetch && scoreRows.length && refresh()) {
+    var timer = setInterval(function () {
+      if (document.visibilityState && document.visibilityState !== 'visible') return;
+      if (!refresh()) clearInterval(timer);
+    }, 60000);
+  }
   var all = document.getElementById('showall');
   if (all) all.addEventListener('toggle', function () {
     var box = document.getElementById('showallrows');
