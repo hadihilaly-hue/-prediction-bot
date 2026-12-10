@@ -1833,5 +1833,18 @@ def paths_sync_command(
     typer.echo(format_paths(result))
 
 
+@app.command("traders")
+def traders_command(
+    as_json: bool = typer.Option(False, "--json", help="Print the scoreboard as JSON"),
+) -> None:
+    """The two traders (Underdog under 27c, Edge 27c and up) by league and league group."""
+    from prediction_bot.traders import format_traders, scoreboard
+
+    s = _settings()
+    ledger = Ledger(s.paper_db_path, s.paper_starting_cash)
+    board = scoreboard(ledger.conn)
+    typer.echo(json.dumps(board, indent=2) if as_json else format_traders(board))
+
+
 if __name__ == "__main__":
     app()
