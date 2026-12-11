@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-11 01:48 UTC. Cash **$1382.65** (started $1000.00), realized PnL **$719.10**, fees $90.20, settled 194, wins 71, open positions 32.
+Updated 2026-12-11 02:18 UTC. Cash **$1372.71** (started $1000.00), realized PnL **$719.10**, fees $90.28, settled 194, wins 71, open positions 33.
 
 Brier (lower is better): strategy 0.2063 vs market price 0.2080.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 6, wins 0, realized PnL $-51.16, Brier 0.0235 vs market 0.0182
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 18, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
+- `KXNCAAFGAME`: open 19, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
 - `KXNFLGAME`: open 6, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (32)
+## Open positions (33)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Per league (Kalshi series):
 | Army wins | Navy vs Army \(Dec 12\) | 21 | $9.97 | 49% | `KXNCAAFGAME-26DEC12NAVYARMY-ARMY` |
 | Kennesaw St. does NOT win | Kennesaw St. vs Tulsa \(Dec 15\) | 14 | $10.00 | 73% | `KXNCAAFGAME-26DEC15KENNTLSA-KENN` |
 | North Texas wins | North Texas vs Buffalo \(Dec 15\) | 12 | $9.40 | 80% | `KXNCAAFGAME-26DEC15UNTBUFF-UNT` |
+| Florida Atlantic does NOT win | UConn vs Florida Atlantic \(Dec 18\) | 17 | $9.94 | 59% | `KXNCAAFGAME-26DEC18CONNFAU-FAU` |
 | Indiana does NOT win | Indiana vs BYU \(Dec 18\) | 19 | $9.78 | 54% | `KXNCAAFGAME-26DEC18INDBYU-IND` |
 | Boise St. does NOT win | Boise St. vs Texas \(Dec 19\) | 11 | $9.97 | 91% | `KXNCAAFGAME-26DEC19BSUTEX-BSU` |
 | Iowa does NOT win | Iowa vs Tennessee \(Dec 19\) | 15 | $9.67 | 65% | `KXNCAAFGAME-26DEC19IOWATENN-IOWA` |
@@ -73,7 +74,7 @@ Per league (Kalshi series):
 | 2026-12-11 00:48 | sharp\_lane | Stanford wins — YES: Kalshi says 43%, we say 45%; placed order at 43¢ | yes | 0.4300 | 0.4490 | +0.0147 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC23STANORST-STAN |
 | 2026-12-11 00:48 | sharp\_lane | Texas St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7851 | +0.0120 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21WMUTXST-TXST |
 | 2026-12-11 00:48 | sharp\_lane | Appalachian St. wins — YES: Kalshi says 59%, we say 61%; placed order at 59¢ | yes | 0.5900 | 0.6089 | +0.0147 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21APPMTU-APP |
-| 2026-12-11 00:48 | sharp\_lane | Florida Atlantic wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5893 | +0.0051 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC18CONNFAU-FAU |
+| 2026-12-11 00:48 | sharp\_lane | Florida Atlantic wins — NO: Kalshi says 58%, we say 59%; bought at 58¢ | no | 0.5800 | 0.5893 | +0.0051 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC18CONNFAU-FAU |
 | 2026-12-11 00:48 | sharp\_lane | Alabama wins — NO: Kalshi says 16%, we say 17%; placed order at 16¢ | no | 0.1600 | 0.1698 | +0.0074 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-ALA |
 | 2026-12-11 00:48 | underdog\_value | Auburn wins — NO: Kalshi says 25%, we say 29%; bought at 25¢ | no | 0.2500 | 0.2922 | +0.0322 | 100 | yes | open | underdog \(4.0x payout\); Auburn Tigers consensus 0.708 from 3 books \(Auburn Tigers vs Louisville Cardinals\) | KXNCAAFGAME-26DEC30LOUAUB-AUB |
 | 2026-12-10 18:18 | sharp\_lane | Bilbao wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4727 | +0.0083 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-ATH |
