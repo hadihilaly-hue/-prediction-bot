@@ -21,7 +21,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `BV Borussia 09 Dortmund` (104 events)
 - `Ball State` (8 events)
 - `Bayer 04 Leverkusen` (34 events)
-- `Boise State` (28 events)
+- `Boise State` (27 events)
 - `Brentford FC` (85 events)
 - `Brighton & Hove Albion FC` (114 events)
 - `Chelsea FC` (97 events)
@@ -57,7 +57,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Illinois State` (10 events)
 - `Iowa State` (11 events)
 - `Ipswich Town FC` (70 events)
-- `Jacksonville State` (30 events)
+- `Jacksonville State` (29 events)
 - `Kansas State` (11 events)
 - `Kennesaw State` (14 events)
 - `LASK Linz` (81 events)
@@ -105,7 +105,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `SV 07 Elversberg` (23 events)
 - `SV Werder Bremen` (36 events)
 - `Sacramento State` (8 events)
-- `San Diego State` (29 events)
+- `San Diego State` (28 events)
 - `Sevilla FC` (17 events)
 - `Southern Miss` (10 events)
 - `Stade Brestois 29` (32 events)
@@ -230,7 +230,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC04JVSTLIB` | no_market | 5 | 2026-12-04T00:17 |
 | `KXNCAAFGAME-26DEC04NDSUUNM` | no_market | 6 | 2026-12-05T00:17 |
 | `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 6 | 2026-12-05T00:17 |
-| `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 3 | 2026-11-29T00:17 |
+| `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 2 | 2026-11-29T00:17 |
 | `KXNCAAFGAME-26DEC05INDUCLA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-12-01T20:47 |
