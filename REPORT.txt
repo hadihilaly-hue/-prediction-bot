@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1407.98 │
-│ open positions       │      31 │
-│ open cost            │  311.12 │
+│ cash                 │ 1382.65 │
+│ open positions       │      32 │
+│ open cost            │  336.45 │
 │ settled fills        │     194 │
 │ wins                 │      71 │
 │ realized pnl         │  719.10 │
-│ fees paid            │   89.87 │
+│ fees paid            │   90.20 │
 │ brier (strategy)     │  0.2063 │
 │ brier (market price) │  0.2080 │
 └──────────────────────┴─────────┘
@@ -20,7 +20,7 @@
 │ sharp_lane   │      60 │   30 │       -58.91 │  7.05 │ 0.1577 │       0.1562 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
-│ underdog_va… │      65 │   18 │       618.09 │ 37.28 │ 0.2258 │       0.2295 │
+│ underdog_va… │      65 │   18 │       618.09 │ 37.61 │ 0.2258 │       0.2295 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       6 │    0 │       -51.16 │ 0.0235 │       0.0182 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   17 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
+│ KXNCAAFGAME   │   18 │      70 │   28 │       566.29 │ 0.1917 │       0.1985 │
 │ KXNFLGAME     │    6 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -114,6 +114,9 @@
 │ Oklahoma St. │ Oklahoma St. │ no   │ 22    │ 10.00 │ 0.460    │ KXNCAAFGAME… │
 │ does NOT win │ vs Clemson   │      │       │       │          │              │
 │              │ (Dec 29)     │      │       │       │          │              │
+│ Auburn does  │ Louisville   │ no   │ 100   │ 25.33 │ 0.292    │ KXNCAAFGAME… │
+│ NOT win      │ vs Auburn    │      │       │       │          │              │
+│              │ (Dec 30)     │      │       │       │          │              │
 │ Louisville   │ Louisville   │ yes  │ 35    │ 9.93  │ 0.297    │ KXNCAAFGAME… │
 │ wins         │ vs Auburn    │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
