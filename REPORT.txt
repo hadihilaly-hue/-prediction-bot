@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1362.73 │
-│ open positions       │      34 │
-│ open cost            │  356.37 │
+│ cash                 │ 1352.57 │
+│ open positions       │      35 │
+│ open cost            │  366.53 │
 │ settled fills        │     194 │
 │ wins                 │      71 │
 │ realized pnl         │  719.10 │
-│ fees paid            │   90.40 │
+│ fees paid            │   90.56 │
 │ brier (strategy)     │  0.2063 │
 │ brier (market price) │  0.2080 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      60 │   30 │       -58.91 │  7.25 │ 0.1577 │       0.1562 │
+│ sharp_lane   │      60 │   30 │       -58.91 │  7.41 │ 0.1577 │       0.1562 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      65 │   18 │       618.09 │ 37.61 │ 0.2258 │       0.2295 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    3 │       8 │    2 │       -41.66 │ 0.2029 │       0.1968 │
-│ KXLALIGAGAME  │    5 │       9 │    2 │         8.20 │ 0.1597 │       0.1578 │
+│ KXLALIGAGAME  │    6 │       9 │    2 │         8.20 │ 0.1597 │       0.1578 │
 │ KXLIGUE1GAME  │    0 │       6 │    0 │       -51.16 │ 0.0235 │       0.0182 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -71,6 +71,10 @@
 │ wins         │ Real         │      │       │       │          │              │
 │              │ Sociedad     │      │       │       │          │              │
 │              │ (Dec 19)     │      │       │       │          │              │
+│ Deportivo De │ Deportivo De │ yes  │ 100   │ 10.16 │ 0.108    │ KXLALIGAGAM… │
+│ La Coruna    │ La Coruna vs │      │       │       │          │              │
+│ wins         │ Real Madrid  │      │       │       │          │              │
+│              │ (Dec 20)     │      │       │       │          │              │
 │ Army wins    │ Navy vs Army │ yes  │ 21    │ 9.97  │ 0.488    │ KXNCAAFGAME… │
 │              │ (Dec 12)     │      │       │       │          │              │
 │ Kennesaw St. │ Kennesaw St. │ no   │ 14    │ 10.00 │ 0.728    │ KXNCAAFGAME… │
