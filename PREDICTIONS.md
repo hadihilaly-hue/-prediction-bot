@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-11 22:18 UTC. Cash **$1333.62** (started $1000.00), realized PnL **$699.29**, fees $90.65, settled 196, wins 71, open positions 35.
+Updated 2026-12-11 22:47 UTC. Cash **$1323.63** (started $1000.00), realized PnL **$699.29**, fees $90.75, settled 196, wins 71, open positions 36.
 
 Brier (lower is better): strategy 0.2062 vs market price 0.2079.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 7, wins 0, realized PnL $-60.83, Brier 0.0419 vs market 0.0363
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 21, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
+- `KXNCAAFGAME`: open 22, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
 - `KXNFLGAME`: open 6, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (35)
+## Open positions (36)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@ Per league (Kalshi series):
 | Delaware does NOT win | Delaware vs Miami \(OH\) \(Dec 22\) | 18 | $9.62 | 54% | `KXNCAAFGAME-26DEC22DELMOH-DEL` |
 | Georgia Southern wins | Toledo vs Georgia Southern \(Dec 22\) | 14 | $10.00 | 72% | `KXNCAAFGAME-26DEC22TOLGASO-GASO` |
 | Liberty wins | Liberty vs New Mexico \(Dec 23\) | 17 | $9.77 | 59% | `KXNCAAFGAME-26DEC23LIBUNM-LIB` |
+| Stanford wins | Stanford vs Oregon St. \(Dec 23\) | 23 | $9.99 | 45% | `KXNCAAFGAME-26DEC23STANORST-STAN` |
 | Pittsburgh wins | James Madison vs Pittsburgh \(Dec 26\) | 23 | $9.76 | 44% | `KXNCAAFGAME-26DEC26JMUPITT-PITT` |
 | UCF wins | Minnesota vs UCF \(Dec 26\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-UCF` |
 | Northwestern does NOT win | Virginia vs Northwestern \(Dec 26\) | 20 | $9.69 | 49% | `KXNCAAFGAME-26DEC26UVANW-NW` |
@@ -97,7 +98,7 @@ Per league (Kalshi series):
 | 2026-12-11 00:48 | sharp\_lane | Houston wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6332 | +0.0190 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC29HOUORE-HOU |
 | 2026-12-11 00:48 | sharp\_lane | Wyoming wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5658 | +0.0115 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24WYOTULN-WYO |
 | 2026-12-11 00:48 | sharp\_lane | UTSA wins — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7382 | +0.0147 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC23UTSAAFA-UTSA |
-| 2026-12-11 00:48 | sharp\_lane | Stanford wins — YES: Kalshi says 43%, we say 45%; placed order at 43¢ | yes | 0.4300 | 0.4490 | +0.0147 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC23STANORST-STAN |
+| 2026-12-11 00:48 | sharp\_lane | Stanford wins — YES: Kalshi says 43%, we say 45%; bought at 43¢ | yes | 0.4300 | 0.4490 | +0.0147 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC23STANORST-STAN |
 | 2026-12-11 00:48 | sharp\_lane | Texas St. wins — YES: Kalshi says 77%, we say 79%; bought at 77¢ | yes | 0.7700 | 0.7851 | +0.0120 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21WMUTXST-TXST |
 | 2026-12-11 00:48 | sharp\_lane | Appalachian St. wins — YES: Kalshi says 59%, we say 61%; placed order at 59¢ | yes | 0.5900 | 0.6089 | +0.0147 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21APPMTU-APP |
 | 2026-12-11 00:48 | sharp\_lane | Florida Atlantic wins — NO: Kalshi says 58%, we say 59%; bought at 58¢ | no | 0.5800 | 0.5893 | +0.0051 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC18CONNFAU-FAU |
