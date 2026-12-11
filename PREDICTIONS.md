@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-11 18:47 UTC. Cash **$1352.57** (started $1000.00), realized PnL **$719.10**, fees $90.56, settled 194, wins 71, open positions 35.
+Updated 2026-12-11 19:18 UTC. Cash **$1342.90** (started $1000.00), realized PnL **$719.10**, fees $90.61, settled 194, wins 71, open positions 36.
 
 Brier (lower is better): strategy 0.2063 vs market price 0.2080.
 
@@ -14,7 +14,7 @@ Per league (Kalshi series):
 - `KXBUNDESLIGAGAME`: open 0, settled 1, wins 1, realized PnL $89.84, Brier 0.7735 vs market 0.8100
 - `KXEPLGAME`: open 3, settled 8, wins 2, realized PnL $-41.66, Brier 0.2029 vs market 0.1968
 - `KXLALIGAGAME`: open 6, settled 9, wins 2, realized PnL $8.20, Brier 0.1597 vs market 0.1578
-- `KXLIGUE1GAME`: open 0, settled 6, wins 0, realized PnL $-51.16, Brier 0.0235 vs market 0.0182
+- `KXLIGUE1GAME`: open 1, settled 6, wins 0, realized PnL $-51.16, Brier 0.0235 vs market 0.0182
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 20, settled 70, wins 28, realized PnL $566.29, Brier 0.1917 vs market 0.1985
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (35)
+## Open positions (36)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@ Per league (Kalshi series):
 | Real Madrid wins | Real Madrid vs Osasuna \(Dec 13\) | 11 | $9.60 | 88% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | Barcelona wins | Barcelona vs Real Sociedad \(Dec 19\) | 11 | $9.38 | 87% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
 | Deportivo De La Coruna wins | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $10.16 | 11% | `KXLALIGAGAME-26DEC20DEPRMA-DEP` |
+| NOT: Tie is the result | Auxerre vs Toulouse \(Dec 11\) | 13 | $9.67 | 75% | `KXLIGUE1GAME-26DEC11AUXTFC-TIE` |
 | Army wins | Navy vs Army \(Dec 12\) | 21 | $9.97 | 49% | `KXNCAAFGAME-26DEC12NAVYARMY-ARMY` |
 | Kennesaw St. does NOT win | Kennesaw St. vs Tulsa \(Dec 15\) | 14 | $10.00 | 73% | `KXNCAAFGAME-26DEC15KENNTLSA-KENN` |
 | North Texas wins | North Texas vs Buffalo \(Dec 15\) | 12 | $9.40 | 80% | `KXNCAAFGAME-26DEC15UNTBUFF-UNT` |
@@ -73,7 +74,7 @@ Per league (Kalshi series):
 | 2026-12-11 18:17 | sharp\_lane | Marseille wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7089 | +0.0052 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC13OLOLM-OLM |
 | 2026-12-11 18:17 | sharp\_lane | Lorient wins — YES: Kalshi says 30%, we say 32%; placed order at 30¢ | yes | 0.3000 | 0.3188 | +0.0151 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC13FCLLIL-FCL |
 | 2026-12-11 18:17 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2592 | +0.0059 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC12NICRCL-TIE |
-| 2026-12-11 18:17 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7500 | +0.0066 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC11AUXTFC-TIE |
+| 2026-12-11 18:17 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; bought at 74¢ | no | 0.7400 | 0.7500 | +0.0066 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC11AUXTFC-TIE |
 | 2026-12-11 04:17 | sharp\_lane | Seattle wins — YES: Kalshi says 78%, we say 79%; placed order at 78¢ | yes | 0.7800 | 0.7880 | +0.0050 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NYGSEA-SEA |
 | 2026-12-11 04:17 | sharp\_lane | Carolina wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.2993 | +0.0057 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13NOCAR-CAR |
 | 2026-12-11 04:17 | sharp\_lane | Atlanta wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3920 | +0.0079 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13ATLCLE-ATL |
