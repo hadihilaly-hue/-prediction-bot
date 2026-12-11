@@ -37,7 +37,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `ES Troyes AC` (36 events)
 - `Everton FC` (99 events)
 - `FC Augsburg` (39 events)
-- `FC Barcelona` (111 events)
+- `FC Barcelona` (112 events)
 - `FC Bayern München` (85 events)
 - `FC Internazionale Milano` (81 events)
 - `FC Lorient` (25 events)
@@ -92,13 +92,13 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Celta de Vigo` (23 events)
 - `RC Deportivo A Coruña` (32 events)
 - `RC Strasbourg Alsace` (39 events)
-- `RCD Espanyol de Barcelona` (14 events)
+- `RCD Espanyol de Barcelona` (15 events)
 - `Racing Club de Lens` (120 events)
 - `Rayo Vallecano de Madrid` (42 events)
 - `Real Betis Balompié` (111 events)
 - `Real Madrid CF` (115 events)
 - `Real Racing Club` (30 events)
-- `Real Sociedad de Fútbol` (46 events)
+- `Real Sociedad de Fútbol` (47 events)
 - `SC Paderborn 07` (19 events)
 - `SK Slavia Praha` (64 events)
 - `SSC Napoli` (64 events)
@@ -116,8 +116,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Tottenham Hotspur FC` (45 events)
 - `Toulouse FC` (11 events)
 - `Utah State` (9 events)
-- `Valencia CF` (37 events)
-- `Villarreal CF` (112 events)
+- `Valencia CF` (38 events)
+- `Villarreal CF` (113 events)
 - `Washington State` (9 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
 - `indiana-hoosiers:0.75-0.98` (1 events)
@@ -205,6 +205,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 7 | 2026-12-11T00:17 |
 | `KXLALIGAGAME-26DEC13RSOGET` | no_market | 6 | 2026-12-11T00:17 |
 | `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 6 | 2026-12-11T00:17 |
+| `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 1 | 2026-12-11T21:17 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 1 | 2026-12-11T16:47 |
 | `KXLALIGAGAME-26DEC19VCFESP` | no_market | 1 | 2026-12-11T20:17 |
 | `KXLALIGAGAME-26NOV28RMAALA` | no_market | 1 | 2026-11-28T00:17 |
