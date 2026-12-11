@@ -4,20 +4,20 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1333.62 │
-│ open positions       │      36 │
-│ open cost            │  375.81 │
-│ settled fills        │     195 │
+│ open positions       │      35 │
+│ open cost            │  365.67 │
+│ settled fills        │     196 │
 │ wins                 │      71 │
-│ realized pnl         │  709.43 │
+│ realized pnl         │  699.29 │
 │ fees paid            │   90.65 │
-│ brier (strategy)     │  0.2067 │
-│ brier (market price) │  0.2084 │
+│ brier (strategy)     │  0.2062 │
+│ brier (market price) │  0.2079 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      61 │   30 │       -68.58 │  7.50 │ 0.1611 │       0.1595 │
+│ sharp_lane   │      62 │   30 │       -78.72 │  7.50 │ 0.1587 │       0.1570 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      65 │   18 │       618.09 │ 37.61 │ 0.2258 │       0.2295 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       1 │    1 │        89.84 │ 0.7735 │       0.8100 │
 │ KXEPLGAME     │    3 │       8 │    2 │       -41.66 │ 0.2029 │       0.1968 │
-│ KXLALIGAGAME  │    6 │       9 │    2 │         8.20 │ 0.1597 │       0.1578 │
+│ KXLALIGAGAME  │    5 │      10 │    2 │        -1.94 │ 0.1544 │       0.1523 │
 │ KXLIGUE1GAME  │    0 │       7 │    0 │       -60.83 │ 0.0419 │       0.0363 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -55,9 +55,6 @@
 │ City wins    │ City vs Hull │      │       │       │          │              │
 │              │ City (Dec    │      │       │       │          │              │
 │              │ 19)          │      │       │       │          │              │
-│ Elche wins   │ Elche vs     │ yes  │ 40    │ 10.14 │ 0.260    │ KXLALIGAGAM… │
-│              │ Sevilla (Dec │      │       │       │          │              │
-│              │ 11)          │      │       │       │          │              │
 │ Barcelona    │ Malaga vs    │ no   │ 71    │ 10.09 │ 0.148    │ KXLALIGAGAM… │
 │ does NOT win │ Barcelona    │      │       │       │          │              │
 │              │ (Dec 12)     │      │       │       │          │              │
