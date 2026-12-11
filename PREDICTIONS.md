@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-11 19:18 UTC. Cash **$1342.90** (started $1000.00), realized PnL **$719.10**, fees $90.61, settled 194, wins 71, open positions 36.
+Updated 2026-12-11 19:28 UTC. Cash **$1342.90** (started $1000.00), realized PnL **$719.10**, fees $90.61, settled 194, wins 71, open positions 36.
 
 Brier (lower is better): strategy 0.2063 vs market price 0.2080.
 
@@ -70,6 +70,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11 19:27 | sharp\_lane | KXLIGUE1GAME-26DEC12STBEST-TIE — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7585 | +0.0052 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC12STBEST-TIE |
+| 2026-12-11 19:27 | sharp\_lane | KXLIGUE1GAME-26DEC12PSGPAR-PAR — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1499 | +0.0078 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-26DEC12PSGPAR-PAR |
 | 2026-12-11 18:17 | sharp\_lane | Monaco wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6629 | +0.0089 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC13RENASM-ASM |
 | 2026-12-11 18:17 | sharp\_lane | Marseille wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7089 | +0.0052 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC13OLOLM-OLM |
 | 2026-12-11 18:17 | sharp\_lane | Lorient wins — YES: Kalshi says 30%, we say 32%; placed order at 30¢ | yes | 0.3000 | 0.3188 | +0.0151 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-26DEC13FCLLIL-FCL |
