@@ -87,7 +87,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Olympique de Marseille` (11 events)
 - `Oregon State` (8 events)
 - `PSV` (81 events)
-- `Paris Saint-Germain FC` (68 events)
+- `Paris Saint-Germain FC` (69 events)
 - `Penn State` (10 events)
 - `RC Celta de Vigo` (23 events)
 - `RC Deportivo A Coruña` (32 events)
@@ -221,6 +221,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC12ANGRCS` | no_market | 6 | 2026-12-11T18:47 |
 | `KXLIGUE1GAME-26DEC12HACMAN` | no_market | 6 | 2026-12-11T18:47 |
 | `KXLIGUE1GAME-26DEC12NICRCL` | no_market | 6 | 2026-12-11T18:47 |
+| `KXLIGUE1GAME-26DEC12PSGPAR` | no_market | 1 | 2026-12-11T19:47 |
 | `KXLIGUE1GAME-26DEC12STBEST` | no_market | 6 | 2026-12-11T18:47 |
 | `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 5 | 2026-12-11T18:47 |
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 5 | 2026-12-11T18:47 |
