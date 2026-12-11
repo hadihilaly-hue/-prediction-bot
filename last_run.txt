@@ -1,4 +1,55 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1407.98
- scanned=955 signals=0 filled=0 orders_placed=0 settled=0 cash=1407.98
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+ scanned=955 signals=0 filled=0 orders_placed=10 settled=0 cash=1407.98
+underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=9 bought_at_ask=0 pulled=2 
+skipped=[sharp_lane_edge=31, sharp_lane_game=15, sharp_lane_held=14, 
+sharp_lane_resting=3]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXNCAAFGA… │ no   │ 0.2500 │ 0.2922 │ 0.0322 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Auburn    │
+│            │            │      │        │        │        │      │ Tigers    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.708     │
+│            │            │      │        │        │        │      │ from 3    │
+│ sharp_lane │ KXNCAAFGA… │ no   │ 0.1600 │ 0.1698 │ 0.0074 │ 62   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXNCAAFGA… │ no   │ 0.5800 │ 0.5893 │ 0.0051 │ 17   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.5900 │ 0.6089 │ 0.0147 │ 16   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.7700 │ 0.7851 │ 0.0120 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.4300 │ 0.4490 │ 0.0147 │ 23   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXNCAAFGA… │ no   │ 0.7200 │ 0.7382 │ 0.0147 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.5500 │ 0.5658 │ 0.0115 │ 18   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXNCAAFGA… │ no   │ 0.6100 │ 0.6332 │ 0.0190 │ 16   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.3400 │ 0.3617 │ 0.0177 │ 29   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘

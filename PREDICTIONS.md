@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-11 00:18 UTC. Cash **$1407.98** (started $1000.00), realized PnL **$719.10**, fees $89.87, settled 194, wins 71, open positions 31.
+Updated 2026-12-11 00:48 UTC. Cash **$1407.98** (started $1000.00), realized PnL **$719.10**, fees $89.87, settled 194, wins 71, open positions 31.
 
 Brier (lower is better): strategy 0.2063 vs market price 0.2080.
 
@@ -65,6 +65,16 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11 00:48 | sharp\_lane | Wisconsin wins — YES: Kalshi says 34%, we say 36%; placed order at 34¢ | yes | 0.3400 | 0.3617 | +0.0177 | 29 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OKLAWIS-WIS |
+| 2026-12-11 00:48 | sharp\_lane | Houston wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6332 | +0.0190 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC29HOUORE-HOU |
+| 2026-12-11 00:48 | sharp\_lane | Wyoming wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5658 | +0.0115 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24WYOTULN-WYO |
+| 2026-12-11 00:48 | sharp\_lane | UTSA wins — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7382 | +0.0147 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC23UTSAAFA-UTSA |
+| 2026-12-11 00:48 | sharp\_lane | KXNCAAFGAME-26DEC23STANORST-STAN — YES: Kalshi says 43%, we say 45%; placed order at 43¢ | yes | 0.4300 | 0.4490 | +0.0147 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC23STANORST-STAN |
+| 2026-12-11 00:48 | sharp\_lane | Texas St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7851 | +0.0120 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21WMUTXST-TXST |
+| 2026-12-11 00:48 | sharp\_lane | Appalachian St. wins — YES: Kalshi says 59%, we say 61%; placed order at 59¢ | yes | 0.5900 | 0.6089 | +0.0147 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21APPMTU-APP |
+| 2026-12-11 00:48 | sharp\_lane | KXNCAAFGAME-26DEC18CONNFAU-FAU — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5893 | +0.0051 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC18CONNFAU-FAU |
+| 2026-12-11 00:48 | sharp\_lane | KXNCAAFGAME-26DEC18CINALA-ALA — NO: Kalshi says 16%, we say 17%; placed order at 16¢ | no | 0.1600 | 0.1698 | +0.0074 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-ALA |
+| 2026-12-11 00:48 | underdog\_value | Auburn wins — NO: Kalshi says 25%, we say 29%; placed order at 25¢ | no | 0.2500 | 0.2922 | +0.0322 | 100 | yes | open | underdog \(4.0x payout\); Auburn Tigers consensus 0.708 from 3 books \(Auburn Tigers vs Louisville Cardinals\) | KXNCAAFGAME-26DEC30LOUAUB-AUB |
 | 2026-12-10 18:18 | sharp\_lane | Bilbao wins — YES: Kalshi says 46%, we say 47%; placed order at 46¢ | yes | 0.4600 | 0.4727 | +0.0083 | 21 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-ATH |
 | 2026-12-10 18:18 | sharp\_lane | Vallecano wins — YES: Kalshi says 58%, we say 60%; placed order at 58¢ | yes | 0.5800 | 0.5996 | +0.0153 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RVCMCF-RVC |
 | 2026-12-10 18:18 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 10%, we say 11%; placed order at 10¢ | yes | 0.1000 | 0.1080 | +0.0065 | 100 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC20DEPRMA-DEP |
