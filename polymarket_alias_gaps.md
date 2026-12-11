@@ -89,7 +89,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `PSV` (81 events)
 - `Paris Saint-Germain FC` (69 events)
 - `Penn State` (10 events)
-- `RC Celta de Vigo` (23 events)
+- `RC Celta de Vigo` (22 events)
 - `RC Deportivo A Coruña` (32 events)
 - `RC Strasbourg Alsace` (39 events)
 - `RCD Espanyol de Barcelona` (15 events)
@@ -187,7 +187,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC02BARATM` | no_market | 3 | 2026-12-02T00:17 |
 | `KXLALIGAGAME-26DEC02RSORMA` | no_market | 3 | 2026-12-02T00:17 |
 | `KXLALIGAGAME-26DEC04ALAESP` | no_market | 5 | 2026-12-04T00:17 |
-| `KXLALIGAGAME-26DEC05BARRCC` | no_market | 9 | 2026-12-05T00:17 |
+| `KXLALIGAGAME-26DEC05BARRCC` | no_market | 8 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC05RVCLEV` | no_market | 6 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC05SANDEP` | no_market | 6 | 2026-12-05T00:17 |
 | `KXLALIGAGAME-26DEC05VILRSO` | no_market | 6 | 2026-12-05T00:17 |
@@ -205,6 +205,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 7 | 2026-12-11T00:17 |
 | `KXLALIGAGAME-26DEC13RSOGET` | no_market | 6 | 2026-12-11T00:17 |
 | `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 6 | 2026-12-11T00:17 |
+| `KXLALIGAGAME-26DEC19BARRSO` | no_market | 1 | 2026-12-11T23:47 |
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 1 | 2026-12-11T21:17 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 1 | 2026-12-11T16:47 |
 | `KXLALIGAGAME-26DEC19VCFESP` | no_market | 1 | 2026-12-11T20:17 |
