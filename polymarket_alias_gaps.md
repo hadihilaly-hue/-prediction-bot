@@ -23,7 +23,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Brentford FC` (78 events)
 - `Brighton & Hove Albion FC` (100 events)
 - `Chelsea FC` (91 events)
-- `Chicago Fire FC` (1 events)
 - `Club Atlético de Madrid` (115 events)
 - `Club Brugge KV` (64 events)
 - `Colorado State` (1 events)
@@ -207,7 +206,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 6 | 2026-12-12T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 6 | 2026-12-12T00:17 |
 | `KXMLSGAME-26DEC06CLTCIN` | no_market | 2 | 2026-12-02T00:17 |
-| `KXMLSGAME-26NOV28CLTCHI` | no_market | 1 | 2026-11-28T01:17 |
 | `KXNBAGAME-26DEC04SASDAL` | wide_book | 1 | 2026-12-01T02:48 |
 | `KXNCAAFGAME-26DEC04JVSTLIB` | no_market | 5 | 2026-12-04T00:17 |
 | `KXNCAAFGAME-26DEC04NDSUUNM` | no_market | 6 | 2026-12-05T00:17 |
