@@ -29,7 +29,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Como 1907` (81 events)
 - `Coventry City FC` (82 events)
 - `Crystal Palace FC` (91 events)
-- `Deportivo Alavés` (24 events)
+- `Deportivo Alavés` (25 events)
 - `ES Troyes AC` (40 events)
 - `Everton FC` (94 events)
 - `FC Augsburg` (47 events)
@@ -45,7 +45,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Fresno State` (8 events)
 - `Fulham FC` (70 events)
 - `Galatasaray SK` (64 events)
-- `Getafe CF` (45 events)
+- `Getafe CF` (46 events)
 - `Hull City AFC` (83 events)
 - `Ipswich Town FC` (72 events)
 - `Jacksonville State` (18 events)
@@ -53,7 +53,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `LASK Linz` (81 events)
 - `Le Havre AC` (43 events)
 - `Leeds United FC` (103 events)
-- `Levante UD` (37 events)
+- `Levante UD` (38 events)
 - `Lille OSC` (98 events)
 - `Liverpool FC` (182 events)
 - `Manchester City FC` (151 events)
@@ -71,13 +71,13 @@ them as `polymarket_names` in `teams.json` once checked.
 - `PSV` (81 events)
 - `Paris Saint-Germain FC` (70 events)
 - `RC Celta de Vigo` (23 events)
-- `RC Deportivo A Coruña` (34 events)
+- `RC Deportivo A Coruña` (35 events)
 - `RC Strasbourg Alsace` (43 events)
 - `RCD Espanyol de Barcelona` (19 events)
 - `Racing Club de Lens` (124 events)
 - `Rayo Vallecano de Madrid` (47 events)
 - `Real Betis Balompié` (113 events)
-- `Real Madrid CF` (116 events)
+- `Real Madrid CF` (117 events)
 - `Real Racing Club` (34 events)
 - `Real Sociedad de Fútbol` (51 events)
 - `SC Paderborn 07` (27 events)
@@ -200,6 +200,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 2 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 2 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC19VCFESP` | no_market | 2 | 2026-12-12T00:17 |
+| `KXLALIGAGAME-26DEC20DEPRMA` | no_market | 1 | 2026-12-12T23:47 |
 | `KXLALIGAGAME-26DEC20RCCATM` | no_market | 1 | 2026-12-12T18:47 |
 | `KXLALIGAGAME-26DEC20RVCMCF` | no_market | 1 | 2026-12-12T16:47 |
 | `KXLALIGAGAME-26NOV29DEPBAR` | no_market | 1 | 2026-11-29T00:17 |
