@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-12 07:28 UTC. Cash **$1314.12** (started $1000.00), realized PnL **$699.29**, fees $90.82, settled 196, wins 71, open positions 37.
+Updated 2026-12-12 07:58 UTC. Cash **$1304.24** (started $1000.00), realized PnL **$699.29**, fees $90.86, settled 196, wins 71, open positions 38.
 
 Brier (lower is better): strategy 0.2062 vs market price 0.2079.
 
@@ -11,7 +11,7 @@ Brier (lower is better): strategy 0.2062 vs market price 0.2079.
 
 Per league (Kalshi series):
 
-- `KXBUNDESLIGAGAME`: open 0, settled 1, wins 1, realized PnL $89.84, Brier 0.7735 vs market 0.8100
+- `KXBUNDESLIGAGAME`: open 1, settled 1, wins 1, realized PnL $89.84, Brier 0.7735 vs market 0.8100
 - `KXEPLGAME`: open 3, settled 8, wins 2, realized PnL $-41.66, Brier 0.2029 vs market 0.1968
 - `KXLALIGAGAME`: open 6, settled 10, wins 2, realized PnL $-1.94, Brier 0.1544 vs market 0.1523
 - `KXLIGUE1GAME`: open 0, settled 7, wins 0, realized PnL $-60.83, Brier 0.0419 vs market 0.0363
@@ -25,10 +25,11 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (37)
+## Open positions (38)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
+| Augsburg does NOT win | Dortmund vs Augsburg \(Dec 12\) | 12 | $9.88 | 83% | `KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA` |
 | NOT: Tie is the result | Liverpool vs Leeds United \(Dec 12\) | 13 | $9.80 | 76% | `KXEPLGAME-26DEC12LFCLEE-TIE` |
 | Chelsea does NOT win | Manchester City vs Chelsea \(Dec 12\) | 12 | $9.76 | 82% | `KXEPLGAME-26DEC12MCICFC-CFC` |
 | Manchester City wins | Manchester City vs Hull City \(Dec 19\) | 12 | $9.88 | 83% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
@@ -81,7 +82,7 @@ Per league (Kalshi series):
 | 2026-12-12 04:48 | sharp\_lane | Union Berlin wins — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1393 | +0.0074 | 76 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12VFBUNI-UNI |
 | 2026-12-12 04:48 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7520 | +0.0086 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12PADSVE-TIE |
 | 2026-12-12 04:48 | sharp\_lane | Leipzig wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5248 | +0.0104 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12KOERBL-RBL |
-| 2026-12-12 04:48 | sharp\_lane | Augsburg wins — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8289 | +0.0063 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA |
+| 2026-12-12 04:48 | sharp\_lane | Augsburg wins — NO: Kalshi says 82%, we say 83%; bought at 82¢ | no | 0.8200 | 0.8289 | +0.0063 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA |
 | 2026-12-12 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2402 | +0.0071 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-TIE |
 | 2026-12-12 00:48 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; placed order at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-12 00:48 | underdog\_value | Panathinaikos wins — YES: Kalshi says 24%, we say 28%; placed order at 24¢ | yes | 0.2400 | 0.2755 | +0.0355 | 100 | yes | open | underdog \(4.2x payout\); Panathinaikos FC consensus 0.275 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-PAN |
