@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1313.98 │
-│ open positions       │      36 │
-│ open cost            │  384.12 │
+│ cash                 │ 1303.93 │
+│ open positions       │      37 │
+│ open cost            │  394.17 │
 │ settled fills        │     199 │
 │ wins                 │      73 │
 │ realized pnl         │  698.10 │
-│ fees paid            │   91.12 │
+│ fees paid            │   91.27 │
 │ brier (strategy)     │  0.2064 │
 │ brier (market price) │  0.2081 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      65 │   32 │       -79.91 │  7.71 │ 0.1611 │       0.1595 │
+│ sharp_lane   │      65 │   32 │       -79.91 │  7.86 │ 0.1611 │       0.1595 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      65 │   18 │       618.09 │ 37.87 │ 0.2258 │       0.2295 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       2 │    2 │        91.96 │ 0.6938 │       0.7267 │
 │ KXEPLGAME     │    3 │       9 │    2 │       -51.46 │ 0.2284 │       0.2218 │
-│ KXLALIGAGAME  │    5 │      11 │    3 │         4.55 │ 0.1545 │       0.1526 │
+│ KXLALIGAGAME  │    6 │      11 │    3 │         4.55 │ 0.1545 │       0.1526 │
 │ KXLIGUE1GAME  │    0 │       7 │    0 │       -60.83 │ 0.0419 │       0.0363 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -58,6 +58,9 @@
 │              │ 19)          │      │       │       │          │              │
 │ Barcelona    │ Malaga vs    │ no   │ 71    │ 10.09 │ 0.148    │ KXLALIGAGAM… │
 │ does NOT win │ Barcelona    │      │       │       │          │              │
+│              │ (Dec 12)     │      │       │       │          │              │
+│ Santander    │ Real Betis   │ yes  │ 66    │ 10.05 │ 0.160    │ KXLALIGAGAM… │
+│ wins         │ vs Santander │      │       │       │          │              │
 │              │ (Dec 12)     │      │       │       │          │              │
 │ Real Madrid  │ Real Madrid  │ no   │ 100   │ 16.95 │ 0.182    │ KXLALIGAGAM… │
 │ does NOT win │ vs Osasuna   │      │       │       │          │              │
