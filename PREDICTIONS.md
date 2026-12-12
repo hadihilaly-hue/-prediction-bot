@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-12 04:18 UTC. Cash **$1323.63** (started $1000.00), realized PnL **$699.29**, fees $90.75, settled 196, wins 71, open positions 36.
+Updated 2026-12-12 04:48 UTC. Cash **$1323.63** (started $1000.00), realized PnL **$699.29**, fees $90.75, settled 196, wins 71, open positions 36.
 
 Brier (lower is better): strategy 0.2062 vs market price 0.2079.
 
@@ -70,6 +70,17 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-12 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2530 | +0.0098 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-TIE |
+| 2026-12-12 04:48 | sharp\_lane | FC Köln wins — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7689 | +0.0057 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19M05KOE-KOE |
+| 2026-12-12 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC19FCAPAD-FCA — YES: Kalshi says 54%, we say 55%; placed order at 54¢ | yes | 0.5400 | 0.5512 | +0.0069 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19FCAPAD-FCA |
+| 2026-12-12 04:48 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7546 | +0.0113 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC18BMUSVW-BMU |
+| 2026-12-12 04:48 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5341 | +0.0197 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13TSGBMU-BMU |
+| 2026-12-12 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC13M05SCF-M05 — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4006 | +0.0065 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13M05SCF-M05 |
+| 2026-12-12 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC12VFBUNI-UNI — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1393 | +0.0074 | 76 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12VFBUNI-UNI |
+| 2026-12-12 04:48 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7520 | +0.0086 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12PADSVE-TIE |
+| 2026-12-12 04:48 | sharp\_lane | Leipzig wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5248 | +0.0104 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12KOERBL-RBL |
+| 2026-12-12 04:48 | sharp\_lane | Augsburg wins — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8289 | +0.0063 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA |
+| 2026-12-12 04:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC12BMGSGE-TIE — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2402 | +0.0071 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-TIE |
 | 2026-12-12 00:48 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; placed order at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-12 00:48 | underdog\_value | Panathinaikos wins — YES: Kalshi says 24%, we say 28%; placed order at 24¢ | yes | 0.2400 | 0.2755 | +0.0355 | 100 | yes | open | underdog \(4.2x payout\); Panathinaikos FC consensus 0.275 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-PAN |
 | 2026-12-12 00:48 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2540 | +0.0240 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.254 from 1 books \(Pafos FC vs Hearts\) | KXUECLGAME-26DEC17PAFHOM-TIE |
