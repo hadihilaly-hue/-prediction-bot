@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 14:18 UTC. Cash **$1228.62** (started $1000.00), realized PnL **$691.23**, fees $92.16, settled 203, wins 75, open positions 44.
+Updated 2026-12-13 14:48 UTC. Cash **$1228.62** (started $1000.00), realized PnL **$691.23**, fees $92.16, settled 203, wins 75, open positions 44.
 
 Brier (lower is better): strategy 0.2042 vs market price 0.2059.
 
@@ -79,10 +79,10 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-13 14:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5001 | +0.0058 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19LFCTOT-LFC |
-| 2026-12-13 14:18 | sharp\_lane | KXEPLGAME-26DEC14HULTOT-TOT — YES: Kalshi says 52%, we say 53%; placed order at 52¢ | yes | 0.5200 | 0.5309 | +0.0066 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC14HULTOT-TOT |
+| 2026-12-13 14:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 52%, we say 53%; placed order at 52¢ | yes | 0.5200 | 0.5309 | +0.0066 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC14HULTOT-TOT |
 | 2026-12-13 14:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3004 | +0.0068 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13CRYMUN-CRY |
-| 2026-12-13 14:18 | underdog\_value | KXEPLGAME-26DEC26IPSBRE-IPS — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2075 | +0.0175 | 100 | yes | open | underdog \(5.6x payout\); Ipswich Town consensus 0.207 from 1 books \(Ipswich Town vs Brentford\) | KXEPLGAME-26DEC26IPSBRE-IPS |
-| 2026-12-13 14:18 | underdog\_value | KXEPLGAME-26DEC26AVLLEE-TIE — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2759 | +0.0159 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.276 from 1 books \(Aston Villa vs Leeds United\) | KXEPLGAME-26DEC26AVLLEE-TIE |
+| 2026-12-13 14:18 | underdog\_value | Ipswich Town wins — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2075 | +0.0175 | 100 | yes | open | underdog \(5.6x payout\); Ipswich Town consensus 0.207 from 1 books \(Ipswich Town vs Brentford\) | KXEPLGAME-26DEC26IPSBRE-IPS |
+| 2026-12-13 14:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2759 | +0.0159 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.276 from 1 books \(Aston Villa vs Leeds United\) | KXEPLGAME-26DEC26AVLLEE-TIE |
 | 2026-12-13 12:18 | underdog\_value | Enschede wins — NO: Kalshi says 16%, we say 22%; placed order at 16¢ | no | 0.1600 | 0.2250 | +0.0650 | 100 | yes | open | underdog \(6.2x payout\); FC Twente Enschede consensus 0.775 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-13 12:18 | underdog\_value | Panathinaikos wins — YES: Kalshi says 22%, we say 28%; placed order at 22¢ | yes | 0.2200 | 0.2755 | +0.0555 | 100 | yes | open | underdog \(4.5x payout\); Panathinaikos FC consensus 0.275 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-PAN |
 | 2026-12-13 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2540 | +0.0240 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.254 from 1 books \(Pafos FC vs Hearts\) | KXUECLGAME-26DEC17PAFHOM-TIE |
