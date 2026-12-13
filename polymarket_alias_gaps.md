@@ -15,14 +15,14 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Angers SCO` (43 events)
 - `Appalachian State` (1 events)
 - `Arsenal FC` (170 events)
-- `Aston Villa FC` (166 events)
-- `Athletic Club` (38 events)
+- `Aston Villa FC` (167 events)
+- `Athletic Club` (39 events)
 - `BV Borussia 09 Dortmund` (117 events)
 - `Bayer 04 Leverkusen` (48 events)
 - `Boise State` (19 events)
 - `Brentford FC` (77 events)
 - `Brighton & Hove Albion FC` (102 events)
-- `Chelsea FC` (83 events)
+- `Chelsea FC` (84 events)
 - `Club Atlético de Madrid` (123 events)
 - `Club Brugge KV` (64 events)
 - `Como 1907` (81 events)
@@ -72,7 +72,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RCD Espanyol de Barcelona` (23 events)
 - `Racing Club de Lens` (124 events)
 - `Rayo Vallecano de Madrid` (49 events)
-- `Real Betis Balompié` (113 events)
+- `Real Betis Balompié` (114 events)
 - `Real Madrid CF` (122 events)
 - `Real Racing Club` (36 events)
 - `Real Sociedad de Fútbol` (55 events)
@@ -162,6 +162,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC20BRIIPS` | no_market | 2 | 2026-12-13T00:17 |
 | `KXEPLGAME-26DEC20NFOEVE` | no_market | 2 | 2026-12-13T00:17 |
 | `KXEPLGAME-26DEC20SUNCRY` | no_market | 2 | 2026-12-13T00:17 |
+| `KXEPLGAME-26DEC21CFCAVL` | no_market | 1 | 2026-12-13T23:47 |
 | `KXLALIGAGAME-26DEC02BARATM` | no_market | 3 | 2026-12-02T00:17 |
 | `KXLALIGAGAME-26DEC02RSORMA` | no_market | 3 | 2026-12-02T00:17 |
 | `KXLALIGAGAME-26DEC04ALAESP` | no_market | 5 | 2026-12-04T00:17 |
@@ -192,6 +193,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC20GETLEV` | no_market | 1 | 2026-12-13T02:47 |
 | `KXLALIGAGAME-26DEC20RCCATM` | no_market | 2 | 2026-12-13T02:47 |
 | `KXLALIGAGAME-26DEC20RVCMCF` | no_market | 2 | 2026-12-13T02:47 |
+| `KXLALIGAGAME-26DEC21ATHRBB` | no_market | 1 | 2026-12-13T23:47 |
 | `KXLALIGAGAME-26NOV30ESPGET` | no_market | 1 | 2026-11-30T04:47 |
 | `KXLIGUE1GAME-26DEC04TFCPSG` | no_market | 4 | 2026-12-04T00:17 |
 | `KXLIGUE1GAME-26DEC05ASMANG` | no_market | 5 | 2026-12-05T00:17 |
