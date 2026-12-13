@@ -1,1 +1,69 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1268.54
+ scanned=834 signals=0 filled=0 orders_placed=10 settled=0 cash=1268.54
+underdog lane: orders_placed=4 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=6 bought_at_ask=0 pulled=0 
+skipped=[sharp_lane_edge=20, sharp_lane_game=3, sharp_lane_held=2]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXLALIGAG… │ yes  │ 0.2400 │ 0.2632 │ 0.0132 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.2x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.263     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (C  │
+│ underdog_… │ KXLALIGAG… │ yes  │ 0.2100 │ 0.2309 │ 0.0109 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.8x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Celta     │
+│            │            │      │        │        │        │      │ Vigo      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.231     │
+│            │            │      │        │        │        │      │ from 3 bo │
+│ underdog_… │ KXLALIGAG… │ yes  │ 0.1700 │ 0.1922 │ 0.0122 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.9x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Málaga    │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.192     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books     │
+│ underdog_… │ KXLALIGAG… │ yes  │ 0.2300 │ 0.2604 │ 0.0204 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.260     │
+│            │            │      │        │        │        │      │ from 3    │
+│            │            │      │        │        │        │      │ books (A  │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.1000 │ 0.1082 │ 0.0067 │ 100  │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.2400 │ 0.2617 │ 0.0185 │ 41   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.3000 │ 0.3130 │ 0.0093 │ 33   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.4900 │ 0.5074 │ 0.0131 │ 20   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.1700 │ 0.1854 │ 0.0129 │ 58   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLALIGAG… │ yes  │ 0.2300 │ 0.2554 │ 0.0223 │ 43   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
