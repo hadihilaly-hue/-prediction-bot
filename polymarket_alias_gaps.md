@@ -87,6 +87,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Stade Rennais FC 1901` (26 events)
 - `Sunderland AFC` (89 events)
 - `TSG 1899 Hoffenheim` (47 events)
+- `Texas State` (1 events)
 - `Tottenham Hotspur FC` (41 events)
 - `Toulouse FC` (11 events)
 - `Valencia CF` (46 events)
@@ -222,6 +223,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNCAAFGAME-26DEC19TTUMIA` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNCAAFGAME-26DEC21APPMTU` | no_market | 1 | 2026-12-13T19:47 |
+| `KXNCAAFGAME-26DEC21WMUTXST` | no_market | 1 | 2026-12-13T23:17 |
 | `KXNCAAMBGAME-26DEC01ARKUNC` | no_market | 2 | 2026-12-02T00:17 |
 | `KXNCAAMBGAME-26DEC01AUBCLEM` | no_market | 1 | 2026-12-01T02:17 |
 | `KXNCAAMBGAME-26DEC01BCUGA` | no_market | 1 | 2026-12-01T00:47 |
