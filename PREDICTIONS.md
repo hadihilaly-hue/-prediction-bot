@@ -1,10 +1,10 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 19:18 UTC. Cash **$1203.21** (started $1000.00), realized PnL **$704.21**, fees $92.45, settled 205, wins 76, open positions 47.
+Updated 2026-12-13 19:48 UTC. Cash **$1215.21** (started $1000.00), realized PnL **$706.93**, fees $92.45, settled 206, wins 77, open positions 46.
 
-Brier (lower is better): strategy 0.2049 vs market price 0.2065.
+Brier (lower is better): strategy 0.2047 vs market price 0.2064.
 
-- `sharp_lane`: settled 71, wins 35, realized PnL $-73.80, Brier 0.1566 vs market 0.1555
+- `sharp_lane`: settled 72, wins 36, realized PnL $-71.08, Brier 0.1560 vs market 0.1548
 - `sportsbook_arb`: settled 62, wins 18, realized PnL $176.90, Brier 0.1945 vs market 0.1951
 - `sportsbook_v3`: settled 7, wins 5, realized PnL $-16.98, Brier 0.2299 vs market 0.2180
 - `underdog_value`: settled 65, wins 18, realized PnL $618.09, Brier 0.2258 vs market 0.2295
@@ -13,7 +13,7 @@ Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 2, settled 3, wins 2, realized PnL $81.97, Brier 0.5921 vs market 0.6170
 - `KXEPLGAME`: open 4, settled 10, wins 3, realized PnL $-49.22, Brier 0.2167 vs market 0.2108
-- `KXLALIGAGAME`: open 5, settled 13, wins 3, realized PnL $-15.59, Brier 0.1333 vs market 0.1314
+- `KXLALIGAGAME`: open 4, settled 14, wins 4, realized PnL $-12.87, Brier 0.1322 vs market 0.1303
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (47)
+## Open positions (46)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -37,7 +37,6 @@ Per league (Kalshi series):
 | Arsenal wins | Arsenal vs Manchester United \(Dec 20\) | 15 | $9.81 | 66% | `KXEPLGAME-26DEC20ARSMUN-ARS` |
 | Real Madrid does NOT win | Real Madrid vs Osasuna \(Dec 13\) | 100 | $16.95 | 18% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
 | Real Madrid wins | Real Madrid vs Osasuna \(Dec 13\) | 11 | $9.60 | 88% | `KXLALIGAGAME-26DEC13RMAOSA-RMA` |
-| NOT: Tie is the result | Real Sociedad vs Getafe \(Dec 13\) | 12 | $9.28 | 78% | `KXLALIGAGAME-26DEC13RSOGET-TIE` |
 | Barcelona wins | Barcelona vs Real Sociedad \(Dec 19\) | 11 | $9.38 | 87% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
 | Deportivo De La Coruna wins | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $10.16 | 11% | `KXLALIGAGAME-26DEC20DEPRMA-DEP` |
 | Kennesaw St. does NOT win | Kennesaw St. vs Tulsa \(Dec 15\) | 14 | $10.00 | 73% | `KXNCAAFGAME-26DEC15KENNTLSA-KENN` |
@@ -83,7 +82,7 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-13 16:18 | sharp\_lane | Celta Vigo wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2257 | +0.0128 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RCCATM-RCC |
 | 2026-12-13 16:18 | sharp\_lane | Celta Vigo wins — YES: Kalshi says 32%, we say 33%; placed order at 32¢ | yes | 0.3200 | 0.3299 | +0.0061 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-RCC |
-| 2026-12-13 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7789 | +0.0058 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
+| 2026-12-13 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7789 | +0.0058 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
 | 2026-12-13 16:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 26%; placed order at 23¢ | yes | 0.2300 | 0.2604 | +0.0204 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.260 from 3 books \(Athletic Bilbao vs Real Betis\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
 | 2026-12-13 16:18 | underdog\_value | Malaga wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1922 | +0.0122 | 100 | yes | open | underdog \(5.9x payout\); Málaga consensus 0.192 from 3 books \(Rayo Vallecano vs Málaga\) | KXLALIGAGAME-26DEC20RVCMCF-MCF |
 | 2026-12-13 16:18 | underdog\_value | Celta Vigo wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2309 | +0.0109 | 100 | yes | open | underdog \(4.8x payout\); Celta Vigo consensus 0.231 from 3 books \(Celta Vigo vs Atlético Madrid\) | KXLALIGAGAME-26DEC20RCCATM-RCC |
@@ -194,7 +193,7 @@ Per league (Kalshi series):
 | 2026-12-11 19:47 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2615 | +0.0183 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20ALAELC-TIE |
 | 2026-12-11 19:47 | sharp\_lane | Tie is the result — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2900 | +0.0064 | 35 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19VCFESP-TIE |
 | 2026-12-11 19:47 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 26%; placed order at 24¢ | yes | 0.2400 | 0.2613 | +0.0181 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
-| 2026-12-11 19:47 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7818 | +0.0087 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
+| 2026-12-11 19:47 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7818 | +0.0087 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
 | 2026-12-11 19:47 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2830 | +0.0096 | 37 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13DEPATH-DEP |
 | 2026-12-11 19:47 | sharp\_lane | Villarreal wins — YES: Kalshi says 59%, we say 60%; bought at 59¢ | yes | 0.5900 | 0.6030 | +0.0088 | 16 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12VILRVC-VIL |
 | 2026-12-11 19:47 | sharp\_lane | Santander wins — YES: Kalshi says 15%, we say 16%; bought at 15¢ | yes | 0.1500 | 0.1599 | +0.0077 | 66 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC12RBBSAN-SAN |
@@ -360,7 +359,7 @@ Per league (Kalshi series):
 | 2026-12-08 22:18 | sharp\_lane | Alkmaar wins — YES: Kalshi says 69%, we say 70%; placed order at 69¢ | yes | 0.6900 | 0.6975 | +0.0075 | 14 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10AZASTU-AZA |
 | 2026-12-08 22:18 | sharp\_lane | Tie is the result — NO: Kalshi says 82%, we say 84%; placed order at 82¢ | no | 0.8200 | 0.8366 | +0.0166 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXUELGAME-26DEC10ARANIJ-TIE |
 | 2026-12-08 22:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 19%, we say 20%; placed order at 19¢ | yes | 0.1900 | 0.2039 | +0.0139 | 52 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXUELGAME-26DEC10ACMSUN-SUN |
-| 2026-12-08 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7782 | +0.0051 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
+| 2026-12-08 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7782 | +0.0051 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
 | 2026-12-08 18:18 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2939 | +0.0103 | 35 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13DEPATH-DEP |
 | 2026-12-08 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8376 | +0.0051 | 12 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12RBBSAN-TIE |
 | 2026-12-08 18:18 | sharp\_lane | Elche wins — YES: Kalshi says 25%, we say 26%; bought at 25¢ | yes | 0.2500 | 0.2602 | +0.0069 | 40 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC11ELCSEV-ELC |
@@ -559,7 +558,7 @@ Per league (Kalshi series):
 | 2026-12-07 00:48 | sharp\_lane | Espanyol wins — YES: Kalshi says 26%, we say 28%; placed order at 26¢ | yes | 0.2600 | 0.2752 | +0.0118 | 38 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19VCFESP-ESP |
 | 2026-12-07 00:48 | sharp\_lane | Sevilla wins — YES: Kalshi says 63%, we say 65%; placed order at 63¢ | yes | 0.6300 | 0.6494 | +0.0153 | 15 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19SEVSAN-SEV |
 | 2026-12-07 00:48 | sharp\_lane | Villarreal wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.3981 | +0.0139 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC19OSAVIL-VIL |
-| 2026-12-07 00:48 | sharp\_lane | Getafe wins — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1629 | +0.0107 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-GET |
+| 2026-12-07 00:48 | sharp\_lane | Getafe wins — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1629 | +0.0107 | 66 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-GET |
 | 2026-12-07 00:48 | sharp\_lane | Bilbao wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4293 | +0.0051 | 23 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-ATH |
 | 2026-12-07 00:48 | sharp\_lane | Tie is the result — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2802 | +0.0067 | 37 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12LEVALA-TIE |
 | 2026-12-07 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7187 | +0.0051 | 14 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC11ELCSEV-TIE |
@@ -771,7 +770,7 @@ Per league (Kalshi series):
 | 2026-12-04 12:18 | underdog\_value | Ararat-Armenia wins — YES: Kalshi says 13%, we say 15%; placed order at 13¢ | yes | 0.1300 | 0.1531 | +0.0231 | 100 | yes | lost (no) | underdog \(7.7x payout\); FC Ararat-Armenia consensus 0.153 from 3 books \(FC Ararat-Armenia vs NEC Nijmegen\) | KXUELGAME-26DEC10ARANIJ-ARA |
 | 2026-12-04 12:18 | underdog\_value | Sunderland wins — YES: Kalshi says 20%, we say 22%; placed order at 20¢ | yes | 0.2000 | 0.2216 | +0.0216 | 100 | yes | lost (no) | underdog \(5.0x payout\); Sunderland consensus 0.222 from 3 books \(AC Milan vs Sunderland\) | KXUELGAME-26DEC10ACMSUN-SUN |
 | 2026-12-04 06:18 | sharp\_lane | Tie is the result — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3001 | +0.0065 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-TIE |
-| 2026-12-04 06:18 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 59%, we say 61%; placed order at 59¢ | yes | 0.5900 | 0.6074 | +0.0132 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
+| 2026-12-04 06:18 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 59%, we say 61%; placed order at 59¢ | yes | 0.5900 | 0.6074 | +0.0132 | 16 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
 | 2026-12-04 06:18 | sharp\_lane | Bilbao wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4333 | +0.0090 | 23 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-ATH |
 | 2026-12-04 06:18 | sharp\_lane | Atletico wins — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7340 | +0.0105 | 13 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13ATMVCF-ATM |
 | 2026-12-04 06:18 | sharp\_lane | Villarreal wins — YES: Kalshi says 58%, we say 59%; bought at 58¢ | yes | 0.5800 | 0.5893 | +0.0051 | 17 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12VILRVC-VIL |
@@ -983,7 +982,7 @@ Per league (Kalshi series):
 | 2026-12-02 04:18 | sharp\_lane | Pittsburgh wins — NO: Kalshi says 54%, we say 56%; placed order at 54¢ | no | 0.5400 | 0.5564 | +0.0120 | 18 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06HOUPIT-PIT |
 | 2026-12-02 04:18 | sharp\_lane | Minnesota wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7224 | +0.0088 | 14 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC06CARMIN-MIN |
 | 2026-12-02 04:18 | sharp\_lane | Espanyol wins — YES: Kalshi says 35%, we say 36%; placed order at 35¢ | yes | 0.3500 | 0.3602 | +0.0062 | 28 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC14ESPRCC-ESP |
-| 2026-12-02 04:18 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6113 | +0.0071 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
+| 2026-12-02 04:18 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6113 | +0.0071 | 16 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
 | 2026-12-02 04:18 | sharp\_lane | Atletico wins — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7340 | +0.0105 | 13 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13ATMVCF-ATM |
 | 2026-12-02 04:18 | sharp\_lane | Villarreal wins — YES: Kalshi says 58%, we say 59%; bought at 58¢ | yes | 0.5800 | 0.5893 | +0.0051 | 17 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC12VILRVC-VIL |
 | 2026-12-02 04:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 68%, we say 70%; placed order at 68¢ | yes | 0.6800 | 0.6961 | +0.0123 | 14 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC12RBBSAN-RBB |
@@ -1088,7 +1087,7 @@ Per league (Kalshi series):
 | 2026-12-01 00:17 | sharp\_lane | Washington St. wins — YES: Kalshi says 15%, we say 16%; placed order at 15¢ | yes | 0.1500 | 0.1632 | +0.0109 | 66 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXNCAAMBGAME-26NOV30WSUMURR-WSU |
 | 2026-12-01 00:17 | sharp\_lane | Chicago St. wins — NO: Kalshi says 75%, we say 77%; placed order at 75¢ | no | 0.7500 | 0.7674 | +0.0142 | 13 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26NOV30CHSEVAN-CHS |
 | 2026-12-01 00:17 | sharp\_lane | Espanyol wins — YES: Kalshi says 35%, we say 36%; placed order at 35¢ | yes | 0.3500 | 0.3602 | +0.0062 | 28 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC14ESPRCC-ESP |
-| 2026-12-01 00:17 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6113 | +0.0071 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
+| 2026-12-01 00:17 | sharp\_lane | Real Sociedad wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6113 | +0.0071 | 16 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RSOGET-RSO |
 | 2026-12-01 00:17 | sharp\_lane | Real Madrid wins — YES: Kalshi says 87%, we say 88%; bought at 87¢ | yes | 0.8700 | 0.8771 | +0.0051 | 11 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13RMAOSA-RMA |
 | 2026-12-01 00:17 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 26%, we say 28%; placed order at 26¢ | yes | 0.2600 | 0.2838 | +0.0204 | 38 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC13DEPATH-DEP |
 | 2026-12-01 00:17 | sharp\_lane | Atletico wins — YES: Kalshi says 73%, we say 74%; placed order at 73¢ | yes | 0.7300 | 0.7391 | +0.0057 | 13 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13ATMVCF-ATM |
@@ -1148,7 +1147,7 @@ Per league (Kalshi series):
 | 2026-11-30 04:17 | sharp\_lane | Espanyol wins — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2243 | +0.0114 | 47 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC04ALAESP-ESP |
 | 2026-11-30 04:17 | sharp\_lane | Tie is the result — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1790 | +0.0065 | 58 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC02RSORMA-TIE |
 | 2026-11-30 04:17 | sharp\_lane | Atletico wins — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8622 | +0.0099 | 11 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC02BARATM-ATM |
-| 2026-11-30 04:17 | underdog\_value | Getafe wins — YES: Kalshi says 15%, we say 17%; would buy at 15¢ | yes | 0.1500 | 0.1730 | +0.0130 | 100 | no | open | underdog \(6.7x payout\); Getafe consensus 0.173 from 1 books \(Real Sociedad vs Getafe\) | KXLALIGAGAME-26DEC13RSOGET-GET |
+| 2026-11-30 04:17 | underdog\_value | Getafe wins — YES: Kalshi says 15%, we say 17%; would buy at 15¢ | yes | 0.1500 | 0.1730 | +0.0130 | 100 | no | lost (no) | underdog \(6.7x payout\); Getafe consensus 0.173 from 1 books \(Real Sociedad vs Getafe\) | KXLALIGAGAME-26DEC13RSOGET-GET |
 | 2026-11-30 04:17 | underdog\_value | Barcelona wins — NO: Kalshi says 16%, we say 19%; would buy at 16¢ | no | 0.1600 | 0.1862 | +0.0162 | 12 | no | lost (yes) | underdog \(6.2x payout\); Barcelona consensus 0.814 from 1 books \(Málaga vs Barcelona\) | KXLALIGAGAME-26DEC12MCFBAR-BAR |
 | 2026-11-30 00:17 | sharp\_lane | Wake Forest wins — NO: Kalshi says 59%, we say 61%; bought at 59¢ | no | 0.5900 | 0.6081 | +0.0139 | 16 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05WAKEMIA-WAKE |
 | 2026-11-30 00:17 | sharp\_lane | UTSA wins — YES: Kalshi says 72%, we say 73%; placed order at 72¢ | yes | 0.7200 | 0.7319 | +0.0084 | 13 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC05UNTUTSA-UTSA |
