@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 00:48 UTC. Cash **$1268.54** (started $1000.00), realized PnL **$691.23**, fees $91.77, settled 203, wins 75, open positions 40.
+Updated 2026-12-13 01:17 UTC. Cash **$1268.54** (started $1000.00), realized PnL **$691.23**, fees $91.77, settled 203, wins 75, open positions 40.
 
 Brier (lower is better): strategy 0.2042 vs market price 0.2059.
 
@@ -75,7 +75,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-13 00:48 | sharp\_lane | FC Köln wins — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7683 | +0.0051 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19M05KOE-KOE |
-| 2026-12-13 00:48 | sharp\_lane | KXBUNDESLIGAGAME-26DEC13SVWLEV-LEV — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5203 | +0.0059 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-LEV |
+| 2026-12-13 00:48 | sharp\_lane | Leverkusen wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5203 | +0.0059 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-LEV |
 | 2026-12-13 00:48 | sharp\_lane | Mainz wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3922 | +0.0081 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13M05SCF-M05 |
 | 2026-12-13 00:18 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; placed order at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-13 00:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2676 | +0.0276 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.268 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-TIE |

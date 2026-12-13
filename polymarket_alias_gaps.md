@@ -285,6 +285,8 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26DEC20BALPIT` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNFLGAME-26DEC20CINCAR` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNFLGAME-26DEC20CLENYG` | no_market | 2 | 2026-12-13T00:17 |
+| `KXNFLGAME-26DEC20DALLAR` | no_market | 1 | 2026-12-13T01:17 |
+| `KXNFLGAME-26DEC20DENLV` | no_market | 1 | 2026-12-13T01:17 |
 | `KXNFLGAME-26DEC20INDTEN` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNFLGAME-26DEC20JACHOU` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNFLGAME-26DEC20MIAGB` | no_market | 2 | 2026-12-13T00:17 |
