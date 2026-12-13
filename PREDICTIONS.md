@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 07:48 UTC. Cash **$1258.55** (started $1000.00), realized PnL **$691.23**, fees $91.88, settled 203, wins 75, open positions 41.
+Updated 2026-12-13 08:18 UTC. Cash **$1258.55** (started $1000.00), realized PnL **$691.23**, fees $91.88, settled 203, wins 75, open positions 41.
 
 Brier (lower is better): strategy 0.2042 vs market price 0.2059.
 
@@ -75,6 +75,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 08:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6817 | +0.0078 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
+| 2026-12-13 08:18 | sharp\_lane | Wyoming wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5558 | +0.0114 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24WYOTULN-WYO |
 | 2026-12-13 06:18 | sharp\_lane | Philadelphia wins — NO: Kalshi says 40%, we say 41%; placed order at 40¢ | no | 0.4000 | 0.4112 | +0.0070 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-PHI |
 | 2026-12-13 04:18 | sharp\_lane | Brentford wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5104 | +0.0061 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BRENEW-BRE |
 | 2026-12-13 04:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2534 | +0.0134 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 1 books \(Fulham vs Brighton and Hove Albion\) | KXEPLGAME-26DEC26FULBRI-TIE |
