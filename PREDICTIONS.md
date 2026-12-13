@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 17:18 UTC. Cash **$1213.35** (started $1000.00), realized PnL **$704.21**, fees $92.31, settled 205, wins 76, open positions 46.
+Updated 2026-12-13 17:48 UTC. Cash **$1203.21** (started $1000.00), realized PnL **$704.21**, fees $92.45, settled 205, wins 76, open positions 47.
 
 Brier (lower is better): strategy 0.2049 vs market price 0.2065.
 
@@ -11,7 +11,7 @@ Brier (lower is better): strategy 0.2049 vs market price 0.2065.
 
 Per league (Kalshi series):
 
-- `KXBUNDESLIGAGAME`: open 1, settled 3, wins 2, realized PnL $81.97, Brier 0.5921 vs market 0.6170
+- `KXBUNDESLIGAGAME`: open 2, settled 3, wins 2, realized PnL $81.97, Brier 0.5921 vs market 0.6170
 - `KXEPLGAME`: open 4, settled 10, wins 3, realized PnL $-49.22, Brier 0.2167 vs market 0.2108
 - `KXLALIGAGAME`: open 5, settled 13, wins 3, realized PnL $-15.59, Brier 0.1333 vs market 0.1314
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
@@ -25,10 +25,11 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (46)
+## Open positions (47)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
+| Bremen wins | Bremen vs Leverkusen \(Dec 13\) | 40 | $10.14 | 26% | `KXBUNDESLIGAGAME-26DEC13SVWLEV-SVW` |
 | Bayern Munich wins | Bayern Munich vs Bremen \(Dec 18\) | 13 | $9.67 | 75% | `KXBUNDESLIGAGAME-26DEC18BMUSVW-BMU` |
 | Brentford wins | Brentford vs Newcastle \(Dec 19\) | 20 | $10.09 | 51% | `KXEPLGAME-26DEC19BRENEW-BRE` |
 | Manchester City does NOT win | Manchester City vs Hull City \(Dec 19\) | 100 | $18.26 | 20% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
@@ -103,7 +104,7 @@ Per league (Kalshi series):
 | 2026-12-13 12:18 | underdog\_value | Atalanta wins — NO: Kalshi says 19%, we say 22%; placed order at 19¢ | no | 0.1900 | 0.2193 | +0.0293 | 100 | yes | open | underdog \(5.3x payout\); Atalanta BC consensus 0.781 from 1 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
 | 2026-12-13 12:18 | underdog\_value | Getafe wins — YES: Kalshi says 15%, we say 20%; placed order at 15¢ | yes | 0.1500 | 0.1970 | +0.0470 | 100 | yes | open | underdog \(6.7x payout\); Getafe consensus 0.197 from 1 books \(Ajax vs Getafe\) | KXUECLGAME-26DEC17AJAGET-GET |
 | 2026-12-13 10:18 | sharp\_lane | Stuttgart wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7098 | +0.0062 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-VFB |
-| 2026-12-13 10:18 | sharp\_lane | Bremen wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2591 | +0.0059 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-SVW |
+| 2026-12-13 10:18 | sharp\_lane | Bremen wins — YES: Kalshi says 25%, we say 26%; bought at 25¢ | yes | 0.2500 | 0.2591 | +0.0059 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-SVW |
 | 2026-12-13 08:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6817 | +0.0078 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
 | 2026-12-13 08:18 | sharp\_lane | Wyoming wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5558 | +0.0114 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24WYOTULN-WYO |
 | 2026-12-13 06:18 | sharp\_lane | Philadelphia wins — NO: Kalshi says 40%, we say 41%; placed order at 40¢ | no | 0.4000 | 0.4112 | +0.0070 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-PHI |
