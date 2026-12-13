@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 10:18 UTC. Cash **$1248.52** (started $1000.00), realized PnL **$691.23**, fees $92.01, settled 203, wins 75, open positions 42.
+Updated 2026-12-13 10:48 UTC. Cash **$1248.52** (started $1000.00), realized PnL **$691.23**, fees $92.01, settled 203, wins 75, open positions 42.
 
 Brier (lower is better): strategy 0.2042 vs market price 0.2059.
 
@@ -76,7 +76,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 10:18 | sharp\_lane | KXBUNDESLIGAGAME-26DEC20SCFVFB-VFB — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7098 | +0.0062 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-VFB |
+| 2026-12-13 10:18 | sharp\_lane | Stuttgart wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7098 | +0.0062 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-VFB |
 | 2026-12-13 10:18 | sharp\_lane | Bremen wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2591 | +0.0059 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-SVW |
 | 2026-12-13 08:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6817 | +0.0078 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
 | 2026-12-13 08:18 | sharp\_lane | Wyoming wins — YES: Kalshi says 54%, we say 56%; placed order at 54¢ | yes | 0.5400 | 0.5558 | +0.0114 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24WYOTULN-WYO |
