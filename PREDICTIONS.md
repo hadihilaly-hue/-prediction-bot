@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 22:08 UTC. Cash **$1238.21** (started $1000.00), realized PnL **$663.95**, fees $92.45, settled 212, wins 79, open positions 40.
+Updated 2026-12-13 22:18 UTC. Cash **$1238.21** (started $1000.00), realized PnL **$663.95**, fees $92.45, settled 212, wins 79, open positions 40.
 
 Brier (lower is better): strategy 0.2027 vs market price 0.2042.
 
@@ -74,6 +74,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 22:18 | sharp\_lane | KXBUNDESLIGAGAME-26DEC20UNITSG-UNI — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2496 | +0.0064 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-UNI |
+| 2026-12-13 22:18 | sharp\_lane | KXBUNDESLIGAGAME-26DEC20SCHBMG-TIE — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7589 | +0.0056 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCHBMG-TIE |
 | 2026-12-13 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2503 | +0.0103 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17PANBRI-TIE |
 | 2026-12-13 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7534 | +0.0134 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17PAFHOM-TIE |
 | 2026-12-13 20:18 | sharp\_lane | Nordsjaelland wins — YES: Kalshi says 85%, we say 87%; placed order at 85¢ | yes | 0.8500 | 0.8674 | +0.0174 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17NJAKUPS-NJA |
