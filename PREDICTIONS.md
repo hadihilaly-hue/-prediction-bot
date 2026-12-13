@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 04:18 UTC. Cash **$1268.54** (started $1000.00), realized PnL **$691.23**, fees $91.77, settled 203, wins 75, open positions 40.
+Updated 2026-12-13 04:48 UTC. Cash **$1268.54** (started $1000.00), realized PnL **$691.23**, fees $91.77, settled 203, wins 75, open positions 40.
 
 Brier (lower is better): strategy 0.2042 vs market price 0.2059.
 
@@ -75,8 +75,8 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-13 04:18 | sharp\_lane | Brentford wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5104 | +0.0061 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BRENEW-BRE |
-| 2026-12-13 04:18 | underdog\_value | KXEPLGAME-26DEC26FULBRI-TIE — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2534 | +0.0134 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 1 books \(Fulham vs Brighton and Hove Albion\) | KXEPLGAME-26DEC26FULBRI-TIE |
-| 2026-12-13 04:18 | underdog\_value | KXEPLGAME-26DEC26EVESUN-SUN — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2740 | +0.0140 | 100 | yes | open | underdog \(4.0x payout\); Sunderland consensus 0.274 from 1 books \(Everton vs Sunderland\) | KXEPLGAME-26DEC26EVESUN-SUN |
+| 2026-12-13 04:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2534 | +0.0134 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 1 books \(Fulham vs Brighton and Hove Albion\) | KXEPLGAME-26DEC26FULBRI-TIE |
+| 2026-12-13 04:18 | underdog\_value | Sunderland wins — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2740 | +0.0140 | 100 | yes | open | underdog \(4.0x payout\); Sunderland consensus 0.274 from 1 books \(Everton vs Sunderland\) | KXEPLGAME-26DEC26EVESUN-SUN |
 | 2026-12-13 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 26%; placed order at 23¢ | yes | 0.2300 | 0.2554 | +0.0223 | 43 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
 | 2026-12-13 02:18 | sharp\_lane | Malaga wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1854 | +0.0129 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RVCMCF-MCF |
 | 2026-12-13 02:18 | sharp\_lane | Atletico wins — YES: Kalshi says 49%, we say 51%; placed order at 49¢ | yes | 0.4900 | 0.5074 | +0.0131 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RCCATM-ATM |
