@@ -1,1 +1,28 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1268.54
+ scanned=785 signals=0 filled=0 orders_placed=3 settled=0 cash=1268.54
+underdog lane: orders_placed=2 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=1 bought_at_ask=0 pulled=1 
+skipped=[sharp_lane_edge=26, sharp_lane_game=2, sharp_lane_resting=7]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXEPLGAME… │ yes  │ 0.2500 │ 0.2740 │ 0.0140 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Sunderla… │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.274     │
+│            │            │      │        │        │        │      │ from 1 bo │
+│ underdog_… │ KXEPLGAME… │ yes  │ 0.2300 │ 0.2534 │ 0.0134 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.253     │
+│            │            │      │        │        │        │      │ from 1    │
+│            │            │      │        │        │        │      │ books (F  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.5000 │ 0.5104 │ 0.0061 │ 20   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
