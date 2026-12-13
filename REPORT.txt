@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1199.04 │
-│ open positions       │      46 │
-│ open cost            │  492.19 │
-│ settled fills        │     203 │
-│ wins                 │      75 │
-│ realized pnl         │  691.23 │
+│ cash                 │ 1232.04 │
+│ open positions       │      45 │
+│ open cost            │  482.16 │
+│ settled fills        │     204 │
+│ wins                 │      76 │
+│ realized pnl         │  714.20 │
 │ fees paid            │   92.22 │
-│ brier (strategy)     │  0.2042 │
-│ brier (market price) │  0.2059 │
+│ brier (strategy)     │  0.2050 │
+│ brier (market price) │  0.2067 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      69 │   34 │       -86.78 │  8.81 │ 0.1509 │       0.1495 │
+│ sharp_lane   │      70 │   35 │       -63.81 │  8.81 │ 0.1567 │       0.1556 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      65 │   18 │       618.09 │ 37.87 │ 0.2258 │       0.2295 │
@@ -29,7 +29,7 @@
 │ KXBUNDESLIGA… │    2 │       2 │    2 │        91.96 │ 0.6938 │       0.7267 │
 │ KXEPLGAME     │    4 │      10 │    3 │       -49.22 │ 0.2167 │       0.2108 │
 │ KXLALIGAGAME  │    4 │      13 │    3 │       -15.59 │ 0.1333 │       0.1314 │
-│ KXLIGUE1GAME  │    1 │       7 │    0 │       -60.83 │ 0.0419 │       0.0363 │
+│ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   28 │      71 │   29 │       577.32 │ 0.1920 │       0.1988 │
@@ -80,9 +80,6 @@
 │ La Coruna    │ La Coruna vs │      │       │       │          │              │
 │ wins         │ Real Madrid  │      │       │       │          │              │
 │              │ (Dec 20)     │      │       │       │          │              │
-│ Lorient wins │ Lorient vs   │ yes  │ 33    │ 10.03 │ 0.314    │ KXLIGUE1GAM… │
-│              │ Lille (Dec   │      │       │       │          │              │
-│              │ 13)          │      │       │       │          │              │
 │ Kennesaw St. │ Kennesaw St. │ no   │ 14    │ 10.00 │ 0.728    │ KXNCAAFGAME… │
 │ does NOT win │ vs Tulsa     │      │       │       │          │              │
 │              │ (Dec 15)     │      │       │       │          │              │
