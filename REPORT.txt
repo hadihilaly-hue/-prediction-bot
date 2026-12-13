@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1222.76 │
-│ open positions       │      45 │
-│ open cost            │  481.45 │
+│ cash                 │ 1213.35 │
+│ open positions       │      46 │
+│ open cost            │  490.86 │
 │ settled fills        │     205 │
 │ wins                 │      76 │
 │ realized pnl         │  704.21 │
-│ fees paid            │   92.26 │
+│ fees paid            │   92.31 │
 │ brier (strategy)     │  0.2049 │
 │ brier (market price) │  0.2065 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      71 │   35 │       -73.80 │  8.85 │ 0.1566 │       0.1555 │
+│ sharp_lane   │      71 │   35 │       -73.80 │  8.90 │ 0.1566 │       0.1555 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.45 │ 0.2299 │       0.2180 │
 │ underdog_va… │      65 │   18 │       618.09 │ 37.87 │ 0.2258 │       0.2295 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   28 │      71 │   29 │       577.32 │ 0.1920 │       0.1988 │
+│ KXNCAAFGAME   │   29 │      71 │   29 │       577.32 │ 0.1920 │       0.1988 │
 │ KXNFLGAME     │    6 │      40 │   12 │      -400.70 │ 0.1789 │       0.1634 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -127,6 +127,9 @@
 │ Louisiana    │ Louisiana vs │ yes  │ 18    │ 9.80  │ 0.556    │ KXNCAAFGAME… │
 │ wins         │ Jacksonville │      │       │       │          │              │
 │              │ St. (Dec 23) │      │       │       │          │              │
+│ Air Force    │ UTSA vs Air  │ yes  │ 13    │ 9.41  │ 0.738    │ KXNCAAFGAME… │
+│ wins         │ Force (Dec   │      │       │       │          │              │
+│              │ 23)          │      │       │       │          │              │
 │ North        │ Illinois vs  │ yes  │ 14    │ 9.58  │ 0.696    │ KXNCAAFGAME… │
 │ Carolina     │ North        │      │       │       │          │              │
 │ wins         │ Carolina     │      │       │       │          │              │
