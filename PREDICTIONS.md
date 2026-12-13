@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 15:18 UTC. Cash **$1219.04** (started $1000.00), realized PnL **$691.23**, fees $92.22, settled 203, wins 75, open positions 45.
+Updated 2026-12-13 15:48 UTC. Cash **$1199.04** (started $1000.00), realized PnL **$691.23**, fees $92.22, settled 203, wins 75, open positions 46.
 
 Brier (lower is better): strategy 0.2042 vs market price 0.2059.
 
@@ -21,11 +21,11 @@ Per league (Kalshi series):
 - `KXNFLGAME`: open 6, settled 40, wins 12, realized PnL $-400.70, Brier 0.1789 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
-- `KXUECLGAME`: open 0, settled 10, wins 5, realized PnL $-6.68, Brier 0.1266 vs market 0.1245
+- `KXUECLGAME`: open 1, settled 10, wins 5, realized PnL $-6.68, Brier 0.1266 vs market 0.1245
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (45)
+## Open positions (46)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@ Per league (Kalshi series):
 | Los Angeles C does NOT win | Los Angeles C vs Las Vegas \(Dec 13\) | 15 | $9.67 | 65% | `KXNFLGAME-26DEC13LACLV-LAC` |
 | San Francisco does NOT win | Los Angeles R vs San Francisco \(Dec 13\) | 34 | $9.99 | 30% | `KXNFLGAME-26DEC13LARSF-SF` |
 | Detroit wins | Tennessee vs Detroit \(Dec 13\) | 12 | $9.76 | 83% | `KXNFLGAME-26DEC13TENDET-DET` |
+| Hajduk wins | Midtjylland vs Hajduk \(Dec 17\) | 100 | $20.00 | 25% | `KXUECLGAME-26DEC17FCMHAJ-HAJ` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
 
@@ -90,7 +91,7 @@ Per league (Kalshi series):
 | 2026-12-13 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 12%, we say 15%; placed order at 12¢ | yes | 0.1200 | 0.1517 | +0.0317 | 100 | yes | open | underdog \(8.3x payout\); Draw consensus 0.152 from 1 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-TIE |
 | 2026-12-13 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 21%, we say 25%; placed order at 21¢ | yes | 0.2100 | 0.2521 | +0.0421 | 100 | yes | open | underdog \(4.8x payout\); Draw consensus 0.252 from 1 books \(Gent vs SK Brann\) | KXUECLGAME-26DEC17KAASKB-TIE |
 | 2026-12-13 12:18 | underdog\_value | Iberia wins — YES: Kalshi says 11%, we say 15%; placed order at 11¢ | yes | 0.1100 | 0.1544 | +0.0444 | 100 | yes | open | underdog \(9.1x payout\); FC Iberia 1999 consensus 0.154 from 1 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
-| 2026-12-13 12:18 | underdog\_value | Hajduk wins — YES: Kalshi says 20%, we say 25%; placed order at 20¢ | yes | 0.2000 | 0.2490 | +0.0490 | 100 | yes | open | underdog \(5.0x payout\); Hajduk Split consensus 0.249 from 1 books \(FC Midtjylland vs Hajduk Split\) | KXUECLGAME-26DEC17FCMHAJ-HAJ |
+| 2026-12-13 12:18 | underdog\_value | Hajduk wins — YES: Kalshi says 20%, we say 25%; bought at 20¢ | yes | 0.2000 | 0.2490 | +0.0490 | 100 | yes | open | underdog \(5.0x payout\); Hajduk Split consensus 0.249 from 1 books \(FC Midtjylland vs Hajduk Split\) | KXUECLGAME-26DEC17FCMHAJ-HAJ |
 | 2026-12-13 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 22%, we say 26%; placed order at 22¢ | yes | 0.2200 | 0.2609 | +0.0409 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.261 from 1 books \(PFC CSKA Sofia vs FC Thun\) | KXUECLGAME-26DEC17CSKTHU-TIE |
 | 2026-12-13 12:18 | underdog\_value | Riga FC wins — YES: Kalshi says 23%, we say 27%; placed order at 23¢ | yes | 0.2300 | 0.2744 | +0.0444 | 100 | yes | open | underdog \(4.3x payout\); Riga FC consensus 0.274 from 1 books \(FK Borac Banja Luka vs Riga FC\) | KXUECLGAME-26DEC17BBLRFC-RFC |
 | 2026-12-13 12:18 | underdog\_value | Atalanta wins — NO: Kalshi says 19%, we say 22%; placed order at 19¢ | no | 0.1900 | 0.2193 | +0.0293 | 100 | yes | open | underdog \(5.3x payout\); Atalanta BC consensus 0.781 from 1 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
