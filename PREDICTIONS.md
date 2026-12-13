@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 19:48 UTC. Cash **$1215.21** (started $1000.00), realized PnL **$706.93**, fees $92.45, settled 206, wins 77, open positions 46.
+Updated 2026-12-13 20:18 UTC. Cash **$1215.21** (started $1000.00), realized PnL **$706.93**, fees $92.45, settled 206, wins 77, open positions 46.
 
 Brier (lower is better): strategy 0.2047 vs market price 0.2064.
 
@@ -80,6 +80,22 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2503 | +0.0103 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17PANBRI-TIE |
+| 2026-12-13 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7534 | +0.0134 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17PAFHOM-TIE |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17NJAKUPS-NJA — YES: Kalshi says 85%, we say 87%; placed order at 85¢ | yes | 0.8500 | 0.8674 | +0.0174 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17NJAKUPS-NJA |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17LUGSTT-LUG — NO: Kalshi says 54%, we say 55%; placed order at 54¢ | no | 0.5400 | 0.5550 | +0.0150 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17LUGSTT-LUG |
+| 2026-12-13 20:18 | sharp\_lane | Freiburg wins — YES: Kalshi says 77%, we say 78%; placed order at 77¢ | yes | 0.7700 | 0.7772 | +0.0072 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAZSCF-SCF |
+| 2026-12-13 20:18 | sharp\_lane | Brann wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8090 | +0.0090 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAASKB-SKB |
+| 2026-12-13 20:18 | sharp\_lane | Hajduk wins — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1819 | +0.0119 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FCMHAJ-HAJ |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17ESCAGF-ESC — YES: Kalshi says 14%, we say 16%; placed order at 14¢ | yes | 0.1400 | 0.1558 | +0.0158 | 71 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17ESCAGF-ESC |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17CZVTRA-TRA — NO: Kalshi says 67%, we say 68%; placed order at 67¢ | no | 0.6700 | 0.6806 | +0.0106 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CZVTRA-TRA |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17CSUFCC-TIE — NO: Kalshi says 69%, we say 71%; placed order at 69¢ | no | 0.6900 | 0.7141 | +0.0241 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-TIE |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17CSKTHU-CSK — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4305 | +0.0105 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSKTHU-CSK |
+| 2026-12-13 20:18 | sharp\_lane | Riga FC wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7321 | +0.0121 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17BBLRFC-RFC |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17ATAMJA-TIE — NO: Kalshi says 87%, we say 88%; placed order at 87¢ | no | 0.8700 | 0.8774 | +0.0074 | 11 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17ATAMJA-TIE |
+| 2026-12-13 20:18 | sharp\_lane | KXUECLGAME-26DEC17AJAGET-AJA — YES: Kalshi says 61%, we say 63%; placed order at 61¢ | yes | 0.6100 | 0.6255 | +0.0155 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17AJAGET-AJA |
+| 2026-12-13 20:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2538 | +0.0138 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.254 from 2 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-TIE |
+| 2026-12-13 20:18 | underdog\_value | KXUECLGAME-26DEC17BBLRFC-TIE — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2631 | +0.0131 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.263 from 2 books \(FK Borac Banja Luka vs Riga FC\) | KXUECLGAME-26DEC17BBLRFC-TIE |
 | 2026-12-13 16:18 | sharp\_lane | Celta Vigo wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2257 | +0.0128 | 47 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20RCCATM-RCC |
 | 2026-12-13 16:18 | sharp\_lane | Celta Vigo wins — YES: Kalshi says 32%, we say 33%; placed order at 32¢ | yes | 0.3200 | 0.3299 | +0.0061 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-RCC |
 | 2026-12-13 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; bought at 77¢ | no | 0.7700 | 0.7789 | +0.0058 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC13RSOGET-TIE |
