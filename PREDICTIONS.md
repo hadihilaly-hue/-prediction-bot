@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 02:18 UTC. Cash **$1218.55** (started $1000.00), realized PnL **$644.29**, fees $92.53, settled 214, wins 79, open positions 39.
+Updated 2026-12-14 02:48 UTC. Cash **$1218.55** (started $1000.00), realized PnL **$644.29**, fees $92.53, settled 214, wins 79, open positions 39.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -73,8 +73,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 02:18 | sharp\_lane | KXUECLGAME-26DEC17FKJIBE-FKJ — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7198 | +0.0098 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
-| 2026-12-14 02:18 | sharp\_lane | KXUECLGAME-26DEC17CSUFCC-CSU — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3741 | +0.0141 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-CSU |
+| 2026-12-14 02:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7198 | +0.0098 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
+| 2026-12-14 02:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3741 | +0.0141 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-CSU |
 | 2026-12-14 02:18 | sharp\_lane | CSKA Sofia wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5654 | +0.0154 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSKTHU-CSK |
 | 2026-12-14 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2586 | +0.0053 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20ALAELC-TIE |
 | 2026-12-14 02:18 | sharp\_lane | Espanyol wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3712 | +0.0072 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-ESP |
