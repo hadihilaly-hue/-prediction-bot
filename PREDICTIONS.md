@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 00:48 UTC. Cash **$1228.41** (started $1000.00), realized PnL **$644.29**, fees $92.53, settled 214, wins 79, open positions 39.
+Updated 2026-12-14 01:04 UTC. Cash **$1228.41** (started $1000.00), realized PnL **$644.29**, fees $92.53, settled 214, wins 79, open positions 39.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -73,6 +73,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 01:03 | sharp\_lane | KXNFLGAME-26DEC20NYJARI-ARI — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3928 | +0.0087 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NYJARI-ARI |
+| 2026-12-14 01:03 | sharp\_lane | KXNFLGAME-26DEC20INDTEN-TEN — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5264 | +0.0120 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
+| 2026-12-14 01:03 | sharp\_lane | KXNFLGAME-26DEC20CINCAR-CAR — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3920 | +0.0079 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20CINCAR-CAR |
+| 2026-12-14 01:03 | sharp\_lane | KXNFLGAME-26DEC20ATLWAS-WAS — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7130 | +0.0093 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20ATLWAS-WAS |
+| 2026-12-14 01:03 | sharp\_lane | KXNFLGAME-26DEC19SEAPHI-PHI — YES: Kalshi says 18%, we say 19%; placed order at 18¢ | yes | 0.1800 | 0.1925 | +0.0099 | 55 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC19SEAPHI-PHI |
+| 2026-12-14 01:03 | sharp\_lane | KXNFLGAME-26DEC17SFLAC-LAC — NO: Kalshi says 86%, we say 87%; placed order at 86¢ | no | 0.8600 | 0.8731 | +0.0110 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC17SFLAC-LAC |
 | 2026-12-14 00:18 | sharp\_lane | Ohio wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2100 | +0.0072 | 50 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-14 00:18 | sharp\_lane | SMU wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3489 | +0.0150 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31SMUUCLA-SMU |
 | 2026-12-14 00:18 | sharp\_lane | Virginia Tech wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6133 | +0.0091 | 16 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC28ARMYVT-VT |
