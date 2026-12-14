@@ -19,7 +19,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Athletic Club` (40 events)
 - `BV Borussia 09 Dortmund` (122 events)
 - `Bayer 04 Leverkusen` (53 events)
-- `Boise State` (19 events)
+- `Boise State` (17 events)
 - `Brentford FC` (73 events)
 - `Brighton & Hove Albion FC` (98 events)
 - `Chelsea FC` (77 events)
@@ -47,7 +47,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Getafe CF` (57 events)
 - `Hull City AFC` (73 events)
 - `Ipswich Town FC` (78 events)
-- `Jacksonville State` (16 events)
+- `Jacksonville State` (14 events)
 - `Kennesaw State` (7 events)
 - `LASK Linz` (81 events)
 - `Le Havre AC` (43 events)
@@ -60,7 +60,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Montana State` (1 events)
 - `Málaga CF` (41 events)
 - `Newcastle United FC` (82 events)
-- `North Dakota State` (16 events)
+- `North Dakota State` (14 events)
 - `Nottingham Forest FC` (98 events)
 - `OGC Nice` (34 events)
 - `Olympique Lyonnais` (19 events)
@@ -82,7 +82,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `SSC Napoli` (64 events)
 - `SV 07 Elversberg` (41 events)
 - `SV Werder Bremen` (43 events)
-- `San Diego State` (16 events)
+- `San Diego State` (14 events)
 - `Sevilla FC` (25 events)
 - `South Dakota State` (1 events)
 - `Stade Brestois 29` (40 events)
@@ -95,8 +95,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Valencia CF` (49 events)
 - `Villarreal CF` (120 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
-- `indiana-hoosiers:0.75-0.98` (1 events)
-- `north-texas-mean-green:0.08-0.52` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
 
 ## Unmatched events
@@ -216,11 +214,9 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 7 | 2026-12-13T00:17 |
 | `KXMLSGAME-26DEC06CLTCIN` | no_market | 2 | 2026-12-02T00:17 |
 | `KXNBAGAME-26DEC04SASDAL` | wide_book | 1 | 2026-12-01T02:48 |
-| `KXNCAAFGAME-26DEC04JVSTLIB` | no_market | 5 | 2026-12-04T00:17 |
-| `KXNCAAFGAME-26DEC04NDSUUNM` | no_market | 6 | 2026-12-05T00:17 |
+| `KXNCAAFGAME-26DEC04JVSTLIB` | no_market | 4 | 2026-12-04T00:17 |
+| `KXNCAAFGAME-26DEC04NDSUUNM` | no_market | 5 | 2026-12-05T00:17 |
 | `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 5 | 2026-12-05T00:17 |
-| `KXNCAAFGAME-26DEC05INDUCLA` | wide_book | 1 | 2026-11-30T00:47 |
-| `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-11-30T00:47 |
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-12-01T20:47 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 7 | 2026-12-14T00:07 |
 | `KXNCAAFGAME-26DEC16USAFRES` | no_market | 6 | 2026-12-14T00:07 |
