@@ -1,1 +1,56 @@
- scanned=3000 signals=0 filled=1 orders_placed=0 settled=0 cash=1045.90
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=6 cash=1059.90
+ scanned=624 signals=0 filled=1 orders_placed=7 settled=0 cash=1054.83
+underdog lane: orders_placed=2 bought_at_ask=1 pulled=2 skipped=[lane_held=1, 
+lane_resting=1]
+sharp lane: orders_placed=5 bought_at_ask=0 pulled=0 skipped=[sharp_lane_band=2,
+sharp_lane_edge=13, sharp_lane_game=12, sharp_lane_held=2, sharp_lane_resting=8]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXUECLGAM… │ no   │ 0.2000 │ 0.2364 │ 0.0164 │ 24   │ underdog  │
+│            │            │      │        │        │        │      │ (5.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ SC        │
+│            │            │      │        │        │        │      │ Freiburg  │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.764     │
+│            │            │      │        │        │        │      │ from 4 b  │
+│ underdog_… │ KXUECLGAM… │ no   │ 0.1900 │ 0.2069 │ 0.0169 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Atalanta  │
+│            │            │      │        │        │        │      │ BC        │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.793     │
+│            │            │      │        │        │        │      │ from 4 b  │
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1900 │ 0.2004 │ 0.0104 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (5.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Draw      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.200     │
+│            │            │      │        │        │        │      │ from 4    │
+│            │            │      │        │        │        │      │ books (F  │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.2500 │ 0.2607 │ 0.0107 │ 40   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUECLGAM… │ no   │ 0.3700 │ 0.3816 │ 0.0116 │ 27   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUECLGAM… │ no   │ 0.7900 │ 0.7959 │ 0.0059 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUECLGAM… │ no   │ 0.1900 │ 0.1977 │ 0.0077 │ 52   │ sharp     │
+│            │            │      │        │        │        │      │ lane      │
+│            │            │      │        │        │        │      │ longshot  │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.4100 │ 0.4163 │ 0.0063 │ 24   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘

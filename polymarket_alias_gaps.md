@@ -96,6 +96,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Villarreal CF` (118 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
+- `delaware-blue-hens:0.52-0.6` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
 
 ## Unmatched events
@@ -227,6 +228,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC19TTUMIA` | no_market | 1 | 2026-12-14T00:07 |
 | `KXNCAAFGAME-26DEC21APPMTU` | no_market | 2 | 2026-12-14T00:07 |
 | `KXNCAAFGAME-26DEC21WMUTXST` | no_market | 2 | 2026-12-14T00:07 |
+| `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-14T22:17 |
 | `KXNCAAMBGAME-26DEC01ARKUNC` | no_market | 2 | 2026-12-02T00:17 |
 | `KXNCAAMBGAME-26DEC01AUBCLEM` | no_market | 1 | 2026-12-01T02:17 |
 | `KXNCAAMBGAME-26DEC01BCUGA` | no_market | 1 | 2026-12-01T00:47 |
