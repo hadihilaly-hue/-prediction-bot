@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 12:18 UTC. Cash **$1124.91** (started $1000.00), realized PnL **$651.52**, fees $93.95, settled 215, wins 80, open positions 48.
+Updated 2026-12-14 12:48 UTC. Cash **$1124.91** (started $1000.00), realized PnL **$651.52**, fees $93.95, settled 215, wins 80, open positions 48.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -82,7 +82,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 12:18 | sharp\_lane | KXUECLGAME-26DEC17CZVTRA-CZV — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.4017 | +0.0217 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CZVTRA-CZV |
+| 2026-12-14 12:18 | sharp\_lane | Crvena Zvezda wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.4017 | +0.0217 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CZVTRA-CZV |
 | 2026-12-14 12:18 | underdog\_value | Freiburg wins — NO: Kalshi says 24%, we say 27%; placed order at 24¢ | no | 0.2400 | 0.2719 | +0.0319 | 100 | yes | open | underdog \(4.2x payout\); SC Freiburg consensus 0.728 from 4 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-SCF |
 | 2026-12-14 12:18 | underdog\_value | Iberia wins — YES: Kalshi says 10%, we say 13%; placed order at 10¢ | yes | 0.1000 | 0.1342 | +0.0342 | 100 | yes | open | underdog \(10.0x payout\); FC Iberia 1999 consensus 0.134 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
 | 2026-12-14 12:18 | underdog\_value | Atalanta wins — NO: Kalshi says 19%, we say 21%; placed order at 19¢ | no | 0.1900 | 0.2075 | +0.0175 | 100 | yes | open | underdog \(5.3x payout\); Atalanta BC consensus 0.793 from 4 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
