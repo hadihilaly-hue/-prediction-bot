@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 07:48 UTC. Cash **$1166.15** (started $1000.00), realized PnL **$651.52**, fees $93.09, settled 215, wins 80, open positions 45.
+Updated 2026-12-14 08:17 UTC. Cash **$1148.15** (started $1000.00), realized PnL **$651.52**, fees $93.09, settled 215, wins 80, open positions 46.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -21,11 +21,11 @@ Per league (Kalshi series):
 - `KXNFLGAME`: open 3, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
-- `KXUECLGAME`: open 2, settled 10, wins 5, realized PnL $-6.68, Brier 0.1266 vs market 0.1245
+- `KXUECLGAME`: open 3, settled 10, wins 5, realized PnL $-6.68, Brier 0.1266 vs market 0.1245
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (45)
+## Open positions (46)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@ Per league (Kalshi series):
 | Arizona does NOT win | New York J vs Arizona \(Dec 20\) | 16 | $9.83 | 62% | `KXNFLGAME-26DEC20NYJARI-ARI` |
 | Ajax wins | Ajax vs Getafe \(Dec 17\) | 16 | $9.76 | 63% | `KXUECLGAME-26DEC17AJAGET-AJA` |
 | Hajduk wins | Midtjylland vs Hajduk \(Dec 17\) | 158 | $29.86 | 22% | `KXUECLGAME-26DEC17FCMHAJ-HAJ` |
+| Enschede does NOT win | Enschede vs Kairat \(Dec 17\) | 100 | $18.00 | 20% | `KXUECLGAME-26DEC17TWEALM-TWE` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
 
@@ -98,7 +99,7 @@ Per league (Kalshi series):
 | 2026-12-14 02:18 | sharp\_lane | CSKA Sofia wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5654 | +0.0154 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSKTHU-CSK |
 | 2026-12-14 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2586 | +0.0053 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20ALAELC-TIE |
 | 2026-12-14 02:18 | sharp\_lane | Espanyol wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3712 | +0.0072 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-ESP |
-| 2026-12-14 02:18 | underdog\_value | Enschede wins — NO: Kalshi says 18%, we say 20%; placed order at 18¢ | no | 0.1800 | 0.2004 | +0.0204 | 100 | yes | open | underdog \(5.6x payout\); FC Twente Enschede consensus 0.800 from 2 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
+| 2026-12-14 02:18 | underdog\_value | Enschede wins — NO: Kalshi says 18%, we say 20%; bought at 18¢ | no | 0.1800 | 0.2004 | +0.0204 | 100 | yes | open | underdog \(5.6x payout\); FC Twente Enschede consensus 0.800 from 2 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-14 02:18 | underdog\_value | Freiburg wins — NO: Kalshi says 22%, we say 25%; placed order at 22¢ | no | 0.2200 | 0.2457 | +0.0257 | 100 | yes | open | underdog \(4.5x payout\); SC Freiburg consensus 0.754 from 2 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-SCF |
 | 2026-12-14 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1835 | +0.0135 | 100 | yes | open | underdog \(5.9x payout\); Draw consensus 0.184 from 2 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-TIE |
 | 2026-12-14 02:18 | underdog\_value | Atalanta wins — NO: Kalshi says 19%, we say 21%; placed order at 19¢ | no | 0.1900 | 0.2082 | +0.0182 | 100 | yes | open | underdog \(5.3x payout\); Atalanta BC consensus 0.792 from 2 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
@@ -157,7 +158,7 @@ Per league (Kalshi series):
 | 2026-12-13 14:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3004 | +0.0068 | 34 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13CRYMUN-CRY |
 | 2026-12-13 14:18 | underdog\_value | Ipswich Town wins — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2075 | +0.0175 | 100 | yes | open | underdog \(5.6x payout\); Ipswich Town consensus 0.207 from 1 books \(Ipswich Town vs Brentford\) | KXEPLGAME-26DEC26IPSBRE-IPS |
 | 2026-12-13 14:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 28%; placed order at 25¢ | yes | 0.2500 | 0.2759 | +0.0159 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.276 from 1 books \(Aston Villa vs Leeds United\) | KXEPLGAME-26DEC26AVLLEE-TIE |
-| 2026-12-13 12:18 | underdog\_value | Enschede wins — NO: Kalshi says 16%, we say 22%; placed order at 16¢ | no | 0.1600 | 0.2250 | +0.0650 | 100 | yes | open | underdog \(6.2x payout\); FC Twente Enschede consensus 0.775 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
+| 2026-12-13 12:18 | underdog\_value | Enschede wins — NO: Kalshi says 16%, we say 22%; bought at 16¢ | no | 0.1600 | 0.2250 | +0.0650 | 100 | yes | open | underdog \(6.2x payout\); FC Twente Enschede consensus 0.775 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-13 12:18 | underdog\_value | Panathinaikos wins — YES: Kalshi says 22%, we say 28%; placed order at 22¢ | yes | 0.2200 | 0.2755 | +0.0555 | 100 | yes | open | underdog \(4.5x payout\); Panathinaikos FC consensus 0.275 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-PAN |
 | 2026-12-13 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2540 | +0.0240 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.254 from 1 books \(Pafos FC vs Hearts\) | KXUECLGAME-26DEC17PAFHOM-TIE |
 | 2026-12-13 12:18 | underdog\_value | Tie is the result — YES: Kalshi says 12%, we say 15%; placed order at 12¢ | yes | 0.1200 | 0.1517 | +0.0317 | 100 | yes | open | underdog \(8.3x payout\); Draw consensus 0.152 from 1 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-TIE |
@@ -189,7 +190,7 @@ Per league (Kalshi series):
 | 2026-12-13 00:48 | sharp\_lane | FC Köln wins — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7683 | +0.0051 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19M05KOE-KOE |
 | 2026-12-13 00:48 | sharp\_lane | Leverkusen wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5203 | +0.0059 | 19 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13SVWLEV-LEV |
 | 2026-12-13 00:48 | sharp\_lane | Mainz wins — YES: Kalshi says 38%, we say 39%; bought at 38¢ | yes | 0.3800 | 0.3922 | +0.0081 | 26 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13M05SCF-M05 |
-| 2026-12-13 00:18 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; placed order at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
+| 2026-12-13 00:18 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; bought at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-13 00:18 | underdog\_value | Tie is the result — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2676 | +0.0276 | 100 | yes | open | underdog \(4.2x payout\); Draw consensus 0.268 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-TIE |
 | 2026-12-13 00:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2540 | +0.0240 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.254 from 1 books \(Pafos FC vs Hearts\) | KXUECLGAME-26DEC17PAFHOM-TIE |
 | 2026-12-13 00:18 | underdog\_value | Freiburg wins — NO: Kalshi says 19%, we say 25%; placed order at 19¢ | no | 0.1900 | 0.2476 | +0.0576 | 100 | yes | open | underdog \(5.3x payout\); SC Freiburg consensus 0.752 from 1 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-SCF |
@@ -243,7 +244,7 @@ Per league (Kalshi series):
 | 2026-12-12 04:48 | sharp\_lane | Leipzig wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5248 | +0.0104 | 19 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12KOERBL-RBL |
 | 2026-12-12 04:48 | sharp\_lane | Augsburg wins — NO: Kalshi says 82%, we say 83%; bought at 82¢ | no | 0.8200 | 0.8289 | +0.0063 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BVBFCA-FCA |
 | 2026-12-12 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 24%; placed order at 23¢ | yes | 0.2300 | 0.2402 | +0.0071 | 43 | yes | WON (yes) | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC12BMGSGE-TIE |
-| 2026-12-12 00:48 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; placed order at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
+| 2026-12-12 00:48 | underdog\_value | Enschede wins — NO: Kalshi says 19%, we say 24%; bought at 19¢ | no | 0.1900 | 0.2372 | +0.0472 | 100 | yes | open | underdog \(5.3x payout\); FC Twente Enschede consensus 0.763 from 1 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
 | 2026-12-12 00:48 | underdog\_value | Panathinaikos wins — YES: Kalshi says 24%, we say 28%; placed order at 24¢ | yes | 0.2400 | 0.2755 | +0.0355 | 100 | yes | open | underdog \(4.2x payout\); Panathinaikos FC consensus 0.275 from 1 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-PAN |
 | 2026-12-12 00:48 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2540 | +0.0240 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.254 from 1 books \(Pafos FC vs Hearts\) | KXUECLGAME-26DEC17PAFHOM-TIE |
 | 2026-12-12 00:48 | underdog\_value | Tie is the result — YES: Kalshi says 22%, we say 25%; placed order at 22¢ | yes | 0.2200 | 0.2544 | +0.0344 | 100 | yes | open | underdog \(4.5x payout\); Draw consensus 0.254 from 1 books \(Gent vs SK Brann\) | KXUECLGAME-26DEC17KAASKB-TIE |
