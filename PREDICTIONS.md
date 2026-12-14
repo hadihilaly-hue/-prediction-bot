@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 08:17 UTC. Cash **$1148.15** (started $1000.00), realized PnL **$651.52**, fees $93.09, settled 215, wins 80, open positions 46.
+Updated 2026-12-14 08:19 UTC. Cash **$1148.15** (started $1000.00), realized PnL **$651.52**, fees $93.09, settled 215, wins 80, open positions 46.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -80,6 +80,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8392 | +0.0092 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAZSCF-TIE |
+| 2026-12-14 08:18 | sharp\_lane | KXNFLGAME-26DEC21NEKC-NE — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8348 | +0.0122 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC21NEKC-NE |
+| 2026-12-14 08:18 | sharp\_lane | KXNFLGAME-26DEC20BALPIT-BAL — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6003 | +0.0061 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-BAL |
+| 2026-12-14 08:18 | sharp\_lane | KXNFLGAME-26DEC19SEAPHI-SEA — NO: Kalshi says 17%, we say 19%; placed order at 17¢ | no | 0.1700 | 0.1853 | +0.0128 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC19SEAPHI-SEA |
+| 2026-12-14 08:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6817 | +0.0078 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
+| 2026-12-14 08:19 | underdog\_value | Getafe wins — YES: Kalshi says 15%, we say 17%; placed order at 15¢ | yes | 0.1500 | 0.1678 | +0.0178 | 100 | yes | open | underdog \(6.7x payout\); Getafe consensus 0.168 from 4 books \(Ajax vs Getafe\) | KXUECLGAME-26DEC17AJAGET-GET |
 | 2026-12-14 06:18 | sharp\_lane | Fulham wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2144 | +0.0116 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LEEFUL-FUL |
 | 2026-12-14 06:18 | sharp\_lane | Dortmund wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6612 | +0.0072 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-BVB |
 | 2026-12-14 06:18 | underdog\_value | Tie is the result — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.2014 | +0.0114 | 100 | yes | open | underdog \(5.6x payout\); Draw consensus 0.201 from 2 books \(Crystal Palace vs Arsenal\) | KXEPLGAME-26DEC27CRYARS-TIE |
