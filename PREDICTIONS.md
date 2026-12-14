@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 13:48 UTC. Cash **$1124.91** (started $1000.00), realized PnL **$651.52**, fees $93.95, settled 215, wins 80, open positions 48.
+Updated 2026-12-14 14:18 UTC. Cash **$1124.91** (started $1000.00), realized PnL **$651.52**, fees $93.95, settled 215, wins 80, open positions 48.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -82,6 +82,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 14:18 | sharp\_lane | KXNFLGAME-26DEC20MIAGB-GB — YES: Kalshi says 88%, we say 89%; placed order at 88¢ | yes | 0.8800 | 0.8909 | +0.0091 | 11 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC20MIAGB-GB |
+| 2026-12-14 14:18 | sharp\_lane | KXNFLGAME-26DEC20ATLWAS-ATL — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7143 | +0.0106 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20ATLWAS-ATL |
+| 2026-12-14 14:18 | sharp\_lane | KXNFLGAME-26DEC19CHIBUF-BUF — YES: Kalshi says 54%, we say 55%; placed order at 54¢ | yes | 0.5400 | 0.5548 | +0.0105 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC19CHIBUF-BUF |
+| 2026-12-14 14:18 | sharp\_lane | Jacksonville wins — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7143 | +0.0106 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC14PITJAC-JAC |
 | 2026-12-14 12:18 | sharp\_lane | Crvena Zvezda wins — YES: Kalshi says 38%, we say 40%; placed order at 38¢ | yes | 0.3800 | 0.4017 | +0.0217 | 26 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CZVTRA-CZV |
 | 2026-12-14 12:18 | underdog\_value | Freiburg wins — NO: Kalshi says 24%, we say 27%; placed order at 24¢ | no | 0.2400 | 0.2719 | +0.0319 | 100 | yes | open | underdog \(4.2x payout\); SC Freiburg consensus 0.728 from 4 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-SCF |
 | 2026-12-14 12:18 | underdog\_value | Iberia wins — YES: Kalshi says 10%, we say 13%; placed order at 10¢ | yes | 0.1000 | 0.1342 | +0.0342 | 100 | yes | open | underdog \(10.0x payout\); FC Iberia 1999 consensus 0.134 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
