@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 02:08 UTC. Cash **$1218.55** (started $1000.00), realized PnL **$644.29**, fees $92.53, settled 214, wins 79, open positions 39.
+Updated 2026-12-14 02:18 UTC. Cash **$1218.55** (started $1000.00), realized PnL **$644.29**, fees $92.53, settled 214, wins 79, open positions 39.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -73,6 +73,16 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 02:18 | sharp\_lane | KXUECLGAME-26DEC17FKJIBE-FKJ — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7198 | +0.0098 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
+| 2026-12-14 02:18 | sharp\_lane | KXUECLGAME-26DEC17CSUFCC-CSU — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3741 | +0.0141 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-CSU |
+| 2026-12-14 02:18 | sharp\_lane | CSKA Sofia wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5654 | +0.0154 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSKTHU-CSK |
+| 2026-12-14 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2586 | +0.0053 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC20ALAELC-TIE |
+| 2026-12-14 02:18 | sharp\_lane | Espanyol wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3712 | +0.0072 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-ESP |
+| 2026-12-14 02:18 | underdog\_value | Enschede wins — NO: Kalshi says 18%, we say 20%; placed order at 18¢ | no | 0.1800 | 0.2004 | +0.0204 | 100 | yes | open | underdog \(5.6x payout\); FC Twente Enschede consensus 0.800 from 2 books \(FC Twente Enschede vs FC Kairat\) | KXUECLGAME-26DEC17TWEALM-TWE |
+| 2026-12-14 02:18 | underdog\_value | Freiburg wins — NO: Kalshi says 22%, we say 25%; placed order at 22¢ | no | 0.2200 | 0.2457 | +0.0257 | 100 | yes | open | underdog \(4.5x payout\); SC Freiburg consensus 0.754 from 2 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-SCF |
+| 2026-12-14 02:18 | underdog\_value | Tie is the result — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1835 | +0.0135 | 100 | yes | open | underdog \(5.9x payout\); Draw consensus 0.184 from 2 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-TIE |
+| 2026-12-14 02:18 | underdog\_value | Atalanta wins — NO: Kalshi says 19%, we say 21%; placed order at 19¢ | no | 0.1900 | 0.2082 | +0.0182 | 100 | yes | open | underdog \(5.3x payout\); Atalanta BC consensus 0.792 from 2 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
+| 2026-12-14 02:18 | underdog\_value | Malaga wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1925 | +0.0125 | 100 | yes | open | underdog \(5.9x payout\); Málaga consensus 0.192 from 3 books \(Rayo Vallecano vs Málaga\) | KXLALIGAGAME-26DEC20RVCMCF-MCF |
 | 2026-12-14 01:03 | sharp\_lane | Arizona wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3928 | +0.0087 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NYJARI-ARI |
 | 2026-12-14 01:03 | sharp\_lane | Tennessee wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5264 | +0.0120 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
 | 2026-12-14 01:03 | sharp\_lane | Carolina wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3920 | +0.0079 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20CINCAR-CAR |
