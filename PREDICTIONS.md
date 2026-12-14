@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 03:47 UTC. Cash **$1178.78** (started $1000.00), realized PnL **$644.29**, fees $92.82, settled 214, wins 79, open positions 43.
+Updated 2026-12-14 04:18 UTC. Cash **$1178.78** (started $1000.00), realized PnL **$644.29**, fees $92.82, settled 214, wins 79, open positions 43.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -77,6 +77,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 04:18 | sharp\_lane | Arizona wins — NO: Kalshi says 61%, we say 62%; placed order at 61¢ | no | 0.6100 | 0.6208 | +0.0067 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NYJARI-ARI |
+| 2026-12-14 04:18 | sharp\_lane | Tennessee wins — NO: Kalshi says 48%, we say 50%; placed order at 48¢ | no | 0.4800 | 0.4973 | +0.0129 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
+| 2026-12-14 04:18 | sharp\_lane | KXNFLGAME-26DEC20DETMIN-MIN — NO: Kalshi says 36%, we say 38%; placed order at 36¢ | no | 0.3600 | 0.3773 | +0.0133 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DETMIN-MIN |
+| 2026-12-14 04:18 | sharp\_lane | Baylor wins — YES: Kalshi says 39%, we say 41%; placed order at 39¢ | yes | 0.3900 | 0.4051 | +0.0109 | 25 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31BAYMIZZ-BAY |
 | 2026-12-14 02:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7198 | +0.0098 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
 | 2026-12-14 02:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3741 | +0.0141 | 27 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-CSU |
 | 2026-12-14 02:18 | sharp\_lane | CSKA Sofia wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5654 | +0.0154 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSKTHU-CSK |
