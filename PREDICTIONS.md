@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 20:19 UTC. Cash **$1062.14** (started $1000.00), realized PnL **$651.52**, fees $94.54, settled 215, wins 80, open positions 53.
+Updated 2026-12-14 20:48 UTC. Cash **$1062.14** (started $1000.00), realized PnL **$651.52**, fees $94.54, settled 215, wins 80, open positions 53.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -87,7 +87,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 20:18 | sharp\_lane | KXNFLGAME-26DEC20DENLV-DEN — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7130 | +0.0093 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-DEN |
+| 2026-12-14 20:18 | sharp\_lane | Denver wins — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7130 | +0.0093 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-DEN |
 | 2026-12-14 20:19 | underdog\_value | South Carolina wins — NO: Kalshi says 16%, we say 18%; placed order at 16¢ | no | 0.1600 | 0.1832 | +0.0132 | 100 | yes | open | underdog \(6.2x payout\); South Carolina Gamecocks consensus 0.817 from 3 books \(South Carolina Gamecocks vs East Carolina Pirates\) | KXNCAAFGAME-26DEC29ECUSCAR-SCAR |
 | 2026-12-14 19:48 | sharp\_lane | Real Betis wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7290 | +0.0055 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
 | 2026-12-14 19:48 | sharp\_lane | Elche wins — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.8049 | +0.0120 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20ALAELC-ELC |
