@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 09:48 UTC. Cash **$1148.15** (started $1000.00), realized PnL **$651.52**, fees $93.09, settled 215, wins 80, open positions 46.
+Updated 2026-12-14 10:18 UTC. Cash **$1134.35** (started $1000.00), realized PnL **$651.52**, fees $93.89, settled 215, wins 80, open positions 47.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -13,7 +13,7 @@ Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 1, settled 4, wins 2, realized PnL $71.83, Brier 0.4741 vs market 0.4924
 - `KXEPLGAME`: open 6, settled 10, wins 3, realized PnL $-49.22, Brier 0.2167 vs market 0.2108
-- `KXLALIGAGAME`: open 2, settled 16, wins 5, realized PnL $-28.42, Brier 0.1206 vs market 0.1182
+- `KXLALIGAGAME`: open 3, settled 16, wins 5, realized PnL $-28.42, Brier 0.1206 vs market 0.1182
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (46)
+## Open positions (47)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@ Per league (Kalshi series):
 | Manchester City wins | Manchester City vs Hull City \(Dec 19\) | 12 | $9.88 | 83% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
 | Arsenal wins | Arsenal vs Manchester United \(Dec 20\) | 15 | $9.81 | 66% | `KXEPLGAME-26DEC20ARSMUN-ARS` |
 | NOT: Tie is the result | Sunderland vs Crystal Palace \(Dec 20\) | 14 | $10.00 | 72% | `KXEPLGAME-26DEC20SUNCRY-TIE` |
+| Barcelona does NOT win | Barcelona vs Real Sociedad \(Dec 19\) | 100 | $13.80 | 15% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
 | Barcelona wins | Barcelona vs Real Sociedad \(Dec 19\) | 11 | $9.38 | 87% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
 | Deportivo De La Coruna wins | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $10.16 | 11% | `KXLALIGAGAME-26DEC20DEPRMA-DEP` |
 | Kennesaw St. does NOT win | Kennesaw St. vs Tulsa \(Dec 15\) | 14 | $10.00 | 73% | `KXNCAAFGAME-26DEC15KENNTLSA-KENN` |
@@ -80,6 +81,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 10:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2517 | +0.0085 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
+| 2026-12-14 10:18 | sharp\_lane | Celta Vigo wins — NO: Kalshi says 67%, we say 68%; placed order at 67¢ | no | 0.6700 | 0.6823 | +0.0084 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-RCC |
+| 2026-12-14 10:18 | underdog\_value | Barcelona wins — NO: Kalshi says 13%, we say 15%; bought at 13¢ | no | 0.1300 | 0.1504 | +0.0104 | 100 | yes | open | underdog \(7.7x payout\); Barcelona consensus 0.850 from 4 books \(Barcelona vs Real Sociedad\) | KXLALIGAGAME-26DEC19BARRSO-BAR |
 | 2026-12-14 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8392 | +0.0092 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAZSCF-TIE |
 | 2026-12-14 08:18 | sharp\_lane | New England wins — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8348 | +0.0122 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC21NEKC-NE |
 | 2026-12-14 08:18 | sharp\_lane | Baltimore wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6003 | +0.0061 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-BAL |
