@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 22:18 UTC. Cash **$1054.83** (started $1000.00), realized PnL **$646.11**, fees $95.05, settled 217, wins 81, open positions 53.
+Updated 2026-12-14 22:48 UTC. Cash **$1054.83** (started $1000.00), realized PnL **$646.11**, fees $95.05, settled 217, wins 81, open positions 53.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -87,10 +87,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 22:18 | sharp\_lane | KXUECLGAME-26DEC17PAFHOM-PAF — YES: Kalshi says 41%, we say 42%; placed order at 41¢ | yes | 0.4100 | 0.4163 | +0.0063 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PAFHOM-PAF |
+| 2026-12-14 22:18 | sharp\_lane | Pafos wins — YES: Kalshi says 41%, we say 42%; placed order at 41¢ | yes | 0.4100 | 0.4163 | +0.0063 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PAFHOM-PAF |
 | 2026-12-14 22:18 | sharp\_lane | Freiburg wins — NO: Kalshi says 19%, we say 20%; placed order at 19¢ | no | 0.1900 | 0.1977 | +0.0077 | 52 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC17KAZSCF-SCF |
 | 2026-12-14 22:18 | sharp\_lane | Brann wins — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7959 | +0.0059 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAASKB-SKB |
-| 2026-12-14 22:18 | sharp\_lane | KXUECLGAME-26DEC17ESCAGF-AGF — NO: Kalshi says 37%, we say 38%; placed order at 37¢ | no | 0.3700 | 0.3816 | +0.0116 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17ESCAGF-AGF |
+| 2026-12-14 22:18 | sharp\_lane | Aarhus wins — NO: Kalshi says 37%, we say 38%; placed order at 37¢ | no | 0.3700 | 0.3816 | +0.0116 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17ESCAGF-AGF |
 | 2026-12-14 22:18 | sharp\_lane | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2607 | +0.0107 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17BBLRFC-TIE |
 | 2026-12-14 22:18 | underdog\_value | Freiburg wins — NO: Kalshi says 20%, we say 24%; bought at 20¢ | no | 0.2000 | 0.2364 | +0.0164 | 24 | yes | open | underdog \(5.0x payout\); SC Freiburg consensus 0.764 from 4 books \(FK Kauno Žalgiris vs SC Freiburg\) | KXUECLGAME-26DEC17KAZSCF-SCF |
 | 2026-12-14 22:18 | underdog\_value | Tie is the result — YES: Kalshi says 19%, we say 20%; placed order at 19¢ | yes | 0.1900 | 0.2004 | +0.0104 | 100 | yes | open | underdog \(5.3x payout\); Draw consensus 0.200 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-TIE |
