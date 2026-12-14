@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-13 23:47 UTC. Cash **$1228.41** (started $1000.00), realized PnL **$663.95**, fees $92.53, settled 212, wins 79, open positions 41.
+Updated 2026-12-14 00:07 UTC. Cash **$1228.41** (started $1000.00), realized PnL **$663.95**, fees $92.53, settled 212, wins 79, open positions 41.
 
 Brier (lower is better): strategy 0.2027 vs market price 0.2042.
 
@@ -75,6 +75,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 00:07 | sharp\_lane | Jacksonville wins — NO: Kalshi says 27%, we say 28%; placed order at 27¢ | no | 0.2700 | 0.2786 | +0.0052 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC14PITJAC-JAC |
 | 2026-12-13 22:18 | sharp\_lane | Union Berlin wins — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2496 | +0.0064 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-UNI |
 | 2026-12-13 22:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7589 | +0.0056 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCHBMG-TIE |
 | 2026-12-13 20:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2503 | +0.0103 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17PANBRI-TIE |
