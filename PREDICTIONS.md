@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 05:48 UTC. Cash **$1175.98** (started $1000.00), realized PnL **$651.52**, fees $92.98, settled 215, wins 80, open positions 44.
+Updated 2026-12-14 06:18 UTC. Cash **$1175.98** (started $1000.00), realized PnL **$651.52**, fees $92.98, settled 215, wins 80, open positions 44.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -78,6 +78,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 06:18 | sharp\_lane | KXEPLGAME-26DEC19LEEFUL-FUL — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2144 | +0.0116 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LEEFUL-FUL |
+| 2026-12-14 06:18 | sharp\_lane | Dortmund wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6612 | +0.0072 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-BVB |
+| 2026-12-14 06:18 | underdog\_value | KXEPLGAME-26DEC27CRYARS-TIE — YES: Kalshi says 18%, we say 20%; placed order at 18¢ | yes | 0.1800 | 0.2014 | +0.0114 | 100 | yes | open | underdog \(5.6x payout\); Draw consensus 0.201 from 2 books \(Crystal Palace vs Arsenal\) | KXEPLGAME-26DEC27CRYARS-TIE |
+| 2026-12-14 06:18 | underdog\_value | Ipswich Town wins — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2425 | +0.0125 | 100 | yes | open | underdog \(4.5x payout\); Ipswich Town consensus 0.242 from 2 books \(Ipswich Town vs Brentford\) | KXEPLGAME-26DEC26IPSBRE-IPS |
 | 2026-12-14 04:48 | sharp\_lane | Freiburg wins — NO: Kalshi says 24%, we say 25%; placed order at 24¢ | no | 0.2400 | 0.2480 | +0.0080 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAZSCF-SCF |
 | 2026-12-14 04:48 | sharp\_lane | Iberia wins — YES: Kalshi says 11%, we say 12%; placed order at 11¢ | yes | 0.1100 | 0.1232 | +0.0132 | 90 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FKJIBE-IBE |
 | 2026-12-14 04:48 | sharp\_lane | Tie is the result — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1423 | +0.0123 | 76 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC17BRAEGR-TIE |
