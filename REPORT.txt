@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1228.41 │
+│ cash                 │ 1218.55 │
 │ open positions       │      39 │
-│ open cost            │  415.88 │
+│ open cost            │  425.74 │
 │ settled fills        │     214 │
 │ wins                 │      79 │
 │ realized pnl         │  644.29 │
@@ -172,7 +172,7 @@
 │ Green Bay    │ Buffalo vs   │ no   │ 17    │ 9.77  │ 0.581    │ KXNFLGAME-2… │
 │ does NOT win │ Green Bay    │      │       │       │          │              │
 │              │ (Dec 13)     │      │       │       │          │              │
-│ Hajduk wins  │ Midtjylland  │ yes  │ 100   │ 20.00 │ 0.249    │ KXUECLGAME-… │
+│ Hajduk wins  │ Midtjylland  │ yes  │ 158   │ 29.86 │ 0.224    │ KXUECLGAME-… │
 │              │ vs Hajduk    │      │       │       │          │              │
 │              │ (Dec 17)     │      │       │       │          │              │
 └──────────────┴──────────────┴──────┴───────┴───────┴──────────┴──────────────┘
