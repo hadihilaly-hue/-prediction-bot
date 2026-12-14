@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 21:18 UTC. Cash **$1062.14** (started $1000.00), realized PnL **$651.52**, fees $94.54, settled 215, wins 80, open positions 53.
+Updated 2026-12-14 21:48 UTC. Cash **$1045.90** (started $1000.00), realized PnL **$651.52**, fees $94.78, settled 215, wins 80, open positions 54.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 31, settled 71, wins 29, realized PnL $577.32, Brier 0.1920 vs market 0.1988
+- `KXNCAAFGAME`: open 32, settled 71, wins 29, realized PnL $577.32, Brier 0.1920 vs market 0.1988
 - `KXNFLGAME`: open 7, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (53)
+## Open positions (54)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -62,6 +62,7 @@ Per league (Kalshi series):
 | UCF wins | Minnesota vs UCF \(Dec 26\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-UCF` |
 | Marshall wins | Marshall vs Central Michigan \(Dec 26\) | 17 | $9.77 | 58% | `KXNCAAFGAME-26DEC26MRSHCMU-MRSH` |
 | Northwestern does NOT win | Virginia vs Northwestern \(Dec 26\) | 20 | $9.69 | 49% | `KXNCAAFGAME-26DEC26UVANW-NW` |
+| South Carolina does NOT win | East Carolina vs South Carolina \(Dec 29\) | 100 | $16.24 | 18% | `KXNCAAFGAME-26DEC29ECUSCAR-SCAR` |
 | South Carolina wins | East Carolina vs South Carolina \(Dec 29\) | 12 | $9.64 | 81% | `KXNCAAFGAME-26DEC29ECUSCAR-SCAR` |
 | Oregon wins | Houston vs Oregon \(Dec 29\) | 16 | $9.99 | 63% | `KXNCAAFGAME-26DEC29HOUORE-ORE` |
 | Oklahoma St. does NOT win | Oklahoma St. vs Clemson \(Dec 29\) | 22 | $10.00 | 46% | `KXNCAAFGAME-26DEC29OKSTCLEM-OKST` |
@@ -88,7 +89,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-14 20:18 | sharp\_lane | Denver wins — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7130 | +0.0093 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-DEN |
-| 2026-12-14 20:19 | underdog\_value | South Carolina wins — NO: Kalshi says 16%, we say 18%; placed order at 16¢ | no | 0.1600 | 0.1832 | +0.0132 | 100 | yes | open | underdog \(6.2x payout\); South Carolina Gamecocks consensus 0.817 from 3 books \(South Carolina Gamecocks vs East Carolina Pirates\) | KXNCAAFGAME-26DEC29ECUSCAR-SCAR |
+| 2026-12-14 20:19 | underdog\_value | South Carolina wins — NO: Kalshi says 16%, we say 18%; bought at 16¢ | no | 0.1600 | 0.1832 | +0.0132 | 100 | yes | open | underdog \(6.2x payout\); South Carolina Gamecocks consensus 0.817 from 3 books \(South Carolina Gamecocks vs East Carolina Pirates\) | KXNCAAFGAME-26DEC29ECUSCAR-SCAR |
 | 2026-12-14 19:48 | sharp\_lane | Real Betis wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7290 | +0.0055 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
 | 2026-12-14 19:48 | sharp\_lane | Elche wins — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.8049 | +0.0120 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20ALAELC-ELC |
 | 2026-12-14 19:48 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7393 | +0.0058 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
