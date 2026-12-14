@@ -94,6 +94,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Toulouse FC` (11 events)
 - `Valencia CF` (46 events)
 - `Villarreal CF` (118 events)
+- `alabama-crimson-tide:0.75-0.84` (1 events)
 - `dallas-mavericks:0.26-0.33` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
 
@@ -219,6 +220,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC05UNTUTSA` | wide_book | 1 | 2026-12-01T20:47 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 7 | 2026-12-14T00:07 |
 | `KXNCAAFGAME-26DEC16USAFRES` | no_market | 6 | 2026-12-14T00:07 |
+| `KXNCAAFGAME-26DEC18CINALA` | wide_book | 1 | 2026-12-14T15:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 1 | 2026-12-14T00:07 |
 | `KXNCAAFGAME-26DEC19TTUMIA` | no_market | 2 | 2026-12-13T00:17 |

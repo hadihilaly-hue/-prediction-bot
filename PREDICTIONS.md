@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-14 14:48 UTC. Cash **$1115.20** (started $1000.00), realized PnL **$651.52**, fees $93.98, settled 215, wins 80, open positions 49.
+Updated 2026-12-14 15:18 UTC. Cash **$1105.32** (started $1000.00), realized PnL **$651.52**, fees $94.02, settled 215, wins 80, open positions 50.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 31, settled 71, wins 29, realized PnL $577.32, Brier 0.1920 vs market 0.1988
-- `KXNFLGAME`: open 4, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
+- `KXNFLGAME`: open 5, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 3, settled 10, wins 5, realized PnL $-6.68, Brier 0.1266 vs market 0.1245
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (49)
+## Open positions (50)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@ Per league (Kalshi series):
 | Minnesota does NOT win | Detroit vs Minnesota \(Dec 20\) | 27 | $9.83 | 38% | `KXNFLGAME-26DEC20DETMIN-MIN` |
 | Green Bay wins | Miami vs Green Bay \(Dec 20\) | 11 | $9.71 | 89% | `KXNFLGAME-26DEC20MIAGB-GB` |
 | Arizona does NOT win | New York J vs Arizona \(Dec 20\) | 16 | $9.83 | 62% | `KXNFLGAME-26DEC20NYJARI-ARI` |
+| New England does NOT win | New England vs Kansas City \(Dec 21\) | 12 | $9.88 | 83% | `KXNFLGAME-26DEC21NEKC-NE` |
 | Ajax wins | Ajax vs Getafe \(Dec 17\) | 16 | $9.76 | 63% | `KXUECLGAME-26DEC17AJAGET-AJA` |
 | Hajduk wins | Midtjylland vs Hajduk \(Dec 17\) | 158 | $29.86 | 22% | `KXUECLGAME-26DEC17FCMHAJ-HAJ` |
 | Enschede does NOT win | Enschede vs Kairat \(Dec 17\) | 100 | $18.00 | 20% | `KXUECLGAME-26DEC17TWEALM-TWE` |
@@ -95,7 +96,7 @@ Per league (Kalshi series):
 | 2026-12-14 10:18 | sharp\_lane | Celta Vigo wins — NO: Kalshi says 67%, we say 68%; bought at 67¢ | no | 0.6700 | 0.6823 | +0.0084 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC14ESPRCC-RCC |
 | 2026-12-14 10:18 | underdog\_value | Barcelona wins — NO: Kalshi says 13%, we say 15%; bought at 13¢ | no | 0.1300 | 0.1504 | +0.0104 | 100 | yes | open | underdog \(7.7x payout\); Barcelona consensus 0.850 from 4 books \(Barcelona vs Real Sociedad\) | KXLALIGAGAME-26DEC19BARRSO-BAR |
 | 2026-12-14 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8392 | +0.0092 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAZSCF-TIE |
-| 2026-12-14 08:18 | sharp\_lane | New England wins — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8348 | +0.0122 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC21NEKC-NE |
+| 2026-12-14 08:18 | sharp\_lane | New England wins — NO: Kalshi says 82%, we say 83%; bought at 82¢ | no | 0.8200 | 0.8348 | +0.0122 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC21NEKC-NE |
 | 2026-12-14 08:18 | sharp\_lane | Baltimore wins — NO: Kalshi says 59%, we say 60%; placed order at 59¢ | no | 0.5900 | 0.6003 | +0.0061 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-BAL |
 | 2026-12-14 08:18 | sharp\_lane | Seattle wins — NO: Kalshi says 17%, we say 19%; placed order at 17¢ | no | 0.1700 | 0.1853 | +0.0128 | 58 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC19SEAPHI-SEA |
 | 2026-12-14 08:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6817 | +0.0078 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
