@@ -48,7 +48,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Getafe CF` (54 events)
 - `Hull City AFC` (58 events)
 - `Ipswich Town FC` (69 events)
-- `Jacksonville State` (11 events)
+- `Jacksonville State` (12 events)
 - `Kennesaw State` (8 events)
 - `LASK Linz` (79 events)
 - `Le Havre AC` (40 events)
@@ -228,6 +228,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC22ASUWASH` | no_market | 1 | 2026-12-15T05:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-14T22:17 |
+| `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 1 | 2026-12-15T22:48 |
 | `KXNCAAMBGAME-26DEC01ARKUNC` | no_market | 1 | 2026-12-02T00:17 |
 | `KXNCAAMBGAME-26DEC01BELWKU` | no_market | 1 | 2026-12-02T00:17 |
 | `KXNCAAMBGAME-26DEC01DENAFA` | no_market | 1 | 2026-12-02T00:17 |
