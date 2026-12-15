@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 00:18 UTC. Cash **$1054.83** (started $1000.00), realized PnL **$646.11**, fees $95.05, settled 217, wins 81, open positions 53.
+Updated 2026-12-15 00:48 UTC. Cash **$1054.83** (started $1000.00), realized PnL **$646.11**, fees $95.05, settled 217, wins 81, open positions 53.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -87,8 +87,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7787 | +0.0056 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RVCMCF-TIE |
+| 2026-12-15 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7201 | +0.0065 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19VCFESP-TIE |
 | 2026-12-15 00:18 | sharp\_lane | Chelsea wins — YES: Kalshi says 47%, we say 49%; placed order at 47¢ | yes | 0.4700 | 0.4861 | +0.0118 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC21CFCAVL-CFC |
-| 2026-12-15 00:18 | sharp\_lane | KXBUNDESLIGAGAME-26DEC20UNITSG-TSG — NO: Kalshi says 45%, we say 47%; placed order at 45¢ | no | 0.4500 | 0.4734 | +0.0191 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TSG |
+| 2026-12-15 00:18 | sharp\_lane | Hoffenheim wins — NO: Kalshi says 45%, we say 47%; placed order at 45¢ | no | 0.4500 | 0.4734 | +0.0191 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TSG |
 | 2026-12-15 00:18 | sharp\_lane | Elversberg wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4734 | +0.0090 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE |
 | 2026-12-15 00:18 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 20%; placed order at 19¢ | yes | 0.1900 | 0.2015 | +0.0088 | 52 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19FCAPAD-TIE |
 | 2026-12-15 00:08 | sharp\_lane | Tennessee wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5000 | +0.0056 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
