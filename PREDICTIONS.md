@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 08:18 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
+Updated 2026-12-15 08:49 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -90,7 +90,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 08:18 | sharp\_lane | KXNFLGAME-26DEC20JACHOU-JAC — YES: Kalshi says 45%, we say 48%; placed order at 45¢ | yes | 0.4500 | 0.4813 | +0.0270 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20JACHOU-JAC |
+| 2026-12-15 08:18 | sharp\_lane | Jacksonville wins — YES: Kalshi says 45%, we say 48%; placed order at 45¢ | yes | 0.4500 | 0.4813 | +0.0270 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20JACHOU-JAC |
 | 2026-12-15 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7902 | +0.0072 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
 | 2026-12-15 08:18 | sharp\_lane | Elversberg wins — YES: Kalshi says 53%, we say 54%; placed order at 53¢ | yes | 0.5300 | 0.5429 | +0.0085 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE |
 | 2026-12-15 08:18 | sharp\_lane | Dortmund wins — NO: Kalshi says 65%, we say 67%; placed order at 65¢ | no | 0.6500 | 0.6657 | +0.0118 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-BVB |
