@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 10:18 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
+Updated 2026-12-15 10:48 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -91,7 +91,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-15 10:18 | sharp\_lane | Gent wins — YES: Kalshi says 57%, we say 58%; placed order at 57¢ | yes | 0.5700 | 0.5758 | +0.0058 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAASKB-KAA |
-| 2026-12-15 10:18 | sharp\_lane | KXNFLGAME-26DEC20DALLAR-LAR — NO: Kalshi says 34%, we say 36%; placed order at 34¢ | no | 0.3400 | 0.3561 | +0.0122 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-LAR |
+| 2026-12-15 10:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 36%; placed order at 34¢ | no | 0.3400 | 0.3561 | +0.0122 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-LAR |
 | 2026-12-15 10:18 | underdog\_value | Iberia wins — YES: Kalshi says 12%, we say 13%; placed order at 12¢ | yes | 0.1200 | 0.1337 | +0.0137 | 100 | yes | open | underdog \(8.3x payout\); FC Iberia 1999 consensus 0.134 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
 | 2026-12-15 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2626 | +0.0126 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.263 from 4 books \(FK Borac Banja Luka vs Riga FC\) | KXUECLGAME-26DEC17BBLRFC-TIE |
 | 2026-12-15 10:18 | underdog\_value | Atalanta wins — NO: Kalshi says 18%, we say 21%; placed order at 18¢ | no | 0.1800 | 0.2070 | +0.0270 | 100 | yes | open | underdog \(5.6x payout\); Atalanta BC consensus 0.793 from 4 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
