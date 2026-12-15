@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 18:18 UTC. Cash **$972.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 59.
+Updated 2026-12-15 18:48 UTC. Cash **$972.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 59.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -93,7 +93,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 18:18 | sharp\_lane | KXNFLGAME-26DEC20BALPIT-PIT — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-PIT |
+| 2026-12-15 18:18 | sharp\_lane | Pittsburgh wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-PIT |
 | 2026-12-15 18:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; placed order at 67¢ | yes | 0.6700 | 0.6813 | +0.0074 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
 | 2026-12-15 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7493 | +0.0093 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PANBRI-TIE |
 | 2026-12-15 16:18 | sharp\_lane | Gent wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4199 | +0.0099 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-KAA |
