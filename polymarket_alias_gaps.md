@@ -15,18 +15,18 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Angers SCO` (40 events)
 - `Appalachian State` (3 events)
 - `Arizona State` (1 events)
-- `Arsenal FC` (154 events)
+- `Arsenal FC` (147 events)
 - `Aston Villa FC` (133 events)
 - `Athletic Club` (37 events)
-- `BV Borussia 09 Dortmund` (123 events)
+- `BV Borussia 09 Dortmund` (116 events)
 - `Bayer 04 Leverkusen` (52 events)
 - `Boise State` (15 events)
 - `Brentford FC` (65 events)
 - `Brighton & Hove Albion FC` (82 events)
 - `Chelsea FC` (60 events)
-- `Club Atlético de Madrid` (121 events)
+- `Club Atlético de Madrid` (114 events)
 - `Club Brugge KV` (56 events)
-- `Como 1907` (79 events)
+- `Como 1907` (72 events)
 - `Coventry City FC` (87 events)
 - `Crystal Palace FC` (63 events)
 - `Deportivo Alavés` (35 events)
@@ -35,12 +35,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `FC Augsburg` (56 events)
 - `FC Barcelona` (103 events)
 - `FC Bayern München` (86 events)
-- `FC Internazionale Milano` (79 events)
+- `FC Internazionale Milano` (72 events)
 - `FC Lorient` (26 events)
-- `FC Porto` (79 events)
-- `FK Bodø/Glimt` (79 events)
-- `FK Shakhtar Donetsk` (79 events)
-- `Fenerbahçe SK` (79 events)
+- `FC Porto` (72 events)
+- `FK Bodø/Glimt` (72 events)
+- `FK Shakhtar Donetsk` (72 events)
+- `Fenerbahçe SK` (72 events)
 - `Feyenoord Rotterdam` (56 events)
 - `Fresno State` (7 events)
 - `Fulham FC` (70 events)
@@ -50,12 +50,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Ipswich Town FC` (69 events)
 - `Jacksonville State` (12 events)
 - `Kennesaw State` (8 events)
-- `LASK Linz` (79 events)
+- `LASK Linz` (72 events)
 - `Le Havre AC` (40 events)
 - `Leeds United FC` (82 events)
 - `Levante UD` (44 events)
-- `Lille OSC` (97 events)
-- `Liverpool FC` (153 events)
+- `Lille OSC` (90 events)
+- `Liverpool FC` (146 events)
 - `Manchester City FC` (125 events)
 - `Manchester United FC` (119 events)
 - `Montana State` (2 events)
@@ -66,16 +66,16 @@ them as `polymarket_names` in `teams.json` once checked.
 - `OGC Nice` (33 events)
 - `Olympique Lyonnais` (17 events)
 - `Olympique de Marseille` (12 events)
-- `PSV` (79 events)
+- `PSV` (72 events)
 - `Paris Saint-Germain FC` (61 events)
 - `RC Celta de Vigo` (31 events)
 - `RC Deportivo A Coruña` (42 events)
 - `RC Strasbourg Alsace` (40 events)
 - `RCD Espanyol de Barcelona` (27 events)
-- `Racing Club de Lens` (119 events)
+- `Racing Club de Lens` (112 events)
 - `Rayo Vallecano de Madrid` (47 events)
-- `Real Betis Balompié` (110 events)
-- `Real Madrid CF` (118 events)
+- `Real Betis Balompié` (103 events)
+- `Real Madrid CF` (111 events)
 - `Real Racing Club` (36 events)
 - `Real Sociedad de Fútbol` (49 events)
 - `SC Paderborn 07` (41 events)
@@ -311,12 +311,12 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXUCLGAME-26DEC08NAPBRU` | no_market | 7 | 2026-12-08T00:07 |
 | `KXUCLGAME-26DEC08VIKFEY` | no_market | 7 | 2026-12-08T00:07 |
 | `KXUCLGAME-26DEC08VILSBH` | no_market | 7 | 2026-12-08T00:07 |
-| `KXUCLGAME-26DEC09ARSRMA` | no_market | 9 | 2026-12-09T00:17 |
-| `KXUCLGAME-26DEC09ASKFEN` | no_market | 9 | 2026-12-09T00:17 |
-| `KXUCLGAME-26DEC09BVBINT` | no_market | 9 | 2026-12-09T00:17 |
-| `KXUCLGAME-26DEC09LFCFCP` | no_market | 9 | 2026-12-09T00:17 |
-| `KXUCLGAME-26DEC09PSVATM` | no_market | 9 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09ARSRMA` | no_market | 8 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09ASKFEN` | no_market | 8 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09BVBINT` | no_market | 8 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09LFCFCP` | no_market | 8 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09PSVATM` | no_market | 8 | 2026-12-09T00:17 |
 | `KXUCLGAME-26DEC09RBBCOM` | no_market | 8 | 2026-12-09T00:17 |
-| `KXUCLGAME-26DEC09RCLBOG` | no_market | 9 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09RCLBOG` | no_market | 8 | 2026-12-09T00:17 |
 | `KXUCLGAME-26DEC09SLOSHA` | no_market | 8 | 2026-12-09T00:17 |
-| `KXUCLGAME-26DEC09VFBLIL` | no_market | 9 | 2026-12-09T00:17 |
+| `KXUCLGAME-26DEC09VFBLIL` | no_market | 8 | 2026-12-09T00:17 |
