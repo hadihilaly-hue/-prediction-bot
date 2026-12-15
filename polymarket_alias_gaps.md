@@ -14,6 +14,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `AS Monaco FC` (26 events)
 - `Angers SCO` (40 events)
 - `Appalachian State` (3 events)
+- `Arizona State` (1 events)
 - `Arsenal FC` (156 events)
 - `Aston Villa FC` (141 events)
 - `Athletic Club` (37 events)
@@ -226,6 +227,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC19TTUMIA` | no_market | 2 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC21APPMTU` | no_market | 3 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC21WMUTXST` | no_market | 3 | 2026-12-15T00:07 |
+| `KXNCAAFGAME-26DEC22ASUWASH` | no_market | 1 | 2026-12-15T05:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-14T22:17 |
 | `KXNCAAMBGAME-26DEC01ARKUNC` | no_market | 1 | 2026-12-02T00:17 |
