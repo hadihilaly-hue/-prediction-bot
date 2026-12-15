@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 13:48 UTC. Cash **$1000.65** (started $1000.00), realized PnL **$646.11**, fees $95.43, settled 217, wins 81, open positions 57.
+Updated 2026-12-15 14:18 UTC. Cash **$990.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 58.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 33, settled 71, wins 29, realized PnL $577.32, Brier 0.1920 vs market 0.1988
-- `KXNFLGAME`: open 8, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
+- `KXNFLGAME`: open 9, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 5, settled 10, wins 5, realized PnL $-6.68, Brier 0.1266 vs market 0.1245
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (57)
+## Open positions (58)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -78,6 +78,7 @@ Per league (Kalshi series):
 | Atlanta does NOT win | Atlanta vs Washington \(Dec 20\) | 14 | $9.86 | 71% | `KXNFLGAME-26DEC20ATLWAS-ATL` |
 | Carolina wins | Cincinnati vs Carolina \(Dec 20\) | 26 | $9.99 | 39% | `KXNFLGAME-26DEC20CINCAR-CAR` |
 | Minnesota does NOT win | Detroit vs Minnesota \(Dec 20\) | 27 | $9.83 | 38% | `KXNFLGAME-26DEC20DETMIN-MIN` |
+| Jacksonville wins | Jacksonville vs Houston \(Dec 20\) | 22 | $10.00 | 48% | `KXNFLGAME-26DEC20JACHOU-JAC` |
 | Green Bay wins | Miami vs Green Bay \(Dec 20\) | 11 | $9.71 | 89% | `KXNFLGAME-26DEC20MIAGB-GB` |
 | Arizona does NOT win | New York J vs Arizona \(Dec 20\) | 16 | $9.83 | 62% | `KXNFLGAME-26DEC20NYJARI-ARI` |
 | New England does NOT win | New England vs Kansas City \(Dec 21\) | 12 | $9.88 | 83% | `KXNFLGAME-26DEC21NEKC-NE` |
@@ -91,6 +92,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 14:18 | sharp\_lane | Santander wins — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1708 | +0.0084 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-SAN |
 | 2026-12-15 12:18 | sharp\_lane | Fulham wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2140 | +0.0112 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LEEFUL-FUL |
 | 2026-12-15 12:18 | sportsbook\_v3 | Los Angeles C wins — NO: Kalshi says 85%, we say 87%; bought at 85¢ | no | 0.8500 | 0.8657 | +0.0067 | 29 | yes | open | Los Angeles Chargers pinnacle reference, 4 books, fair 0.866 | KXNFLGAME-26DEC17SFLAC-LAC |
 | 2026-12-15 10:18 | sharp\_lane | Gent wins — YES: Kalshi says 57%, we say 58%; placed order at 57¢ | yes | 0.5700 | 0.5758 | +0.0058 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAASKB-KAA |
@@ -98,7 +100,7 @@ Per league (Kalshi series):
 | 2026-12-15 10:18 | underdog\_value | Iberia wins — YES: Kalshi says 12%, we say 13%; placed order at 12¢ | yes | 0.1200 | 0.1337 | +0.0137 | 100 | yes | open | underdog \(8.3x payout\); FC Iberia 1999 consensus 0.134 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
 | 2026-12-15 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2626 | +0.0126 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.263 from 4 books \(FK Borac Banja Luka vs Riga FC\) | KXUECLGAME-26DEC17BBLRFC-TIE |
 | 2026-12-15 10:18 | underdog\_value | Atalanta wins — NO: Kalshi says 18%, we say 21%; placed order at 18¢ | no | 0.1800 | 0.2070 | +0.0270 | 100 | yes | open | underdog \(5.6x payout\); Atalanta BC consensus 0.793 from 4 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
-| 2026-12-15 08:18 | sharp\_lane | Jacksonville wins — YES: Kalshi says 45%, we say 48%; placed order at 45¢ | yes | 0.4500 | 0.4813 | +0.0270 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20JACHOU-JAC |
+| 2026-12-15 08:18 | sharp\_lane | Jacksonville wins — YES: Kalshi says 45%, we say 48%; bought at 45¢ | yes | 0.4500 | 0.4813 | +0.0270 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20JACHOU-JAC |
 | 2026-12-15 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7902 | +0.0072 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
 | 2026-12-15 08:18 | sharp\_lane | Elversberg wins — YES: Kalshi says 53%, we say 54%; placed order at 53¢ | yes | 0.5300 | 0.5429 | +0.0085 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE |
 | 2026-12-15 08:18 | sharp\_lane | Dortmund wins — NO: Kalshi says 65%, we say 67%; placed order at 65¢ | no | 0.6500 | 0.6657 | +0.0118 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-BVB |
