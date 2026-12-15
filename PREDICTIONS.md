@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 16:18 UTC. Cash **$972.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 59.
+Updated 2026-12-15 16:48 UTC. Cash **$972.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 59.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -96,9 +96,9 @@ Per league (Kalshi series):
 | 2026-12-15 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7493 | +0.0093 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PANBRI-TIE |
 | 2026-12-15 16:18 | sharp\_lane | Gent wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4199 | +0.0099 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-KAA |
 | 2026-12-15 16:18 | sharp\_lane | IC Escaldes wins — YES: Kalshi says 17%, we say 19%; placed order at 17¢ | yes | 0.1700 | 0.1880 | +0.0180 | 58 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17ESCAGF-ESC |
-| 2026-12-15 16:18 | sharp\_lane | KXUECLGAME-26DEC17CZVTRA-TIE — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7425 | +0.0125 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CZVTRA-TIE |
+| 2026-12-15 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7425 | +0.0125 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CZVTRA-TIE |
 | 2026-12-15 16:18 | sharp\_lane | Copenhagen wins — YES: Kalshi says 32%, we say 33%; placed order at 32¢ | yes | 0.3200 | 0.3270 | +0.0070 | 31 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSUFCC-FCC |
-| 2026-12-15 16:18 | sharp\_lane | KXNFLGAME-26DEC19CHIBUF-CHI — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5812 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC19CHIBUF-CHI |
+| 2026-12-15 16:18 | sharp\_lane | Chicago wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5812 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC19CHIBUF-CHI |
 | 2026-12-15 16:18 | underdog\_value | Panathinaikos wins — YES: Kalshi says 21%, we say 22%; placed order at 21¢ | yes | 0.2100 | 0.2223 | +0.0123 | 100 | yes | open | underdog \(4.8x payout\); Panathinaikos FC consensus 0.222 from 4 books \(Panathinaikos FC vs Brighton and Hove Albion\) | KXUECLGAME-26DEC17PANBRI-PAN |
 | 2026-12-15 14:18 | sharp\_lane | Santander wins — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1708 | +0.0084 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-SAN |
 | 2026-12-15 12:18 | sharp\_lane | Fulham wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2140 | +0.0112 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LEEFUL-FUL |
