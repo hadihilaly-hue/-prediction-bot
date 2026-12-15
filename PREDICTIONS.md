@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 20:18 UTC. Cash **$972.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 59.
+Updated 2026-12-15 20:48 UTC. Cash **$972.65** (started $1000.00), realized PnL **$646.11**, fees $95.53, settled 217, wins 81, open positions 59.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -94,7 +94,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-15 20:18 | sharp\_lane | Freiburg wins — NO: Kalshi says 49%, we say 50%; placed order at 49¢ | no | 0.4900 | 0.5003 | +0.0060 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-SCF |
-| 2026-12-15 20:18 | sharp\_lane | KXBUNDESLIGAGAME-26DEC19SVEHSV-TIE — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7692 | +0.0060 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-TIE |
+| 2026-12-15 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7692 | +0.0060 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-TIE |
 | 2026-12-15 20:18 | sharp\_lane | FC Köln wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7502 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19M05KOE-KOE |
 | 2026-12-15 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 82%, we say 83%; placed order at 82¢ | no | 0.8200 | 0.8302 | +0.0076 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19LEVSGE-TIE |
 | 2026-12-15 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7994 | +0.0065 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19FCAPAD-TIE |
