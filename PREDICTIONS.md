@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 05:48 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
+Updated 2026-12-15 06:18 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -90,6 +90,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 06:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7480 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PANBRI-TIE |
+| 2026-12-15 06:18 | sharp\_lane | Tie is the result — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8618 | +0.0118 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAZSCF-TIE |
+| 2026-12-15 06:18 | sharp\_lane | Iberia wins — YES: Kalshi says 11%, we say 12%; placed order at 11¢ | yes | 0.1100 | 0.1225 | +0.0125 | 90 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC17FKJIBE-IBE |
+| 2026-12-15 06:18 | sharp\_lane | KXUECLGAME-26DEC17BRAEGR-BRA — NO: Kalshi says 19%, we say 20%; placed order at 19¢ | no | 0.1900 | 0.2040 | +0.0140 | 52 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC17BRAEGR-BRA |
+| 2026-12-15 06:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2703 | +0.0069 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
 | 2026-12-15 05:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 58%, we say 60%; placed order at 58¢ | no | 0.5800 | 0.6012 | +0.0169 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20CLENYG-CLE |
 | 2026-12-15 04:18 | sharp\_lane | Tennessee wins — NO: Kalshi says 49%, we say 50%; placed order at 49¢ | no | 0.4900 | 0.5000 | +0.0056 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
 | 2026-12-15 04:18 | sharp\_lane | Virginia Tech wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6148 | +0.0106 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28ARMYVT-VT |
