@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 09:48 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
+Updated 2026-12-15 10:18 UTC. Cash **$1025.56** (started $1000.00), realized PnL **$646.11**, fees $95.17, settled 217, wins 81, open positions 56.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -90,6 +90,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 10:18 | sharp\_lane | Gent wins — YES: Kalshi says 57%, we say 58%; placed order at 57¢ | yes | 0.5700 | 0.5758 | +0.0058 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17KAASKB-KAA |
+| 2026-12-15 10:18 | sharp\_lane | KXNFLGAME-26DEC20DALLAR-LAR — NO: Kalshi says 34%, we say 36%; placed order at 34¢ | no | 0.3400 | 0.3561 | +0.0122 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-LAR |
+| 2026-12-15 10:18 | underdog\_value | Iberia wins — YES: Kalshi says 12%, we say 13%; placed order at 12¢ | yes | 0.1200 | 0.1337 | +0.0137 | 100 | yes | open | underdog \(8.3x payout\); FC Iberia 1999 consensus 0.134 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
+| 2026-12-15 10:18 | underdog\_value | Tie is the result — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2626 | +0.0126 | 100 | yes | open | underdog \(4.0x payout\); Draw consensus 0.263 from 4 books \(FK Borac Banja Luka vs Riga FC\) | KXUECLGAME-26DEC17BBLRFC-TIE |
+| 2026-12-15 10:18 | underdog\_value | Atalanta wins — NO: Kalshi says 18%, we say 21%; placed order at 18¢ | no | 0.1800 | 0.2070 | +0.0270 | 100 | yes | open | underdog \(5.6x payout\); Atalanta BC consensus 0.793 from 4 books \(Atalanta BC vs Mjällby AIF\) | KXUECLGAME-26DEC17ATAMJA-ATA |
 | 2026-12-15 08:18 | sharp\_lane | Jacksonville wins — YES: Kalshi says 45%, we say 48%; placed order at 45¢ | yes | 0.4500 | 0.4813 | +0.0270 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20JACHOU-JAC |
 | 2026-12-15 08:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7902 | +0.0072 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
 | 2026-12-15 08:18 | sharp\_lane | Elversberg wins — YES: Kalshi says 53%, we say 54%; placed order at 53¢ | yes | 0.5300 | 0.5429 | +0.0085 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-SVE |
