@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-15 02:18 UTC. Cash **$1044.83** (started $1000.00), realized PnL **$646.11**, fees $95.11, settled 217, wins 81, open positions 54.
+Updated 2026-12-15 02:48 UTC. Cash **$1044.83** (started $1000.00), realized PnL **$646.11**, fees $95.11, settled 217, wins 81, open positions 54.
 
 Brier (lower is better): strategy 0.2026 vs market price 0.2041.
 
@@ -88,9 +88,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 02:18 | sharp\_lane | KXUECLGAME-26DEC17CSUFCC-FCC — YES: Kalshi says 33%, we say 34%; placed order at 33¢ | yes | 0.3300 | 0.3447 | +0.0147 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSUFCC-FCC |
+| 2026-12-15 02:18 | sharp\_lane | Copenhagen wins — YES: Kalshi says 33%, we say 34%; placed order at 33¢ | yes | 0.3300 | 0.3447 | +0.0147 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CSUFCC-FCC |
 | 2026-12-15 02:18 | sharp\_lane | CSKA Sofia wins — YES: Kalshi says 57%, we say 58%; placed order at 57¢ | yes | 0.5700 | 0.5795 | +0.0095 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSKTHU-CSK |
-| 2026-12-15 02:18 | sharp\_lane | KXNCAAMBGAME-26DEC14ASUORST-ASU — NO: Kalshi says 48%, we say 49%; placed order at 48¢ | no | 0.4800 | 0.4931 | +0.0088 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC14ASUORST-ASU |
+| 2026-12-15 02:18 | sharp\_lane | Arizona St. wins — NO: Kalshi says 48%, we say 49%; placed order at 48¢ | no | 0.4800 | 0.4931 | +0.0088 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC14ASUORST-ASU |
 | 2026-12-15 02:18 | underdog\_value | Getafe wins — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1426 | +0.0126 | 100 | yes | open | underdog \(7.7x payout\); Getafe consensus 0.143 from 4 books \(Ajax vs Getafe\) | KXUECLGAME-26DEC17AJAGET-GET |
 | 2026-12-15 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7787 | +0.0056 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RVCMCF-TIE |
 | 2026-12-15 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 72%; bought at 71¢ | no | 0.7100 | 0.7201 | +0.0065 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19VCFESP-TIE |

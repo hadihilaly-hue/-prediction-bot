@@ -6,8 +6,8 @@ them as `polymarket_names` in `teams.json` once checked.
 
 ## Unresolved Polymarket names
 
-- `1. FC Union Berlin` (46 events)
-- `1. FSV Mainz 05` (58 events)
+- `1. FC Union Berlin` (40 events)
+- `1. FSV Mainz 05` (52 events)
 - `AEK` (64 events)
 - `AFC Bournemouth` (86 events)
 - `AJ Auxerre` (12 events)
@@ -17,8 +17,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Arsenal FC` (156 events)
 - `Aston Villa FC` (141 events)
 - `Athletic Club` (37 events)
-- `BV Borussia 09 Dortmund` (127 events)
-- `Bayer 04 Leverkusen` (58 events)
+- `BV Borussia 09 Dortmund` (125 events)
+- `Bayer 04 Leverkusen` (52 events)
 - `Boise State` (15 events)
 - `Brentford FC` (65 events)
 - `Brighton & Hove Albion FC` (82 events)
@@ -31,9 +31,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Deportivo Alavés` (35 events)
 - `ES Troyes AC` (40 events)
 - `Everton FC` (75 events)
-- `FC Augsburg` (62 events)
+- `FC Augsburg` (56 events)
 - `FC Barcelona` (111 events)
-- `FC Bayern München` (95 events)
+- `FC Bayern München` (94 events)
 - `FC Internazionale Milano` (81 events)
 - `FC Lorient` (29 events)
 - `FC Porto` (81 events)
@@ -77,25 +77,24 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Madrid CF` (120 events)
 - `Real Racing Club` (36 events)
 - `Real Sociedad de Fútbol` (49 events)
-- `SC Paderborn 07` (42 events)
+- `SC Paderborn 07` (41 events)
 - `SK Slavia Praha` (64 events)
 - `SSC Napoli` (64 events)
-- `SV 07 Elversberg` (46 events)
-- `SV Werder Bremen` (44 events)
+- `SV 07 Elversberg` (44 events)
+- `SV Werder Bremen` (38 events)
 - `San Diego State` (11 events)
 - `Sevilla FC` (25 events)
 - `South Dakota State` (2 events)
 - `Stade Brestois 29` (40 events)
 - `Stade Rennais FC 1901` (26 events)
 - `Sunderland AFC` (75 events)
-- `TSG 1899 Hoffenheim` (49 events)
+- `TSG 1899 Hoffenheim` (43 events)
 - `Texas State` (3 events)
 - `Tottenham Hotspur FC` (42 events)
 - `Toulouse FC` (11 events)
 - `Valencia CF` (46 events)
 - `Villarreal CF` (118 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
-- `dallas-mavericks:0.26-0.33` (1 events)
 - `delaware-blue-hens:0.5-0.6` (1 events)
 - `delaware-blue-hens:0.52-0.6` (1 events)
 - `north-texas-mean-green:0.26-0.32` (1 events)
@@ -104,15 +103,15 @@ them as `polymarket_names` in `teams.json` once checked.
 
 | Kalshi event | Reason | Days seen | Last seen |
 |---|---|---:|---|
-| `KXBUNDESLIGAGAME-26DEC04BMUPAD` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC05FCAKOE` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC05LEVBMG` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC05RBLM05` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC05SCFTSG` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC05SGESVW` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC05UNIHSV` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC06SCHBVB` | no_market | 4 | 2026-12-04T00:17 |
-| `KXBUNDESLIGAGAME-26DEC06SVEVFB` | no_market | 4 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC04BMUPAD` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC05FCAKOE` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC05LEVBMG` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC05RBLM05` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC05SCFTSG` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC05SGESVW` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC05UNIHSV` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC06SCHBVB` | no_market | 3 | 2026-12-04T00:17 |
+| `KXBUNDESLIGAGAME-26DEC06SVEVFB` | no_market | 3 | 2026-12-04T00:17 |
 | `KXBUNDESLIGAGAME-26DEC12BVBFCA` | no_market | 6 | 2026-12-12T05:17 |
 | `KXBUNDESLIGAGAME-26DEC12PADSVE` | no_market | 6 | 2026-12-12T05:17 |
 | `KXBUNDESLIGAGAME-26DEC12VFBUNI` | no_market | 6 | 2026-12-12T05:17 |
@@ -214,7 +213,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 7 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 7 | 2026-12-13T00:17 |
 | `KXMLSGAME-26DEC06CLTCIN` | no_market | 2 | 2026-12-02T00:17 |
-| `KXNBAGAME-26DEC04SASDAL` | wide_book | 1 | 2026-12-01T02:48 |
 | `KXNCAAFGAME-26DEC04JVSTLIB` | no_market | 3 | 2026-12-04T00:17 |
 | `KXNCAAFGAME-26DEC04NDSUUNM` | no_market | 4 | 2026-12-05T00:17 |
 | `KXNCAAFGAME-26DEC04SDSUBSU` | no_market | 4 | 2026-12-05T00:17 |
@@ -242,6 +240,24 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAMBGAME-26DEC01TNTCMTU` | no_market | 1 | 2026-12-02T00:17 |
 | `KXNCAAMBGAME-26DEC01UTEPCOLO` | no_market | 1 | 2026-12-02T00:17 |
 | `KXNCAAMBGAME-26DEC01WISNW` | no_market | 1 | 2026-12-02T00:17 |
+| `KXNCAAMBGAME-26DEC14ASUORST` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15CLEMSCAR` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15CPCOLO` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15DELDUQ` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15DRKEEVAN` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15IONACHAR` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15MERUNM` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15MILWUALR` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15NCSTUNC` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15NKUETSU` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15PACNMSU` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15PEAYSEA` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15SHSUNEOM` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15SIEMONM` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15STONOSU` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15UCSDUST` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15UNAMORE` | no_market | 1 | 2026-12-15T02:47 |
+| `KXNCAAMBGAME-26DEC15UTRGVDAY` | no_market | 1 | 2026-12-15T02:47 |
 | `KXNFLGAME-26DEC03KCLAR` | no_market | 3 | 2026-12-04T00:17 |
 | `KXNFLGAME-26DEC06BUFNE` | no_market | 5 | 2026-12-06T00:18 |
 | `KXNFLGAME-26DEC06CARMIN` | no_market | 5 | 2026-12-06T00:18 |
