@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 05:48 UTC. Cash **$988.85** (started $1000.00), realized PnL **$652.71**, fees $95.53, settled 219, wins 83, open positions 58.
+Updated 2026-12-16 06:19 UTC. Cash **$988.85** (started $1000.00), realized PnL **$652.71**, fees $95.53, settled 219, wins 83, open positions 58.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -92,6 +92,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 06:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 58%, we say 60%; placed order at 58¢ | no | 0.5800 | 0.5984 | +0.0142 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20CLENYG-CLE |
+| 2026-12-16 06:18 | sharp\_lane | Tie is the result — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1678 | +0.0055 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19LEVSGE-TIE |
 | 2026-12-16 04:48 | sharp\_lane | Pafos wins — YES: Kalshi says 40%, we say 42%; placed order at 40¢ | yes | 0.4000 | 0.4177 | +0.0177 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PAFHOM-PAF |
 | 2026-12-16 04:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7798 | +0.0098 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-TIE |
 | 2026-12-16 04:48 | sharp\_lane | Tie is the result — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7985 | +0.0085 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17ESCAGF-TIE |
