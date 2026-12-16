@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 14:19 UTC. Cash **$962.23** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 60.
+Updated 2026-12-16 14:48 UTC. Cash **$962.23** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 60.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -97,7 +97,7 @@ Per league (Kalshi series):
 | 2026-12-16 14:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2690 | +0.0057 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
 | 2026-12-16 14:18 | sharp\_lane | Levante wins — NO: Kalshi says 69%, we say 70%; placed order at 69¢ | no | 0.6900 | 0.7007 | +0.0069 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20GETLEV-LEV |
 | 2026-12-16 14:18 | sharp\_lane | Sevilla wins — NO: Kalshi says 36%, we say 37%; placed order at 36¢ | no | 0.3600 | 0.3693 | +0.0053 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-SEV |
-| 2026-12-16 14:18 | sharp\_lane | KXLALIGAGAME-26DEC19OSAVIL-OSA — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3105 | +0.0068 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19OSAVIL-OSA |
+| 2026-12-16 14:18 | sharp\_lane | Osasuna wins — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3105 | +0.0068 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19OSAVIL-OSA |
 | 2026-12-16 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7563 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17LUGSTT-TIE |
 | 2026-12-16 12:18 | sharp\_lane | Brann wins — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7959 | +0.0059 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-SKB |
 | 2026-12-16 12:18 | sharp\_lane | Jablonec wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3231 | +0.0131 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
