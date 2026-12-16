@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  962.23 │
-│ open positions       │      60 │
-│ open cost            │  690.48 │
+│ cash                 │  952.48 │
+│ open positions       │      61 │
+│ open cost            │  700.23 │
 │ settled fills        │     219 │
 │ wins                 │      83 │
 │ realized pnl         │  652.71 │
@@ -36,7 +36,7 @@
 │ KXNFLGAME     │    9 │      46 │   14 │      -430.42 │ 0.1795 │       0.1645 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
-│ KXUECLGAME    │    7 │      10 │    5 │        -6.68 │ 0.1266 │       0.1245 │
+│ KXUECLGAME    │    8 │      10 │    5 │        -6.68 │ 0.1266 │       0.1245 │
 │ KXUELGAME     │    0 │      21 │   10 │       155.07 │ 0.2259 │       0.2288 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
@@ -238,6 +238,10 @@
 │ CSKA Sofia   │ CSKA Sofia   │ yes  │ 17    │ 9.69  │ 0.579    │ KXUECLGAME-… │
 │ wins         │ vs Thun (Dec │      │       │       │          │              │
 │              │ 17)          │      │       │       │          │              │
+│ Uni Craiova  │ Uni Craiova  │ yes  │ 25    │ 9.75  │ 0.396    │ KXUECLGAME-… │
+│ wins         │ vs           │      │       │       │          │              │
+│              │ Copenhagen   │      │       │       │          │              │
+│              │ (Dec 17)     │      │       │       │          │              │
 │ Hajduk wins  │ Midtjylland  │ yes  │ 158   │ 29.86 │ 0.224    │ KXUECLGAME-… │
 │              │ vs Hajduk    │      │       │       │          │              │
 │              │ (Dec 17)     │      │       │       │          │              │
