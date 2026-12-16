@@ -1,26 +1,6 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=972.65
- scanned=949 signals=0 filled=0 orders_placed=4 settled=0 cash=972.65
+ scanned=970 signals=0 filled=0 orders_placed=0 settled=0 cash=972.65
 underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=4 bought_at_ask=0 pulled=1 
-skipped=[sharp_lane_edge=39, sharp_lane_game=15, sharp_lane_held=12, 
-sharp_lane_measure_only=3, sharp_lane_resting=7]
-┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
-┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
-┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sharp_lane │ KXEPLGAME… │ no   │ 0.7400 │ 0.7539 │ 0.0105 │ 13   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXEPLGAME… │ yes  │ 0.6000 │ 0.6116 │ 0.0074 │ 16   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXEPLGAME… │ no   │ 0.7600 │ 0.7694 │ 0.0062 │ 13   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXEPLGAME… │ no   │ 0.7700 │ 0.7832 │ 0.0101 │ 12   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
+sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 
+skipped=[sharp_lane_edge=28, sharp_lane_game=13, sharp_lane_held=20, 
+sharp_lane_resting=3]
