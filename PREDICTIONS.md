@@ -1,10 +1,10 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 05:18 UTC. Cash **$976.85** (started $1000.00), realized PnL **$650.11**, fees $95.53, settled 218, wins 82, open positions 59.
+Updated 2026-12-16 05:48 UTC. Cash **$988.85** (started $1000.00), realized PnL **$652.71**, fees $95.53, settled 219, wins 83, open positions 58.
 
-Brier (lower is better): strategy 0.2024 vs market price 0.2040.
+Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
-- `sharp_lane`: settled 83, wins 41, realized PnL $-110.95, Brier 0.1558 vs market 0.1545
+- `sharp_lane`: settled 84, wins 42, realized PnL $-108.35, Brier 0.1551 vs market 0.1538
 - `sportsbook_arb`: settled 62, wins 18, realized PnL $176.90, Brier 0.1945 vs market 0.1951
 - `sportsbook_v3`: settled 7, wins 5, realized PnL $-16.98, Brier 0.2299 vs market 0.2180
 - `underdog_value`: settled 66, wins 18, realized PnL $601.14, Brier 0.2226 vs market 0.2262
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 32, settled 72, wins 30, realized PnL $581.32, Brier 0.1916 vs market 0.1985
+- `KXNCAAFGAME`: open 31, settled 73, wins 31, realized PnL $583.92, Brier 0.1912 vs market 0.1981
 - `KXNFLGAME`: open 9, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (59)
+## Open positions (58)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -40,7 +40,6 @@ Per league (Kalshi series):
 | NOT: Tie is the result | Valencia vs Espanyol \(Dec 19\) | 14 | $10.00 | 72% | `KXLALIGAGAME-26DEC19VCFESP-TIE` |
 | Deportivo De La Coruna wins | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $10.16 | 11% | `KXLALIGAGAME-26DEC20DEPRMA-DEP` |
 | Real Madrid does NOT win | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $23.31 | 26% | `KXLALIGAGAME-26DEC20DEPRMA-RMA` |
-| North Texas wins | North Texas vs Buffalo \(Dec 15\) | 12 | $9.40 | 80% | `KXNCAAFGAME-26DEC15UNTBUFF-UNT` |
 | South Alabama does NOT win | South Alabama vs Fresno St. \(Dec 16\) | 15 | $9.52 | 64% | `KXNCAAFGAME-26DEC16USAFRES-USA` |
 | Florida Atlantic does NOT win | UConn vs Florida Atlantic \(Dec 18\) | 17 | $9.94 | 59% | `KXNCAAFGAME-26DEC18CONNFAU-FAU` |
 | Indiana does NOT win | Indiana vs BYU \(Dec 18\) | 19 | $9.78 | 54% | `KXNCAAFGAME-26DEC18INDBYU-IND` |
@@ -611,7 +610,7 @@ Per league (Kalshi series):
 | 2026-12-08 04:49 | sharp\_lane | Texas St. wins — YES: Kalshi says 74%, we say 76%; bought at 74¢ | yes | 0.7400 | 0.7607 | +0.0173 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC21WMUTXST-TXST |
 | 2026-12-08 04:49 | sharp\_lane | Tennessee wins — NO: Kalshi says 34%, we say 35%; placed order at 34¢ | no | 0.3400 | 0.3494 | +0.0055 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC19IOWATENN-TENN |
 | 2026-12-08 04:49 | sharp\_lane | Cincinnati wins — NO: Kalshi says 81%, we say 82%; placed order at 81¢ | no | 0.8100 | 0.8238 | +0.0111 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-CIN |
-| 2026-12-08 04:49 | sharp\_lane | North Texas wins — YES: Kalshi says 78%, we say 80%; bought at 78¢ | yes | 0.7800 | 0.7978 | +0.0148 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC15UNTBUFF-UNT |
+| 2026-12-08 04:49 | sharp\_lane | North Texas wins — YES: Kalshi says 78%, we say 80%; bought at 78¢ | yes | 0.7800 | 0.7978 | +0.0148 | 12 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC15UNTBUFF-UNT |
 | 2026-12-08 04:18 | sharp\_lane | Leipzig wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4356 | +0.0113 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-RBL |
 | 2026-12-08 04:18 | sharp\_lane | Bayern Munich wins — YES: Kalshi says 78%, we say 79%; bought at 78¢ | yes | 0.7800 | 0.7943 | +0.0113 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC18BMUSVW-BMU |
 | 2026-12-08 04:18 | sharp\_lane | Tie is the result — YES: Kalshi says 17%, we say 18%; placed order at 17¢ | yes | 0.1700 | 0.1781 | +0.0056 | 58 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC13TSGBMU-TIE |
