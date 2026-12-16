@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  988.85 │
-│ open positions       │      58 │
-│ open cost            │  663.86 │
+│ cash                 │  971.90 │
+│ open positions       │      59 │
+│ open cost            │  680.81 │
 │ settled fills        │     219 │
 │ wins                 │      83 │
 │ realized pnl         │  652.71 │
-│ fees paid            │   95.53 │
+│ fees paid            │   96.48 │
 │ brier (strategy)     │  0.2023 │
 │ brier (market price) │  0.2038 │
 └──────────────────────┴─────────┘
@@ -20,7 +20,7 @@
 │ sharp_lane   │      84 │   42 │      -108.35 │ 10.24 │ 0.1551 │       0.1538 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       7 │    5 │       -16.98 │  3.71 │ 0.2299 │       0.2180 │
-│ underdog_va… │      66 │   18 │       601.14 │ 39.49 │ 0.2226 │       0.2262 │
+│ underdog_va… │      66 │   18 │       601.14 │ 40.44 │ 0.2226 │       0.2262 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   31 │      73 │   31 │       583.92 │ 0.1912 │       0.1981 │
+│ KXNCAAFGAME   │   32 │      73 │   31 │       583.92 │ 0.1912 │       0.1981 │
 │ KXNFLGAME     │    9 │      46 │   14 │      -430.42 │ 0.1795 │       0.1645 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -90,6 +90,9 @@
 │ Alabama does │ Alabama vs   │      │       │       │          │              │
 │ NOT win      │ Fresno St.   │      │       │       │          │              │
 │              │ (Dec 16)     │      │       │       │          │              │
+│ Alabama does │ Cincinnati   │ no   │ 100   │ 16.95 │ 0.183    │ KXNCAAFGAME… │
+│ NOT win      │ vs Alabama   │      │       │       │          │              │
+│              │ (Dec 18)     │      │       │       │          │              │
 │ Florida      │ UConn vs     │ no   │ 17    │ 9.94  │ 0.589    │ KXNCAAFGAME… │
 │ Atlantic     │ Florida      │      │       │       │          │              │
 │ does NOT win │ Atlantic     │      │       │       │          │              │
