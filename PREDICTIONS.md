@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 08:18 UTC. Cash **$971.90** (started $1000.00), realized PnL **$652.71**, fees $96.48, settled 219, wins 83, open positions 59.
+Updated 2026-12-16 08:48 UTC. Cash **$971.90** (started $1000.00), realized PnL **$652.71**, fees $96.48, settled 219, wins 83, open positions 59.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -94,8 +94,8 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-16 08:18 | sharp\_lane | Indianapolis wins — NO: Kalshi says 48%, we say 49%; placed order at 48¢ | no | 0.4800 | 0.4933 | +0.0089 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-IND |
-| 2026-12-16 08:18 | sharp\_lane | KXNCAAFGAME-26DEC28ARMYVT-ARMY — NO: Kalshi says 60%, we say 61%; placed order at 60¢ | no | 0.6000 | 0.6148 | +0.0106 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28ARMYVT-ARMY |
-| 2026-12-16 08:18 | sharp\_lane | KXNCAAFGAME-26DEC22ASUWASH-WASH — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6854 | +0.0116 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC22ASUWASH-WASH |
+| 2026-12-16 08:18 | sharp\_lane | Army wins — NO: Kalshi says 60%, we say 61%; placed order at 60¢ | no | 0.6000 | 0.6148 | +0.0106 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28ARMYVT-ARMY |
+| 2026-12-16 08:18 | sharp\_lane | Washington wins — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6854 | +0.0116 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC22ASUWASH-WASH |
 | 2026-12-16 08:18 | sharp\_lane | Alabama wins — NO: Kalshi says 15%, we say 16%; placed order at 15¢ | no | 0.1500 | 0.1602 | +0.0080 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-ALA |
 | 2026-12-16 08:18 | underdog\_value | Alabama wins — NO: Kalshi says 16%, we say 18%; bought at 16¢ | no | 0.1600 | 0.1833 | +0.0133 | 100 | yes | open | underdog \(6.2x payout\); Alabama Crimson Tide consensus 0.817 from 4 books \(Alabama Crimson Tide vs Cincinnati Bearcats\) | KXNCAAFGAME-26DEC18CINALA-ALA |
 | 2026-12-16 06:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 58%, we say 60%; placed order at 58¢ | no | 0.5800 | 0.5984 | +0.0142 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20CLENYG-CLE |
