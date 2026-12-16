@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 11:48 UTC. Cash **$971.90** (started $1000.00), realized PnL **$652.71**, fees $96.48, settled 219, wins 83, open positions 59.
+Updated 2026-12-16 12:19 UTC. Cash **$971.90** (started $1000.00), realized PnL **$652.71**, fees $96.48, settled 219, wins 83, open positions 59.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -93,6 +93,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7563 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17LUGSTT-TIE |
+| 2026-12-16 12:18 | sharp\_lane | Brann wins — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7959 | +0.0059 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-SKB |
+| 2026-12-16 12:18 | sharp\_lane | Jablonec wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3231 | +0.0131 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
+| 2026-12-16 12:18 | sharp\_lane | Braga wins — NO: Kalshi says 19%, we say 21%; placed order at 19¢ | no | 0.1900 | 0.2105 | +0.0205 | 52 | yes | open | sharp lane longshot maker \(at\_bid\) | KXUECLGAME-26DEC17BRAEGR-BRA |
 | 2026-12-16 10:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 35%, we say 37%; placed order at 35¢ | no | 0.3500 | 0.3679 | +0.0139 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-LAR |
 | 2026-12-16 10:18 | sharp\_lane | Pittsburgh wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-PIT |
 | 2026-12-16 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7541 | +0.0107 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC21CFCAVL-TIE |
