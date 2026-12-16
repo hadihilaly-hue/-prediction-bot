@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 20:18 UTC. Cash **$952.48** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 61.
+Updated 2026-12-16 20:48 UTC. Cash **$952.48** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 61.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -95,7 +95,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 20:18 | sharp\_lane | KXEPLGAME-26DEC20BRIIPS-TIE — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8379 | +0.0055 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20BRIIPS-TIE |
+| 2026-12-16 20:18 | sharp\_lane | Tie is the result — NO: Kalshi says 83%, we say 84%; placed order at 83¢ | no | 0.8300 | 0.8379 | +0.0055 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20BRIIPS-TIE |
 | 2026-12-16 20:18 | sharp\_lane | Fulham wins — YES: Kalshi says 20%, we say 21%; placed order at 20¢ | yes | 0.2000 | 0.2142 | +0.0114 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LEEFUL-FUL |
 | 2026-12-16 18:18 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
 | 2026-12-16 18:18 | sharp\_lane | UNLV wins — NO: Kalshi says 44%, we say 45%; placed order at 44¢ | no | 0.4400 | 0.4532 | +0.0088 | 22 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24SDSUUNLV-UNLV |
