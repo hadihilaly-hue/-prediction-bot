@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 04:19 UTC. Cash **$986.65** (started $1000.00), realized PnL **$650.11**, fees $95.53, settled 218, wins 82, open positions 58.
+Updated 2026-12-16 04:48 UTC. Cash **$986.65** (started $1000.00), realized PnL **$650.11**, fees $95.53, settled 218, wins 82, open positions 58.
 
 Brier (lower is better): strategy 0.2024 vs market price 0.2040.
 
@@ -92,6 +92,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 04:48 | sharp\_lane | Pafos wins — YES: Kalshi says 40%, we say 42%; placed order at 40¢ | yes | 0.4000 | 0.4177 | +0.0177 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17PAFHOM-PAF |
+| 2026-12-16 04:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7798 | +0.0098 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-TIE |
+| 2026-12-16 04:48 | sharp\_lane | KXUECLGAME-26DEC17ESCAGF-TIE — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7985 | +0.0085 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17ESCAGF-TIE |
+| 2026-12-16 04:48 | sharp\_lane | Crvena Zvezda wins — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4017 | +0.0117 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17CZVTRA-CZV |
+| 2026-12-16 04:48 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.3964 | +0.0064 | 25 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-CSU |
+| 2026-12-16 04:48 | underdog\_value | Iberia wins — YES: Kalshi says 12%, we say 14%; placed order at 12¢ | yes | 0.1200 | 0.1357 | +0.0157 | 100 | yes | open | underdog \(8.3x payout\); FC Iberia 1999 consensus 0.136 from 4 books \(FK Jablonec vs FC Iberia 1999\) | KXUECLGAME-26DEC17FKJIBE-IBE |
 | 2026-12-16 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7832 | +0.0101 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27COVCFC-TIE |
 | 2026-12-16 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7694 | +0.0062 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-TIE |
 | 2026-12-16 00:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6116 | +0.0074 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26HULLFC-LFC |

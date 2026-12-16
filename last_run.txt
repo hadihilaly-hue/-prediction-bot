@@ -1,5 +1,37 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=986.65
- scanned=924 signals=0 filled=0 orders_placed=0 settled=0 cash=986.65
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[sharp_lane_edge=9,
-sharp_lane_game=9, sharp_lane_held=8, sharp_lane_resting=2]
+ scanned=924 signals=0 filled=0 orders_placed=6 settled=0 cash=986.65
+underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=5 bought_at_ask=0 pulled=4 skipped=[sharp_lane_band=3,
+sharp_lane_edge=8, sharp_lane_game=12, sharp_lane_held=3, sharp_lane_resting=7]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXUECLGAM… │ yes  │ 0.1200 │ 0.1357 │ 0.0157 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (8.3x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ FC Iberia │
+│            │            │      │        │        │        │      │ 1999      │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.136     │
+│            │            │      │        │        │        │      │ from      │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.3900 │ 0.3964 │ 0.0064 │ 25   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.3900 │ 0.4017 │ 0.0117 │ 25   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUECLGAM… │ no   │ 0.7900 │ 0.7985 │ 0.0085 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUECLGAM… │ no   │ 0.7700 │ 0.7798 │ 0.0098 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXUECLGAM… │ yes  │ 0.4000 │ 0.4177 │ 0.0177 │ 25   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
