@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 17:48 UTC. Cash **$952.48** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 61.
+Updated 2026-12-16 18:18 UTC. Cash **$952.48** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 61.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -95,6 +95,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 18:18 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
+| 2026-12-16 18:18 | sharp\_lane | KXNCAAFGAME-26DEC24SDSUUNLV-UNLV — NO: Kalshi says 44%, we say 45%; placed order at 44¢ | no | 0.4400 | 0.4532 | +0.0088 | 22 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24SDSUUNLV-UNLV |
+| 2026-12-16 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7902 | +0.0072 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TIE |
+| 2026-12-16 18:18 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2489 | +0.0057 | 41 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXBUNDESLIGAGAME-26DEC20SCFVFB-TIE |
+| 2026-12-16 18:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7727 | +0.0095 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-TIE |
+| 2026-12-16 18:18 | sharp\_lane | Mainz wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5009 | +0.0065 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19M05KOE-M05 |
 | 2026-12-16 16:18 | sharp\_lane | Denver wins — YES: Kalshi says 72%, we say 74%; placed order at 72¢ | yes | 0.7200 | 0.7399 | +0.0164 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-DEN |
 | 2026-12-16 14:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2690 | +0.0057 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
 | 2026-12-16 14:18 | sharp\_lane | Levante wins — NO: Kalshi says 69%, we say 70%; placed order at 69¢ | no | 0.6900 | 0.7007 | +0.0069 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20GETLEV-LEV |
