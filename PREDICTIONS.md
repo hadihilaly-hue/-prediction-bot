@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 13:48 UTC. Cash **$971.90** (started $1000.00), realized PnL **$652.71**, fees $96.48, settled 219, wins 83, open positions 59.
+Updated 2026-12-16 14:19 UTC. Cash **$962.23** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 60.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 32, settled 73, wins 31, realized PnL $583.92, Brier 0.1912 vs market 0.1981
+- `KXNCAAFGAME`: open 33, settled 73, wins 31, realized PnL $583.92, Brier 0.1912 vs market 0.1981
 - `KXNFLGAME`: open 9, settled 46, wins 14, realized PnL $-430.42, Brier 0.1795 vs market 0.1645
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (59)
+## Open positions (60)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@ Per league (Kalshi series):
 | UCF wins | Minnesota vs UCF \(Dec 26\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-UCF` |
 | Marshall wins | Marshall vs Central Michigan \(Dec 26\) | 17 | $9.77 | 58% | `KXNCAAFGAME-26DEC26MRSHCMU-MRSH` |
 | Northwestern does NOT win | Virginia vs Northwestern \(Dec 26\) | 20 | $9.69 | 49% | `KXNCAAFGAME-26DEC26UVANW-NW` |
+| Army does NOT win | Army vs Virginia Tech \(Dec 28\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC28ARMYVT-ARMY` |
 | South Carolina does NOT win | East Carolina vs South Carolina \(Dec 29\) | 100 | $16.24 | 18% | `KXNCAAFGAME-26DEC29ECUSCAR-SCAR` |
 | South Carolina wins | East Carolina vs South Carolina \(Dec 29\) | 12 | $9.64 | 81% | `KXNCAAFGAME-26DEC29ECUSCAR-SCAR` |
 | Oregon wins | Houston vs Oregon \(Dec 29\) | 16 | $9.99 | 63% | `KXNCAAFGAME-26DEC29HOUORE-ORE` |
@@ -93,6 +94,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 14:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2690 | +0.0057 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
+| 2026-12-16 14:18 | sharp\_lane | Levante wins — NO: Kalshi says 69%, we say 70%; placed order at 69¢ | no | 0.6900 | 0.7007 | +0.0069 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20GETLEV-LEV |
+| 2026-12-16 14:18 | sharp\_lane | Sevilla wins — NO: Kalshi says 36%, we say 37%; placed order at 36¢ | no | 0.3600 | 0.3693 | +0.0053 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-SEV |
+| 2026-12-16 14:18 | sharp\_lane | KXLALIGAGAME-26DEC19OSAVIL-OSA — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3105 | +0.0068 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19OSAVIL-OSA |
 | 2026-12-16 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7563 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17LUGSTT-TIE |
 | 2026-12-16 12:18 | sharp\_lane | Brann wins — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7959 | +0.0059 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17KAASKB-SKB |
 | 2026-12-16 12:18 | sharp\_lane | Jablonec wins — NO: Kalshi says 31%, we say 32%; placed order at 31¢ | no | 0.3100 | 0.3231 | +0.0131 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
@@ -103,7 +108,7 @@ Per league (Kalshi series):
 | 2026-12-16 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7608 | +0.0075 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19LFCTOT-TIE |
 | 2026-12-16 10:18 | sharp\_lane | Bournemouth wins — NO: Kalshi says 29%, we say 30%; placed order at 29¢ | no | 0.2900 | 0.3009 | +0.0073 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BOUCOV-BOU |
 | 2026-12-16 08:18 | sharp\_lane | Indianapolis wins — NO: Kalshi says 48%, we say 49%; placed order at 48¢ | no | 0.4800 | 0.4933 | +0.0089 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-IND |
-| 2026-12-16 08:18 | sharp\_lane | Army wins — NO: Kalshi says 60%, we say 61%; placed order at 60¢ | no | 0.6000 | 0.6148 | +0.0106 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28ARMYVT-ARMY |
+| 2026-12-16 08:18 | sharp\_lane | Army wins — NO: Kalshi says 60%, we say 61%; bought at 60¢ | no | 0.6000 | 0.6148 | +0.0106 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28ARMYVT-ARMY |
 | 2026-12-16 08:18 | sharp\_lane | Washington wins — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6854 | +0.0116 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC22ASUWASH-WASH |
 | 2026-12-16 08:18 | sharp\_lane | Alabama wins — NO: Kalshi says 15%, we say 16%; placed order at 15¢ | no | 0.1500 | 0.1602 | +0.0080 | 66 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-ALA |
 | 2026-12-16 08:18 | underdog\_value | Alabama wins — NO: Kalshi says 16%, we say 18%; bought at 16¢ | no | 0.1600 | 0.1833 | +0.0133 | 100 | yes | open | underdog \(6.2x payout\); Alabama Crimson Tide consensus 0.817 from 4 books \(Alabama Crimson Tide vs Cincinnati Bearcats\) | KXNCAAFGAME-26DEC18CINALA-ALA |
