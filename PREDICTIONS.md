@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-16 15:48 UTC. Cash **$952.48** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 61.
+Updated 2026-12-16 16:18 UTC. Cash **$952.48** (started $1000.00), realized PnL **$652.71**, fees $96.55, settled 219, wins 83, open positions 61.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -95,6 +95,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 16:18 | sharp\_lane | Denver wins — YES: Kalshi says 72%, we say 74%; placed order at 72¢ | yes | 0.7200 | 0.7399 | +0.0164 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-DEN |
 | 2026-12-16 14:18 | sharp\_lane | Real Betis wins — YES: Kalshi says 26%, we say 27%; placed order at 26¢ | yes | 0.2600 | 0.2690 | +0.0057 | 38 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-RBB |
 | 2026-12-16 14:18 | sharp\_lane | Levante wins — NO: Kalshi says 69%, we say 70%; placed order at 69¢ | no | 0.6900 | 0.7007 | +0.0069 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20GETLEV-LEV |
 | 2026-12-16 14:18 | sharp\_lane | Sevilla wins — NO: Kalshi says 36%, we say 37%; placed order at 36¢ | no | 0.3600 | 0.3693 | +0.0053 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-SEV |
