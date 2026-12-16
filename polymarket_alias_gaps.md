@@ -66,6 +66,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `OGC Nice` (32 events)
 - `Olympique Lyonnais` (15 events)
 - `Olympique de Marseille` (11 events)
+- `Oregon State` (1 events)
 - `PSV` (63 events)
 - `Paris Saint-Germain FC` (52 events)
 - `RC Celta de Vigo` (33 events)
@@ -219,6 +220,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-14T22:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-16T00:17 |
+| `KXNCAAFGAME-26DEC23STANORST` | no_market | 1 | 2026-12-16T04:18 |
 | `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 2 | 2026-12-16T00:17 |
 | `KXNCAAMBGAME-26DEC14ASUORST` | no_market | 1 | 2026-12-15T02:47 |
 | `KXNCAAMBGAME-26DEC15CLEMSCAR` | no_market | 2 | 2026-12-16T00:17 |
