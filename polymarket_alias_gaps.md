@@ -84,7 +84,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `SSC Napoli` (40 events)
 - `SV 07 Elversberg` (50 events)
 - `SV Werder Bremen` (28 events)
-- `San Diego State` (5 events)
+- `San Diego State` (6 events)
 - `Sevilla FC` (27 events)
 - `South Dakota State` (4 events)
 - `Stade Brestois 29` (34 events)
@@ -221,6 +221,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 2 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC23STANORST` | no_market | 2 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 3 | 2026-12-17T00:17 |
+| `KXNCAAFGAME-26DEC24SDSUUNLV` | no_market | 1 | 2026-12-17T03:47 |
 | `KXNCAAMBGAME-26DEC14ASUORST` | no_market | 1 | 2026-12-15T02:47 |
 | `KXNCAAMBGAME-26DEC15CLEMSCAR` | no_market | 2 | 2026-12-16T00:17 |
 | `KXNCAAMBGAME-26DEC15CPCOLO` | no_market | 2 | 2026-12-16T00:17 |
