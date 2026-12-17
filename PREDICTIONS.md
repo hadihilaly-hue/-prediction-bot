@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-17 13:48 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
+Updated 2026-12-17 14:18 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
 
 Brier (lower is better): strategy 0.2022 vs market price 0.2037.
 
@@ -97,6 +97,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 14:18 | sharp\_lane | Atletico wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5116 | +0.0072 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RCCATM-ATM |
 | 2026-12-17 12:18 | sharp\_lane | Bournemouth wins — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7213 | +0.0077 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-BOU |
 | 2026-12-17 12:18 | sharp\_lane | Brighton wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4897 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-BRI |
 | 2026-12-17 12:18 | sharp\_lane | Everton wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5139 | +0.0095 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26EVESUN-EVE |
