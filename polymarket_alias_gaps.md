@@ -10,7 +10,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `1. FSV Mainz 05` (50 events)
 - `AEK` (40 events)
 - `AFC Bournemouth` (76 events)
-- `AJ Auxerre` (9 events)
+- `AJ Auxerre` (8 events)
 - `AS Monaco FC` (20 events)
 - `Angers SCO` (34 events)
 - `Appalachian State` (5 events)
@@ -93,7 +93,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `TSG 1899 Hoffenheim` (33 events)
 - `Texas State` (5 events)
 - `Tottenham Hotspur FC` (42 events)
-- `Toulouse FC` (8 events)
+- `Toulouse FC` (7 events)
 - `Valencia CF` (46 events)
 - `Villarreal CF` (94 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
@@ -194,7 +194,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC06ESTOL` | no_market | 3 | 2026-12-06T00:18 |
 | `KXLIGUE1GAME-26DEC06OLMNIC` | no_market | 3 | 2026-12-06T00:18 |
 | `KXLIGUE1GAME-26DEC06RENSTB` | no_market | 3 | 2026-12-06T00:18 |
-| `KXLIGUE1GAME-26DEC11AUXTFC` | no_market | 7 | 2026-12-11T18:47 |
+| `KXLIGUE1GAME-26DEC11AUXTFC` | no_market | 6 | 2026-12-11T18:47 |
 | `KXLIGUE1GAME-26DEC12ANGRCS` | no_market | 7 | 2026-12-12T00:17 |
 | `KXLIGUE1GAME-26DEC12HACMAN` | no_market | 7 | 2026-12-12T00:17 |
 | `KXLIGUE1GAME-26DEC12NICRCL` | no_market | 7 | 2026-12-12T00:17 |
