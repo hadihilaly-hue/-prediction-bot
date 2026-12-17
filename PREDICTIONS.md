@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-17 17:48 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
+Updated 2026-12-17 18:18 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
 
 Brier (lower is better): strategy 0.2022 vs market price 0.2037.
 
@@ -97,6 +97,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 18:18 | sharp\_lane | Washington wins — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6854 | +0.0116 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC22ASUWASH-WASH |
+| 2026-12-17 18:18 | sharp\_lane | Cincinnati wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1500 | +0.0078 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-CIN |
+| 2026-12-17 18:18 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-17 14:18 | sharp\_lane | Atletico wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5116 | +0.0072 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RCCATM-ATM |
 | 2026-12-17 12:18 | sharp\_lane | Bournemouth wins — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7213 | +0.0077 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-BOU |
 | 2026-12-17 12:18 | sharp\_lane | Brighton wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4897 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-BRI |
