@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-17 12:18 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
+Updated 2026-12-17 12:48 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
 
 Brier (lower is better): strategy 0.2022 vs market price 0.2037.
 
@@ -97,10 +97,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 12:18 | sharp\_lane | KXEPLGAME-26DEC26TOTBOU-BOU — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7213 | +0.0077 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-BOU |
-| 2026-12-17 12:18 | sharp\_lane | KXEPLGAME-26DEC26FULBRI-BRI — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4897 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-BRI |
+| 2026-12-17 12:18 | sharp\_lane | Bournemouth wins — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7213 | +0.0077 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-BOU |
+| 2026-12-17 12:18 | sharp\_lane | Brighton wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4897 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-BRI |
 | 2026-12-17 12:18 | sharp\_lane | Everton wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5139 | +0.0095 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26EVESUN-EVE |
-| 2026-12-17 12:18 | sharp\_lane | KXEPLGAME-26DEC26AVLLEE-AVL — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5828 | +0.0085 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26AVLLEE-AVL |
+| 2026-12-17 12:18 | sharp\_lane | Aston Villa wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5828 | +0.0085 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26AVLLEE-AVL |
 | 2026-12-17 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7537 | +0.0103 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC21CFCAVL-TIE |
 | 2026-12-17 12:18 | sharp\_lane | Everton wins — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7392 | +0.0057 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20NFOEVE-EVE |
 | 2026-12-17 12:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 22%, we say 23%; placed order at 22¢ | yes | 0.2200 | 0.2318 | +0.0088 | 45 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LFCTOT-TOT |
