@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-17 01:48 UTC. Cash **$942.54** (started $1000.00), realized PnL **$652.71**, fees $96.63, settled 219, wins 83, open positions 62.
+Updated 2026-12-17 02:18 UTC. Cash **$942.54** (started $1000.00), realized PnL **$652.71**, fees $96.63, settled 219, wins 83, open positions 62.
 
 Brier (lower is better): strategy 0.2023 vs market price 0.2038.
 
@@ -96,6 +96,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7488 | +0.0054 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
 | 2026-12-17 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7832 | +0.0101 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27COVCFC-TIE |
 | 2026-12-17 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7694 | +0.0062 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-TIE |
 | 2026-12-17 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7894 | +0.0064 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26HULLFC-TIE |
