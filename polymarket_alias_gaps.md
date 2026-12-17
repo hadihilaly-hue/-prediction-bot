@@ -85,7 +85,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `SV 07 Elversberg` (50 events)
 - `SV Werder Bremen` (28 events)
 - `San Diego State` (6 events)
-- `Sevilla FC` (27 events)
+- `Sevilla FC` (26 events)
 - `South Dakota State` (4 events)
 - `Stade Brestois 29` (34 events)
 - `Stade Rennais FC 1901` (20 events)
@@ -166,7 +166,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC06ATMRBB` | no_market | 3 | 2026-12-06T05:17 |
 | `KXLALIGAGAME-26DEC06GETVCF` | no_market | 3 | 2026-12-06T05:17 |
 | `KXLALIGAGAME-26DEC07SEVMCF` | no_market | 4 | 2026-12-07T00:07 |
-| `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 9 | 2026-12-11T00:17 |
+| `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 8 | 2026-12-11T00:17 |
 | `KXLALIGAGAME-26DEC12LEVALA` | no_market | 9 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC12MCFBAR` | no_market | 9 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC12RBBSAN` | no_market | 9 | 2026-12-12T00:17 |
