@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-17 21:18 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
+Updated 2026-12-17 21:20 UTC. Cash **$938.31** (started $1000.00), realized PnL **$658.19**, fees $96.63, settled 220, wins 84, open positions 63.
 
 Brier (lower is better): strategy 0.2022 vs market price 0.2037.
 
@@ -97,6 +97,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 21:20 | sharp\_lane | KXNFLGAME-26DEC20NOTB-NO — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7299 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NOTB-NO |
+| 2026-12-17 21:20 | sharp\_lane | KXNFLGAME-26DEC20DENLV-LV — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2610 | +0.0077 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-LV |
+| 2026-12-17 21:20 | sharp\_lane | Baltimore wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4298 | +0.0055 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20BALPIT-BAL |
 | 2026-12-17 18:18 | sharp\_lane | Washington wins — YES: Kalshi says 67%, we say 69%; placed order at 67¢ | yes | 0.6700 | 0.6854 | +0.0116 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC22ASUWASH-WASH |
 | 2026-12-17 18:18 | sharp\_lane | Cincinnati wins — YES: Kalshi says 14%, we say 15%; placed order at 14¢ | yes | 0.1400 | 0.1500 | +0.0078 | 71 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNCAAFGAME-26DEC18CINALA-CIN |
 | 2026-12-17 18:18 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
