@@ -3,9 +3,9 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  932.79 │
-│ open positions       │      63 │
-│ open cost            │  719.92 │
+│ cash                 │  923.31 │
+│ open positions       │      64 │
+│ open cost            │  729.40 │
 │ settled fills        │     219 │
 │ wins                 │      83 │
 │ realized pnl         │  652.71 │
@@ -36,7 +36,7 @@
 │ KXNFLGAME     │    9 │      46 │   14 │      -430.42 │ 0.1795 │       0.1645 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
-│ KXUECLGAME    │    9 │      10 │    5 │        -6.68 │ 0.1266 │       0.1245 │
+│ KXUECLGAME    │   10 │      10 │    5 │        -6.68 │ 0.1266 │       0.1245 │
 │ KXUELGAME     │    0 │      21 │   10 │       155.07 │ 0.2259 │       0.2288 │
 │ KXUFCFIGHT    │    0 │       2 │    2 │       164.02 │ 0.6503 │       0.6889 │
 └───────────────┴──────┴─────────┴──────┴──────────────┴────────┴──────────────┘
@@ -248,6 +248,9 @@
 │ Hajduk wins  │ Midtjylland  │ yes  │ 158   │ 29.86 │ 0.224    │ KXUECLGAME-… │
 │              │ vs Hajduk    │      │       │       │          │              │
 │              │ (Dec 17)     │      │       │       │          │              │
+│ Brann does   │ Gent vs      │ no   │ 12    │ 9.48  │ 0.796    │ KXUECLGAME-… │
+│ NOT win      │ Brann (Dec   │      │       │       │          │              │
+│              │ 17)          │      │       │       │          │              │
 │ Freiburg     │ Kauno vs     │ no   │ 24    │ 5.07  │ 0.236    │ KXUECLGAME-… │
 │ does NOT win │ Freiburg     │      │       │       │          │              │
 │              │ (Dec 17)     │      │       │       │          │              │
