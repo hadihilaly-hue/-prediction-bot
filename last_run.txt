@@ -1,44 +1,13 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=980.31
- scanned=917 signals=2 filled=2 orders_placed=4 settled=0 cash=930.48
-underdog lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[lane_resting=1]
-sharp lane: orders_placed=3 bought_at_ask=0 pulled=1 
-skipped=[sharp_lane_edge=28, sharp_lane_game=16, sharp_lane_held=18, 
-sharp_lane_v3_held=2]
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=930.48
+ scanned=917 signals=0 filled=0 orders_placed=1 settled=0 cash=930.48
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=1 bought_at_ask=0 pulled=0 skipped=[sharp_lane_edge=4,
+sharp_lane_game=7, sharp_lane_held=4, sharp_lane_resting=6]
 ┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
 ┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ sportsboo… │ KXNCAAFGA… │ yes  │ 0.7400 │ 0.7587 │ 0.0052 │ 33   │ Air Force │
-│            │            │      │        │        │        │      │ Falcons   │
-│            │            │      │        │        │        │      │ pinnacle  │
-│            │            │      │        │        │        │      │ referenc… │
-│            │            │      │        │        │        │      │ 3 books,  │
-│            │            │      │        │        │        │      │ fair      │
-│            │            │      │        │        │        │      │ 0.759     │
-│ sportsboo… │ KXNCAAFGA… │ yes  │ 0.7200 │ 0.7375 │ 0.0034 │ 34   │ Washingt… │
-│            │            │      │        │        │        │      │ Huskies   │
-│            │            │      │        │        │        │      │ pinnacle  │
-│            │            │      │        │        │        │      │ referenc… │
-│            │            │      │        │        │        │      │ 3 books,  │
-│            │            │      │        │        │        │      │ fair      │
-│            │            │      │        │        │        │      │ 0.738     │
-│ underdog_… │ KXNCAAFGA… │ yes  │ 0.2500 │ 0.2700 │ 0.0100 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (4.0x     │
-│            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ Louisiana │
-│            │            │      │        │        │        │      │ Tech      │
-│            │            │      │        │        │        │      │ Bulldogs  │
-│            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.        │
-│ sharp_lane │ KXNCAAFGA… │ no   │ 0.4400 │ 0.4532 │ 0.0088 │ 22   │ sharp     │
+│ sharp_lane │ KXNFLGAME… │ yes  │ 0.3400 │ 0.3506 │ 0.0067 │ 29   │ sharp     │
 │            │            │      │        │        │        │      │ lane main │
 │            │            │      │        │        │        │      │ maker     │
 │            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.4100 │ 0.4213 │ 0.0071 │ 24   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
-│ sharp_lane │ KXNCAAFGA… │ yes  │ 0.6900 │ 0.7102 │ 0.0164 │ 14   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (bid_plu… │
 └────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘

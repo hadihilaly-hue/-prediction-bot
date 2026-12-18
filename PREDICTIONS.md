@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-18 00:49 UTC. Cash **$930.48** (started $1000.00), realized PnL **$571.03**, fees $97.56, settled 231, wins 87, open positions 54.
+Updated 2026-12-18 00:58 UTC. Cash **$930.48** (started $1000.00), realized PnL **$571.03**, fees $97.56, settled 231, wins 87, open positions 54.
 
 Brier (lower is better): strategy 0.1975 vs market price 0.1986.
 
@@ -88,6 +88,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 00:58 | sharp\_lane | KXNFLGAME-26DEC20DALLAR-DAL — YES: Kalshi says 34%, we say 35%; placed order at 34¢ | yes | 0.3400 | 0.3506 | +0.0067 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-DAL |
 | 2026-12-18 00:49 | sharp\_lane | LSU wins — YES: Kalshi says 69%, we say 71%; placed order at 69¢ | yes | 0.6900 | 0.7102 | +0.0164 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
 | 2026-12-18 00:49 | sharp\_lane | Penn St. wins — YES: Kalshi says 41%, we say 42%; placed order at 41¢ | yes | 0.4100 | 0.4213 | +0.0071 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC30PSUUK-PSU |
 | 2026-12-18 00:49 | sharp\_lane | UNLV wins — NO: Kalshi says 44%, we say 45%; placed order at 44¢ | no | 0.4400 | 0.4532 | +0.0088 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC24SDSUUNLV-UNLV |
