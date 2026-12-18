@@ -100,6 +100,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `delaware-blue-hens:0.5-0.6` (1 events)
 - `delaware-blue-hens:0.52-0.6` (1 events)
 - `delaware-blue-hens:0.53-0.6` (2 events)
+- `delaware-blue-hens:0.55-0.61` (1 events)
 
 ## Unmatched events
 
@@ -204,6 +205,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-14T22:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 2 | 2026-12-17T00:17 |
+| `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-18T13:47 |
 | `KXNCAAFGAME-26DEC23STANORST` | no_market | 3 | 2026-12-18T00:18 |
 | `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 4 | 2026-12-18T00:18 |
 | `KXNCAAFGAME-26DEC24SDSUUNLV` | no_market | 2 | 2026-12-18T00:18 |
