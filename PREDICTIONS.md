@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-18 06:18 UTC. Cash **$959.48** (started $1000.00), realized PnL **$575.12**, fees $97.56, settled 232, wins 88, open positions 53.
+Updated 2026-12-18 06:48 UTC. Cash **$949.94** (started $1000.00), realized PnL **$575.12**, fees $97.61, settled 232, wins 88, open positions 54.
 
 Brier (lower is better): strategy 0.1971 vs market price 0.1982.
 
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.1971 vs market price 0.1982.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 1, settled 4, wins 2, realized PnL $71.83, Brier 0.4741 vs market 0.4924
-- `KXEPLGAME`: open 5, settled 11, wins 3, realized PnL $-59.19, Brier 0.2223 vs market 0.2159
+- `KXEPLGAME`: open 6, settled 11, wins 3, realized PnL $-59.19, Brier 0.2223 vs market 0.2159
 - `KXLALIGAGAME`: open 5, settled 17, wins 6, realized PnL $-23.86, Brier 0.1204 vs market 0.1180
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (53)
+## Open positions (54)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Per league (Kalshi series):
 | Manchester City does NOT win | Manchester City vs Hull City \(Dec 19\) | 100 | $18.26 | 20% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
 | Manchester City wins | Manchester City vs Hull City \(Dec 19\) | 12 | $9.88 | 83% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
 | Arsenal wins | Arsenal vs Manchester United \(Dec 20\) | 15 | $9.81 | 66% | `KXEPLGAME-26DEC20ARSMUN-ARS` |
+| Everton does NOT win | Nottingham Forest vs Everton \(Dec 20\) | 13 | $9.54 | 74% | `KXEPLGAME-26DEC20NFOEVE-EVE` |
 | NOT: Tie is the result | Sunderland vs Crystal Palace \(Dec 20\) | 14 | $10.00 | 72% | `KXEPLGAME-26DEC20SUNCRY-TIE` |
 | Barcelona does NOT win | Barcelona vs Real Sociedad \(Dec 19\) | 100 | $13.80 | 15% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
 | Barcelona wins | Barcelona vs Real Sociedad \(Dec 19\) | 11 | $9.38 | 87% | `KXLALIGAGAME-26DEC19BARRSO-BAR` |
@@ -110,7 +111,7 @@ Per league (Kalshi series):
 | 2026-12-17 12:18 | sharp\_lane | Everton wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5139 | +0.0095 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26EVESUN-EVE |
 | 2026-12-17 12:18 | sharp\_lane | Aston Villa wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5828 | +0.0085 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26AVLLEE-AVL |
 | 2026-12-17 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7537 | +0.0103 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC21CFCAVL-TIE |
-| 2026-12-17 12:18 | sharp\_lane | Everton wins — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7392 | +0.0057 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20NFOEVE-EVE |
+| 2026-12-17 12:18 | sharp\_lane | Everton wins — NO: Kalshi says 73%, we say 74%; bought at 73¢ | no | 0.7300 | 0.7392 | +0.0057 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20NFOEVE-EVE |
 | 2026-12-17 12:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 22%, we say 23%; placed order at 22¢ | yes | 0.2200 | 0.2318 | +0.0088 | 45 | yes | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC19LFCTOT-TOT |
 | 2026-12-17 08:18 | sharp\_lane | Tennessee wins — NO: Kalshi says 50%, we say 51%; placed order at 50¢ | no | 0.5000 | 0.5146 | +0.0102 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
 | 2026-12-17 08:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5948 | +0.0105 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20CLENYG-CLE |
