@@ -29,7 +29,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Como 1907` (45 events)
 - `Coventry City FC` (84 events)
 - `Crystal Palace FC` (49 events)
-- `Deportivo Alavés` (44 events)
+- `Deportivo Alavés` (43 events)
 - `ES Troyes AC` (32 events)
 - `Everton FC` (71 events)
 - `FC Augsburg` (53 events)
@@ -53,7 +53,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `LASK Linz` (45 events)
 - `Le Havre AC` (31 events)
 - `Leeds United FC` (72 events)
-- `Levante UD` (47 events)
+- `Levante UD` (46 events)
 - `Lille OSC` (60 events)
 - `Liverpool FC` (108 events)
 - `Manchester City FC` (102 events)
@@ -74,7 +74,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Strasbourg Alsace` (31 events)
 - `RCD Espanyol de Barcelona` (33 events)
 - `Racing Club de Lens` (76 events)
-- `Rayo Vallecano de Madrid` (44 events)
+- `Rayo Vallecano de Madrid` (43 events)
 - `Real Betis Balompié` (73 events)
 - `Real Madrid CF` (85 events)
 - `Real Racing Club` (36 events)
@@ -95,7 +95,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Tottenham Hotspur FC` (44 events)
 - `Toulouse FC` (5 events)
 - `Valencia CF` (46 events)
-- `Villarreal CF` (86 events)
+- `Villarreal CF` (85 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
 - `delaware-blue-hens:0.5-0.6` (1 events)
 - `delaware-blue-hens:0.52-0.6` (1 events)
@@ -156,7 +156,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC06GETVCF` | no_market | 2 | 2026-12-06T05:17 |
 | `KXLALIGAGAME-26DEC07SEVMCF` | no_market | 3 | 2026-12-07T00:07 |
 | `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 7 | 2026-12-11T00:17 |
-| `KXLALIGAGAME-26DEC12LEVALA` | no_market | 9 | 2026-12-12T00:17 |
+| `KXLALIGAGAME-26DEC12LEVALA` | no_market | 8 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC12MCFBAR` | no_market | 9 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC12RBBSAN` | no_market | 9 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC12VILRVC` | no_market | 9 | 2026-12-12T00:17 |
