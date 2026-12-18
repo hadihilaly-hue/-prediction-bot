@@ -1,1 +1,26 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=949.94
+ scanned=899 signals=0 filled=0 orders_placed=2 settled=0 cash=949.94
+underdog lane: orders_placed=2 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 
+skipped=[sharp_lane_edge=24, sharp_lane_game=13, sharp_lane_held=18, 
+sharp_lane_resting=2]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ underdog_… │ KXNCAAFGA… │ yes  │ 0.2500 │ 0.2726 │ 0.0126 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.0x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Louisiana │
+│            │            │      │        │        │        │      │ Tech      │
+│            │            │      │        │        │        │      │ Bulldogs  │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.        │
+│ underdog_… │ KXNCAAFGA… │ yes  │ 0.2100 │ 0.2302 │ 0.0102 │ 100  │ underdog  │
+│            │            │      │        │        │        │      │ (4.8x     │
+│            │            │      │        │        │        │      │ payout);  │
+│            │            │      │        │        │        │      │ Ohio      │
+│            │            │      │        │        │        │      │ Bobcats   │
+│            │            │      │        │        │        │      │ consensus │
+│            │            │      │        │        │        │      │ 0.230     │
+│            │            │      │        │        │        │      │ from 3    │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
