@@ -4,14 +4,14 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │  979.94 │
-│ open positions       │      52 │
-│ open cost            │  605.57 │
-│ settled fills        │     234 │
+│ open positions       │      51 │
+│ open cost            │  588.62 │
+│ settled fills        │     235 │
 │ wins                 │      90 │
-│ realized pnl         │  585.51 │
+│ realized pnl         │  568.56 │
 │ fees paid            │   97.61 │
-│ brier (strategy)     │  0.1969 │
-│ brier (market price) │  0.1980 │
+│ brier (strategy)     │  0.1957 │
+│ brier (market price) │  0.1967 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -20,7 +20,7 @@
 │ sharp_lane   │      94 │   48 │      -118.57 │ 10.44 │ 0.1529 │       0.1517 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  4.64 │ 0.2060 │       0.1959 │
-│ underdog_va… │      70 │   18 │       540.07 │ 40.44 │ 0.2139 │       0.2166 │
+│ underdog_va… │      71 │   18 │       523.12 │ 40.44 │ 0.2111 │       0.2136 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   33 │      75 │   33 │       596.46 │ 0.1910 │       0.1979 │
+│ KXNCAAFGAME   │   32 │      76 │   33 │       579.51 │ 0.1878 │       0.1944 │
 │ KXNFLGAME     │    8 │      47 │   15 │      -426.33 │ 0.1777 │       0.1629 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -86,9 +86,6 @@
 │ does NOT win │ La Coruna vs │      │       │       │          │              │
 │              │ Real Madrid  │      │       │       │          │              │
 │              │ (Dec 20)     │      │       │       │          │              │
-│ Alabama does │ Cincinnati   │ no   │ 100   │ 16.95 │ 0.183    │ KXNCAAFGAME… │
-│ NOT win      │ vs Alabama   │      │       │       │          │              │
-│              │ (Dec 18)     │      │       │       │          │              │
 │ Indiana does │ Indiana vs   │ no   │ 19    │ 9.78  │ 0.535    │ KXNCAAFGAME… │
 │ NOT win      │ BYU (Dec 18) │      │       │       │          │              │
 │ Boise St.    │ Boise St. vs │ no   │ 11    │ 9.97  │ 0.912    │ KXNCAAFGAME… │
