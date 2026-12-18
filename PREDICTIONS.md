@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-18 18:48 UTC. Cash **$949.94** (started $1000.00), realized PnL **$575.12**, fees $97.61, settled 232, wins 88, open positions 54.
+Updated 2026-12-18 19:17 UTC. Cash **$949.94** (started $1000.00), realized PnL **$575.12**, fees $97.61, settled 232, wins 88, open positions 54.
 
 Brier (lower is better): strategy 0.1971 vs market price 0.1982.
 
@@ -88,6 +88,15 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 19:17 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
+| 2026-12-18 19:17 | sharp\_lane | Arizona wins — NO: Kalshi says 33%, we say 35%; placed order at 33¢ | no | 0.3300 | 0.3486 | +0.0147 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28DUKEARIZ-ARIZ |
+| 2026-12-18 19:16 | sharp\_lane | Hoffenheim wins — NO: Kalshi says 45%, we say 46%; placed order at 45¢ | no | 0.4500 | 0.4612 | +0.0068 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20UNITSG-TSG |
+| 2026-12-18 19:16 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7542 | +0.0108 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC20SCHBMG-TIE |
+| 2026-12-18 19:16 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7786 | +0.0055 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19SVEHSV-TIE |
+| 2026-12-18 19:16 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7826 | +0.0095 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19RBLBVB-TIE |
+| 2026-12-18 19:16 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7509 | +0.0076 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19M05KOE-TIE |
+| 2026-12-18 19:16 | sharp\_lane | Frankfurt wins — NO: Kalshi says 84%, we say 85%; placed order at 84¢ | no | 0.8400 | 0.8474 | +0.0051 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19LEVSGE-SGE |
+| 2026-12-18 19:16 | sharp\_lane | Tie is the result — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7999 | +0.0070 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXBUNDESLIGAGAME-26DEC19FCAPAD-TIE |
 | 2026-12-18 15:48 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-18 15:48 | underdog\_value | Louisiana Tech wins — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2726 | +0.0126 | 100 | yes | open | underdog \(4.0x payout\); Louisiana Tech Bulldogs consensus 0.273 from 3 books \(Louisiana Tech Bulldogs vs Memphis Tigers\) | KXNCAAFGAME-27JAN02MEMLT-LT |
 | 2026-12-18 10:18 | sharp\_lane | Nottingham Forest wins — NO: Kalshi says 70%, we say 71%; placed order at 70¢ | no | 0.7000 | 0.7122 | +0.0085 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27MUNNFO-NFO |
