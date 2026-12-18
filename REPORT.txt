@@ -3,12 +3,12 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  949.94 │
-│ open positions       │      54 │
-│ open cost            │  625.18 │
-│ settled fills        │     232 │
-│ wins                 │      88 │
-│ realized pnl         │  575.12 │
+│ cash                 │  966.94 │
+│ open positions       │      53 │
+│ open cost            │  615.24 │
+│ settled fills        │     233 │
+│ wins                 │      89 │
+│ realized pnl         │  582.18 │
 │ fees paid            │   97.61 │
 │ brier (strategy)     │  0.1971 │
 │ brier (market price) │  0.1982 │
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      92 │   46 │      -128.96 │ 10.44 │ 0.1534 │       0.1519 │
+│ sharp_lane   │      93 │   47 │      -121.90 │ 10.44 │ 0.1535 │       0.1521 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  4.64 │ 0.2060 │       0.1959 │
 │ underdog_va… │      70 │   18 │       540.07 │ 40.44 │ 0.2139 │       0.2166 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   34 │      74 │   32 │       589.40 │ 0.1911 │       0.1980 │
+│ KXNCAAFGAME   │   33 │      75 │   33 │       596.46 │ 0.1910 │       0.1979 │
 │ KXNFLGAME     │    8 │      47 │   15 │      -426.33 │ 0.1777 │       0.1629 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -92,10 +92,6 @@
 │              │ (Dec 20)     │      │       │       │          │              │
 │ Alabama does │ Cincinnati   │ no   │ 100   │ 16.95 │ 0.183    │ KXNCAAFGAME… │
 │ NOT win      │ vs Alabama   │      │       │       │          │              │
-│              │ (Dec 18)     │      │       │       │          │              │
-│ Florida      │ UConn vs     │ no   │ 17    │ 9.94  │ 0.589    │ KXNCAAFGAME… │
-│ Atlantic     │ Florida      │      │       │       │          │              │
-│ does NOT win │ Atlantic     │      │       │       │          │              │
 │              │ (Dec 18)     │      │       │       │          │              │
 │ Indiana does │ Indiana vs   │ no   │ 19    │ 9.78  │ 0.535    │ KXNCAAFGAME… │
 │ NOT win      │ BYU (Dec 18) │      │       │       │          │              │
