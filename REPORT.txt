@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  980.31 │
-│ open positions       │      53 │
-│ open cost            │  590.72 │
+│ cash                 │  930.48 │
+│ open positions       │      54 │
+│ open cost            │  640.55 │
 │ settled fills        │     231 │
 │ wins                 │      87 │
 │ realized pnl         │  571.03 │
-│ fees paid            │   96.63 │
+│ fees paid            │   97.56 │
 │ brier (strategy)     │  0.1975 │
 │ brier (market price) │  0.1986 │
 └──────────────────────┴─────────┘
@@ -19,7 +19,7 @@
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ sharp_lane   │      92 │   46 │      -128.96 │ 10.39 │ 0.1534 │       0.1519 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │       7 │    5 │       -16.98 │  3.71 │ 0.2299 │       0.2180 │
+│ sportsbook_… │       7 │    5 │       -16.98 │  4.64 │ 0.2299 │       0.2180 │
 │ underdog_va… │      70 │   18 │       540.07 │ 40.44 │ 0.2139 │       0.2166 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   33 │      74 │   32 │       589.40 │ 0.1911 │       0.1980 │
+│ KXNCAAFGAME   │   34 │      74 │   32 │       589.40 │ 0.1911 │       0.1980 │
 │ KXNFLGAME     │    9 │      46 │   14 │      -430.42 │ 0.1795 │       0.1645 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -114,6 +114,10 @@
 │ wins         │ Michigan vs  │      │       │       │          │              │
 │              │ Texas St.    │      │       │       │          │              │
 │              │ (Dec 21)     │      │       │       │          │              │
+│ Washington   │ Arizona St.  │ yes  │ 34    │ 24.96 │ 0.738    │ KXNCAAFGAME… │
+│ wins         │ vs           │      │       │       │          │              │
+│              │ Washington   │      │       │       │          │              │
+│              │ (Dec 22)     │      │       │       │          │              │
 │ Delaware     │ Delaware vs  │ no   │ 18    │ 9.62  │ 0.542    │ KXNCAAFGAME… │
 │ does NOT win │ Miami (OH)   │      │       │       │          │              │
 │              │ (Dec 22)     │      │       │       │          │              │
@@ -130,7 +134,7 @@
 │ Louisiana    │ Louisiana vs │ yes  │ 18    │ 9.80  │ 0.556    │ KXNCAAFGAME… │
 │ wins         │ Jacksonville │      │       │       │          │              │
 │              │ St. (Dec 23) │      │       │       │          │              │
-│ Air Force    │ UTSA vs Air  │ yes  │ 13    │ 9.41  │ 0.738    │ KXNCAAFGAME… │
+│ Air Force    │ UTSA vs Air  │ yes  │ 46    │ 34.28 │ 0.753    │ KXNCAAFGAME… │
 │ wins         │ Force (Dec   │      │       │       │          │              │
 │              │ 23)          │      │       │       │          │              │
 │ Wyoming wins │ Wyoming vs   │ yes  │ 18    │ 9.80  │ 0.556    │ KXNCAAFGAME… │
