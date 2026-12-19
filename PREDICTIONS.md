@@ -1,10 +1,10 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 14:18 UTC. Cash **$942.99** (started $1000.00), realized PnL **$577.78**, fees $99.22, settled 236, wins 91, open positions 54.
+Updated 2026-12-19 14:48 UTC. Cash **$942.99** (started $1000.00), realized PnL **$567.69**, fees $99.22, settled 237, wins 91, open positions 53.
 
-Brier (lower is better): strategy 0.1957 vs market price 0.1968.
+Brier (lower is better): strategy 0.1958 vs market price 0.1969.
 
-- `sharp_lane`: settled 95, wins 49, realized PnL $-109.35, Brier 0.1535 vs market 0.1524
+- `sharp_lane`: settled 96, wins 49, realized PnL $-119.44, Brier 0.1544 vs market 0.1532
 - `sportsbook_arb`: settled 62, wins 18, realized PnL $176.90, Brier 0.1945 vs market 0.1951
 - `sportsbook_v3`: settled 8, wins 6, realized PnL $-12.89, Brier 0.2060 vs market 0.1959
 - `underdog_value`: settled 71, wins 18, realized PnL $523.12, Brier 0.2111 vs market 0.2136
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.1957 vs market price 0.1968.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
-- `KXEPLGAME`: open 6, settled 11, wins 3, realized PnL $-59.19, Brier 0.2223 vs market 0.2159
+- `KXEPLGAME`: open 5, settled 12, wins 3, realized PnL $-69.28, Brier 0.2255 vs market 0.2187
 - `KXLALIGAGAME`: open 6, settled 17, wins 6, realized PnL $-23.86, Brier 0.1204 vs market 0.1180
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -25,11 +25,10 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (54)
+## Open positions (53)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
-| Brentford wins | Brentford vs Newcastle \(Dec 19\) | 20 | $10.09 | 51% | `KXEPLGAME-26DEC19BRENEW-BRE` |
 | Manchester City does NOT win | Manchester City vs Hull City \(Dec 19\) | 100 | $18.26 | 20% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
 | Manchester City wins | Manchester City vs Hull City \(Dec 19\) | 12 | $9.88 | 83% | `KXEPLGAME-26DEC19MCIHUL-MCI` |
 | Arsenal wins | Arsenal vs Manchester United \(Dec 20\) | 15 | $9.81 | 66% | `KXEPLGAME-26DEC20ARSMUN-ARS` |
@@ -414,7 +413,7 @@ Per league (Kalshi series):
 | 2026-12-13 08:18 | sharp\_lane | LSU wins — YES: Kalshi says 67%, we say 68%; bought at 67¢ | yes | 0.6700 | 0.6817 | +0.0078 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
 | 2026-12-13 08:18 | sharp\_lane | Wyoming wins — YES: Kalshi says 54%, we say 56%; bought at 54¢ | yes | 0.5400 | 0.5558 | +0.0114 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24WYOTULN-WYO |
 | 2026-12-13 06:18 | sharp\_lane | Philadelphia wins — NO: Kalshi says 40%, we say 41%; placed order at 40¢ | no | 0.4000 | 0.4112 | +0.0070 | 25 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC13INDPHI-PHI |
-| 2026-12-13 04:18 | sharp\_lane | Brentford wins — YES: Kalshi says 50%, we say 51%; bought at 50¢ | yes | 0.5000 | 0.5104 | +0.0061 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BRENEW-BRE |
+| 2026-12-13 04:18 | sharp\_lane | Brentford wins — YES: Kalshi says 50%, we say 51%; bought at 50¢ | yes | 0.5000 | 0.5104 | +0.0061 | 20 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BRENEW-BRE |
 | 2026-12-13 04:18 | underdog\_value | Tie is the result — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2534 | +0.0134 | 100 | yes | open | underdog \(4.3x payout\); Draw consensus 0.253 from 1 books \(Fulham vs Brighton and Hove Albion\) | KXEPLGAME-26DEC26FULBRI-TIE |
 | 2026-12-13 04:18 | underdog\_value | Sunderland wins — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2740 | +0.0140 | 100 | yes | open | underdog \(4.0x payout\); Sunderland consensus 0.274 from 1 books \(Everton vs Sunderland\) | KXEPLGAME-26DEC26EVESUN-SUN |
 | 2026-12-13 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 23%, we say 26%; placed order at 23¢ | yes | 0.2300 | 0.2554 | +0.0223 | 43 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLALIGAGAME-26DEC21ATHRBB-TIE |
@@ -603,7 +602,7 @@ Per league (Kalshi series):
 | 2026-12-09 08:18 | sharp\_lane | Manchester City wins — YES: Kalshi says 82%, we say 83%; bought at 82¢ | yes | 0.8200 | 0.8300 | +0.0074 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19MCIHUL-MCI |
 | 2026-12-09 08:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 53%, we say 54%; placed order at 53¢ | yes | 0.5300 | 0.5420 | +0.0076 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19LFCTOT-LFC |
 | 2026-12-09 08:18 | sharp\_lane | Leeds United wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5101 | +0.0057 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19LEEFUL-LEE |
-| 2026-12-09 08:18 | sharp\_lane | Brentford wins — YES: Kalshi says 53%, we say 55%; bought at 53¢ | yes | 0.5300 | 0.5490 | +0.0147 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19BRENEW-BRE |
+| 2026-12-09 08:18 | sharp\_lane | Brentford wins — YES: Kalshi says 53%, we say 55%; bought at 53¢ | yes | 0.5300 | 0.5490 | +0.0147 | 18 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19BRENEW-BRE |
 | 2026-12-09 08:18 | sharp\_lane | Coventry wins — NO: Kalshi says 86%, we say 87%; placed order at 86¢ | no | 0.8600 | 0.8704 | +0.0083 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19BOUCOV-COV |
 | 2026-12-09 08:18 | sharp\_lane | Tie is the result — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3091 | +0.0055 | 33 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13SUNNFO-TIE |
 | 2026-12-09 08:18 | sharp\_lane | Manchester United wins — YES: Kalshi says 45%, we say 46%; placed order at 45¢ | yes | 0.4500 | 0.4647 | +0.0104 | 22 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13CRYMUN-MUN |
@@ -839,7 +838,7 @@ Per league (Kalshi series):
 | 2026-12-07 03:48 | sharp\_lane | Tie is the result — NO: Kalshi says 88%, we say 89%; placed order at 88¢ | no | 0.8800 | 0.8869 | +0.0051 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC19MCIHUL-TIE |
 | 2026-12-07 03:48 | sharp\_lane | Tottenham wins — YES: Kalshi says 22%, we say 23%; placed order at 22¢ | yes | 0.2200 | 0.2342 | +0.0112 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19LFCTOT-TOT |
 | 2026-12-07 03:48 | sharp\_lane | Leeds United wins — YES: Kalshi says 50%, we say 51%; placed order at 50¢ | yes | 0.5000 | 0.5124 | +0.0080 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19LEEFUL-LEE |
-| 2026-12-07 03:48 | sharp\_lane | Brentford wins — YES: Kalshi says 53%, we say 54%; bought at 53¢ | yes | 0.5300 | 0.5422 | +0.0078 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19BRENEW-BRE |
+| 2026-12-07 03:48 | sharp\_lane | Brentford wins — YES: Kalshi says 53%, we say 54%; bought at 53¢ | yes | 0.5300 | 0.5422 | +0.0078 | 18 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19BRENEW-BRE |
 | 2026-12-07 03:48 | sharp\_lane | Coventry wins — YES: Kalshi says 13%, we say 14%; placed order at 13¢ | yes | 0.1300 | 0.1439 | +0.0119 | 76 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC19BOUCOV-COV |
 | 2026-12-07 03:48 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4005 | +0.0063 | 25 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC13SUNNFO-NFO |
 | 2026-12-07 03:48 | sharp\_lane | Tie is the result — YES: Kalshi says 24%, we say 25%; placed order at 24¢ | yes | 0.2400 | 0.2515 | +0.0083 | 41 | yes | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC13CRYMUN-TIE |
