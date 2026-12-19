@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  959.39 │
+│ cash                 │  934.76 │
 │ open positions       │      51 │
-│ open cost            │  596.16 │
+│ open cost            │  620.79 │
 │ settled fills        │     240 │
 │ wins                 │      93 │
 │ realized pnl         │  555.55 │
-│ fees paid            │   99.25 │
+│ fees paid            │   99.58 │
 │ brier (strategy)     │  0.1944 │
 │ brier (market price) │  0.1954 │
 └──────────────────────┴─────────┘
@@ -19,7 +19,7 @@
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ sharp_lane   │      98 │   51 │      -113.32 │ 10.58 │ 0.1533 │       0.1522 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │       8 │    6 │       -12.89 │  5.45 │ 0.2060 │       0.1959 │
+│ sportsbook_… │       8 │    6 │       -12.89 │  5.78 │ 0.2060 │       0.1959 │
 │ underdog_va… │      72 │   18 │       504.86 │ 41.13 │ 0.2085 │       0.2109 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -90,7 +90,7 @@
 │ does NOT win │ Middle       │      │       │       │          │              │
 │              │ Tennessee    │      │       │       │          │              │
 │              │ (Dec 21)     │      │       │       │          │              │
-│ Texas St.    │ Western      │ yes  │ 12    │ 9.28  │ 0.785    │ KXNCAAFGAME… │
+│ Texas St.    │ Western      │ yes  │ 42    │ 33.91 │ 0.816    │ KXNCAAFGAME… │
 │ wins         │ Michigan vs  │      │       │       │          │              │
 │              │ Texas St.    │      │       │       │          │              │
 │              │ (Dec 21)     │      │       │       │          │              │
