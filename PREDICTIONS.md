@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 00:19 UTC. Cash **$968.25** (started $1000.00), realized PnL **$568.56**, fees $98.30, settled 235, wins 90, open positions 52.
+Updated 2026-12-19 00:49 UTC. Cash **$968.25** (started $1000.00), realized PnL **$568.56**, fees $98.30, settled 235, wins 90, open positions 52.
 
 Brier (lower is better): strategy 0.1957 vs market price 0.1967.
 
@@ -86,6 +86,15 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 00:48 | sharp\_lane | KXLALIGAGAME-27JAN02RVCATM-RVC — NO: Kalshi says 78%, we say 79%; placed order at 78¢ | no | 0.7800 | 0.7882 | +0.0052 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-27JAN02RVCATM-RVC |
+| 2026-12-19 00:48 | sharp\_lane | KXLALIGAGAME-27JAN02RSOOSA-RSO — YES: Kalshi says 48%, we say 54%; placed order at 48¢ | yes | 0.4800 | 0.5431 | +0.0587 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-27JAN02RSOOSA-RSO |
+| 2026-12-19 00:48 | sharp\_lane | KXLALIGAGAME-27JAN02ESPBAR-BAR — YES: Kalshi says 75%, we say 76%; placed order at 75¢ | yes | 0.7500 | 0.7605 | +0.0073 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN02ESPBAR-BAR |
+| 2026-12-19 00:48 | sharp\_lane | Bilbao wins — NO: Kalshi says 49%, we say 50%; placed order at 49¢ | no | 0.4900 | 0.5001 | +0.0058 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-ATH |
+| 2026-12-19 00:48 | sharp\_lane | Malaga wins — YES: Kalshi says 16%, we say 17%; would buy at 16¢ | yes | 0.1600 | 0.1696 | +0.0072 | 62 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC20RVCMCF-MCF |
+| 2026-12-19 00:48 | sharp\_lane | Celta Vigo wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7541 | +0.0108 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RCCATM-RCC |
+| 2026-12-19 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8120 | +0.0092 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-TIE |
+| 2026-12-19 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7417 | +0.0083 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
+| 2026-12-19 00:49 | underdog\_value | KXLALIGAGAME-27JAN02RSOOSA-TIE — YES: Kalshi says 18%, we say 24%; would buy at 18¢ | yes | 0.1800 | 0.2421 | +0.0521 | 100 | no | open | underdog \(5.6x payout\); Draw consensus 0.242 from 3 books \(Real Sociedad vs CA Osasuna\) | KXLALIGAGAME-27JAN02RSOOSA-TIE |
 | 2026-12-19 00:18 | sharp\_lane | New Orleans wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7303 | +0.0067 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NOTB-NO |
 | 2026-12-19 00:18 | sharp\_lane | Indianapolis wins — YES: Kalshi says 51%, we say 52%; placed order at 51¢ | yes | 0.5100 | 0.5225 | +0.0081 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-IND |
 | 2026-12-19 00:18 | sharp\_lane | Las Vegas wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2619 | +0.0086 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-LV |
