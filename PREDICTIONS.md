@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 13:18 UTC. Cash **$952.66** (started $1000.00), realized PnL **$577.78**, fees $99.17, settled 236, wins 91, open positions 53.
+Updated 2026-12-19 13:48 UTC. Cash **$942.99** (started $1000.00), realized PnL **$577.78**, fees $99.22, settled 236, wins 91, open positions 54.
 
 Brier (lower is better): strategy 0.1957 vs market price 0.1968.
 
@@ -13,7 +13,7 @@ Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
 - `KXEPLGAME`: open 6, settled 11, wins 3, realized PnL $-59.19, Brier 0.2223 vs market 0.2159
-- `KXLALIGAGAME`: open 5, settled 17, wins 6, realized PnL $-23.86, Brier 0.1204 vs market 0.1180
+- `KXLALIGAGAME`: open 6, settled 17, wins 6, realized PnL $-23.86, Brier 0.1204 vs market 0.1180
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (53)
+## Open positions (54)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Per league (Kalshi series):
 | NOT: Tie is the result | Valencia vs Espanyol \(Dec 19\) | 14 | $10.00 | 72% | `KXLALIGAGAME-26DEC19VCFESP-TIE` |
 | Deportivo De La Coruna wins | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $10.16 | 11% | `KXLALIGAGAME-26DEC20DEPRMA-DEP` |
 | Real Madrid does NOT win | Deportivo De La Coruna vs Real Madrid \(Dec 20\) | 100 | $23.31 | 26% | `KXLALIGAGAME-26DEC20DEPRMA-RMA` |
+| Celta Vigo does NOT win | Celta Vigo vs Atletico \(Dec 20\) | 13 | $9.67 | 75% | `KXLALIGAGAME-26DEC20RCCATM-RCC` |
 | Boise St. does NOT win | Boise St. vs Texas \(Dec 19\) | 11 | $9.97 | 91% | `KXNCAAFGAME-26DEC19BSUTEX-BSU` |
 | Iowa does NOT win | Iowa vs Tennessee \(Dec 19\) | 15 | $9.67 | 65% | `KXNCAAFGAME-26DEC19IOWATENN-IOWA` |
 | Miami \(FL\) wins | Texas Tech vs Miami \(FL\) \(Dec 19\) | 14 | $9.86 | 72% | `KXNCAAFGAME-26DEC19TTUMIA-MIA` |
@@ -107,7 +108,7 @@ Per league (Kalshi series):
 | 2026-12-19 00:48 | sharp\_lane | Barcelona wins — YES: Kalshi says 75%, we say 76%; placed order at 75¢ | yes | 0.7500 | 0.7605 | +0.0073 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN02ESPBAR-BAR |
 | 2026-12-19 00:48 | sharp\_lane | Bilbao wins — NO: Kalshi says 49%, we say 50%; placed order at 49¢ | no | 0.4900 | 0.5001 | +0.0058 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC21ATHRBB-ATH |
 | 2026-12-19 00:48 | sharp\_lane | Malaga wins — YES: Kalshi says 16%, we say 17%; would buy at 16¢ | yes | 0.1600 | 0.1696 | +0.0072 | 62 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-26DEC20RVCMCF-MCF |
-| 2026-12-19 00:48 | sharp\_lane | Celta Vigo wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7541 | +0.0108 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RCCATM-RCC |
+| 2026-12-19 00:48 | sharp\_lane | Celta Vigo wins — NO: Kalshi says 74%, we say 75%; bought at 74¢ | no | 0.7400 | 0.7541 | +0.0108 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20RCCATM-RCC |
 | 2026-12-19 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8120 | +0.0092 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19SEVSAN-TIE |
 | 2026-12-19 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7417 | +0.0083 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC19OSAVIL-TIE |
 | 2026-12-19 00:49 | underdog\_value | Tie is the result — YES: Kalshi says 18%, we say 24%; would buy at 18¢ | yes | 0.1800 | 0.2421 | +0.0521 | 100 | no | open | underdog \(5.6x payout\); Draw consensus 0.242 from 3 books \(Real Sociedad vs CA Osasuna\) | KXLALIGAGAME-27JAN02RSOOSA-TIE |

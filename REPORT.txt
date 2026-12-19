@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  952.66 │
-│ open positions       │      53 │
-│ open cost            │  625.12 │
+│ cash                 │  942.99 │
+│ open positions       │      54 │
+│ open cost            │  634.79 │
 │ settled fills        │     236 │
 │ wins                 │      91 │
 │ realized pnl         │  577.78 │
-│ fees paid            │   99.17 │
+│ fees paid            │   99.22 │
 │ brier (strategy)     │  0.1957 │
 │ brier (market price) │  0.1968 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      95 │   49 │      -109.35 │ 10.50 │ 0.1535 │       0.1524 │
+│ sharp_lane   │      95 │   49 │      -109.35 │ 10.55 │ 0.1535 │       0.1524 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  5.45 │ 0.2060 │       0.1959 │
 │ underdog_va… │      71 │   18 │       523.12 │ 41.13 │ 0.2111 │       0.2136 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       5 │    3 │        75.16 │ 0.4459 │       0.4635 │
 │ KXEPLGAME     │    6 │      11 │    3 │       -59.19 │ 0.2223 │       0.2159 │
-│ KXLALIGAGAME  │    5 │      17 │    6 │       -23.86 │ 0.1204 │       0.1180 │
+│ KXLALIGAGAME  │    6 │      17 │    6 │       -23.86 │ 0.1204 │       0.1180 │
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -85,6 +85,9 @@
 │ Real Madrid  │ Deportivo De │ no   │ 100   │ 23.31 │ 0.259    │ KXLALIGAGAM… │
 │ does NOT win │ La Coruna vs │      │       │       │          │              │
 │              │ Real Madrid  │      │       │       │          │              │
+│              │ (Dec 20)     │      │       │       │          │              │
+│ Celta Vigo   │ Celta Vigo   │ no   │ 13    │ 9.67  │ 0.754    │ KXLALIGAGAM… │
+│ does NOT win │ vs Atletico  │      │       │       │          │              │
 │              │ (Dec 20)     │      │       │       │          │              │
 │ Boise St.    │ Boise St. vs │ no   │ 11    │ 9.97  │ 0.912    │ KXNCAAFGAME… │
 │ does NOT win │ Texas (Dec   │      │       │       │          │              │
