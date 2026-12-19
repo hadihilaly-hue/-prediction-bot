@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 11:48 UTC. Cash **$952.66** (started $1000.00), realized PnL **$577.78**, fees $99.17, settled 236, wins 91, open positions 53.
+Updated 2026-12-19 12:18 UTC. Cash **$952.66** (started $1000.00), realized PnL **$577.78**, fees $99.17, settled 236, wins 91, open positions 53.
 
 Brier (lower is better): strategy 0.1957 vs market price 0.1968.
 
@@ -87,6 +87,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 12:18 | sharp\_lane | Brighton wins — YES: Kalshi says 73%, we say 74%; placed order at 73¢ | yes | 0.7300 | 0.7417 | +0.0083 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20BRIIPS-BRI |
 | 2026-12-19 06:18 | sharp\_lane | Brighton wins — YES: Kalshi says 48%, we say 49%; placed order at 48¢ | yes | 0.4800 | 0.4897 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-BRI |
 | 2026-12-19 06:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 20%, we say 21%; would buy at 20¢ | yes | 0.2000 | 0.2123 | +0.0095 | 50 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26EVESUN-SUN |
 | 2026-12-19 06:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7509 | +0.0076 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC21CFCAVL-TIE |
