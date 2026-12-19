@@ -45,7 +45,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Fresno State` (9 events)
 - `Fulham FC` (82 events)
 - `Galatasaray SK` (24 events)
-- `Getafe CF` (58 events)
+- `Getafe CF` (57 events)
 - `Hull City AFC` (61 events)
 - `Ipswich Town FC` (70 events)
 - `Jacksonville State` (5 events)
@@ -76,9 +76,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Racing Club de Lens` (56 events)
 - `Rayo Vallecano de Madrid` (37 events)
 - `Real Betis Balompié` (59 events)
-- `Real Madrid CF` (77 events)
+- `Real Madrid CF` (76 events)
 - `Real Racing Club` (32 events)
-- `Real Sociedad de Fútbol` (43 events)
+- `Real Sociedad de Fútbol` (42 events)
 - `SC Paderborn 07` (58 events)
 - `SK Slavia Praha` (24 events)
 - `SSC Napoli` (24 events)
@@ -163,7 +163,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC12VILRVC` | no_market | 7 | 2026-12-12T00:17 |
 | `KXLALIGAGAME-26DEC13ATMVCF` | no_market | 8 | 2026-12-13T02:47 |
 | `KXLALIGAGAME-26DEC13DEPATH` | no_market | 8 | 2026-12-13T02:47 |
-| `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 9 | 2026-12-13T00:17 |
+| `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 8 | 2026-12-13T00:17 |
 | `KXLALIGAGAME-26DEC13RSOGET` | no_market | 8 | 2026-12-13T02:47 |
 | `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 9 | 2026-12-14T00:07 |
 | `KXLALIGAGAME-26DEC19BARRSO` | no_market | 9 | 2026-12-19T00:18 |
