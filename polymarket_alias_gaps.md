@@ -15,7 +15,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Angers SCO` (20 events)
 - `Appalachian State` (7 events)
 - `Arizona State` (5 events)
-- `Arsenal FC` (104 events)
+- `Arsenal FC` (105 events)
 - `Aston Villa FC` (82 events)
 - `Athletic Club` (33 events)
 - `BV Borussia 09 Dortmund` (94 events)
@@ -28,7 +28,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Club Brugge KV` (24 events)
 - `Como 1907` (36 events)
 - `Coventry City FC` (84 events)
-- `Crystal Palace FC` (50 events)
+- `Crystal Palace FC` (51 events)
 - `Deportivo Alavés` (44 events)
 - `ES Troyes AC` (22 events)
 - `Everton FC` (79 events)
@@ -57,12 +57,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Lille OSC` (48 events)
 - `Liverpool FC` (107 events)
 - `Manchester City FC` (95 events)
-- `Manchester United FC` (75 events)
+- `Manchester United FC` (76 events)
 - `Montana State` (4 events)
 - `Montreal Canadiens` (1 events)
 - `Málaga CF` (39 events)
 - `Newcastle United FC` (66 events)
-- `Nottingham Forest FC` (66 events)
+- `Nottingham Forest FC` (67 events)
 - `OGC Nice` (21 events)
 - `Olympique Lyonnais` (9 events)
 - `Olympique de Marseille` (8 events)
@@ -150,6 +150,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC26NEWMCI` | no_market | 2 | 2026-12-19T00:18 |
 | `KXEPLGAME-26DEC26TOTBOU` | no_market | 2 | 2026-12-19T00:18 |
 | `KXEPLGAME-26DEC27COVCFC` | no_market | 1 | 2026-12-19T17:47 |
+| `KXEPLGAME-26DEC27CRYARS` | no_market | 1 | 2026-12-19T22:17 |
 | `KXEPLGAME-26DEC27MUNNFO` | no_market | 1 | 2026-12-19T20:17 |
 | `KXLALIGAGAME-26DEC06ATHRMA` | no_market | 1 | 2026-12-06T00:18 |
 | `KXLALIGAGAME-26DEC06ATMRBB` | no_market | 1 | 2026-12-06T05:17 |
