@@ -64,8 +64,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Newcastle United FC` (66 events)
 - `Nottingham Forest FC` (67 events)
 - `OGC Nice` (21 events)
-- `Olympique Lyonnais` (9 events)
-- `Olympique de Marseille` (8 events)
+- `Olympique Lyonnais` (8 events)
+- `Olympique de Marseille` (7 events)
 - `Oregon State` (4 events)
 - `PSV` (36 events)
 - `Paris Saint-Germain FC` (26 events)
@@ -186,7 +186,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC12PSGPAR` | no_market | 2 | 2026-12-12T00:17 |
 | `KXLIGUE1GAME-26DEC12STBEST` | no_market | 5 | 2026-12-12T00:17 |
 | `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 6 | 2026-12-13T00:17 |
-| `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 7 | 2026-12-13T00:17 |
+| `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 6 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 6 | 2026-12-13T00:17 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 8 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC16USAFRES` | no_market | 9 | 2026-12-17T00:17 |
