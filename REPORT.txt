@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  943.52 │
+│ cash                 │  952.66 │
 │ open positions       │      53 │
-│ open cost            │  625.04 │
-│ settled fills        │     235 │
-│ wins                 │      90 │
-│ realized pnl         │  568.56 │
-│ fees paid            │   99.11 │
+│ open cost            │  625.12 │
+│ settled fills        │     236 │
+│ wins                 │      91 │
+│ realized pnl         │  577.78 │
+│ fees paid            │   99.17 │
 │ brier (strategy)     │  0.1957 │
-│ brier (market price) │  0.1967 │
+│ brier (market price) │  0.1968 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      94 │   48 │      -118.57 │ 10.44 │ 0.1529 │       0.1517 │
+│ sharp_lane   │      95 │   49 │      -109.35 │ 10.50 │ 0.1535 │       0.1524 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  5.45 │ 0.2060 │       0.1959 │
 │ underdog_va… │      71 │   18 │       523.12 │ 41.13 │ 0.2111 │       0.2136 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   33 │      76 │   33 │       579.51 │ 0.1878 │       0.1944 │
+│ KXNCAAFGAME   │   33 │      77 │   34 │       588.73 │ 0.1879 │       0.1946 │
 │ KXNFLGAME     │    9 │      47 │   15 │      -426.33 │ 0.1777 │       0.1629 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -86,8 +86,6 @@
 │ does NOT win │ La Coruna vs │      │       │       │          │              │
 │              │ Real Madrid  │      │       │       │          │              │
 │              │ (Dec 20)     │      │       │       │          │              │
-│ Indiana does │ Indiana vs   │ no   │ 19    │ 9.78  │ 0.535    │ KXNCAAFGAME… │
-│ NOT win      │ BYU (Dec 18) │      │       │       │          │              │
 │ Boise St.    │ Boise St. vs │ no   │ 11    │ 9.97  │ 0.912    │ KXNCAAFGAME… │
 │ does NOT win │ Texas (Dec   │      │       │       │          │              │
 │              │ 19)          │      │       │       │          │              │
@@ -190,6 +188,8 @@
 │ Ole Miss     │ USC vs Ole   │ no   │ 19    │ 9.78  │ 0.520    │ KXNCAAFGAME… │
 │ does NOT win │ Miss (Dec    │      │       │       │          │              │
 │              │ 31)          │      │       │       │          │              │
+│ LSU wins     │ Iowa St. vs  │ yes  │ 14    │ 9.86  │ 0.710    │ KXNCAAFGAME… │
+│              │ LSU (Jan 2)  │      │       │       │          │              │
 │ Louisiana    │ Memphis vs   │ yes  │ 18    │ 9.98  │ 0.566    │ KXNCAAFGAME… │
 │ Tech wins    │ Louisiana    │      │       │       │          │              │
 │              │ Tech (Jan 2) │      │       │       │          │              │
