@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  968.25 │
-│ open positions       │      52 │
-│ open cost            │  600.31 │
+│ cash                 │  943.52 │
+│ open positions       │      53 │
+│ open cost            │  625.04 │
 │ settled fills        │     235 │
 │ wins                 │      90 │
 │ realized pnl         │  568.56 │
-│ fees paid            │   98.30 │
+│ fees paid            │   99.11 │
 │ brier (strategy)     │  0.1957 │
 │ brier (market price) │  0.1967 │
 └──────────────────────┴─────────┘
@@ -19,7 +19,7 @@
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ sharp_lane   │      94 │   48 │      -118.57 │ 10.44 │ 0.1529 │       0.1517 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │       8 │    6 │       -12.89 │  4.64 │ 0.2060 │       0.1959 │
+│ sportsbook_… │       8 │    6 │       -12.89 │  5.45 │ 0.2060 │       0.1959 │
 │ underdog_va… │      71 │   18 │       523.12 │ 41.13 │ 0.2111 │       0.2136 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   32 │      76 │   33 │       579.51 │ 0.1878 │       0.1944 │
+│ KXNCAAFGAME   │   33 │      76 │   33 │       579.51 │ 0.1878 │       0.1944 │
 │ KXNFLGAME     │    9 │      47 │   15 │      -426.33 │ 0.1777 │       0.1629 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -120,6 +120,9 @@
 │              │ (Dec 22)     │      │       │       │          │              │
 │ Liberty wins │ Liberty vs   │ yes  │ 17    │ 9.77  │ 0.586    │ KXNCAAFGAME… │
 │              │ New Mexico   │      │       │       │          │              │
+│              │ (Dec 23)     │      │       │       │          │              │
+│ Oregon St.   │ Stanford vs  │ yes  │ 46    │ 24.73 │ 0.552    │ KXNCAAFGAME… │
+│ wins         │ Oregon St.   │      │       │       │          │              │
 │              │ (Dec 23)     │      │       │       │          │              │
 │ Stanford     │ Stanford vs  │ yes  │ 23    │ 9.99  │ 0.449    │ KXNCAAFGAME… │
 │ wins         │ Oregon St.   │      │       │       │          │              │
