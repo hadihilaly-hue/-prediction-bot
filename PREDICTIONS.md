@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 04:49 UTC. Cash **$952.66** (started $1000.00), realized PnL **$577.78**, fees $99.17, settled 236, wins 91, open positions 53.
+Updated 2026-12-19 05:18 UTC. Cash **$952.66** (started $1000.00), realized PnL **$577.78**, fees $99.17, settled 236, wins 91, open positions 53.
 
 Brier (lower is better): strategy 0.1957 vs market price 0.1968.
 
@@ -89,7 +89,7 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-19 04:48 | sharp\_lane | Dallas wins — YES: Kalshi says 34%, we say 35%; placed order at 34¢ | yes | 0.3400 | 0.3506 | +0.0067 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-DAL |
 | 2026-12-19 04:48 | sharp\_lane | Chicago wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6252 | +0.0110 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC19CHIBUF-CHI |
-| 2026-12-19 04:48 | underdog\_value | KXNFLGAME-26DEC26CININD-CIN — NO: Kalshi says 17%, we say 20%; placed order at 17¢ | no | 0.1700 | 0.1965 | +0.0165 | 100 | yes | open | underdog \(5.9x payout\); Cincinnati Bengals consensus 0.804 from 2 books \(Indianapolis Colts vs Cincinnati Bengals\) | KXNFLGAME-26DEC26CININD-CIN |
+| 2026-12-19 04:48 | underdog\_value | Cincinnati wins — NO: Kalshi says 17%, we say 20%; placed order at 17¢ | no | 0.1700 | 0.1965 | +0.0165 | 100 | yes | open | underdog \(5.9x payout\); Cincinnati Bengals consensus 0.804 from 2 books \(Indianapolis Colts vs Cincinnati Bengals\) | KXNFLGAME-26DEC26CININD-CIN |
 | 2026-12-19 00:58 | sharp\_lane | LSU wins — YES: Kalshi says 70%, we say 71%; bought at 70¢ | yes | 0.7000 | 0.7102 | +0.0065 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
 | 2026-12-19 00:58 | sharp\_lane | Kentucky wins — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4213 | +0.0171 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC30PSUUK-UK |
 | 2026-12-19 00:58 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
