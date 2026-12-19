@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 00:58 UTC. Cash **$943.52** (started $1000.00), realized PnL **$568.56**, fees $99.11, settled 235, wins 90, open positions 53.
+Updated 2026-12-19 01:28 UTC. Cash **$943.52** (started $1000.00), realized PnL **$568.56**, fees $99.11, settled 235, wins 90, open positions 53.
 
 Brier (lower is better): strategy 0.1957 vs market price 0.1967.
 
@@ -88,7 +88,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-19 00:58 | sharp\_lane | LSU wins — YES: Kalshi says 70%, we say 71%; placed order at 70¢ | yes | 0.7000 | 0.7102 | +0.0065 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02ISULSU-LSU |
-| 2026-12-19 00:58 | sharp\_lane | KXNCAAFGAME-26DEC30PSUUK-UK — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4213 | +0.0171 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC30PSUUK-UK |
+| 2026-12-19 00:58 | sharp\_lane | Kentucky wins — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4213 | +0.0171 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC30PSUUK-UK |
 | 2026-12-19 00:58 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-19 00:58 | underdog\_value | Louisiana Tech wins — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2726 | +0.0126 | 100 | yes | open | underdog \(4.0x payout\); Louisiana Tech Bulldogs consensus 0.273 from 3 books \(Louisiana Tech Bulldogs vs Memphis Tigers\) | KXNCAAFGAME-27JAN02MEMLT-LT |
 | 2026-12-19 00:58 | sportsbook\_v3 | Oregon St. wins — YES: Kalshi says 52%, we say 55%; bought at 52¢ | yes | 0.5200 | 0.5515 | +0.0141 | 46 | yes | open | Oregon State Beavers pinnacle reference, 3 books, fair 0.552 | KXNCAAFGAME-26DEC23STANORST-ORST |
