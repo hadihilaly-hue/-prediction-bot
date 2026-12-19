@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-19 17:47 UTC. Cash **$968.99** (started $1000.00), realized PnL **$555.55**, fees $99.22, settled 240, wins 93, open positions 50.
+Updated 2026-12-19 18:18 UTC. Cash **$959.39** (started $1000.00), realized PnL **$555.55**, fees $99.25, settled 240, wins 93, open positions 51.
 
 Brier (lower is better): strategy 0.1944 vs market price 0.1954.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 33, settled 77, wins 34, realized PnL $588.73, Brier 0.1879 vs market 0.1946
+- `KXNCAAFGAME`: open 34, settled 77, wins 34, realized PnL $588.73, Brier 0.1879 vs market 0.1946
 - `KXNFLGAME`: open 9, settled 47, wins 15, realized PnL $-426.33, Brier 0.1777 vs market 0.1629
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (50)
+## Open positions (51)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -67,6 +67,7 @@ Per league (Kalshi series):
 | Florida does NOT win | Florida vs Nebraska \(Dec 31\) | 24 | $9.95 | 42% | `KXNCAAFGAME-26DEC31FLANEB-FLA` |
 | SMU wins | SMU vs UCLA \(Dec 31\) | 30 | $10.02 | 35% | `KXNCAAFGAME-26DEC31SMUUCLA-SMU` |
 | Ole Miss does NOT win | USC vs Ole Miss \(Dec 31\) | 19 | $9.78 | 52% | `KXNCAAFGAME-26DEC31USCMISS-MISS` |
+| Georgia wins | BYU vs Georgia \(Jan 1\) | 11 | $9.60 | 88% | `KXNCAAFGAME-27JAN01BYUUGA-UGA` |
 | LSU wins | Iowa St. vs LSU \(Jan 2\) | 14 | $9.86 | 71% | `KXNCAAFGAME-27JAN02ISULSU-LSU` |
 | Louisiana Tech wins | Memphis vs Louisiana Tech \(Jan 2\) | 18 | $9.98 | 57% | `KXNCAAFGAME-27JAN02MEMLT-LT` |
 | Wisconsin wins | Oklahoma vs Wisconsin \(Jan 2\) | 29 | $9.98 | 36% | `KXNCAAFGAME-27JAN02OKLAWIS-WIS` |
@@ -84,7 +85,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-19 16:48 | sharp\_lane | Georgia wins — YES: Kalshi says 87%, we say 88%; placed order at 87¢ | yes | 0.8700 | 0.8834 | +0.0114 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01BYUUGA-UGA |
+| 2026-12-19 16:48 | sharp\_lane | Georgia wins — YES: Kalshi says 87%, we say 88%; bought at 87¢ | yes | 0.8700 | 0.8834 | +0.0114 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01BYUUGA-UGA |
 | 2026-12-19 16:48 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-19 16:48 | underdog\_value | Louisiana Tech wins — YES: Kalshi says 24%, we say 27%; placed order at 24¢ | yes | 0.2400 | 0.2726 | +0.0226 | 100 | yes | open | underdog \(4.2x payout\); Louisiana Tech Bulldogs consensus 0.273 from 3 books \(Louisiana Tech Bulldogs vs Memphis Tigers\) | KXNCAAFGAME-27JAN02MEMLT-LT |
 | 2026-12-19 12:18 | sharp\_lane | Brighton wins — YES: Kalshi says 73%, we say 74%; placed order at 73¢ | yes | 0.7300 | 0.7417 | +0.0083 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC20BRIIPS-BRI |

@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  968.99 │
-│ open positions       │      50 │
-│ open cost            │  586.56 │
+│ cash                 │  959.39 │
+│ open positions       │      51 │
+│ open cost            │  596.16 │
 │ settled fills        │     240 │
 │ wins                 │      93 │
 │ realized pnl         │  555.55 │
-│ fees paid            │   99.22 │
+│ fees paid            │   99.25 │
 │ brier (strategy)     │  0.1944 │
 │ brier (market price) │  0.1954 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │      98 │   51 │      -113.32 │ 10.55 │ 0.1533 │       0.1522 │
+│ sharp_lane   │      98 │   51 │      -113.32 │ 10.58 │ 0.1533 │       0.1522 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  5.45 │ 0.2060 │       0.1959 │
 │ underdog_va… │      72 │   18 │       504.86 │ 41.13 │ 0.2085 │       0.2109 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   33 │      77 │   34 │       588.73 │ 0.1879 │       0.1946 │
+│ KXNCAAFGAME   │   34 │      77 │   34 │       588.73 │ 0.1879 │       0.1946 │
 │ KXNFLGAME     │    9 │      47 │   15 │      -426.33 │ 0.1777 │       0.1629 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -177,6 +177,9 @@
 │ Ole Miss     │ USC vs Ole   │ no   │ 19    │ 9.78  │ 0.520    │ KXNCAAFGAME… │
 │ does NOT win │ Miss (Dec    │      │       │       │          │              │
 │              │ 31)          │      │       │       │          │              │
+│ Georgia wins │ BYU vs       │ yes  │ 11    │ 9.60  │ 0.883    │ KXNCAAFGAME… │
+│              │ Georgia (Jan │      │       │       │          │              │
+│              │ 1)           │      │       │       │          │              │
 │ LSU wins     │ Iowa St. vs  │ yes  │ 14    │ 9.86  │ 0.710    │ KXNCAAFGAME… │
 │              │ LSU (Jan 2)  │      │       │       │          │              │
 │ Louisiana    │ Memphis vs   │ yes  │ 18    │ 9.98  │ 0.566    │ KXNCAAFGAME… │
