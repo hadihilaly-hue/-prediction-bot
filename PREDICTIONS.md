@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-20 09:47 UTC. Cash **$906.53** (started $1000.00), realized PnL **$528.86**, fees $100.24, settled 246, wins 96, open positions 50.
+Updated 2026-12-20 10:18 UTC. Cash **$906.53** (started $1000.00), realized PnL **$528.86**, fees $100.24, settled 246, wins 96, open positions 50.
 
 Brier (lower is better): strategy 0.1923 vs market price 0.1932.
 
@@ -84,6 +84,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 10:18 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
+| 2026-12-20 10:18 | sharp\_lane | Texas wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6117 | +0.0075 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
+| 2026-12-20 10:18 | sharp\_lane | KXNCAAFGAME-26DEC30MIAUTAH-MIA — NO: Kalshi says 47%, we say 49%; placed order at 47¢ | no | 0.4700 | 0.4888 | +0.0144 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC30MIAUTAH-MIA |
 | 2026-12-20 06:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7701 | +0.0069 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-TIE |
 | 2026-12-20 04:18 | sharp\_lane | Texas wins — NO: Kalshi says 37%, we say 39%; placed order at 37¢ | no | 0.3700 | 0.3869 | +0.0128 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
 | 2026-12-20 04:18 | sharp\_lane | Notre Dame wins — YES: Kalshi says 77%, we say 79%; bought at 77¢ | yes | 0.7700 | 0.7904 | +0.0173 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01IOWAND-ND |
