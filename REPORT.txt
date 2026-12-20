@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  906.53 │
-│ open positions       │      50 │
-│ open cost            │  622.33 │
+│ cash                 │  896.56 │
+│ open positions       │      51 │
+│ open cost            │  632.30 │
 │ settled fills        │     246 │
 │ wins                 │      96 │
 │ realized pnl         │  528.86 │
-│ fees paid            │  100.24 │
+│ fees paid            │  100.34 │
 │ brier (strategy)     │  0.1923 │
 │ brier (market price) │  0.1932 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     103 │   54 │      -126.21 │ 10.91 │ 0.1505 │       0.1493 │
+│ sharp_lane   │     103 │   54 │      -126.21 │ 11.01 │ 0.1505 │       0.1493 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  5.78 │ 0.2060 │       0.1959 │
 │ underdog_va… │      73 │   18 │       491.06 │ 41.46 │ 0.2058 │       0.2080 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   34 │      80 │   36 │       584.23 │ 0.1879 │       0.1945 │
+│ KXNCAAFGAME   │   35 │      80 │   36 │       584.23 │ 0.1879 │       0.1945 │
 │ KXNFLGAME     │    9 │      48 │   15 │      -436.34 │ 0.1746 │       0.1600 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -151,6 +151,9 @@
 │ Louisville   │ Louisville   │ yes  │ 35    │ 9.93  │ 0.297    │ KXNCAAFGAME… │
 │ wins         │ vs Auburn    │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
+│ Miami (FL)   │ Miami (FL)   │ no   │ 21    │ 9.97  │ 0.489    │ KXNCAAFGAME… │
+│ does NOT win │ vs Utah (Dec │      │       │       │          │              │
+│              │ 30)          │      │       │       │          │              │
 │ Kentucky     │ Penn St. vs  │ no   │ 24    │ 9.95  │ 0.421    │ KXNCAAFGAME… │
 │ does NOT win │ Kentucky     │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
