@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  937.09 │
-│ open positions       │      48 │
-│ open cost            │  587.63 │
+│ cash                 │  911.76 │
+│ open positions       │      49 │
+│ open cost            │  612.96 │
 │ settled fills        │     245 │
 │ wins                 │      95 │
 │ realized pnl         │  524.72 │
-│ fees paid            │   99.76 │
+│ fees paid            │  100.09 │
 │ brier (strategy)     │  0.1924 │
 │ brier (market price) │  0.1933 │
 └──────────────────────┴─────────┘
@@ -20,7 +20,7 @@
 │ sharp_lane   │     102 │   53 │      -130.35 │ 10.76 │ 0.1509 │       0.1496 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  5.78 │ 0.2060 │       0.1959 │
-│ underdog_va… │      73 │   18 │       491.06 │ 41.13 │ 0.2058 │       0.2080 │
+│ underdog_va… │      73 │   18 │       491.06 │ 41.46 │ 0.2058 │       0.2080 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   32 │      79 │   35 │       580.09 │ 0.1882 │       0.1948 │
+│ KXNCAAFGAME   │   33 │      79 │   35 │       580.09 │ 0.1882 │       0.1948 │
 │ KXNFLGAME     │    9 │      48 │   15 │      -436.34 │ 0.1746 │       0.1600 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -173,6 +173,9 @@
 │              │ LSU (Jan 2)  │      │       │       │          │              │
 │ Louisiana    │ Memphis vs   │ yes  │ 18    │ 9.98  │ 0.566    │ KXNCAAFGAME… │
 │ Tech wins    │ Louisiana    │      │       │       │          │              │
+│              │ Tech (Jan 2) │      │       │       │          │              │
+│ Memphis does │ Memphis vs   │ no   │ 100   │ 25.33 │ 0.273    │ KXNCAAFGAME… │
+│ NOT win      │ Louisiana    │      │       │       │          │              │
 │              │ Tech (Jan 2) │      │       │       │          │              │
 │ Wisconsin    │ Oklahoma vs  │ yes  │ 29    │ 9.98  │ 0.362    │ KXNCAAFGAME… │
 │ wins         │ Wisconsin    │      │       │       │          │              │
