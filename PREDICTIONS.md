@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-20 14:48 UTC. Cash **$896.56** (started $1000.00), realized PnL **$528.86**, fees $100.34, settled 246, wins 96, open positions 51.
+Updated 2026-12-20 14:58 UTC. Cash **$896.56** (started $1000.00), realized PnL **$528.86**, fees $100.34, settled 246, wins 96, open positions 51.
 
 Brier (lower is better): strategy 0.1923 vs market price 0.1932.
 
@@ -85,6 +85,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 14:57 | sharp\_lane | Levante wins — NO: Kalshi says 71%, we say 72%; placed order at 71¢ | no | 0.7100 | 0.7222 | +0.0086 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-26DEC20GETLEV-LEV |
 | 2026-12-20 12:48 | sharp\_lane | Bilbao wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5612 | +0.0069 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03SANATH-ATH |
 | 2026-12-20 12:48 | sharp\_lane | Real Madrid wins — YES: Kalshi says 89%, we say 90%; placed order at 89¢ | yes | 0.8900 | 0.9024 | +0.0107 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03RMAGET-RMA |
 | 2026-12-20 12:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7368 | +0.0133 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03RCCDEP-TIE |
