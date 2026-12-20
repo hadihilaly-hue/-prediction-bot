@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  864.67 │
-│ open positions       │      48 │
-│ open cost            │  645.91 │
-│ settled fills        │     253 │
-│ wins                 │     100 │
-│ realized pnl         │  510.58 │
+│ cash                 │  912.67 │
+│ open positions       │      45 │
+│ open cost            │  616.14 │
+│ settled fills        │     256 │
+│ wins                 │     102 │
+│ realized pnl         │  528.81 │
 │ fees paid            │  102.23 │
-│ brier (strategy)     │  0.1912 │
-│ brier (market price) │  0.1920 │
+│ brier (strategy)     │  0.1917 │
+│ brier (market price) │  0.1926 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     109 │   58 │      -132.80 │ 11.09 │ 0.1528 │       0.1516 │
+│ sharp_lane   │     112 │   60 │      -114.57 │ 11.09 │ 0.1568 │       0.1559 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  7.59 │ 0.2060 │       0.1959 │
 │ underdog_va… │      74 │   18 │       479.37 │ 41.46 │ 0.2030 │       0.2051 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   39 │      80 │   36 │       584.23 │ 0.1879 │       0.1945 │
-│ KXNFLGAME     │    6 │      51 │   16 │      -456.60 │ 0.1700 │       0.1557 │
+│ KXNFLGAME     │    3 │      54 │   18 │      -438.37 │ 0.1732 │       0.1597 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
 │ KXUECLGAME    │    0 │      21 │    8 │       -93.84 │ 0.0956 │       0.0884 │
@@ -184,17 +184,8 @@
 │ Wisconsin    │ Oklahoma vs  │ yes  │ 29    │ 9.98  │ 0.362    │ KXNCAAFGAME… │
 │ wins         │ Wisconsin    │      │       │       │          │              │
 │              │ (Jan 2)      │      │       │       │          │              │
-│ Carolina     │ Cincinnati   │ yes  │ 26    │ 9.99  │ 0.392    │ KXNFLGAME-2… │
-│ wins         │ vs Carolina  │      │       │       │          │              │
-│              │ (Dec 20)     │      │       │       │          │              │
 │ Minnesota    │ Detroit vs   │ no   │ 27    │ 9.83  │ 0.377    │ KXNFLGAME-2… │
 │ does NOT win │ Minnesota    │      │       │       │          │              │
-│              │ (Dec 20)     │      │       │       │          │              │
-│ Indianapolis │ Indianapolis │ yes  │ 19    │ 9.78  │ 0.524    │ KXNFLGAME-2… │
-│ wins         │ vs Tennessee │      │       │       │          │              │
-│              │ (Dec 20)     │      │       │       │          │              │
-│ Jacksonville │ Jacksonville │ yes  │ 22    │ 10.00 │ 0.481    │ KXNFLGAME-2… │
-│ wins         │ vs Houston   │      │       │       │          │              │
 │              │ (Dec 20)     │      │       │       │          │              │
 │ Arizona does │ New York J   │ no   │ 16    │ 9.83  │ 0.621    │ KXNFLGAME-2… │
 │ NOT win      │ vs Arizona   │      │       │       │          │              │
