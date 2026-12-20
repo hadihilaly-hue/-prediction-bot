@@ -1,1 +1,35 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=896.56
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=7 cash=909.56
+ scanned=854 signals=3 filled=3 orders_placed=2 settled=0 cash=835.29
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
+sharp lane: orders_placed=2 bought_at_ask=0 pulled=1 
+skipped=[sharp_lane_edge=16, sharp_lane_game=17, sharp_lane_held=21, 
+sharp_lane_resting=1, sharp_lane_v3_held=3]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━┓
+┃ strategy   ┃ ticker    ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why        ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━┩
+│ sportsboo… │ KXNCAAFG… │ yes  │ 0.6300 │ 0.6538 │ 0.0074 │ 38   │ James      │
+│            │           │      │        │        │        │      │ Madison    │
+│            │           │      │        │        │        │      │ Dukes      │
+│            │           │      │        │        │        │      │ pinnacle   │
+│            │           │      │        │        │        │      │ reference, │
+│            │           │      │        │        │        │      │ 4 books,   │
+│            │           │      │        │        │        │      │ fair 0.654 │
+│ sportsboo… │ KXNCAAFG… │ no   │ 0.7600 │ 0.7859 │ 0.0131 │ 32   │ Toledo     │
+│            │           │      │        │        │        │      │ Rockets    │
+│            │           │      │        │        │        │      │ pinnacle   │
+│            │           │      │        │        │        │      │ reference, │
+│            │           │      │        │        │        │      │ 4 books,   │
+│            │           │      │        │        │        │      │ fair 0.786 │
+│ sportsboo… │ KXNCAAFG… │ yes  │ 0.5500 │ 0.5736 │ 0.0063 │ 44   │ Delaware   │
+│            │           │      │        │        │        │      │ Blue Hens  │
+│            │           │      │        │        │        │      │ pinnacle   │
+│            │           │      │        │        │        │      │ reference, │
+│            │           │      │        │        │        │      │ 4 books,   │
+│            │           │      │        │        │        │      │ fair 0.574 │
+│ sharp_lane │ KXNCAAFG… │ yes  │ 0.5300 │ 0.5462 │ 0.0118 │ 18   │ sharp lane │
+│            │           │      │        │        │        │      │ main maker │
+│            │           │      │        │        │        │      │ (bid_plus… │
+│ sharp_lane │ KXNCAAFG… │ no   │ 0.6000 │ 0.6117 │ 0.0075 │ 16   │ sharp lane │
+│            │           │      │        │        │        │      │ main maker │
+│            │           │      │        │        │        │      │ (at_bid)   │
+└────────────┴───────────┴──────┴────────┴────────┴────────┴──────┴────────────┘
