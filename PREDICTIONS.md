@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-20 03:48 UTC. Cash **$911.76** (started $1000.00), realized PnL **$524.72**, fees $100.09, settled 245, wins 95, open positions 49.
+Updated 2026-12-20 04:18 UTC. Cash **$911.76** (started $1000.00), realized PnL **$524.72**, fees $100.09, settled 245, wins 95, open positions 49.
 
 Brier (lower is better): strategy 0.1924 vs market price 0.1933.
 
@@ -83,6 +83,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 04:18 | sharp\_lane | KXNCAAFGAME-27JAN01TEXWAKE-TEX — NO: Kalshi says 37%, we say 39%; placed order at 37¢ | no | 0.3700 | 0.3869 | +0.0128 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
+| 2026-12-20 04:18 | sharp\_lane | KXNCAAFGAME-27JAN01IOWAND-ND — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7904 | +0.0173 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01IOWAND-ND |
+| 2026-12-20 04:18 | sharp\_lane | Kentucky wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4213 | +0.0071 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC30PSUUK-UK |
+| 2026-12-20 04:18 | underdog\_value | Ohio wins — YES: Kalshi says 20%, we say 23%; placed order at 20¢ | yes | 0.2000 | 0.2302 | +0.0202 | 100 | yes | open | underdog \(5.0x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-20 00:48 | sharp\_lane | New Orleans wins — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7303 | +0.0067 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NOTB-NO |
 | 2026-12-20 00:48 | sharp\_lane | Indianapolis wins — YES: Kalshi says 51%, we say 52%; bought at 51¢ | yes | 0.5100 | 0.5237 | +0.0093 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-IND |
 | 2026-12-20 00:48 | sharp\_lane | Las Vegas wins — YES: Kalshi says 25%, we say 27%; placed order at 25¢ | yes | 0.2500 | 0.2673 | +0.0140 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC20DENLV-LV |
