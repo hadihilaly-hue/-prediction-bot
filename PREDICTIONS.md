@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-20 19:48 UTC. Cash **$853.67** (started $1000.00), realized PnL **$530.84**, fees $102.23, settled 250, wins 99, open positions 51.
+Updated 2026-12-20 20:19 UTC. Cash **$853.67** (started $1000.00), realized PnL **$530.84**, fees $102.23, settled 250, wins 99, open positions 51.
 
 Brier (lower is better): strategy 0.1923 vs market price 0.1932.
 
@@ -85,7 +85,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 19:48 | sharp\_lane | KXLALIGAGAME-27JAN03VILSEV-VIL — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5004 | +0.0060 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-27JAN03VILSEV-VIL |
+| 2026-12-20 20:19 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 13%, we say 14%; would buy at 13¢ | yes | 0.1300 | 0.1381 | +0.0061 | 76 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
+| 2026-12-20 20:19 | sharp\_lane | Sunderland wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1979 | +0.0052 | 52 | no | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC26EVESUN-SUN |
+| 2026-12-20 20:19 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7514 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC21CFCAVL-TIE |
+| 2026-12-20 19:48 | sharp\_lane | Villarreal wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5004 | +0.0060 | 20 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLALIGAGAME-27JAN03VILSEV-VIL |
 | 2026-12-20 17:48 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 35%; placed order at 34¢ | no | 0.3400 | 0.3494 | +0.0055 | 29 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DALLAR-LAR |
 | 2026-12-20 16:18 | sharp\_lane | Wake Forest wins — NO: Kalshi says 60%, we say 61%; placed order at 60¢ | no | 0.6000 | 0.6117 | +0.0075 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-WAKE |
 | 2026-12-20 16:18 | sharp\_lane | UNLV wins — YES: Kalshi says 53%, we say 55%; bought at 53¢ | yes | 0.5300 | 0.5462 | +0.0118 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC24SDSUUNLV-UNLV |
