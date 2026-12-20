@@ -69,10 +69,10 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Oregon State` (5 events)
 - `PSV` (27 events)
 - `Paris Saint-Germain FC` (18 events)
-- `RC Celta de Vigo` (43 events)
+- `RC Celta de Vigo` (42 events)
 - `RC Deportivo A Coruña` (46 events)
 - `RC Strasbourg Alsace` (16 events)
-- `RCD Espanyol de Barcelona` (36 events)
+- `RCD Espanyol de Barcelona` (35 events)
 - `Racing Club de Lens` (43 events)
 - `Rayo Vallecano de Madrid` (36 events)
 - `Real Betis Balompié` (47 events)
@@ -159,7 +159,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC13DEPATH` | no_market | 7 | 2026-12-13T02:47 |
 | `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 7 | 2026-12-13T00:17 |
 | `KXLALIGAGAME-26DEC13RSOGET` | no_market | 7 | 2026-12-13T02:47 |
-| `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 9 | 2026-12-14T00:07 |
+| `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 8 | 2026-12-14T00:07 |
 | `KXLALIGAGAME-26DEC19BARRSO` | no_market | 9 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 9 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 9 | 2026-12-19T00:57 |
