@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  866.51 │
+│ cash                 │  856.53 │
 │ open positions       │      48 │
-│ open cost            │  656.59 │
-│ settled fills        │     261 │
+│ open cost            │  656.68 │
+│ settled fills        │     262 │
 │ wins                 │     105 │
-│ realized pnl         │  523.10 │
-│ fees paid            │  103.43 │
-│ brier (strategy)     │  0.1898 │
-│ brier (market price) │  0.1906 │
+│ realized pnl         │  513.21 │
+│ fees paid            │  103.51 │
+│ brier (strategy)     │  0.1899 │
+│ brier (market price) │  0.1907 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     116 │   63 │       -96.97 │ 11.73 │ 0.1534 │       0.1529 │
+│ sharp_lane   │     117 │   63 │      -106.86 │ 11.81 │ 0.1541 │       0.1535 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  8.15 │ 0.2060 │       0.1959 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
@@ -28,7 +28,7 @@
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       5 │    3 │        75.16 │ 0.4459 │       0.4635 │
 │ KXEPLGAME     │    2 │      17 │    6 │       -86.77 │ 0.1737 │       0.1675 │
-│ KXLALIGAGAME  │    1 │      23 │    9 │       -62.18 │ 0.0988 │       0.0956 │
+│ KXLALIGAGAME  │    1 │      24 │    9 │       -72.07 │ 0.1010 │       0.0978 │
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
@@ -52,9 +52,9 @@
 │              │ Nottingham   │      │       │       │          │              │
 │              │ Forest (Dec  │      │       │       │          │              │
 │              │ 27)          │      │       │       │          │              │
-│ Bilbao does  │ Bilbao vs    │ no   │ 20    │ 9.89  │ 0.500    │ KXLALIGAGAM… │
-│ NOT win      │ Real Betis   │      │       │       │          │              │
-│              │ (Dec 21)     │      │       │       │          │              │
+│ Bilbao wins  │ Santander vs │ yes  │ 18    │ 9.98  │ 0.561    │ KXLALIGAGAM… │
+│              │ Bilbao (Jan  │      │       │       │          │              │
+│              │ 3)           │      │       │       │          │              │
 │ Texas St.    │ Western      │ yes  │ 42    │ 33.91 │ 0.816    │ KXNCAAFGAME… │
 │ wins         │ Michigan vs  │      │       │       │          │              │
 │              │ Texas St.    │      │       │       │          │              │
