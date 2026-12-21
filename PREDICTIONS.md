@@ -1,10 +1,10 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 03:48 UTC. Cash **$899.20** (started $1000.00), realized PnL **$501.51**, fees $102.46, settled 259, wins 103, open positions 45.
+Updated 2026-12-21 04:19 UTC. Cash **$926.20** (started $1000.00), realized PnL **$518.68**, fees $102.46, settled 260, wins 104, open positions 44.
 
-Brier (lower is better): strategy 0.1895 vs market price 0.1903.
+Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
-- `sharp_lane`: settled 114, wins 61, realized PnL $-118.56, Brier 0.1514 vs market 0.1506
+- `sharp_lane`: settled 115, wins 62, realized PnL $-101.39, Brier 0.1537 vs market 0.1531
 - `sportsbook_arb`: settled 62, wins 18, realized PnL $176.90, Brier 0.1945 vs market 0.1951
 - `sportsbook_v3`: settled 8, wins 6, realized PnL $-12.89, Brier 0.2060 vs market 0.1959
 - `underdog_value`: settled 75, wins 18, realized PnL $456.06, Brier 0.2010 vs market 0.2029
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 39, settled 80, wins 36, realized PnL $584.23, Brier 0.1879 vs market 0.1945
-- `KXNFLGAME`: open 5, settled 55, wins 19, realized PnL $-432.20, Brier 0.1731 vs market 0.1596
+- `KXNFLGAME`: open 4, settled 56, wins 20, realized PnL $-415.03, Brier 0.1751 vs market 0.1620
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 0, settled 21, wins 8, realized PnL $-93.84, Brier 0.0956 vs market 0.0884
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (45)
+## Open positions (44)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -69,7 +69,6 @@ Per league (Kalshi series):
 | Louisiana Tech wins | Memphis vs Louisiana Tech \(Jan 2\) | 18 | $9.98 | 57% | `KXNCAAFGAME-27JAN02MEMLT-LT` |
 | Memphis does NOT win | Memphis vs Louisiana Tech \(Jan 2\) | 100 | $25.33 | 27% | `KXNCAAFGAME-27JAN02MEMLT-MEM` |
 | Wisconsin wins | Oklahoma vs Wisconsin \(Jan 2\) | 29 | $9.98 | 36% | `KXNCAAFGAME-27JAN02OKLAWIS-WIS` |
-| Minnesota does NOT win | Detroit vs Minnesota \(Dec 20\) | 27 | $9.83 | 38% | `KXNFLGAME-26DEC20DETMIN-MIN` |
 | New England does NOT win | New England vs Kansas City \(Dec 21\) | 12 | $9.88 | 83% | `KXNFLGAME-26DEC21NEKC-NE` |
 | Buffalo wins | Buffalo vs Denver \(Dec 25\) | 16 | $9.67 | 63% | `KXNFLGAME-26DEC25BUFDEN-BUF` |
 | Dallas does NOT win | Jacksonville vs Dallas \(Dec 27\) | 15 | $9.81 | 66% | `KXNFLGAME-26DEC27JACDAL-DAL` |
@@ -79,6 +78,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 04:19 | sharp\_lane | KXNFLGAME-26DEC27ARINO-ARI — NO: Kalshi says 66%, we say 68%; placed order at 66¢ | no | 0.6600 | 0.6824 | +0.0185 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-ARI |
+| 2026-12-21 04:19 | sharp\_lane | KXNFLGAME-26DEC25GBCHI-GB — NO: Kalshi says 66%, we say 67%; placed order at 66¢ | no | 0.6600 | 0.6695 | +0.0055 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25GBCHI-GB |
 | 2026-12-21 01:08 | sharp\_lane | Atlanta wins — YES: Kalshi says 43%, we say 44%; bought at 43¢ | yes | 0.4300 | 0.4428 | +0.0086 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27TBATL-ATL |
 | 2026-12-21 01:08 | sharp\_lane | Dallas wins — NO: Kalshi says 65%, we say 66%; bought at 65¢ | no | 0.6500 | 0.6593 | +0.0053 | 15 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27JACDAL-DAL |
 | 2026-12-21 01:08 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 44%, we say 46%; placed order at 44¢ | yes | 0.4400 | 0.4613 | +0.0170 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
@@ -378,7 +379,7 @@ Per league (Kalshi series):
 | 2026-12-14 04:48 | underdog\_value | Tie is the result — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2352 | +0.0152 | 100 | yes | lost (no) | underdog \(4.5x payout\); Draw consensus 0.235 from 3 books \(Ajax vs Getafe\) | KXUECLGAME-26DEC17AJAGET-TIE |
 | 2026-12-14 04:18 | sharp\_lane | Arizona wins — NO: Kalshi says 61%, we say 62%; bought at 61¢ | no | 0.6100 | 0.6208 | +0.0067 | 16 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20NYJARI-ARI |
 | 2026-12-14 04:18 | sharp\_lane | Tennessee wins — NO: Kalshi says 48%, we say 50%; placed order at 48¢ | no | 0.4800 | 0.4973 | +0.0129 | 20 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20INDTEN-TEN |
-| 2026-12-14 04:18 | sharp\_lane | Minnesota wins — NO: Kalshi says 36%, we say 38%; bought at 36¢ | no | 0.3600 | 0.3773 | +0.0133 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DETMIN-MIN |
+| 2026-12-14 04:18 | sharp\_lane | Minnesota wins — NO: Kalshi says 36%, we say 38%; bought at 36¢ | no | 0.3600 | 0.3773 | +0.0133 | 27 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC20DETMIN-MIN |
 | 2026-12-14 04:18 | sharp\_lane | Baylor wins — YES: Kalshi says 39%, we say 41%; placed order at 39¢ | yes | 0.3900 | 0.4051 | +0.0109 | 25 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-26DEC31BAYMIZZ-BAY |
 | 2026-12-14 02:18 | sharp\_lane | Jablonec wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7198 | +0.0098 | 14 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17FKJIBE-FKJ |
 | 2026-12-14 02:18 | sharp\_lane | Uni Craiova wins — YES: Kalshi says 36%, we say 37%; bought at 36¢ | yes | 0.3600 | 0.3741 | +0.0141 | 27 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXUECLGAME-26DEC17CSUFCC-CSU |
