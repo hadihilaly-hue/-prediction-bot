@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  916.24 │
-│ open positions       │      45 │
-│ open cost            │  602.44 │
+│ cash                 │  896.62 │
+│ open positions       │      47 │
+│ open cost            │  622.06 │
 │ settled fills        │     260 │
 │ wins                 │     104 │
 │ realized pnl         │  518.68 │
-│ fees paid            │  102.52 │
+│ fees paid            │  102.68 │
 │ brier (strategy)     │  0.1899 │
 │ brier (market price) │  0.1907 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     115 │   62 │      -101.39 │ 11.38 │ 0.1537 │       0.1531 │
+│ sharp_lane   │     115 │   62 │      -101.39 │ 11.54 │ 0.1537 │       0.1531 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │       8 │    6 │       -12.89 │  7.59 │ 0.2060 │       0.1959 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
@@ -27,13 +27,13 @@
 ┃ league        ┃ open ┃ settled ┃ wins ┃ realized pnl ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       5 │    3 │        75.16 │ 0.4459 │       0.4635 │
-│ KXEPLGAME     │    0 │      17 │    6 │       -86.77 │ 0.1737 │       0.1675 │
+│ KXEPLGAME     │    1 │      17 │    6 │       -86.77 │ 0.1737 │       0.1675 │
 │ KXLALIGAGAME  │    1 │      23 │    9 │       -62.18 │ 0.0988 │       0.0956 │
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   39 │      80 │   36 │       584.23 │ 0.1879 │       0.1945 │
-│ KXNFLGAME     │    5 │      56 │   20 │      -415.03 │ 0.1751 │       0.1620 │
+│ KXNFLGAME     │    6 │      56 │   20 │      -415.03 │ 0.1751 │       0.1620 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
 │ KXUECLGAME    │    0 │      21 │    8 │       -93.84 │ 0.0956 │       0.0884 │
@@ -44,6 +44,9 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ bet          ┃ game         ┃ side ┃ count ┃ cost  ┃ avg fair ┃ ticker       ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ Chelsea does │ Coventry vs  │ no   │ 24    │ 9.95  │ 0.429    │ KXEPLGAME-2… │
+│ NOT win      │ Chelsea (Dec │      │       │       │          │              │
+│              │ 27)          │      │       │       │          │              │
 │ Bilbao does  │ Bilbao vs    │ no   │ 20    │ 9.89  │ 0.500    │ KXLALIGAGAM… │
 │ NOT win      │ Real Betis   │      │       │       │          │              │
 │              │ (Dec 21)     │      │       │       │          │              │
@@ -180,6 +183,9 @@
 │ does NOT win │ vs Kansas    │      │       │       │          │              │
 │              │ City (Dec    │      │       │       │          │              │
 │              │ 21)          │      │       │       │          │              │
+│ Philadelphia │ Houston vs   │ no   │ 13    │ 9.67  │ 0.750    │ KXNFLGAME-2… │
+│ does NOT win │ Philadelphia │      │       │       │          │              │
+│              │ (Dec 24)     │      │       │       │          │              │
 │ Buffalo wins │ Buffalo vs   │ yes  │ 16    │ 9.67  │ 0.626    │ KXNFLGAME-2… │
 │              │ Denver (Dec  │      │       │       │          │              │
 │              │ 25)          │      │       │       │          │              │
