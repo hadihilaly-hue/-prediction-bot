@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 18:48 UTC. Cash **$877.19** (started $1000.00), realized PnL **$518.68**, fees $102.87, settled 260, wins 104, open positions 49.
+Updated 2026-12-21 19:18 UTC. Cash **$852.51** (started $1000.00), realized PnL **$518.68**, fees $103.43, settled 260, wins 104, open positions 49.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
@@ -46,7 +46,7 @@ Per league (Kalshi series):
 | Air Force wins | UTSA vs Air Force \(Dec 23\) | 46 | $34.28 | 75% | `KXNCAAFGAME-26DEC23UTSAAFA-AFA` |
 | UNLV wins | San Diego St. vs UNLV \(Dec 24\) | 18 | $9.62 | 55% | `KXNCAAFGAME-26DEC24SDSUUNLV-UNLV` |
 | Wyoming wins | Wyoming vs Tulane \(Dec 24\) | 18 | $9.80 | 56% | `KXNCAAFGAME-26DEC24WYOTULN-WYO` |
-| North Carolina wins | Illinois vs North Carolina \(Dec 26\) | 14 | $9.58 | 70% | `KXNCAAFGAME-26DEC26ILLUNC-UNC` |
+| North Carolina wins | Illinois vs North Carolina \(Dec 26\) | 50 | $34.26 | 69% | `KXNCAAFGAME-26DEC26ILLUNC-UNC` |
 | James Madison wins | James Madison vs Pittsburgh \(Dec 26\) | 38 | $24.57 | 65% | `KXNCAAFGAME-26DEC26JMUPITT-JMU` |
 | Pittsburgh wins | James Madison vs Pittsburgh \(Dec 26\) | 23 | $9.76 | 44% | `KXNCAAFGAME-26DEC26JMUPITT-PITT` |
 | UCF wins | Minnesota vs UCF \(Dec 26\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-UCF` |
@@ -83,6 +83,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 19:18 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
+| 2026-12-21 19:18 | sportsbook\_v3 | North Carolina wins — YES: Kalshi says 67%, we say 69%; bought at 67¢ | yes | 0.6700 | 0.6943 | +0.0088 | 36 | yes | open | North Carolina Tar Heels pinnacle reference, 4 books, fair 0.694 | KXNCAAFGAME-26DEC26ILLUNC-UNC |
 | 2026-12-21 16:18 | sharp\_lane | Sunderland wins — NO: Kalshi says 80%, we say 82%; placed order at 80¢ | no | 0.8000 | 0.8181 | +0.0153 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-SUN |
 | 2026-12-21 16:18 | sharp\_lane | Arsenal wins — YES: Kalshi says 59%, we say 60%; placed order at 59¢ | yes | 0.5900 | 0.6011 | +0.0068 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-ARS |
 | 2026-12-21 16:18 | sharp\_lane | Bournemouth wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.4998 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30CRYBOU-BOU |

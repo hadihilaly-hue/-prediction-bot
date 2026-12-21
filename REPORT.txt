@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  877.19 │
+│ cash                 │  852.51 │
 │ open positions       │      49 │
-│ open cost            │  641.49 │
+│ open cost            │  666.17 │
 │ settled fills        │     260 │
 │ wins                 │     104 │
 │ realized pnl         │  518.68 │
-│ fees paid            │  102.87 │
+│ fees paid            │  103.43 │
 │ brier (strategy)     │  0.1899 │
 │ brier (market price) │  0.1907 │
 └──────────────────────┴─────────┘
@@ -19,7 +19,7 @@
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ sharp_lane   │     115 │   62 │      -101.39 │ 11.73 │ 0.1537 │       0.1531 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │       8 │    6 │       -12.89 │  7.59 │ 0.2060 │       0.1959 │
+│ sportsbook_… │       8 │    6 │       -12.89 │  8.15 │ 0.2060 │       0.1959 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -103,7 +103,7 @@
 │ Wyoming wins │ Wyoming vs   │ yes  │ 18    │ 9.80  │ 0.556    │ KXNCAAFGAME… │
 │              │ Tulane (Dec  │      │       │       │          │              │
 │              │ 24)          │      │       │       │          │              │
-│ North        │ Illinois vs  │ yes  │ 14    │ 9.58  │ 0.696    │ KXNCAAFGAME… │
+│ North        │ Illinois vs  │ yes  │ 50    │ 34.26 │ 0.695    │ KXNCAAFGAME… │
 │ Carolina     │ North        │      │       │       │          │              │
 │ wins         │ Carolina     │      │       │       │          │              │
 │              │ (Dec 26)     │      │       │       │          │              │
