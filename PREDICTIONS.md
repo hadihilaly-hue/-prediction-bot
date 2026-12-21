@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 00:49 UTC. Cash **$928.67** (started $1000.00), realized PnL **$501.51**, fees $102.23, settled 259, wins 103, open positions 42.
+Updated 2026-12-21 01:08 UTC. Cash **$928.67** (started $1000.00), realized PnL **$501.51**, fees $102.23, settled 259, wins 103, open positions 42.
 
 Brier (lower is better): strategy 0.1895 vs market price 0.1903.
 
@@ -76,7 +76,13 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 00:48 | sharp\_lane | KXEPLGAME-26DEC30COVBRE-TIE — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7702 | +0.0070 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-TIE |
+| 2026-12-21 01:08 | sharp\_lane | KXNFLGAME-26DEC27TBATL-ATL — YES: Kalshi says 43%, we say 44%; placed order at 43¢ | yes | 0.4300 | 0.4428 | +0.0086 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27TBATL-ATL |
+| 2026-12-21 01:08 | sharp\_lane | KXNFLGAME-26DEC27JACDAL-DAL — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6593 | +0.0053 | 15 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27JACDAL-DAL |
+| 2026-12-21 01:08 | sharp\_lane | KXNFLGAME-26DEC27CARPIT-PIT — YES: Kalshi says 44%, we say 46%; placed order at 44¢ | yes | 0.4400 | 0.4613 | +0.0170 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
+| 2026-12-21 01:08 | sharp\_lane | KXNFLGAME-26DEC25LARSEA-LAR — NO: Kalshi says 67%, we say 69%; placed order at 67¢ | no | 0.6700 | 0.6917 | +0.0179 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25LARSEA-LAR |
+| 2026-12-21 01:08 | sharp\_lane | KXNFLGAME-26DEC25BUFDEN-BUF — YES: Kalshi says 60%, we say 63%; placed order at 60¢ | yes | 0.6000 | 0.6260 | +0.0218 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25BUFDEN-BUF |
+| 2026-12-21 01:08 | sharp\_lane | KXNFLGAME-26DEC24HOUPHI-HOU — YES: Kalshi says 76%, we say 78%; placed order at 76¢ | yes | 0.7600 | 0.7769 | +0.0137 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC24HOUPHI-HOU |
+| 2026-12-21 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7702 | +0.0070 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-TIE |
 | 2026-12-21 00:48 | sharp\_lane | Bournemouth wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3032 | +0.0095 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-BOU |
 | 2026-12-21 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 75%; placed order at 73¢ | no | 0.7300 | 0.7463 | +0.0128 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-TIE |
 | 2026-12-21 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 73%; placed order at 71¢ | no | 0.7100 | 0.7266 | +0.0130 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26AVLLEE-TIE |
