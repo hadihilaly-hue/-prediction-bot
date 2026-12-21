@@ -22,7 +22,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Bayer 04 Leverkusen` (52 events)
 - `Boise State` (8 events)
 - `Brentford FC` (75 events)
-- `Brighton & Hove Albion FC` (86 events)
+- `Brighton & Hove Albion FC` (87 events)
 - `Chelsea FC` (33 events)
 - `Club Atlético de Madrid` (64 events)
 - `Club Brugge KV` (8 events)
@@ -31,7 +31,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Crystal Palace FC` (54 events)
 - `Deportivo Alavés` (44 events)
 - `ES Troyes AC` (12 events)
-- `Everton FC` (86 events)
+- `Everton FC` (87 events)
 - `FC Augsburg` (55 events)
 - `FC Barcelona` (41 events)
 - `FC Bayern München` (35 events)
@@ -46,17 +46,17 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Fulham FC` (83 events)
 - `Galatasaray SK` (8 events)
 - `Getafe CF` (52 events)
-- `Hull City AFC` (74 events)
+- `Hull City AFC` (75 events)
 - `Ipswich Town FC` (78 events)
 - `Jacksonville State` (7 events)
 - `Kennesaw State` (8 events)
 - `LASK Linz` (18 events)
 - `Le Havre AC` (12 events)
-- `Leeds United FC` (81 events)
+- `Leeds United FC` (82 events)
 - `Levante UD` (44 events)
 - `Lille OSC` (26 events)
 - `Liverpool FC` (93 events)
-- `Manchester City FC` (77 events)
+- `Manchester City FC` (78 events)
 - `Manchester United FC` (65 events)
 - `Montana State` (4 events)
 - `Montreal Canadiens` (1 events)
@@ -92,7 +92,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Sunderland AFC` (84 events)
 - `TSG 1899 Hoffenheim` (26 events)
 - `Texas State` (9 events)
-- `Tottenham Hotspur FC` (66 events)
+- `Tottenham Hotspur FC` (67 events)
 - `Toulouse FC` (2 events)
 - `Valencia CF` (39 events)
 - `Villarreal CF` (50 events)
@@ -149,6 +149,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC27COVCFC` | no_market | 3 | 2026-12-21T00:17 |
 | `KXEPLGAME-26DEC27CRYARS` | no_market | 3 | 2026-12-21T00:17 |
 | `KXEPLGAME-26DEC27MUNNFO` | no_market | 3 | 2026-12-21T00:17 |
+| `KXEPLGAME-26DEC29EVEMCI` | no_market | 1 | 2026-12-21T23:47 |
 | `KXEPLGAME-26DEC29HULLEE` | no_market | 1 | 2026-12-21T23:17 |
 | `KXEPLGAME-26DEC29TOTBRI` | no_market | 1 | 2026-12-21T23:17 |
 | `KXLALIGAGAME-26DEC11ELCSEV` | no_market | 4 | 2026-12-11T00:17 |
