@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 04:19 UTC. Cash **$926.20** (started $1000.00), realized PnL **$518.68**, fees $102.46, settled 260, wins 104, open positions 44.
+Updated 2026-12-21 04:48 UTC. Cash **$926.20** (started $1000.00), realized PnL **$518.68**, fees $102.46, settled 260, wins 104, open positions 44.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
@@ -78,8 +78,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 04:19 | sharp\_lane | KXNFLGAME-26DEC27ARINO-ARI — NO: Kalshi says 66%, we say 68%; placed order at 66¢ | no | 0.6600 | 0.6824 | +0.0185 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-ARI |
-| 2026-12-21 04:19 | sharp\_lane | KXNFLGAME-26DEC25GBCHI-GB — NO: Kalshi says 66%, we say 67%; placed order at 66¢ | no | 0.6600 | 0.6695 | +0.0055 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25GBCHI-GB |
+| 2026-12-21 04:19 | sharp\_lane | Arizona wins — NO: Kalshi says 66%, we say 68%; placed order at 66¢ | no | 0.6600 | 0.6824 | +0.0185 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-ARI |
+| 2026-12-21 04:19 | sharp\_lane | Green Bay wins — NO: Kalshi says 66%, we say 67%; placed order at 66¢ | no | 0.6600 | 0.6695 | +0.0055 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25GBCHI-GB |
 | 2026-12-21 01:08 | sharp\_lane | Atlanta wins — YES: Kalshi says 43%, we say 44%; bought at 43¢ | yes | 0.4300 | 0.4428 | +0.0086 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27TBATL-ATL |
 | 2026-12-21 01:08 | sharp\_lane | Dallas wins — NO: Kalshi says 65%, we say 66%; bought at 65¢ | no | 0.6500 | 0.6593 | +0.0053 | 15 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27JACDAL-DAL |
 | 2026-12-21 01:08 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 44%, we say 46%; placed order at 44¢ | yes | 0.4400 | 0.4613 | +0.0170 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
