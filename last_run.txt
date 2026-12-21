@@ -1,6 +1,1 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=877.19
- scanned=725 signals=0 filled=0 orders_placed=0 settled=0 cash=877.19
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=1 
-skipped=[sharp_lane_edge=12, sharp_lane_game=4, sharp_lane_held=3, 
-sharp_lane_resting=3]
