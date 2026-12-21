@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 02:18 UTC. Cash **$909.19** (started $1000.00), realized PnL **$501.51**, fees $102.36, settled 259, wins 103, open positions 44.
+Updated 2026-12-21 02:48 UTC. Cash **$899.20** (started $1000.00), realized PnL **$501.51**, fees $102.46, settled 259, wins 103, open positions 45.
 
 Brier (lower is better): strategy 0.1895 vs market price 0.1903.
 
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 39, settled 80, wins 36, realized PnL $584.23, Brier 0.1879 vs market 0.1945
-- `KXNFLGAME`: open 4, settled 55, wins 19, realized PnL $-432.20, Brier 0.1731 vs market 0.1596
+- `KXNFLGAME`: open 5, settled 55, wins 19, realized PnL $-432.20, Brier 0.1731 vs market 0.1596
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 0, settled 21, wins 8, realized PnL $-93.84, Brier 0.0956 vs market 0.0884
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (44)
+## Open positions (45)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -73,12 +73,13 @@ Per league (Kalshi series):
 | New England does NOT win | New England vs Kansas City \(Dec 21\) | 12 | $9.88 | 83% | `KXNFLGAME-26DEC21NEKC-NE` |
 | Buffalo wins | Buffalo vs Denver \(Dec 25\) | 16 | $9.67 | 63% | `KXNFLGAME-26DEC25BUFDEN-BUF` |
 | Dallas does NOT win | Jacksonville vs Dallas \(Dec 27\) | 15 | $9.81 | 66% | `KXNFLGAME-26DEC27JACDAL-DAL` |
+| Atlanta wins | Tampa Bay vs Atlanta \(Dec 27\) | 23 | $9.99 | 44% | `KXNFLGAME-26DEC27TBATL-ATL` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 01:08 | sharp\_lane | Atlanta wins — YES: Kalshi says 43%, we say 44%; placed order at 43¢ | yes | 0.4300 | 0.4428 | +0.0086 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27TBATL-ATL |
+| 2026-12-21 01:08 | sharp\_lane | Atlanta wins — YES: Kalshi says 43%, we say 44%; bought at 43¢ | yes | 0.4300 | 0.4428 | +0.0086 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27TBATL-ATL |
 | 2026-12-21 01:08 | sharp\_lane | Dallas wins — NO: Kalshi says 65%, we say 66%; bought at 65¢ | no | 0.6500 | 0.6593 | +0.0053 | 15 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27JACDAL-DAL |
 | 2026-12-21 01:08 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 44%, we say 46%; placed order at 44¢ | yes | 0.4400 | 0.4613 | +0.0170 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
 | 2026-12-21 01:08 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 67%, we say 69%; placed order at 67¢ | no | 0.6700 | 0.6917 | +0.0179 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25LARSEA-LAR |
