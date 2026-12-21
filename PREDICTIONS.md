@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 05:48 UTC. Cash **$916.24** (started $1000.00), realized PnL **$518.68**, fees $102.52, settled 260, wins 104, open positions 45.
+Updated 2026-12-21 06:18 UTC. Cash **$916.24** (started $1000.00), realized PnL **$518.68**, fees $102.52, settled 260, wins 104, open positions 45.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
@@ -79,6 +79,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 06:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.2999 | +0.0063 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27MUNNFO-NFO |
+| 2026-12-21 06:18 | sharp\_lane | KXEPLGAME-26DEC27COVCFC-CFC — NO: Kalshi says 41%, we say 43%; placed order at 41¢ | no | 0.4100 | 0.4285 | +0.0143 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27COVCFC-CFC |
+| 2026-12-21 06:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7799 | +0.0167 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-TIE |
 | 2026-12-21 04:19 | sharp\_lane | Arizona wins — NO: Kalshi says 66%, we say 68%; placed order at 66¢ | no | 0.6600 | 0.6824 | +0.0185 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-ARI |
 | 2026-12-21 04:19 | sharp\_lane | Green Bay wins — NO: Kalshi says 66%, we say 67%; bought at 66¢ | no | 0.6600 | 0.6695 | +0.0055 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC25GBCHI-GB |
 | 2026-12-21 01:08 | sharp\_lane | Atlanta wins — YES: Kalshi says 43%, we say 44%; bought at 43¢ | yes | 0.4300 | 0.4428 | +0.0086 | 23 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-26DEC27TBATL-ATL |
