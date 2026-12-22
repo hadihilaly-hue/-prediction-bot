@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-22 17:48 UTC. Cash **$898.53** (started $1000.00), realized PnL **$511.42**, fees $103.51, settled 265, wins 107, open positions 46.
+Updated 2026-12-22 18:18 UTC. Cash **$898.53** (started $1000.00), realized PnL **$511.42**, fees $103.51, settled 265, wins 107, open positions 46.
 
 Brier (lower is better): strategy 0.1898 vs market price 0.1907.
 
@@ -80,6 +80,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 18:18 | sharp\_lane | KXNFLGAME-26DEC27NENYJ-NE — NO: Kalshi says 53%, we say 54%; placed order at 53¢ | no | 0.5300 | 0.5444 | +0.0100 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
+| 2026-12-22 18:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5812 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CLEBAL-CLE |
+| 2026-12-22 18:18 | sharp\_lane | Arizona wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2845 | +0.0111 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-ARI |
+| 2026-12-22 18:18 | sharp\_lane | Indianapolis wins — YES: Kalshi says 23%, we say 25%; placed order at 23¢ | yes | 0.2300 | 0.2496 | +0.0165 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC26CININD-IND |
+| 2026-12-22 18:18 | sharp\_lane | Bournemouth wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.4998 | +0.0054 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30CRYBOU-BOU |
+| 2026-12-22 18:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-22 16:18 | underdog\_value | Ohio wins — YES: Kalshi says 21%, we say 23%; placed order at 21¢ | yes | 0.2100 | 0.2302 | +0.0102 | 100 | yes | open | underdog \(4.8x payout\); Ohio Bobcats consensus 0.230 from 3 books \(North Dakota State Bison vs Ohio Bobcats\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-22 14:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7710 | +0.0078 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-TIE |
 | 2026-12-22 14:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2016 | +0.0089 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-IPS |
