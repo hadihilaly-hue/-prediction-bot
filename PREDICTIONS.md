@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-22 21:18 UTC. Cash **$898.53** (started $1000.00), realized PnL **$511.42**, fees $103.51, settled 265, wins 107, open positions 46.
+Updated 2026-12-22 21:41 UTC. Cash **$898.53** (started $1000.00), realized PnL **$511.42**, fees $103.51, settled 265, wins 107, open positions 46.
 
 Brier (lower is better): strategy 0.1898 vs market price 0.1907.
 
@@ -80,6 +80,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 21:41 | sharp\_lane | Texas wins — YES: Kalshi says 60%, we say 62%; placed order at 60¢ | yes | 0.6000 | 0.6239 | +0.0197 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
 | 2026-12-22 18:18 | sharp\_lane | New England wins — NO: Kalshi says 53%, we say 54%; placed order at 53¢ | no | 0.5300 | 0.5444 | +0.0100 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
 | 2026-12-22 18:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 57%, we say 58%; placed order at 57¢ | no | 0.5700 | 0.5812 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CLEBAL-CLE |
 | 2026-12-22 18:18 | sharp\_lane | Arizona wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2845 | +0.0111 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-ARI |
