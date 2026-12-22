@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-22 00:08 UTC. Cash **$898.53** (started $1000.00), realized PnL **$521.30**, fees $103.51, settled 264, wins 107, open positions 47.
+Updated 2026-12-22 00:18 UTC. Cash **$898.53** (started $1000.00), realized PnL **$521.30**, fees $103.51, settled 264, wins 107, open positions 47.
 
 Brier (lower is better): strategy 0.1894 vs market price 0.1902.
 
@@ -81,7 +81,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 00:08 | sharp\_lane | KXNFLGAME-26DEC26WASMIN-MIN — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7502 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-MIN |
+| 2026-12-22 00:18 | sharp\_lane | KXEPLGAME-26DEC30AVLLFC-TIE — NO: Kalshi says 75%, we say 77%; placed order at 75¢ | no | 0.7500 | 0.7669 | +0.0136 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-TIE |
+| 2026-12-22 00:18 | sharp\_lane | KXEPLGAME-26DEC29EVEMCI-EVE — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1989 | +0.0062 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
+| 2026-12-22 00:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 12%, we say 13%; would buy at 12¢ | yes | 0.1200 | 0.1309 | +0.0091 | 83 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
+| 2026-12-22 00:18 | sharp\_lane | KXEPLGAME-26DEC26NEWMCI-TIE — YES: Kalshi says 22%, we say 23%; would buy at 22¢ | yes | 0.2200 | 0.2288 | +0.0058 | 45 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26NEWMCI-TIE |
+| 2026-12-22 00:08 | sharp\_lane | Minnesota wins — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7502 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-MIN |
 | 2026-12-21 20:18 | sharp\_lane | New York G wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2886 | +0.0051 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC28NYGDET-NYG |
 | 2026-12-21 20:18 | sharp\_lane | Las Vegas wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4223 | +0.0081 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27TENLV-LV |
 | 2026-12-21 20:18 | sharp\_lane | Washington wins — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7414 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-WAS |
