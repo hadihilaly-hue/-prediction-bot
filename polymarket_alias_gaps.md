@@ -45,7 +45,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Hull City AFC` (83 events)
 - `Ipswich Town FC` (80 events)
 - `Jacksonville State` (8 events)
-- `Kennesaw State` (8 events)
+- `Kennesaw State` (7 events)
 - `LASK Linz` (9 events)
 - `Le Havre AC` (8 events)
 - `Leeds United FC` (86 events)
@@ -60,6 +60,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Newcastle United FC` (57 events)
 - `Nottingham Forest FC` (68 events)
 - `OGC Nice` (8 events)
+- `Oklahoma State` (1 events)
 - `Olympique Lyonnais` (3 events)
 - `Olympique de Marseille` (3 events)
 - `Oregon State` (7 events)
@@ -175,7 +176,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 3 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 3 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 3 | 2026-12-13T00:17 |
-| `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 8 | 2026-12-15T00:07 |
+| `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 7 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC16USAFRES` | no_market | 9 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC18CINALA` | wide_book | 1 | 2026-12-14T15:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 2 | 2026-12-13T00:17 |
@@ -192,6 +193,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC23STANORST` | no_market | 7 | 2026-12-22T00:07 |
 | `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 8 | 2026-12-22T00:07 |
 | `KXNCAAFGAME-26DEC24SDSUUNLV` | no_market | 6 | 2026-12-22T00:07 |
+| `KXNCAAFGAME-26DEC29OKSTCLEM` | no_market | 1 | 2026-12-22T02:17 |
 | `KXNCAAMBGAME-26DEC14ASUORST` | no_market | 1 | 2026-12-15T02:47 |
 | `KXNCAAMBGAME-26DEC15CLEMSCAR` | no_market | 2 | 2026-12-16T00:17 |
 | `KXNCAAMBGAME-26DEC15CPCOLO` | no_market | 2 | 2026-12-16T00:17 |
