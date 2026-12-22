@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-22 03:48 UTC. Cash **$898.53** (started $1000.00), realized PnL **$521.30**, fees $103.51, settled 264, wins 107, open positions 47.
+Updated 2026-12-22 04:18 UTC. Cash **$898.53** (started $1000.00), realized PnL **$521.30**, fees $103.51, settled 264, wins 107, open positions 47.
 
 Brier (lower is better): strategy 0.1894 vs market price 0.1902.
 
@@ -81,6 +81,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 04:18 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
 | 2026-12-22 00:49 | sharp\_lane | Texas wins — NO: Kalshi says 38%, we say 39%; placed order at 38¢ | no | 0.3800 | 0.3905 | +0.0064 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
 | 2026-12-22 00:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 77%; placed order at 75¢ | no | 0.7500 | 0.7669 | +0.0136 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-TIE |
 | 2026-12-22 00:18 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1989 | +0.0062 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
