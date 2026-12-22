@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-22 11:48 UTC. Cash **$898.53** (started $1000.00), realized PnL **$511.42**, fees $103.51, settled 265, wins 107, open positions 46.
+Updated 2026-12-22 12:18 UTC. Cash **$898.53** (started $1000.00), realized PnL **$511.42**, fees $103.51, settled 265, wins 107, open positions 46.
 
 Brier (lower is better): strategy 0.1898 vs market price 0.1907.
 
@@ -80,6 +80,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 12:18 | sharp\_lane | Tennessee wins — YES: Kalshi says 40%, we say 42%; placed order at 40¢ | yes | 0.4000 | 0.4186 | +0.0144 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27TENLV-TEN |
 | 2026-12-22 08:18 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4010 | +0.0068 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
 | 2026-12-22 06:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7702 | +0.0070 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-TIE |
 | 2026-12-22 06:18 | sharp\_lane | Bournemouth wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.2999 | +0.0063 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-BOU |
