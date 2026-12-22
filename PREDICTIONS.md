@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-21 23:48 UTC. Cash **$898.53** (started $1000.00), realized PnL **$521.30**, fees $103.51, settled 264, wins 107, open positions 47.
+Updated 2026-12-22 00:08 UTC. Cash **$898.53** (started $1000.00), realized PnL **$521.30**, fees $103.51, settled 264, wins 107, open positions 47.
 
 Brier (lower is better): strategy 0.1894 vs market price 0.1902.
 
@@ -81,6 +81,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 00:08 | sharp\_lane | KXNFLGAME-26DEC26WASMIN-MIN — YES: Kalshi says 74%, we say 75%; placed order at 74¢ | yes | 0.7400 | 0.7502 | +0.0068 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-MIN |
 | 2026-12-21 20:18 | sharp\_lane | New York G wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2886 | +0.0051 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC28NYGDET-NYG |
 | 2026-12-21 20:18 | sharp\_lane | Las Vegas wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4223 | +0.0081 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27TENLV-LV |
 | 2026-12-21 20:18 | sharp\_lane | Washington wins — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7414 | +0.0080 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-WAS |
