@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-23 07:48 UTC. Cash **$996.53** (started $1000.00), realized PnL **$515.14**, fees $103.51, settled 270, wins 111, open positions 41.
+Updated 2026-12-23 08:19 UTC. Cash **$996.53** (started $1000.00), realized PnL **$515.14**, fees $103.51, settled 270, wins 111, open positions 41.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -75,6 +75,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 08:18 | sharp\_lane | Ohio wins — NO: Kalshi says 77%, we say 79%; placed order at 77¢ | no | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
+| 2026-12-23 08:18 | sharp\_lane | KXNCAAFGAME-26DEC28DUKEARIZ-DUKE — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6524 | +0.0084 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28DUKEARIZ-DUKE |
 | 2026-12-23 06:18 | sharp\_lane | San Francisco wins — NO: Kalshi says 37%, we say 38%; placed order at 37¢ | no | 0.3700 | 0.3810 | +0.0069 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-SF |
 | 2026-12-23 04:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 35%, we say 36%; placed order at 35¢ | yes | 0.3500 | 0.3598 | +0.0058 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
 | 2026-12-23 04:18 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1989 | +0.0062 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
