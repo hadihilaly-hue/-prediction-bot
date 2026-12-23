@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-23 19:48 UTC. Cash **$971.64** (started $1000.00), realized PnL **$515.14**, fees $104.21, settled 270, wins 111, open positions 42.
+Updated 2026-12-23 20:18 UTC. Cash **$971.64** (started $1000.00), realized PnL **$515.14**, fees $104.21, settled 270, wins 111, open positions 42.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -76,6 +76,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 20:18 | sharp\_lane | KXEPLGAME-26DEC30IPSCFC-IPS — YES: Kalshi says 20%, we say 22%; would buy at 20¢ | yes | 0.2000 | 0.2156 | +0.0128 | 50 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-IPS |
+| 2026-12-23 20:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
+| 2026-12-23 20:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 12%, we say 13%; would buy at 12¢ | yes | 0.1200 | 0.1279 | +0.0061 | 83 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
+| 2026-12-23 20:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2020 | +0.0093 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-IPS |
+| 2026-12-23 20:18 | sharp\_lane | Fulham wins — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7711 | +0.0079 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-FUL |
+| 2026-12-23 20:18 | underdog\_value | KXEPLGAME-27JAN02SUNHUL-HUL — YES: Kalshi says 18%, we say 24%; would buy at 18¢ | yes | 0.1800 | 0.2391 | +0.0491 | 100 | no | open | underdog \(5.6x payout\); Hull City consensus 0.239 from 1 books \(Sunderland vs Hull City\) | KXEPLGAME-27JAN02SUNHUL-HUL |
 | 2026-12-23 18:18 | sharp\_lane | Los Angeles C wins — YES: Kalshi says 66%, we say 67%; placed order at 66¢ | yes | 0.6600 | 0.6736 | +0.0097 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27LACMIA-LAC |
 | 2026-12-23 18:18 | sportsbook\_v3 | Baltimore wins — YES: Kalshi says 59%, we say 61%; bought at 59¢ | yes | 0.5900 | 0.6101 | +0.0031 | 41 | yes | open | Baltimore Ravens pinnacle reference, 4 books, fair 0.610 | KXNFLGAME-26DEC27CLEBAL-BAL |
 | 2026-12-23 14:18 | sharp\_lane | Washington wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7506 | +0.0072 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-WAS |
