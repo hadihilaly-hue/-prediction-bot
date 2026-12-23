@@ -33,7 +33,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `FC Barcelona` (27 events)
 - `FC Bayern München` (21 events)
 - `FC Lorient` (6 events)
-- `Fresno State` (9 events)
+- `Fresno State` (8 events)
 - `Fulham FC` (101 events)
 - `Getafe CF` (46 events)
 - `Hull City AFC` (91 events)
@@ -177,7 +177,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 3 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 3 | 2026-12-13T00:17 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 6 | 2026-12-15T00:07 |
-| `KXNCAAFGAME-26DEC16USAFRES` | no_market | 9 | 2026-12-17T00:17 |
+| `KXNCAAFGAME-26DEC16USAFRES` | no_market | 8 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC18CINALA` | wide_book | 1 | 2026-12-14T15:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 6 | 2026-12-19T00:18 |
