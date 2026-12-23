@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-23 21:19 UTC. Cash **$971.64** (started $1000.00), realized PnL **$515.14**, fees $104.21, settled 270, wins 111, open positions 42.
+Updated 2026-12-23 21:28 UTC. Cash **$971.64** (started $1000.00), realized PnL **$515.14**, fees $104.21, settled 270, wins 111, open positions 42.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -76,6 +76,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 21:28 | sharp\_lane | New England wins — NO: Kalshi says 55%, we say 57%; placed order at 55¢ | no | 0.5500 | 0.5729 | +0.0185 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
+| 2026-12-23 21:28 | sharp\_lane | Cincinnati wins — NO: Kalshi says 24%, we say 25%; placed order at 24¢ | no | 0.2400 | 0.2501 | +0.0069 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC26CININD-CIN |
 | 2026-12-23 20:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 20%, we say 22%; would buy at 20¢ | yes | 0.2000 | 0.2156 | +0.0128 | 50 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-IPS |
 | 2026-12-23 20:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-23 20:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 12%, we say 13%; would buy at 12¢ | yes | 0.1200 | 0.1279 | +0.0061 | 83 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
