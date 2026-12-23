@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-23 04:18 UTC. Cash **$962.53** (started $1000.00), realized PnL **$506.10**, fees $103.51, settled 269, wins 110, open positions 42.
+Updated 2026-12-23 04:48 UTC. Cash **$962.53** (started $1000.00), realized PnL **$506.10**, fees $103.51, settled 269, wins 110, open positions 42.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1906.
 
@@ -76,9 +76,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 04:18 | sharp\_lane | KXEPLGAME-26DEC30AVLLFC-AVL — YES: Kalshi says 35%, we say 36%; placed order at 35¢ | yes | 0.3500 | 0.3598 | +0.0058 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
+| 2026-12-23 04:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 35%, we say 36%; placed order at 35¢ | yes | 0.3500 | 0.3598 | +0.0058 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
 | 2026-12-23 04:18 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1989 | +0.0062 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
-| 2026-12-23 04:18 | sharp\_lane | KXEPLGAME-26DEC27CRYARS-ARS — NO: Kalshi says 31%, we say 33%; placed order at 31¢ | no | 0.3100 | 0.3255 | +0.0117 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-ARS |
+| 2026-12-23 04:18 | sharp\_lane | Arsenal wins — NO: Kalshi says 31%, we say 33%; placed order at 31¢ | no | 0.3100 | 0.3255 | +0.0117 | 32 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-ARS |
 | 2026-12-23 04:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4372 | +0.0129 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-TOT |
 | 2026-12-23 04:18 | sharp\_lane | Manchester City wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4729 | +0.0085 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26NEWMCI-MCI |
 | 2026-12-23 02:18 | sharp\_lane | New Orleans wins — NO: Kalshi says 27%, we say 28%; placed order at 27¢ | no | 0.2700 | 0.2794 | +0.0059 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-NO |
