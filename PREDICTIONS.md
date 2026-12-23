@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-23 12:18 UTC. Cash **$996.53** (started $1000.00), realized PnL **$515.14**, fees $103.51, settled 270, wins 111, open positions 41.
+Updated 2026-12-23 12:48 UTC. Cash **$996.53** (started $1000.00), realized PnL **$515.14**, fees $103.51, settled 270, wins 111, open positions 41.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -75,7 +75,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 12:18 | sharp\_lane | KXEPLGAME-26DEC30FULARS-TIE — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7787 | +0.0056 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-TIE |
+| 2026-12-23 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7787 | +0.0056 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-TIE |
 | 2026-12-23 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7325 | +0.0090 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-TIE |
 | 2026-12-23 12:18 | sharp\_lane | Fulham wins — YES: Kalshi says 22%, we say 23%; would buy at 22¢ | yes | 0.2200 | 0.2302 | +0.0072 | 45 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-FUL |
 | 2026-12-23 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 71%, we say 73%; placed order at 71¢ | no | 0.7100 | 0.7284 | +0.0148 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26AVLLEE-TIE |
