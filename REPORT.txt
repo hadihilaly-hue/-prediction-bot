@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  996.53 │
-│ open positions       │      41 │
-│ open cost            │  518.61 │
+│ cash                 │  971.64 │
+│ open positions       │      42 │
+│ open cost            │  543.50 │
 │ settled fills        │     270 │
 │ wins                 │     111 │
 │ realized pnl         │  515.14 │
-│ fees paid            │  103.51 │
+│ fees paid            │  104.21 │
 │ brier (strategy)     │  0.1896 │
 │ brier (market price) │  0.1904 │
 └──────────────────────┴─────────┘
@@ -19,7 +19,7 @@
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ sharp_lane   │     121 │   66 │      -101.64 │ 11.81 │ 0.1559 │       0.1553 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │      12 │    9 │       -16.18 │  8.15 │ 0.1817 │       0.1744 │
+│ sportsbook_… │      12 │    9 │       -16.18 │  8.85 │ 0.1817 │       0.1744 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   32 │      88 │   43 │       600.46 │ 0.1858 │       0.1922 │
-│ KXNFLGAME     │    6 │      57 │   20 │      -424.91 │ 0.1773 │       0.1641 │
+│ KXNFLGAME     │    7 │      57 │   20 │      -424.91 │ 0.1773 │       0.1641 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
 │ KXUECLGAME    │    0 │      21 │    8 │       -93.84 │ 0.0956 │       0.0884 │
@@ -169,6 +169,9 @@
 │ Los Angeles  │ Los Angeles  │ no   │ 14    │ 9.44  │ 0.692    │ KXNFLGAME-2… │
 │ R does NOT   │ R vs Seattle │      │       │       │          │              │
 │ win          │ (Dec 25)     │      │       │       │          │              │
+│ Baltimore    │ Cleveland vs │ yes  │ 41    │ 24.89 │ 0.610    │ KXNFLGAME-2… │
+│ wins         │ Baltimore    │      │       │       │          │              │
+│              │ (Dec 27)     │      │       │       │          │              │
 │ Dallas does  │ Jacksonville │ no   │ 15    │ 9.81  │ 0.659    │ KXNFLGAME-2… │
 │ NOT win      │ vs Dallas    │      │       │       │          │              │
 │              │ (Dec 27)     │      │       │       │          │              │

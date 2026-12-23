@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-23 17:48 UTC. Cash **$996.53** (started $1000.00), realized PnL **$515.14**, fees $103.51, settled 270, wins 111, open positions 41.
+Updated 2026-12-23 18:18 UTC. Cash **$971.64** (started $1000.00), realized PnL **$515.14**, fees $104.21, settled 270, wins 111, open positions 42.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 32, settled 88, wins 43, realized PnL $600.46, Brier 0.1858 vs market 0.1922
-- `KXNFLGAME`: open 6, settled 57, wins 20, realized PnL $-424.91, Brier 0.1773 vs market 0.1641
+- `KXNFLGAME`: open 7, settled 57, wins 20, realized PnL $-424.91, Brier 0.1773 vs market 0.1641
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 0, settled 21, wins 8, realized PnL $-93.84, Brier 0.0956 vs market 0.0884
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (41)
+## Open positions (42)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@ Per league (Kalshi series):
 | Buffalo wins | Buffalo vs Denver \(Dec 25\) | 16 | $9.67 | 63% | `KXNFLGAME-26DEC25BUFDEN-BUF` |
 | Green Bay does NOT win | Green Bay vs Chicago \(Dec 25\) | 15 | $9.96 | 67% | `KXNFLGAME-26DEC25GBCHI-GB` |
 | Los Angeles R does NOT win | Los Angeles R vs Seattle \(Dec 25\) | 14 | $9.44 | 69% | `KXNFLGAME-26DEC25LARSEA-LAR` |
+| Baltimore wins | Cleveland vs Baltimore \(Dec 27\) | 41 | $24.89 | 61% | `KXNFLGAME-26DEC27CLEBAL-BAL` |
 | Dallas does NOT win | Jacksonville vs Dallas \(Dec 27\) | 15 | $9.81 | 66% | `KXNFLGAME-26DEC27JACDAL-DAL` |
 | Atlanta wins | Tampa Bay vs Atlanta \(Dec 27\) | 23 | $9.99 | 44% | `KXNFLGAME-26DEC27TBATL-ATL` |
 
@@ -75,6 +76,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 18:18 | sharp\_lane | KXNFLGAME-26DEC27LACMIA-LAC — YES: Kalshi says 66%, we say 67%; placed order at 66¢ | yes | 0.6600 | 0.6736 | +0.0097 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27LACMIA-LAC |
+| 2026-12-23 18:18 | sportsbook\_v3 | Baltimore wins — YES: Kalshi says 59%, we say 61%; bought at 59¢ | yes | 0.5900 | 0.6101 | +0.0031 | 41 | yes | open | Baltimore Ravens pinnacle reference, 4 books, fair 0.610 | KXNFLGAME-26DEC27CLEBAL-BAL |
 | 2026-12-23 14:18 | sharp\_lane | Washington wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7506 | +0.0072 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-WAS |
 | 2026-12-23 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7787 | +0.0056 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-TIE |
 | 2026-12-23 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7325 | +0.0090 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-TIE |
