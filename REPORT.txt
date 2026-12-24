@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │  979.66 │
-│ open positions       │      42 │
-│ open cost            │  543.68 │
+│ cash                 │  969.99 │
+│ open positions       │      43 │
+│ open cost            │  553.35 │
 │ settled fills        │     271 │
 │ wins                 │     112 │
 │ realized pnl         │  523.34 │
-│ fees paid            │  104.35 │
+│ fees paid            │  104.42 │
 │ brier (strategy)     │  0.1896 │
 │ brier (market price) │  0.1904 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     122 │   67 │       -93.44 │ 11.95 │ 0.1562 │       0.1557 │
+│ sharp_lane   │     122 │   67 │       -93.44 │ 12.02 │ 0.1562 │       0.1557 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      12 │    9 │       -16.18 │  8.85 │ 0.1817 │       0.1744 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   31 │      89 │   44 │       608.66 │ 0.1858 │       0.1923 │
+│ KXNCAAFGAME   │   32 │      89 │   44 │       608.66 │ 0.1858 │       0.1923 │
 │ KXNFLGAME     │    8 │      57 │   20 │      -424.91 │ 0.1773 │       0.1641 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -142,6 +142,9 @@
 │              │ 1)           │      │       │       │          │              │
 │ Notre Dame   │ Iowa vs      │ yes  │ 12    │ 9.28  │ 0.790    │ KXNCAAFGAME… │
 │ wins         │ Notre Dame   │      │       │       │          │              │
+│              │ (Jan 1)      │      │       │       │          │              │
+│ Wake Forest  │ Texas vs     │ no   │ 16    │ 9.67  │ 0.611    │ KXNCAAFGAME… │
+│ does NOT win │ Wake Forest  │      │       │       │          │              │
 │              │ (Jan 1)      │      │       │       │          │              │
 │ LSU wins     │ Iowa St. vs  │ yes  │ 14    │ 9.86  │ 0.710    │ KXNCAAFGAME… │
 │              │ LSU (Jan 2)  │      │       │       │          │              │
