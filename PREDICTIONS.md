@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-24 08:48 UTC. Cash **$1038.99** (started $1000.00), realized PnL **$513.57**, fees $104.42, settled 276, wins 115, open positions 39.
+Updated 2026-12-24 09:18 UTC. Cash **$1014.10** (started $1000.00), realized PnL **$513.57**, fees $105.12, settled 276, wins 115, open positions 40.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1906.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 28, settled 94, wins 47, realized PnL $598.89, Brier 0.1868 vs market 0.1929
+- `KXNCAAFGAME`: open 29, settled 94, wins 47, realized PnL $598.89, Brier 0.1868 vs market 0.1929
 - `KXNFLGAME`: open 8, settled 57, wins 20, realized PnL $-424.91, Brier 0.1773 vs market 0.1641
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (39)
+## Open positions (40)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -37,6 +37,7 @@ Per league (Kalshi series):
 | North Carolina wins | Illinois vs North Carolina \(Dec 26\) | 50 | $34.26 | 69% | `KXNCAAFGAME-26DEC26ILLUNC-UNC` |
 | James Madison wins | James Madison vs Pittsburgh \(Dec 26\) | 38 | $24.57 | 65% | `KXNCAAFGAME-26DEC26JMUPITT-JMU` |
 | Pittsburgh wins | James Madison vs Pittsburgh \(Dec 26\) | 23 | $9.76 | 44% | `KXNCAAFGAME-26DEC26JMUPITT-PITT` |
+| Minnesota does NOT win | Minnesota vs UCF \(Dec 26\) | 41 | $24.89 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-MINN` |
 | UCF wins | Minnesota vs UCF \(Dec 26\) | 16 | $9.67 | 61% | `KXNCAAFGAME-26DEC26MINNUCF-UCF` |
 | Marshall wins | Marshall vs Central Michigan \(Dec 26\) | 17 | $9.77 | 58% | `KXNCAAFGAME-26DEC26MRSHCMU-MRSH` |
 | Northwestern does NOT win | Virginia vs Northwestern \(Dec 26\) | 20 | $9.69 | 49% | `KXNCAAFGAME-26DEC26UVANW-NW` |
@@ -73,6 +74,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 09:18 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 70%, we say 79%; placed order at 70¢ | yes | 0.7000 | 0.7853 | +0.0816 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
+| 2026-12-24 09:18 | sharp\_lane | Duke wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6622 | +0.0082 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28DUKEARIZ-DUKE |
+| 2026-12-24 09:18 | sportsbook\_v3 | Minnesota wins — NO: Kalshi says 59%, we say 61%; bought at 59¢ | no | 0.5900 | 0.6109 | +0.0040 | 41 | yes | open | Minnesota Golden Gophers pinnacle reference, 4 books, fair 0.611 | KXNCAAFGAME-26DEC26MINNUCF-MINN |
 | 2026-12-24 06:18 | sharp\_lane | San Francisco wins — NO: Kalshi says 37%, we say 39%; placed order at 37¢ | no | 0.3700 | 0.3920 | +0.0180 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-SF |
 | 2026-12-24 06:18 | sharp\_lane | New Orleans wins — NO: Kalshi says 27%, we say 28%; placed order at 27¢ | no | 0.2700 | 0.2834 | +0.0100 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-NO |
 | 2026-12-24 04:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7785 | +0.0054 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-TIE |
