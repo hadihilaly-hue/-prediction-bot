@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1014.10 │
-│ open positions       │      40 │
-│ open cost            │  499.47 │
-│ settled fills        │     276 │
-│ wins                 │     115 │
-│ realized pnl         │  513.57 │
+│ cash                 │ 1032.10 │
+│ open positions       │      39 │
+│ open cost            │  489.67 │
+│ settled fills        │     277 │
+│ wins                 │     116 │
+│ realized pnl         │  521.77 │
 │ fees paid            │  105.12 │
 │ brier (strategy)     │  0.1899 │
-│ brier (market price) │  0.1906 │
+│ brier (market price) │  0.1907 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     125 │   69 │       -86.61 │ 12.02 │ 0.1580 │       0.1576 │
+│ sharp_lane   │     126 │   70 │       -78.41 │ 12.02 │ 0.1583 │       0.1580 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      14 │   10 │       -32.78 │  9.55 │ 0.1850 │       0.1763 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   29 │      94 │   47 │       598.89 │ 0.1868 │       0.1929 │
+│ KXNCAAFGAME   │   28 │      95 │   48 │       607.09 │ 0.1868 │       0.1929 │
 │ KXNFLGAME     │    8 │      57 │   20 │      -424.91 │ 0.1773 │       0.1641 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -58,9 +58,6 @@
 │ UNLV wins    │ San Diego    │ yes  │ 18    │ 9.62  │ 0.546    │ KXNCAAFGAME… │
 │              │ St. vs UNLV  │      │       │       │          │              │
 │              │ (Dec 24)     │      │       │       │          │              │
-│ Wyoming wins │ Wyoming vs   │ yes  │ 18    │ 9.80  │ 0.556    │ KXNCAAFGAME… │
-│              │ Tulane (Dec  │      │       │       │          │              │
-│              │ 24)          │      │       │       │          │              │
 │ North        │ Illinois vs  │ yes  │ 50    │ 34.26 │ 0.695    │ KXNCAAFGAME… │
 │ Carolina     │ North        │      │       │       │          │              │
 │ wins         │ Carolina     │      │       │       │          │              │

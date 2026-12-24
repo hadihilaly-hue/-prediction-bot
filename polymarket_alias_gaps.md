@@ -31,7 +31,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Everton FC` (102 events)
 - `FC Augsburg` (46 events)
 - `FC Barcelona` (24 events)
-- `FC Bayern München` (18 events)
+- `FC Bayern München` (17 events)
 - `FC Lorient` (6 events)
 - `Fresno State` (7 events)
 - `Fulham FC` (110 events)
@@ -71,7 +71,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Sociedad de Fútbol` (27 events)
 - `SC Paderborn 07` (46 events)
 - `SV 07 Elversberg` (46 events)
-- `SV Werder Bremen` (15 events)
+- `SV Werder Bremen` (14 events)
 - `San Diego State` (8 events)
 - `Sevilla FC` (19 events)
 - `South Dakota State` (6 events)
@@ -101,7 +101,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXBUNDESLIGAGAME-26DEC13M05SCF` | no_market | 3 | 2026-12-13T00:17 |
 | `KXBUNDESLIGAGAME-26DEC13SVWLEV` | no_market | 3 | 2026-12-13T00:17 |
 | `KXBUNDESLIGAGAME-26DEC13TSGBMU` | no_market | 3 | 2026-12-13T00:17 |
-| `KXBUNDESLIGAGAME-26DEC18BMUSVW` | no_market | 9 | 2026-12-18T00:18 |
+| `KXBUNDESLIGAGAME-26DEC18BMUSVW` | no_market | 8 | 2026-12-18T00:18 |
 | `KXBUNDESLIGAGAME-26DEC19FCAPAD` | no_market | 8 | 2026-12-19T00:18 |
 | `KXBUNDESLIGAGAME-26DEC19LEVSGE` | no_market | 8 | 2026-12-19T00:18 |
 | `KXBUNDESLIGAGAME-26DEC19M05KOE` | no_market | 8 | 2026-12-19T00:18 |
