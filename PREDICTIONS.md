@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-24 21:18 UTC. Cash **$1014.10** (started $1000.00), realized PnL **$513.57**, fees $105.12, settled 276, wins 115, open positions 40.
+Updated 2026-12-24 21:28 UTC. Cash **$1014.10** (started $1000.00), realized PnL **$513.57**, fees $105.12, settled 276, wins 115, open positions 40.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1906.
 
@@ -74,6 +74,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 21:28 | sharp\_lane | New York G wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2886 | +0.0051 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC28NYGDET-NYG |
+| 2026-12-24 21:28 | sharp\_lane | Tennessee wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5948 | +0.0105 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27TENLV-TEN |
+| 2026-12-24 21:28 | sharp\_lane | Los Angeles C wins — YES: Kalshi says 66%, we say 67%; placed order at 66¢ | yes | 0.6600 | 0.6736 | +0.0097 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27LACMIA-LAC |
 | 2026-12-24 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7786 | +0.0055 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-TIE |
 | 2026-12-24 16:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 11%, we say 12%; would buy at 11¢ | yes | 0.1100 | 0.1221 | +0.0103 | 90 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
 | 2026-12-24 16:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7326 | +0.0091 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-TIE |
