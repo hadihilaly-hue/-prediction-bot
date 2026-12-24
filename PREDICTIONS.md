@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-24 04:18 UTC. Cash **$1038.99** (started $1000.00), realized PnL **$523.34**, fees $104.42, settled 275, wins 115, open positions 40.
+Updated 2026-12-24 04:48 UTC. Cash **$1038.99** (started $1000.00), realized PnL **$523.34**, fees $104.42, settled 275, wins 115, open positions 40.
 
 Brier (lower is better): strategy 0.1897 vs market price 0.1905.
 
@@ -76,7 +76,7 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-24 04:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7785 | +0.0054 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-TIE |
 | 2026-12-24 04:18 | sharp\_lane | Leeds United wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5611 | +0.0068 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-LEE |
-| 2026-12-24 04:18 | sharp\_lane | KXEPLGAME-26DEC29EVEMCI-MCI — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4216 | +0.0074 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-MCI |
+| 2026-12-24 04:18 | sharp\_lane | Manchester City wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4216 | +0.0074 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-MCI |
 | 2026-12-24 04:18 | sharp\_lane | Newcastle wins — YES: Kalshi says 24%, we say 25%; would buy at 24¢ | yes | 0.2400 | 0.2506 | +0.0074 | 41 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26NEWMCI-NEW |
 | 2026-12-24 04:18 | sharp\_lane | Hull City wins — YES: Kalshi says 15%, we say 16%; would buy at 15¢ | yes | 0.1500 | 0.1616 | +0.0094 | 66 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26HULLFC-HUL |
 | 2026-12-24 01:18 | sharp\_lane | Detroit wins — NO: Kalshi says 28%, we say 29%; placed order at 28¢ | no | 0.2800 | 0.2893 | +0.0058 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC28NYGDET-DET |
