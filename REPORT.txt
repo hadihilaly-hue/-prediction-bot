@@ -4,20 +4,20 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1038.99 │
-│ open positions       │      40 │
-│ open cost            │  484.35 │
-│ settled fills        │     275 │
+│ open positions       │      39 │
+│ open cost            │  474.58 │
+│ settled fills        │     276 │
 │ wins                 │     115 │
-│ realized pnl         │  523.34 │
+│ realized pnl         │  513.57 │
 │ fees paid            │  104.42 │
-│ brier (strategy)     │  0.1897 │
-│ brier (market price) │  0.1905 │
+│ brier (strategy)     │  0.1899 │
+│ brier (market price) │  0.1906 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     124 │   69 │       -76.84 │ 12.02 │ 0.1570 │       0.1567 │
+│ sharp_lane   │     125 │   69 │       -86.61 │ 12.02 │ 0.1580 │       0.1576 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      14 │   10 │       -32.78 │  8.85 │ 0.1850 │       0.1763 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.46 │ 0.2010 │       0.2029 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   29 │      93 │   47 │       608.66 │ 0.1863 │       0.1924 │
+│ KXNCAAFGAME   │   28 │      94 │   47 │       598.89 │ 0.1868 │       0.1929 │
 │ KXNFLGAME     │    8 │      57 │   20 │      -424.91 │ 0.1773 │       0.1641 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -55,9 +55,6 @@
 │ Bilbao wins  │ Santander vs │ yes  │ 18    │ 9.98  │ 0.561    │ KXLALIGAGAM… │
 │              │ Bilbao (Jan  │      │       │       │          │              │
 │              │ 3)           │      │       │       │          │              │
-│ Liberty wins │ Liberty vs   │ yes  │ 17    │ 9.77  │ 0.586    │ KXNCAAFGAME… │
-│              │ New Mexico   │      │       │       │          │              │
-│              │ (Dec 23)     │      │       │       │          │              │
 │ UNLV wins    │ San Diego    │ yes  │ 18    │ 9.62  │ 0.546    │ KXNCAAFGAME… │
 │              │ St. vs UNLV  │      │       │       │          │              │
 │              │ (Dec 24)     │      │       │       │          │              │
