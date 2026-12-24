@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-24 05:48 UTC. Cash **$1038.99** (started $1000.00), realized PnL **$513.57**, fees $104.42, settled 276, wins 115, open positions 39.
+Updated 2026-12-24 06:19 UTC. Cash **$1038.99** (started $1000.00), realized PnL **$513.57**, fees $104.42, settled 276, wins 115, open positions 39.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1906.
 
@@ -73,6 +73,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 06:18 | sharp\_lane | San Francisco wins — NO: Kalshi says 37%, we say 39%; placed order at 37¢ | no | 0.3700 | 0.3920 | +0.0180 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-SF |
+| 2026-12-24 06:18 | sharp\_lane | New Orleans wins — NO: Kalshi says 27%, we say 28%; placed order at 27¢ | no | 0.2700 | 0.2834 | +0.0100 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-NO |
 | 2026-12-24 04:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7785 | +0.0054 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-TIE |
 | 2026-12-24 04:18 | sharp\_lane | Leeds United wins — YES: Kalshi says 55%, we say 56%; placed order at 55¢ | yes | 0.5500 | 0.5611 | +0.0068 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-LEE |
 | 2026-12-24 04:18 | sharp\_lane | Manchester City wins — NO: Kalshi says 41%, we say 42%; placed order at 41¢ | no | 0.4100 | 0.4216 | +0.0074 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-MCI |
