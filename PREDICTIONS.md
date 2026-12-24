@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-24 09:48 UTC. Cash **$1014.10** (started $1000.00), realized PnL **$513.57**, fees $105.12, settled 276, wins 115, open positions 40.
+Updated 2026-12-24 10:18 UTC. Cash **$1014.10** (started $1000.00), realized PnL **$513.57**, fees $105.12, settled 276, wins 115, open positions 40.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1906.
 
@@ -74,6 +74,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 10:18 | sharp\_lane | Fulham wins — YES: Kalshi says 22%, we say 23%; would buy at 22¢ | yes | 0.2200 | 0.2294 | +0.0064 | 45 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26FULBRI-FUL |
 | 2026-12-24 09:18 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 70%, we say 79%; placed order at 70¢ | yes | 0.7000 | 0.7853 | +0.0816 | 14 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
 | 2026-12-24 09:18 | sharp\_lane | Duke wins — NO: Kalshi says 65%, we say 66%; placed order at 65¢ | no | 0.6500 | 0.6622 | +0.0082 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28DUKEARIZ-DUKE |
 | 2026-12-24 09:18 | sportsbook\_v3 | Minnesota wins — NO: Kalshi says 59%, we say 61%; bought at 59¢ | no | 0.5900 | 0.6109 | +0.0040 | 41 | yes | open | Minnesota Golden Gophers pinnacle reference, 4 books, fair 0.611 | KXNCAAFGAME-26DEC26MINNUCF-MINN |
