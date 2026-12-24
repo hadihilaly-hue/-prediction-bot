@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-24 00:18 UTC. Cash **$979.66** (started $1000.00), realized PnL **$523.34**, fees $104.35, settled 271, wins 112, open positions 42.
+Updated 2026-12-24 00:48 UTC. Cash **$979.66** (started $1000.00), realized PnL **$523.34**, fees $104.35, settled 271, wins 112, open positions 42.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -77,7 +77,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-24 00:18 | sharp\_lane | Wake Forest wins — NO: Kalshi says 60%, we say 61%; placed order at 60¢ | no | 0.6000 | 0.6112 | +0.0070 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-WAKE |
-| 2026-12-24 00:18 | sharp\_lane | KXEPLGAME-26DEC30COVBRE-BRE — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4705 | +0.0062 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-BRE |
+| 2026-12-24 00:18 | sharp\_lane | Brentford wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4705 | +0.0062 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-BRE |
 | 2026-12-24 00:18 | sharp\_lane | Liverpool wins — YES: Kalshi says 62%, we say 63%; placed order at 62¢ | yes | 0.6200 | 0.6313 | +0.0072 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26HULLFC-LFC |
 | 2026-12-23 22:18 | sharp\_lane | Texas wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6112 | +0.0070 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
 | 2026-12-23 21:28 | sharp\_lane | New England wins — NO: Kalshi says 55%, we say 57%; placed order at 55¢ | no | 0.5500 | 0.5729 | +0.0185 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
