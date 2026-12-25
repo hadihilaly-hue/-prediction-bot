@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-25 00:19 UTC. Cash **$1032.10** (started $1000.00), realized PnL **$521.77**, fees $105.12, settled 277, wins 116, open positions 39.
+Updated 2026-12-25 00:48 UTC. Cash **$1032.10** (started $1000.00), realized PnL **$521.77**, fees $105.12, settled 277, wins 116, open positions 39.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
@@ -73,9 +73,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 00:18 | sharp\_lane | KXEPLGAME-26DEC30NEWNFO-NFO — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2891 | +0.0055 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-NFO |
+| 2026-12-25 00:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2891 | +0.0055 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-NFO |
 | 2026-12-25 00:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 17%, we say 18%; would buy at 17¢ | yes | 0.1700 | 0.1782 | +0.0057 | 58 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-SUN |
-| 2026-12-25 00:18 | sharp\_lane | KXEPLGAME-26DEC30IPSCFC-CFC — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
+| 2026-12-25 00:18 | sharp\_lane | Chelsea wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
 | 2026-12-25 00:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-25 00:18 | sharp\_lane | Arsenal wins — NO: Kalshi says 30%, we say 31%; placed order at 30¢ | no | 0.3000 | 0.3106 | +0.0070 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-ARS |
 | 2026-12-25 00:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2009 | +0.0082 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-IPS |
