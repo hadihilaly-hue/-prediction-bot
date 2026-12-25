@@ -62,18 +62,18 @@ them as `polymarket_names` in `teams.json` once checked.
 - `RC Celta de Vigo` (37 events)
 - `RC Deportivo A Coruña` (31 events)
 - `RC Strasbourg Alsace` (8 events)
-- `RCD Espanyol de Barcelona` (30 events)
+- `RCD Espanyol de Barcelona` (29 events)
 - `Racing Club de Lens` (8 events)
 - `Rayo Vallecano de Madrid` (21 events)
 - `Real Betis Balompié` (11 events)
 - `Real Madrid CF` (29 events)
-- `Real Racing Club` (20 events)
+- `Real Racing Club` (19 events)
 - `Real Sociedad de Fútbol` (24 events)
 - `SC Paderborn 07` (43 events)
 - `SV 07 Elversberg` (43 events)
 - `SV Werder Bremen` (11 events)
 - `San Diego State` (8 events)
-- `Sevilla FC` (18 events)
+- `Sevilla FC` (17 events)
 - `South Dakota State` (6 events)
 - `Stade Brestois 29` (8 events)
 - `Stade Rennais FC 1901` (6 events)
@@ -82,7 +82,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Texas State` (9 events)
 - `Tottenham Hotspur FC` (99 events)
 - `Toulouse FC` (1 events)
-- `Valencia CF` (31 events)
+- `Valencia CF` (30 events)
 - `Villarreal CF` (30 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
 - `delaware-blue-hens:0.5-0.6` (1 events)
@@ -158,7 +158,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 3 | 2026-12-14T00:07 |
 | `KXLALIGAGAME-26DEC19BARRSO` | no_market | 9 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 9 | 2026-12-19T00:57 |
-| `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 9 | 2026-12-19T00:57 |
+| `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 8 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19VCFESP` | no_market | 9 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC20ALAELC` | no_market | 8 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20DEPRMA` | no_market | 9 | 2026-12-20T00:17 |
