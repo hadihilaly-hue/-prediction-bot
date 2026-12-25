@@ -8,10 +8,9 @@ them as `polymarket_names` in `teams.json` once checked.
 
 - `1. FC Union Berlin` (11 events)
 - `1. FSV Mainz 05` (44 events)
-- `AFC Bournemouth` (125 events)
-- `AJ Auxerre` (1 events)
-- `AS Monaco FC` (6 events)
-- `Angers SCO` (8 events)
+- `AFC Bournemouth` (124 events)
+- `AS Monaco FC` (4 events)
+- `Angers SCO` (4 events)
 - `Appalachian State` (9 events)
 - `Arizona State` (9 events)
 - `Arsenal FC` (86 events)
@@ -20,50 +19,50 @@ them as `polymarket_names` in `teams.json` once checked.
 - `BV Borussia 09 Dortmund` (43 events)
 - `Bayer 04 Leverkusen` (44 events)
 - `Boise State` (8 events)
-- `Brentford FC` (111 events)
+- `Brentford FC` (110 events)
 - `Brighton & Hove Albion FC` (107 events)
 - `Chelsea FC` (53 events)
 - `Club Atlético de Madrid` (38 events)
-- `Coventry City FC` (93 events)
+- `Coventry City FC` (92 events)
 - `Crystal Palace FC` (82 events)
 - `Deportivo Alavés` (36 events)
-- `ES Troyes AC` (8 events)
+- `ES Troyes AC` (4 events)
 - `Everton FC` (107 events)
 - `FC Augsburg` (43 events)
 - `FC Barcelona` (21 events)
 - `FC Bayern München` (13 events)
-- `FC Lorient` (6 events)
+- `FC Lorient` (4 events)
 - `Fresno State` (6 events)
-- `Fulham FC` (119 events)
+- `Fulham FC` (118 events)
 - `Getafe CF` (40 events)
-- `Hull City AFC` (107 events)
+- `Hull City AFC` (106 events)
 - `Ipswich Town FC` (114 events)
 - `Jacksonville State` (9 events)
 - `Kennesaw State` (4 events)
-- `Le Havre AC` (8 events)
-- `Leeds United FC` (98 events)
+- `Le Havre AC` (4 events)
+- `Leeds United FC` (97 events)
 - `Levante UD` (36 events)
-- `Lille OSC` (6 events)
-- `Liverpool FC` (111 events)
-- `Manchester City FC` (74 events)
+- `Lille OSC` (4 events)
+- `Liverpool FC` (110 events)
+- `Manchester City FC` (73 events)
 - `Manchester United FC` (89 events)
 - `Montana State` (4 events)
 - `Montreal Canadiens` (2 events)
 - `Málaga CF` (21 events)
-- `Newcastle United FC` (79 events)
+- `Newcastle United FC` (78 events)
 - `Nottingham Forest FC` (93 events)
-- `OGC Nice` (8 events)
+- `OGC Nice` (4 events)
 - `Oklahoma State` (4 events)
-- `Olympique Lyonnais` (3 events)
-- `Olympique de Marseille` (3 events)
+- `Olympique Lyonnais` (2 events)
+- `Olympique de Marseille` (2 events)
 - `Oregon State` (9 events)
 - `Paris Saint-Germain FC` (2 events)
 - `Penn State` (4 events)
 - `RC Celta de Vigo` (37 events)
 - `RC Deportivo A Coruña` (31 events)
-- `RC Strasbourg Alsace` (8 events)
+- `RC Strasbourg Alsace` (4 events)
 - `RCD Espanyol de Barcelona` (29 events)
-- `Racing Club de Lens` (8 events)
+- `Racing Club de Lens` (4 events)
 - `Rayo Vallecano de Madrid` (21 events)
 - `Real Betis Balompié` (11 events)
 - `Real Madrid CF` (29 events)
@@ -75,13 +74,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `San Diego State` (8 events)
 - `Sevilla FC` (17 events)
 - `South Dakota State` (6 events)
-- `Stade Brestois 29` (8 events)
-- `Stade Rennais FC 1901` (6 events)
+- `Stade Brestois 29` (4 events)
+- `Stade Rennais FC 1901` (4 events)
 - `Sunderland AFC` (120 events)
 - `TSG 1899 Hoffenheim` (14 events)
 - `Texas State` (9 events)
-- `Tottenham Hotspur FC` (99 events)
-- `Toulouse FC` (1 events)
+- `Tottenham Hotspur FC` (98 events)
 - `Valencia CF` (30 events)
 - `Villarreal CF` (30 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
@@ -121,7 +119,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC19BRENEW` | no_market | 8 | 2026-12-19T00:18 |
 | `KXEPLGAME-26DEC19LEEFUL` | no_market | 8 | 2026-12-19T00:18 |
 | `KXEPLGAME-26DEC19LFCTOT` | no_market | 8 | 2026-12-19T00:18 |
-| `KXEPLGAME-26DEC19MCIHUL` | no_market | 9 | 2026-12-19T00:18 |
+| `KXEPLGAME-26DEC19MCIHUL` | no_market | 8 | 2026-12-19T00:18 |
 | `KXEPLGAME-26DEC20ARSMUN` | no_market | 9 | 2026-12-20T00:17 |
 | `KXEPLGAME-26DEC20BRIIPS` | no_market | 9 | 2026-12-20T00:17 |
 | `KXEPLGAME-26DEC20NFOEVE` | no_market | 9 | 2026-12-20T00:17 |
@@ -166,15 +164,14 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC20RCCATM` | no_market | 9 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20RVCMCF` | no_market | 9 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC21ATHRBB` | no_market | 9 | 2026-12-21T00:17 |
-| `KXLIGUE1GAME-26DEC11AUXTFC` | no_market | 1 | 2026-12-11T18:47 |
-| `KXLIGUE1GAME-26DEC12ANGRCS` | no_market | 2 | 2026-12-12T00:17 |
-| `KXLIGUE1GAME-26DEC12HACMAN` | no_market | 2 | 2026-12-12T00:17 |
-| `KXLIGUE1GAME-26DEC12NICRCL` | no_market | 2 | 2026-12-12T00:17 |
+| `KXLIGUE1GAME-26DEC12ANGRCS` | no_market | 1 | 2026-12-12T00:17 |
+| `KXLIGUE1GAME-26DEC12HACMAN` | no_market | 1 | 2026-12-12T00:17 |
+| `KXLIGUE1GAME-26DEC12NICRCL` | no_market | 1 | 2026-12-12T00:17 |
 | `KXLIGUE1GAME-26DEC12PSGPAR` | no_market | 2 | 2026-12-12T00:17 |
-| `KXLIGUE1GAME-26DEC12STBEST` | no_market | 2 | 2026-12-12T00:17 |
-| `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 3 | 2026-12-13T00:17 |
-| `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 3 | 2026-12-13T00:17 |
-| `KXLIGUE1GAME-26DEC13RENASM` | no_market | 3 | 2026-12-13T00:17 |
+| `KXLIGUE1GAME-26DEC12STBEST` | no_market | 1 | 2026-12-12T00:17 |
+| `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 2 | 2026-12-13T00:17 |
+| `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 2 | 2026-12-13T00:17 |
+| `KXLIGUE1GAME-26DEC13RENASM` | no_market | 2 | 2026-12-13T00:17 |
 | `KXNBAGAME-26DEC23GSWLAC` | mismatch | 1 | 2026-12-24T02:47 |
 | `KXNBAGAME-26DEC25PHILAL` | mismatch | 1 | 2026-12-25T01:25 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 4 | 2026-12-15T00:07 |
