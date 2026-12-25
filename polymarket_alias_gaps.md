@@ -29,7 +29,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `ES Troyes AC` (4 events)
 - `Everton FC` (107 events)
 - `FC Augsburg` (43 events)
-- `FC Barcelona` (20 events)
+- `FC Barcelona` (19 events)
 - `FC Bayern München` (13 events)
 - `FC Lorient` (4 events)
 - `Fresno State` (6 events)
@@ -67,7 +67,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Betis Balompié` (11 events)
 - `Real Madrid CF` (29 events)
 - `Real Racing Club` (18 events)
-- `Real Sociedad de Fútbol` (23 events)
+- `Real Sociedad de Fútbol` (22 events)
 - `SC Paderborn 07` (43 events)
 - `SV 07 Elversberg` (43 events)
 - `SV Werder Bremen` (11 events)
@@ -81,7 +81,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Texas State` (9 events)
 - `Tottenham Hotspur FC` (98 events)
 - `Valencia CF` (28 events)
-- `Villarreal CF` (28 events)
+- `Villarreal CF` (27 events)
 - `alabama-crimson-tide:0.75-0.84` (1 events)
 - `delaware-blue-hens:0.5-0.6` (1 events)
 - `delaware-blue-hens:0.52-0.6` (1 events)
@@ -154,7 +154,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC13RMAOSA` | no_market | 2 | 2026-12-13T00:17 |
 | `KXLALIGAGAME-26DEC13RSOGET` | no_market | 2 | 2026-12-13T02:47 |
 | `KXLALIGAGAME-26DEC14ESPRCC` | no_market | 3 | 2026-12-14T00:07 |
-| `KXLALIGAGAME-26DEC19BARRSO` | no_market | 9 | 2026-12-19T00:18 |
+| `KXLALIGAGAME-26DEC19BARRSO` | no_market | 8 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 8 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 8 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19VCFESP` | no_market | 8 | 2026-12-19T00:18 |
