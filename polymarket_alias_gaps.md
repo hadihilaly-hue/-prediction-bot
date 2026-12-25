@@ -90,6 +90,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `delaware-blue-hens:0.53-0.6` (2 events)
 - `delaware-blue-hens:0.55-0.61` (1 events)
 - `golden-state-warriors:0.685 vs kalshi 0.5750` (1 events)
+- `los-angeles-lakers:0.495 vs kalshi 0.6050` (1 events)
 
 ## Unmatched events
 
@@ -175,6 +176,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 3 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 3 | 2026-12-13T00:17 |
 | `KXNBAGAME-26DEC23GSWLAC` | mismatch | 1 | 2026-12-24T02:47 |
+| `KXNBAGAME-26DEC25PHILAL` | mismatch | 1 | 2026-12-25T01:25 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 4 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC16USAFRES` | no_market | 6 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC18CINALA` | wide_book | 1 | 2026-12-14T15:17 |
