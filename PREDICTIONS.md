@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-25 00:48 UTC. Cash **$1032.10** (started $1000.00), realized PnL **$521.77**, fees $105.12, settled 277, wins 116, open positions 39.
+Updated 2026-12-25 00:58 UTC. Cash **$1032.10** (started $1000.00), realized PnL **$521.77**, fees $105.12, settled 277, wins 116, open positions 39.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
@@ -73,6 +73,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-25 00:58 | sharp\_lane | New England wins — NO: Kalshi says 57%, we say 59%; placed order at 57¢ | no | 0.5700 | 0.5948 | +0.0205 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
 | 2026-12-25 00:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2891 | +0.0055 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-NFO |
 | 2026-12-25 00:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 17%, we say 18%; would buy at 17¢ | yes | 0.1700 | 0.1782 | +0.0057 | 58 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-SUN |
 | 2026-12-25 00:18 | sharp\_lane | Chelsea wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
