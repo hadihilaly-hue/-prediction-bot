@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-25 10:48 UTC. Cash **$1063.10** (started $1000.00), realized PnL **$533.48**, fees $105.12, settled 279, wins 118, open positions 37.
+Updated 2026-12-25 11:18 UTC. Cash **$1053.34** (started $1000.00), realized PnL **$533.48**, fees $105.22, settled 279, wins 118, open positions 38.
 
 Brier (lower is better): strategy 0.1898 vs market price 0.1906.
 
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.1898 vs market price 0.1906.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
-- `KXEPLGAME`: open 2, settled 17, wins 6, realized PnL $-86.77, Brier 0.1737 vs market 0.1675
+- `KXEPLGAME`: open 3, settled 17, wins 6, realized PnL $-86.77, Brier 0.1737 vs market 0.1675
 - `KXLALIGAGAME`: open 1, settled 24, wins 9, realized PnL $-72.07, Brier 0.1010 vs market 0.0978
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -25,12 +25,13 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (37)
+## Open positions (38)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Chelsea does NOT win | Coventry vs Chelsea \(Dec 27\) | 24 | $9.95 | 43% | `KXEPLGAME-26DEC27COVCFC-CFC` |
 | Nottingham Forest wins | Manchester United vs Nottingham Forest \(Dec 27\) | 34 | $9.99 | 30% | `KXEPLGAME-26DEC27MUNNFO-NFO` |
+| Chelsea does NOT win | Ipswich Town vs Chelsea \(Dec 30\) | 23 | $9.76 | 43% | `KXEPLGAME-26DEC30IPSCFC-CFC` |
 | Bilbao wins | Santander vs Bilbao \(Jan 3\) | 18 | $9.98 | 56% | `KXLALIGAGAME-27JAN03SANATH-ATH` |
 | North Carolina wins | Illinois vs North Carolina \(Dec 26\) | 50 | $34.26 | 69% | `KXNCAAFGAME-26DEC26ILLUNC-UNC` |
 | James Madison wins | James Madison vs Pittsburgh \(Dec 26\) | 38 | $24.57 | 65% | `KXNCAAFGAME-26DEC26JMUPITT-JMU` |
@@ -74,7 +75,7 @@ Per league (Kalshi series):
 | 2026-12-25 00:58 | sharp\_lane | New England wins — NO: Kalshi says 57%, we say 59%; placed order at 57¢ | no | 0.5700 | 0.5948 | +0.0205 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
 | 2026-12-25 00:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2891 | +0.0055 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-NFO |
 | 2026-12-25 00:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 17%, we say 18%; would buy at 17¢ | yes | 0.1700 | 0.1782 | +0.0057 | 58 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-SUN |
-| 2026-12-25 00:18 | sharp\_lane | Chelsea wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
+| 2026-12-25 00:18 | sharp\_lane | Chelsea wins — NO: Kalshi says 42%, we say 43%; bought at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
 | 2026-12-25 00:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-25 00:18 | sharp\_lane | Arsenal wins — NO: Kalshi says 30%, we say 31%; placed order at 30¢ | no | 0.3000 | 0.3106 | +0.0070 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-ARS |
 | 2026-12-25 00:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2009 | +0.0082 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-IPS |
