@@ -34,7 +34,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Fulham FC` (128 events)
 - `Getafe CF` (37 events)
 - `Hull City AFC` (114 events)
-- `Iowa State` (1 events)
+- `Iowa State` (2 events)
 - `Ipswich Town FC` (125 events)
 - `Jacksonville State` (9 events)
 - `Kennesaw State` (3 events)
@@ -48,7 +48,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Montreal Canadiens` (2 events)
 - `Málaga CF` (18 events)
 - `Newcastle United FC` (84 events)
-- `North Dakota State` (1 events)
+- `North Dakota State` (2 events)
 - `Nottingham Forest FC` (103 events)
 - `Oklahoma State` (5 events)
 - `Olympique Lyonnais` (1 events)
@@ -177,6 +177,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC29OKSTCLEM` | no_market | 5 | 2026-12-26T00:17 |
 | `KXNCAAFGAME-26DEC30LOUAUB` | no_market | 5 | 2026-12-26T00:17 |
 | `KXNCAAFGAME-26DEC30PSUUK` | no_market | 5 | 2026-12-26T00:17 |
+| `KXNCAAFGAME-27JAN02ISULSU` | no_market | 1 | 2026-12-26T04:17 |
 | `KXNCAAFGAME-27JAN02OHIONDSU` | no_market | 1 | 2026-12-26T02:17 |
 | `KXNCAAMBGAME-26DEC14ASUORST` | no_market | 1 | 2026-12-15T02:47 |
 | `KXNCAAMBGAME-26DEC15CLEMSCAR` | no_market | 2 | 2026-12-16T00:17 |
