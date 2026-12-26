@@ -6,8 +6,8 @@ them as `polymarket_names` in `teams.json` once checked.
 
 ## Unresolved Polymarket names
 
-- `1. FC Union Berlin` (11 events)
-- `1. FSV Mainz 05` (44 events)
+- `1. FC Union Berlin` (8 events)
+- `1. FSV Mainz 05` (37 events)
 - `AFC Bournemouth` (136 events)
 - `AS Monaco FC` (2 events)
 - `Appalachian State` (9 events)
@@ -15,8 +15,8 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Arsenal FC` (95 events)
 - `Aston Villa FC` (99 events)
 - `Athletic Club` (12 events)
-- `BV Borussia 09 Dortmund` (43 events)
-- `Bayer 04 Leverkusen` (44 events)
+- `BV Borussia 09 Dortmund` (35 events)
+- `Bayer 04 Leverkusen` (37 events)
 - `Boise State` (7 events)
 - `Brentford FC` (120 events)
 - `Brighton & Hove Albion FC` (116 events)
@@ -26,9 +26,9 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Crystal Palace FC` (91 events)
 - `Deportivo Alavés` (34 events)
 - `Everton FC` (116 events)
-- `FC Augsburg` (43 events)
+- `FC Augsburg` (35 events)
 - `FC Barcelona` (14 events)
-- `FC Bayern München` (13 events)
+- `FC Bayern München` (9 events)
 - `FC Lorient` (2 events)
 - `Fresno State` (5 events)
 - `Fulham FC` (128 events)
@@ -63,15 +63,15 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Real Madrid CF` (27 events)
 - `Real Racing Club` (14 events)
 - `Real Sociedad de Fútbol` (17 events)
-- `SC Paderborn 07` (43 events)
-- `SV 07 Elversberg` (43 events)
-- `SV Werder Bremen` (11 events)
+- `SC Paderborn 07` (35 events)
+- `SV 07 Elversberg` (35 events)
+- `SV Werder Bremen` (8 events)
 - `San Diego State` (8 events)
 - `Sevilla FC` (14 events)
 - `South Dakota State` (6 events)
 - `Stade Rennais FC 1901` (2 events)
 - `Sunderland AFC` (133 events)
-- `TSG 1899 Hoffenheim` (14 events)
+- `TSG 1899 Hoffenheim` (11 events)
 - `Texas State` (9 events)
 - `Tottenham Hotspur FC` (106 events)
 - `Valencia CF` (23 events)
@@ -88,18 +88,15 @@ them as `polymarket_names` in `teams.json` once checked.
 
 | Kalshi event | Reason | Days seen | Last seen |
 |---|---|---:|---|
-| `KXBUNDESLIGAGAME-26DEC12BVBFCA` | no_market | 1 | 2026-12-12T05:17 |
-| `KXBUNDESLIGAGAME-26DEC12PADSVE` | no_market | 1 | 2026-12-12T05:17 |
-| `KXBUNDESLIGAGAME-26DEC12VFBUNI` | no_market | 1 | 2026-12-12T05:17 |
-| `KXBUNDESLIGAGAME-26DEC13M05SCF` | no_market | 2 | 2026-12-13T00:17 |
-| `KXBUNDESLIGAGAME-26DEC13SVWLEV` | no_market | 2 | 2026-12-13T00:17 |
-| `KXBUNDESLIGAGAME-26DEC13TSGBMU` | no_market | 2 | 2026-12-13T00:17 |
-| `KXBUNDESLIGAGAME-26DEC18BMUSVW` | no_market | 7 | 2026-12-18T00:18 |
-| `KXBUNDESLIGAGAME-26DEC19FCAPAD` | no_market | 8 | 2026-12-19T00:18 |
-| `KXBUNDESLIGAGAME-26DEC19LEVSGE` | no_market | 8 | 2026-12-19T00:18 |
-| `KXBUNDESLIGAGAME-26DEC19M05KOE` | no_market | 8 | 2026-12-19T00:18 |
-| `KXBUNDESLIGAGAME-26DEC19RBLBVB` | no_market | 8 | 2026-12-19T00:18 |
-| `KXBUNDESLIGAGAME-26DEC19SVEHSV` | no_market | 8 | 2026-12-19T00:18 |
+| `KXBUNDESLIGAGAME-26DEC13M05SCF` | no_market | 1 | 2026-12-13T00:17 |
+| `KXBUNDESLIGAGAME-26DEC13SVWLEV` | no_market | 1 | 2026-12-13T00:17 |
+| `KXBUNDESLIGAGAME-26DEC13TSGBMU` | no_market | 1 | 2026-12-13T00:17 |
+| `KXBUNDESLIGAGAME-26DEC18BMUSVW` | no_market | 6 | 2026-12-18T00:18 |
+| `KXBUNDESLIGAGAME-26DEC19FCAPAD` | no_market | 7 | 2026-12-19T00:18 |
+| `KXBUNDESLIGAGAME-26DEC19LEVSGE` | no_market | 7 | 2026-12-19T00:18 |
+| `KXBUNDESLIGAGAME-26DEC19M05KOE` | no_market | 7 | 2026-12-19T00:18 |
+| `KXBUNDESLIGAGAME-26DEC19RBLBVB` | no_market | 7 | 2026-12-19T00:18 |
+| `KXBUNDESLIGAGAME-26DEC19SVEHSV` | no_market | 7 | 2026-12-19T00:18 |
 | `KXBUNDESLIGAGAME-26DEC20UNITSG` | no_market | 8 | 2026-12-19T00:18 |
 | `KXEPLGAME-26DEC13ARSBOU` | no_market | 2 | 2026-12-13T00:17 |
 | `KXEPLGAME-26DEC13BRIEVE` | no_market | 2 | 2026-12-13T00:17 |
