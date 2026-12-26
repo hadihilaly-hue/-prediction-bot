@@ -14,7 +14,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Arizona State` (9 events)
 - `Arsenal FC` (87 events)
 - `Aston Villa FC` (94 events)
-- `Athletic Club` (12 events)
+- `Athletic Club` (13 events)
 - `BV Borussia 09 Dortmund` (35 events)
 - `Bayer 04 Leverkusen` (37 events)
 - `Boise State` (7 events)
@@ -32,7 +32,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `FC Lorient` (2 events)
 - `Fresno State` (5 events)
 - `Fulham FC` (124 events)
-- `Getafe CF` (36 events)
+- `Getafe CF` (37 events)
 - `Hull City AFC` (109 events)
 - `Iowa State` (2 events)
 - `Ipswich Town FC` (121 events)
@@ -46,7 +46,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Manchester United FC` (93 events)
 - `Montana State` (4 events)
 - `Montreal Canadiens` (2 events)
-- `Málaga CF` (16 events)
+- `Málaga CF` (17 events)
 - `Newcastle United FC` (81 events)
 - `North Dakota State` (2 events)
 - `Nottingham Forest FC` (95 events)
@@ -55,13 +55,13 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Olympique de Marseille` (1 events)
 - `Oregon State` (9 events)
 - `Penn State` (5 events)
-- `RC Celta de Vigo` (34 events)
-- `RC Deportivo A Coruña` (28 events)
+- `RC Celta de Vigo` (35 events)
+- `RC Deportivo A Coruña` (29 events)
 - `RCD Espanyol de Barcelona` (23 events)
 - `Rayo Vallecano de Madrid` (16 events)
 - `Real Betis Balompié` (9 events)
-- `Real Madrid CF` (27 events)
-- `Real Racing Club` (14 events)
+- `Real Madrid CF` (28 events)
+- `Real Racing Club` (15 events)
 - `Real Sociedad de Fútbol` (17 events)
 - `SC Paderborn 07` (35 events)
 - `SV 07 Elversberg` (35 events)
@@ -149,6 +149,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC20RCCATM` | no_market | 8 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20RVCMCF` | no_market | 8 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC21ATHRBB` | no_market | 9 | 2026-12-21T00:17 |
+| `KXLALIGAGAME-27JAN03SANATH` | no_market | 1 | 2026-12-26T21:17 |
 | `KXLIGUE1GAME-26DEC13FCLLIL` | no_market | 1 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13OLOLM` | no_market | 1 | 2026-12-13T00:17 |
 | `KXLIGUE1GAME-26DEC13RENASM` | no_market | 1 | 2026-12-13T00:17 |
