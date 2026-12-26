@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-26 17:19 UTC. Cash **$1063.94** (started $1000.00), realized PnL **$549.41**, fees $105.70, settled 282, wins 121, open positions 37.
+Updated 2026-12-26 17:49 UTC. Cash **$1063.94** (started $1000.00), realized PnL **$549.41**, fees $105.70, settled 282, wins 121, open positions 37.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -73,7 +73,7 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-26 17:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7574 | +0.0140 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-TIE |
 | 2026-12-26 17:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3466 | +0.0128 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
-| 2026-12-26 17:18 | sharp\_lane | KXEPLGAME-26DEC29HULLEE-TIE — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7400 | +0.0065 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-TIE |
+| 2026-12-26 17:18 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7400 | +0.0065 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-TIE |
 | 2026-12-26 17:18 | sharp\_lane | Everton wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1948 | +0.0122 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
 | 2026-12-26 16:48 | sharp\_lane | Duke wins — NO: Kalshi says 67%, we say 69%; placed order at 67¢ | no | 0.6700 | 0.6885 | +0.0146 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28DUKEARIZ-DUKE |
 | 2026-12-26 14:48 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2891 | +0.0055 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-NFO |
