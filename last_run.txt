@@ -1,4 +1,14 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1073.61
- scanned=754 signals=0 filled=0 orders_placed=0 settled=0 cash=1073.61
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+ scanned=3000 signals=0 filled=1 orders_placed=0 settled=0 cash=1063.94
+ scanned=754 signals=0 filled=0 orders_placed=1 settled=0 cash=1063.94
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
+sharp lane: orders_placed=1 bought_at_ask=0 pulled=0 
+skipped=[sharp_lane_edge=17, sharp_lane_game=8, sharp_lane_held=12, 
+sharp_lane_resting=1, sharp_lane_v3_held=1]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXNCAAFGA… │ no   │ 0.6700 │ 0.6885 │ 0.0146 │ 14   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
