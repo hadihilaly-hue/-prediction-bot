@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-26 01:28 UTC. Cash **$1084.34** (started $1000.00), realized PnL **$544.85**, fees $105.22, settled 281, wins 120, open positions 36.
+Updated 2026-12-26 01:58 UTC. Cash **$1059.61** (started $1000.00), realized PnL **$544.85**, fees $105.63, settled 281, wins 120, open positions 37.
 
 Brier (lower is better): strategy 0.1897 vs market price 0.1905.
 
@@ -17,7 +17,7 @@ Per league (Kalshi series):
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
-- `KXNCAAFGAME`: open 27, settled 96, wins 49, realized PnL $615.47, Brier 0.1869 vs market 0.1930
+- `KXNCAAFGAME`: open 28, settled 96, wins 49, realized PnL $615.47, Brier 0.1869 vs market 0.1930
 - `KXNFLGAME`: open 5, settled 60, wins 23, realized PnL $-410.21, Brier 0.1762 vs market 0.1634
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +25,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (36)
+## Open positions (37)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -54,6 +54,7 @@ Per league (Kalshi series):
 | SMU wins | SMU vs UCLA \(Dec 31\) | 30 | $10.02 | 35% | `KXNCAAFGAME-26DEC31SMUUCLA-SMU` |
 | Ole Miss does NOT win | USC vs Ole Miss \(Dec 31\) | 19 | $9.78 | 52% | `KXNCAAFGAME-26DEC31USCMISS-MISS` |
 | Georgia wins | BYU vs Georgia \(Jan 1\) | 11 | $9.60 | 88% | `KXNCAAFGAME-27JAN01BYUUGA-UGA` |
+| Iowa does NOT win | Iowa vs Notre Dame \(Jan 1\) | 32 | $24.73 | 78% | `KXNCAAFGAME-27JAN01IOWAND-IOWA` |
 | Notre Dame wins | Iowa vs Notre Dame \(Jan 1\) | 12 | $9.28 | 79% | `KXNCAAFGAME-27JAN01IOWAND-ND` |
 | Wake Forest does NOT win | Texas vs Wake Forest \(Jan 1\) | 16 | $9.67 | 61% | `KXNCAAFGAME-27JAN01TEXWAKE-WAKE` |
 | LSU wins | Iowa St. vs LSU \(Jan 2\) | 14 | $9.86 | 71% | `KXNCAAFGAME-27JAN02ISULSU-LSU` |
@@ -70,6 +71,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 01:58 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7853 | +0.0122 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
+| 2026-12-26 01:58 | sportsbook\_v3 | Iowa wins — NO: Kalshi says 76%, we say 78%; bought at 76¢ | no | 0.7600 | 0.7792 | +0.0065 | 32 | yes | open | Iowa Hawkeyes pinnacle reference, 4 books, fair 0.779 | KXNCAAFGAME-27JAN01IOWAND-IOWA |
 | 2026-12-25 21:28 | sharp\_lane | New York G wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2886 | +0.0051 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC28NYGDET-NYG |
 | 2026-12-25 21:28 | sharp\_lane | Tennessee wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5948 | +0.0105 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27TENLV-TEN |
 | 2026-12-25 21:28 | sharp\_lane | San Francisco wins — NO: Kalshi says 39%, we say 40%; placed order at 39¢ | no | 0.3900 | 0.4039 | +0.0097 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-SF |
