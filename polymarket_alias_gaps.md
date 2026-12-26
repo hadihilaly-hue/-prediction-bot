@@ -24,7 +24,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Club Atlético de Madrid` (34 events)
 - `Coventry City FC` (91 events)
 - `Crystal Palace FC` (85 events)
-- `Deportivo Alavés` (33 events)
+- `Deportivo Alavés` (32 events)
 - `Everton FC` (108 events)
 - `FC Augsburg` (35 events)
 - `FC Barcelona` (14 events)
@@ -32,14 +32,14 @@ them as `polymarket_names` in `teams.json` once checked.
 - `FC Lorient` (2 events)
 - `Fresno State` (5 events)
 - `Fulham FC` (124 events)
-- `Getafe CF` (37 events)
+- `Getafe CF` (36 events)
 - `Hull City AFC` (109 events)
 - `Iowa State` (2 events)
 - `Ipswich Town FC` (121 events)
 - `Jacksonville State` (9 events)
 - `Kennesaw State` (3 events)
 - `Leeds United FC` (98 events)
-- `Levante UD` (33 events)
+- `Levante UD` (32 events)
 - `Lille OSC` (2 events)
 - `Liverpool FC` (117 events)
 - `Manchester City FC` (71 events)
@@ -56,11 +56,11 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Oregon State` (9 events)
 - `Penn State` (5 events)
 - `RC Celta de Vigo` (35 events)
-- `RC Deportivo A Coruña` (29 events)
+- `RC Deportivo A Coruña` (28 events)
 - `RCD Espanyol de Barcelona` (23 events)
 - `Rayo Vallecano de Madrid` (16 events)
 - `Real Betis Balompié` (9 events)
-- `Real Madrid CF` (28 events)
+- `Real Madrid CF` (27 events)
 - `Real Racing Club` (15 events)
 - `Real Sociedad de Fútbol` (17 events)
 - `SC Paderborn 07` (35 events)
@@ -144,7 +144,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 7 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19VCFESP` | no_market | 7 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC20ALAELC` | no_market | 8 | 2026-12-20T00:17 |
-| `KXLALIGAGAME-26DEC20DEPRMA` | no_market | 9 | 2026-12-20T00:17 |
+| `KXLALIGAGAME-26DEC20DEPRMA` | no_market | 8 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20GETLEV` | no_market | 8 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20RCCATM` | no_market | 8 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20RVCMCF` | no_market | 8 | 2026-12-20T00:17 |
