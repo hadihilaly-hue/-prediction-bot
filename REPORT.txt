@@ -3,23 +3,23 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1044.67 │
-│ open positions       │      36 │
-│ open cost            │  485.38 │
-│ settled fills        │     284 │
-│ wins                 │     121 │
-│ realized pnl         │  530.05 │
+│ cash                 │ 1082.67 │
+│ open positions       │      34 │
+│ open cost            │  451.05 │
+│ settled fills        │     286 │
+│ wins                 │     122 │
+│ realized pnl         │  533.72 │
 │ fees paid            │  105.97 │
-│ brier (strategy)     │  0.1899 │
-│ brier (market price) │  0.1907 │
+│ brier (strategy)     │  0.1897 │
+│ brier (market price) │  0.1905 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     133 │   75 │       -70.13 │ 12.19 │ 0.1595 │       0.1593 │
+│ sharp_lane   │     134 │   75 │       -79.89 │ 12.19 │ 0.1597 │       0.1594 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
-│ sportsbook_… │      14 │   10 │       -32.78 │  9.96 │ 0.1850 │       0.1763 │
+│ sportsbook_… │      15 │   11 │       -19.35 │  9.96 │ 0.1801 │       0.1734 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.73 │ 0.2010 │       0.2029 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   27 │      97 │   49 │       605.78 │ 0.1871 │       0.1932 │
+│ KXNCAAFGAME   │   25 │      99 │   50 │       609.45 │ 0.1867 │       0.1927 │
 │ KXNFLGAME     │    5 │      61 │   24 │      -405.65 │ 0.1758 │       0.1631 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -61,14 +61,6 @@
 │ North        │ Illinois vs  │ yes  │ 50    │ 34.26 │ 0.695    │ KXNCAAFGAME… │
 │ Carolina     │ North        │      │       │       │          │              │
 │ wins         │ Carolina     │      │       │       │          │              │
-│              │ (Dec 26)     │      │       │       │          │              │
-│ James        │ James        │ yes  │ 38    │ 24.57 │ 0.654    │ KXNCAAFGAME… │
-│ Madison wins │ Madison vs   │      │       │       │          │              │
-│              │ Pittsburgh   │      │       │       │          │              │
-│              │ (Dec 26)     │      │       │       │          │              │
-│ Pittsburgh   │ James        │ yes  │ 23    │ 9.76  │ 0.437    │ KXNCAAFGAME… │
-│ wins         │ Madison vs   │      │       │       │          │              │
-│              │ Pittsburgh   │      │       │       │          │              │
 │              │ (Dec 26)     │      │       │       │          │              │
 │ Minnesota    │ Minnesota vs │ no   │ 41    │ 24.89 │ 0.611    │ KXNCAAFGAME… │
 │ does NOT win │ UCF (Dec 26) │      │       │       │          │              │
