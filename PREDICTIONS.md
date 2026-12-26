@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-26 21:18 UTC. Cash **$1063.94** (started $1000.00), realized PnL **$530.05**, fees $105.70, settled 284, wins 121, open positions 35.
+Updated 2026-12-26 21:48 UTC. Cash **$1044.67** (started $1000.00), realized PnL **$530.05**, fees $105.97, settled 284, wins 121, open positions 36.
 
 Brier (lower is better): strategy 0.1899 vs market price 0.1907.
 
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 27, settled 97, wins 49, realized PnL $605.78, Brier 0.1871 vs market 0.1932
-- `KXNFLGAME`: open 4, settled 61, wins 24, realized PnL $-405.65, Brier 0.1758 vs market 0.1631
+- `KXNFLGAME`: open 5, settled 61, wins 24, realized PnL $-405.65, Brier 0.1758 vs market 0.1631
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 0, settled 21, wins 8, realized PnL $-93.84, Brier 0.0956 vs market 0.0884
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (35)
+## Open positions (36)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -64,17 +64,18 @@ Per league (Kalshi series):
 | Baltimore wins | Cleveland vs Baltimore \(Dec 27\) | 41 | $24.89 | 61% | `KXNFLGAME-26DEC27CLEBAL-BAL` |
 | Dallas does NOT win | Jacksonville vs Dallas \(Dec 27\) | 15 | $9.81 | 66% | `KXNFLGAME-26DEC27JACDAL-DAL` |
 | Atlanta wins | Tampa Bay vs Atlanta \(Dec 27\) | 23 | $9.99 | 44% | `KXNFLGAME-26DEC27TBATL-ATL` |
+| Kansas City does NOT win | Kansas City vs Los Angeles C \(Jan 2\) | 100 | $19.27 | 21% | `KXNFLGAME-27JAN02KCLAC-KC` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-26 21:18 | sharp\_lane | Kansas City wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5912 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-KC |
-| 2026-12-26 21:18 | sharp\_lane | KXNFLGAME-26DEC27NENYJ-NYJ — NO: Kalshi says 42%, we say 44%; placed order at 42¢ | no | 0.4200 | 0.4381 | +0.0138 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NYJ |
+| 2026-12-26 21:18 | sharp\_lane | New York J wins — NO: Kalshi says 42%, we say 44%; placed order at 42¢ | no | 0.4200 | 0.4381 | +0.0138 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NYJ |
 | 2026-12-26 21:18 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 40%, we say 41%; placed order at 40¢ | yes | 0.4000 | 0.4104 | +0.0062 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
 | 2026-12-26 21:18 | sharp\_lane | New Orleans wins — NO: Kalshi says 27%, we say 29%; placed order at 27¢ | no | 0.2700 | 0.2882 | +0.0148 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-NO |
 | 2026-12-26 21:18 | sharp\_lane | Minnesota wins — NO: Kalshi says 24%, we say 25%; placed order at 24¢ | no | 0.2400 | 0.2485 | +0.0053 | 41 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC26WASMIN-MIN |
-| 2026-12-26 21:18 | underdog\_value | KXNFLGAME-27JAN02KCLAC-KC — NO: Kalshi says 19%, we say 21%; placed order at 19¢ | no | 0.1900 | 0.2135 | +0.0135 | 100 | yes | open | underdog \(5.3x payout\); Kansas City Chiefs consensus 0.787 from 2 books \(Los Angeles Chargers vs Kansas City Chiefs\) | KXNFLGAME-27JAN02KCLAC-KC |
+| 2026-12-26 21:18 | underdog\_value | Kansas City wins — NO: Kalshi says 19%, we say 21%; bought at 19¢ | no | 0.1900 | 0.2135 | +0.0135 | 100 | yes | open | underdog \(5.3x payout\); Kansas City Chiefs consensus 0.787 from 2 books \(Los Angeles Chargers vs Kansas City Chiefs\) | KXNFLGAME-27JAN02KCLAC-KC |
 | 2026-12-26 19:48 | sharp\_lane | Leeds United wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4701 | +0.0058 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-LEE |
 | 2026-12-26 17:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7574 | +0.0140 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-TIE |
 | 2026-12-26 17:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3466 | +0.0128 | 30 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
