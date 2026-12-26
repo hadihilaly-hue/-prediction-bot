@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-26 14:48 UTC. Cash **$1073.61** (started $1000.00), realized PnL **$549.41**, fees $105.63, settled 282, wins 121, open positions 36.
+Updated 2026-12-26 15:19 UTC. Cash **$1073.61** (started $1000.00), realized PnL **$549.41**, fees $105.63, settled 282, wins 121, open positions 36.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1904.
 
@@ -74,7 +74,7 @@ Per league (Kalshi series):
 | 2026-12-26 14:48 | sharp\_lane | Sunderland wins — YES: Kalshi says 17%, we say 18%; would buy at 17¢ | yes | 0.1700 | 0.1782 | +0.0057 | 58 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-SUN |
 | 2026-12-26 14:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7786 | +0.0055 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-TIE |
 | 2026-12-26 14:48 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7702 | +0.0070 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-TIE |
-| 2026-12-26 14:48 | sharp\_lane | KXEPLGAME-26DEC30AVLLFC-LFC — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4035 | +0.0093 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-LFC |
+| 2026-12-26 14:48 | sharp\_lane | Liverpool wins — YES: Kalshi says 39%, we say 40%; placed order at 39¢ | yes | 0.3900 | 0.4035 | +0.0093 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-LFC |
 | 2026-12-26 14:48 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-26 14:48 | sharp\_lane | Leeds United wins — NO: Kalshi says 44%, we say 45%; placed order at 44¢ | no | 0.4400 | 0.4517 | +0.0074 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-LEE |
 | 2026-12-26 14:48 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2013 | +0.0086 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
