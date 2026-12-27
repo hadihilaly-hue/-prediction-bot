@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-27 00:49 UTC. Cash **$1082.67** (started $1000.00), realized PnL **$489.48**, fees $105.97, settled 289, wins 122, open positions 32.
+Updated 2026-12-27 01:18 UTC. Cash **$1082.67** (started $1000.00), realized PnL **$489.48**, fees $105.97, settled 289, wins 122, open positions 32.
 
 Brier (lower is better): strategy 0.1904 vs market price 0.1910.
 
@@ -67,7 +67,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-27 00:49 | sharp\_lane | Manchester United wins — YES: Kalshi says 59%, we say 60%; placed order at 59¢ | yes | 0.5900 | 0.6045 | +0.0103 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-MUN |
-| 2026-12-27 00:49 | sharp\_lane | KXEPLGAME-26DEC29TOTBRI-BRI — NO: Kalshi says 61%, we say 62%; placed order at 61¢ | no | 0.6100 | 0.6203 | +0.0062 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-BRI |
+| 2026-12-27 00:49 | sharp\_lane | Brighton wins — NO: Kalshi says 61%, we say 62%; placed order at 61¢ | no | 0.6100 | 0.6203 | +0.0062 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-BRI |
 | 2026-12-27 00:49 | sharp\_lane | Crystal Palace wins — NO: Kalshi says 88%, we say 89%; placed order at 88¢ | no | 0.8800 | 0.8885 | +0.0067 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
 | 2026-12-26 21:18 | sharp\_lane | Kansas City wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5912 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-KC |
 | 2026-12-26 21:18 | sharp\_lane | New York J wins — NO: Kalshi says 42%, we say 44%; placed order at 42¢ | no | 0.4200 | 0.4381 | +0.0138 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NYJ |

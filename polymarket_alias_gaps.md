@@ -184,8 +184,8 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26DEC20BALPIT` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC20CINCAR` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC20CLENYG` | no_market | 7 | 2026-12-20T00:17 |
-| `KXNFLGAME-26DEC20DALLAR` | no_market | 8 | 2026-12-20T00:17 |
-| `KXNFLGAME-26DEC20DENLV` | no_market | 8 | 2026-12-20T00:17 |
+| `KXNFLGAME-26DEC20DALLAR` | no_market | 7 | 2026-12-20T00:17 |
+| `KXNFLGAME-26DEC20DENLV` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC20DETMIN` | no_market | 9 | 2026-12-21T00:17 |
 | `KXNFLGAME-26DEC20INDTEN` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC20JACHOU` | no_market | 7 | 2026-12-20T00:17 |
@@ -213,6 +213,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-27JAN02KCLAC` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN02WASJAC` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03BUFMIA` | no_market | 2 | 2026-12-27T00:17 |
+| `KXNFLGAME-27JAN03DETCHI` | no_market | 1 | 2026-12-27T01:17 |
 | `KXNFLGAME-27JAN03INDCLE` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03LARTB` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03LVARI` | no_market | 1 | 2026-12-27T00:48 |
