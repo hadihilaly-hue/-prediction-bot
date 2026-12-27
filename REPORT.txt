@@ -3,12 +3,12 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1082.67 │
-│ open positions       │      32 │
-│ open cost            │  406.81 │
-│ settled fills        │     289 │
-│ wins                 │     122 │
-│ realized pnl         │  489.48 │
+│ cash                 │ 1099.67 │
+│ open positions       │      31 │
+│ open cost            │  397.04 │
+│ settled fills        │     290 │
+│ wins                 │     123 │
+│ realized pnl         │  496.71 │
 │ fees paid            │  105.97 │
 │ brier (strategy)     │  0.1904 │
 │ brier (market price) │  0.1910 │
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     136 │   75 │       -99.45 │ 12.19 │ 0.1599 │       0.1594 │
+│ sharp_lane   │     137 │   76 │       -92.22 │ 12.19 │ 0.1600 │       0.1595 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      16 │   11 │       -44.03 │  9.96 │ 0.1999 │       0.1914 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.73 │ 0.2010 │       0.2029 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   24 │     101 │   50 │       575.19 │ 0.1893 │       0.1950 │
+│ KXNCAAFGAME   │   23 │     102 │   51 │       582.42 │ 0.1893 │       0.1950 │
 │ KXNFLGAME     │    4 │      62 │   24 │      -415.63 │ 0.1743 │       0.1617 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -62,10 +62,6 @@
 │ does NOT win │ UCF (Dec 26) │      │       │       │          │              │
 │ UCF wins     │ Minnesota vs │ yes  │ 16    │ 9.67  │ 0.613    │ KXNCAAFGAME… │
 │              │ UCF (Dec 26) │      │       │       │          │              │
-│ Marshall     │ Marshall vs  │ yes  │ 17    │ 9.77  │ 0.579    │ KXNCAAFGAME… │
-│ wins         │ Central      │      │       │       │          │              │
-│              │ Michigan     │      │       │       │          │              │
-│              │ (Dec 26)     │      │       │       │          │              │
 │ Army does    │ Army vs      │ no   │ 16    │ 9.67  │ 0.615    │ KXNCAAFGAME… │
 │ NOT win      │ Virginia     │      │       │       │          │              │
 │              │ Tech (Dec    │      │       │       │          │              │
