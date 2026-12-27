@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-27 13:18 UTC. Cash **$1146.55** (started $1000.00), realized PnL **$519.15**, fees $106.10, settled 292, wins 125, open positions 30.
+Updated 2026-12-27 13:49 UTC. Cash **$1146.55** (started $1000.00), realized PnL **$519.15**, fees $106.10, settled 292, wins 125, open positions 30.
 
 Brier (lower is better): strategy 0.1902 vs market price 0.1909.
 
@@ -64,6 +64,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-27 13:48 | sharp\_lane | KXEPLGAME-27JAN02BOUAVL-AVL — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6892 | +0.0054 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-AVL |
 | 2026-12-27 12:48 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7591 | +0.0058 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
 | 2026-12-27 12:48 | sharp\_lane | Manchester United wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8122 | +0.0094 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BRIMUN-MUN |
 | 2026-12-27 12:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7298 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN01LEEEVE-TIE |
