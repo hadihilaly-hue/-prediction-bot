@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-27 12:18 UTC. Cash **$1146.55** (started $1000.00), realized PnL **$519.15**, fees $106.10, settled 292, wins 125, open positions 30.
+Updated 2026-12-27 12:48 UTC. Cash **$1146.55** (started $1000.00), realized PnL **$519.15**, fees $106.10, settled 292, wins 125, open positions 30.
 
 Brier (lower is better): strategy 0.1902 vs market price 0.1909.
 
@@ -64,6 +64,14 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-27 12:48 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7591 | +0.0058 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
+| 2026-12-27 12:48 | sharp\_lane | KXEPLGAME-27JAN02BRIMUN-MUN — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8122 | +0.0094 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BRIMUN-MUN |
+| 2026-12-27 12:48 | sharp\_lane | KXEPLGAME-27JAN01LEEEVE-TIE — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7298 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN01LEEEVE-TIE |
+| 2026-12-27 12:48 | sharp\_lane | KXEPLGAME-26DEC30NEWNFO-TIE — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7386 | +0.0052 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-TIE |
+| 2026-12-27 12:48 | sharp\_lane | Manchester United wins — NO: Kalshi says 40%, we say 42%; placed order at 40¢ | no | 0.4000 | 0.4177 | +0.0135 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-MUN |
+| 2026-12-27 12:48 | sharp\_lane | KXEPLGAME-26DEC30FULARS-FUL — YES: Kalshi says 13%, we say 14%; would buy at 13¢ | yes | 0.1300 | 0.1414 | +0.0094 | 76 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30FULARS-FUL |
+| 2026-12-27 12:48 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7397 | +0.0062 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29HULLEE-TIE |
+| 2026-12-27 12:48 | underdog\_value | KXEPLGAME-27JAN02ARSIPS-ARS — NO: Kalshi says 18%, we say 21%; would buy at 18¢ | no | 0.1800 | 0.2051 | +0.0151 | 100 | no | open | underdog \(5.6x payout\); Arsenal consensus 0.795 from 3 books \(Arsenal vs Ipswich Town\) | KXEPLGAME-27JAN02ARSIPS-ARS |
 | 2026-12-27 00:49 | sharp\_lane | Manchester United wins — YES: Kalshi says 59%, we say 60%; placed order at 59¢ | yes | 0.5900 | 0.6045 | +0.0103 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-MUN |
 | 2026-12-27 00:49 | sharp\_lane | Brighton wins — NO: Kalshi says 61%, we say 62%; placed order at 61¢ | no | 0.6100 | 0.6203 | +0.0062 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-BRI |
 | 2026-12-27 00:49 | sharp\_lane | Crystal Palace wins — NO: Kalshi says 88%, we say 89%; placed order at 88¢ | no | 0.8800 | 0.8885 | +0.0067 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
