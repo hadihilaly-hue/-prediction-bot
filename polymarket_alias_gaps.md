@@ -9,7 +9,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `1. FC Union Berlin` (6 events)
 - `1. FSV Mainz 05` (30 events)
 - `AFC Bournemouth` (132 events)
-- `Appalachian State` (9 events)
+- `Appalachian State` (8 events)
 - `Arizona State` (9 events)
 - `Arsenal FC` (95 events)
 - `Aston Villa FC` (102 events)
@@ -149,7 +149,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC18CINALA` | wide_book | 1 | 2026-12-14T15:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 6 | 2026-12-19T00:18 |
 | `KXNCAAFGAME-26DEC19TTUMIA` | no_market | 4 | 2026-12-17T00:17 |
-| `KXNCAAFGAME-26DEC21APPMTU` | no_market | 9 | 2026-12-21T00:17 |
+| `KXNCAAFGAME-26DEC21APPMTU` | no_market | 8 | 2026-12-21T00:17 |
 | `KXNCAAFGAME-26DEC21WMUTXST` | no_market | 9 | 2026-12-21T00:17 |
 | `KXNCAAFGAME-26DEC22ASUWASH` | no_market | 9 | 2026-12-23T00:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-15T00:07 |
