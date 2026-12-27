@@ -191,7 +191,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-26DEC20JACHOU` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC20MIAGB` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC20NOTB` | no_market | 7 | 2026-12-20T00:17 |
-| `KXNFLGAME-26DEC20NYJARI` | no_market | 8 | 2026-12-20T00:17 |
+| `KXNFLGAME-26DEC20NYJARI` | no_market | 7 | 2026-12-20T00:17 |
 | `KXNFLGAME-26DEC21NEKC` | no_market | 9 | 2026-12-22T00:07 |
 | `KXNFLGAME-26DEC24HOUPHI` | no_market | 9 | 2026-12-25T00:17 |
 | `KXNFLGAME-26DEC25BUFDEN` | no_market | 8 | 2026-12-25T00:17 |
@@ -215,6 +215,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-27JAN03BUFMIA` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03INDCLE` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03LARTB` | no_market | 2 | 2026-12-27T00:17 |
+| `KXNFLGAME-27JAN03LVARI` | no_market | 1 | 2026-12-27T00:48 |
 | `KXNFLGAME-27JAN03MINNYJ` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03NOATL` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNFLGAME-27JAN03NYGDAL` | no_market | 2 | 2026-12-27T00:17 |
@@ -222,3 +223,10 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-27JAN03SEACAR` | no_market | 2 | 2026-12-27T00:17 |
 | `KXNHLGAME-26DEC19MTLMIN` | no_market | 1 | 2026-12-19T02:48 |
 | `KXNHLGAME-26DEC22MTLCBJ` | no_market | 1 | 2026-12-22T00:47 |
+| `KXNHLGAME-26DEC27BOSNJ` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC27COLANA` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC27DALMTL` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC27EDMCBJ` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC27NYRSTL` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC27OTTNYI` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC27PHICHI` | no_market | 1 | 2026-12-27T00:48 |

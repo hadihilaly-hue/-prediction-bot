@@ -1,6 +1,22 @@
- scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1082.67
- scanned=792 signals=0 filled=0 orders_placed=0 settled=0 cash=1082.67
-underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[lane_held=1]
-sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 
-skipped=[sharp_lane_edge=12, sharp_lane_game=9, sharp_lane_held=10, 
-sharp_lane_measure_only=21, sharp_lane_resting=2]
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=2 cash=1082.67
+ scanned=833 signals=0 filled=0 orders_placed=3 settled=0 cash=1082.67
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=3 bought_at_ask=0 pulled=4 
+skipped=[sharp_lane_edge=27, sharp_lane_game=2, sharp_lane_held=1, 
+sharp_lane_resting=2]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.8800 │ 0.8885 │ 0.0067 │ 11   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ no   │ 0.6100 │ 0.6203 │ 0.0062 │ 16   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXEPLGAME… │ yes  │ 0.5900 │ 0.6045 │ 0.0103 │ 16   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
