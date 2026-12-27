@@ -4,11 +4,11 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1136.44 │
-│ open positions       │      31 │
-│ open cost            │  382.71 │
-│ settled fills        │     292 │
+│ open positions       │      30 │
+│ open cost            │  372.76 │
+│ settled fills        │     293 │
 │ wins                 │     125 │
-│ realized pnl         │  519.15 │
+│ realized pnl         │  509.20 │
 │ fees paid            │  106.21 │
 │ brier (strategy)     │  0.1902 │
 │ brier (market price) │  0.1909 │
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     138 │   77 │       -85.89 │ 12.43 │ 0.1599 │       0.1595 │
+│ sharp_lane   │     139 │   77 │       -95.84 │ 12.43 │ 0.1601 │       0.1596 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      17 │   12 │       -27.92 │  9.96 │ 0.1965 │       0.1898 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.73 │ 0.2010 │       0.2029 │
@@ -27,7 +27,7 @@
 ┃ league        ┃ open ┃ settled ┃ wins ┃ realized pnl ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       5 │    3 │        75.16 │ 0.4459 │       0.4635 │
-│ KXEPLGAME     │    3 │      18 │    6 │       -96.44 │ 0.1833 │       0.1764 │
+│ KXEPLGAME     │    2 │      19 │    6 │      -106.39 │ 0.1833 │       0.1759 │
 │ KXLALIGAGAME  │    1 │      24 │    9 │       -72.07 │ 0.1010 │       0.0978 │
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
@@ -44,9 +44,6 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ bet          ┃ game         ┃ side ┃ count ┃ cost  ┃ avg fair ┃ ticker       ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ Chelsea does │ Coventry vs  │ no   │ 24    │ 9.95  │ 0.429    │ KXEPLGAME-2… │
-│ NOT win      │ Chelsea (Dec │      │       │       │          │              │
-│              │ 27)          │      │       │       │          │              │
 │ Nottingham   │ Manchester   │ yes  │ 34    │ 9.99  │ 0.300    │ KXEPLGAME-2… │
 │ Forest wins  │ United vs    │      │       │       │          │              │
 │              │ Nottingham   │      │       │       │          │              │
