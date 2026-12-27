@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-27 22:48 UTC. Cash **$1149.04** (started $1000.00), realized PnL **$486.39**, fees $106.47, settled 299, wins 127, open positions 28.
+Updated 2026-12-27 23:16 UTC. Cash **$1149.04** (started $1000.00), realized PnL **$486.39**, fees $106.47, settled 299, wins 127, open positions 28.
 
 Brier (lower is better): strategy 0.1894 vs market price 0.1901.
 
