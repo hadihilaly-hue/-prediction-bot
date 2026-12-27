@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-27 17:18 UTC. Cash **$1136.44** (started $1000.00), realized PnL **$509.20**, fees $106.21, settled 293, wins 125, open positions 30.
+Updated 2026-12-27 17:49 UTC. Cash **$1126.50** (started $1000.00), realized PnL **$509.20**, fees $106.29, settled 293, wins 125, open positions 31.
 
 Brier (lower is better): strategy 0.1902 vs market price 0.1909.
 
@@ -18,14 +18,14 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 21, settled 104, wins 53, realized PnL $604.86, Brier 0.1889 vs market 0.1947
-- `KXNFLGAME`: open 6, settled 62, wins 24, realized PnL $-415.63, Brier 0.1743 vs market 0.1617
+- `KXNFLGAME`: open 7, settled 62, wins 24, realized PnL $-415.63, Brier 0.1743 vs market 0.1617
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
 - `KXUECLGAME`: open 0, settled 21, wins 8, realized PnL $-93.84, Brier 0.0956 vs market 0.0884
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (30)
+## Open positions (31)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Per league (Kalshi series):
 | Pittsburgh wins | Carolina vs Pittsburgh \(Dec 27\) | 25 | $10.11 | 41% | `KXNFLGAME-26DEC27CARPIT-PIT` |
 | Baltimore wins | Cleveland vs Baltimore \(Dec 27\) | 41 | $24.89 | 61% | `KXNFLGAME-26DEC27CLEBAL-BAL` |
 | Dallas does NOT win | Jacksonville vs Dallas \(Dec 27\) | 15 | $9.81 | 66% | `KXNFLGAME-26DEC27JACDAL-DAL` |
+| Kansas City does NOT win | San Francisco vs Kansas City \(Dec 27\) | 17 | $9.94 | 59% | `KXNFLGAME-26DEC27SFKC-KC` |
 | Atlanta wins | Tampa Bay vs Atlanta \(Dec 27\) | 23 | $9.99 | 44% | `KXNFLGAME-26DEC27TBATL-ATL` |
 | Kansas City does NOT win | Kansas City vs Los Angeles C \(Jan 2\) | 100 | $19.27 | 21% | `KXNFLGAME-27JAN02KCLAC-KC` |
 
@@ -80,7 +81,7 @@ Per league (Kalshi series):
 | 2026-12-27 00:49 | sharp\_lane | Manchester United wins — YES: Kalshi says 59%, we say 60%; placed order at 59¢ | yes | 0.5900 | 0.6045 | +0.0103 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-MUN |
 | 2026-12-27 00:49 | sharp\_lane | Brighton wins — NO: Kalshi says 61%, we say 62%; placed order at 61¢ | no | 0.6100 | 0.6203 | +0.0062 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-BRI |
 | 2026-12-27 00:49 | sharp\_lane | Crystal Palace wins — NO: Kalshi says 88%, we say 89%; placed order at 88¢ | no | 0.8800 | 0.8885 | +0.0067 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
-| 2026-12-26 21:18 | sharp\_lane | Kansas City wins — NO: Kalshi says 58%, we say 59%; placed order at 58¢ | no | 0.5800 | 0.5912 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-KC |
+| 2026-12-26 21:18 | sharp\_lane | Kansas City wins — NO: Kalshi says 58%, we say 59%; bought at 58¢ | no | 0.5800 | 0.5912 | +0.0069 | 17 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-KC |
 | 2026-12-26 21:18 | sharp\_lane | New York J wins — NO: Kalshi says 42%, we say 44%; placed order at 42¢ | no | 0.4200 | 0.4381 | +0.0138 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NYJ |
 | 2026-12-26 21:18 | sharp\_lane | Pittsburgh wins — YES: Kalshi says 40%, we say 41%; bought at 40¢ | yes | 0.4000 | 0.4104 | +0.0062 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27CARPIT-PIT |
 | 2026-12-26 21:18 | sharp\_lane | New Orleans wins — NO: Kalshi says 27%, we say 29%; bought at 27¢ | no | 0.2700 | 0.2882 | +0.0148 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27ARINO-NO |

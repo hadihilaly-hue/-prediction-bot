@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1136.44 │
-│ open positions       │      30 │
-│ open cost            │  372.76 │
+│ cash                 │ 1126.50 │
+│ open positions       │      31 │
+│ open cost            │  382.70 │
 │ settled fills        │     293 │
 │ wins                 │     125 │
 │ realized pnl         │  509.20 │
-│ fees paid            │  106.21 │
+│ fees paid            │  106.29 │
 │ brier (strategy)     │  0.1902 │
 │ brier (market price) │  0.1909 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     139 │   77 │       -95.84 │ 12.43 │ 0.1601 │       0.1596 │
+│ sharp_lane   │     139 │   77 │       -95.84 │ 12.51 │ 0.1601 │       0.1596 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      17 │   12 │       -27.92 │  9.96 │ 0.1965 │       0.1898 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.73 │ 0.2010 │       0.2029 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   21 │     104 │   53 │       604.86 │ 0.1889 │       0.1947 │
-│ KXNFLGAME     │    6 │      62 │   24 │      -415.63 │ 0.1743 │       0.1617 │
+│ KXNFLGAME     │    7 │      62 │   24 │      -415.63 │ 0.1743 │       0.1617 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
 │ KXUECLGAME    │    0 │      21 │    8 │       -93.84 │ 0.0956 │       0.0884 │
@@ -132,6 +132,10 @@
 │              │ (Dec 27)     │      │       │       │          │              │
 │ Dallas does  │ Jacksonville │ no   │ 15    │ 9.81  │ 0.659    │ KXNFLGAME-2… │
 │ NOT win      │ vs Dallas    │      │       │       │          │              │
+│              │ (Dec 27)     │      │       │       │          │              │
+│ Kansas City  │ San          │ no   │ 17    │ 9.94  │ 0.591    │ KXNFLGAME-2… │
+│ does NOT win │ Francisco vs │      │       │       │          │              │
+│              │ Kansas City  │      │       │       │          │              │
 │              │ (Dec 27)     │      │       │       │          │              │
 │ Atlanta wins │ Tampa Bay vs │ yes  │ 23    │ 9.99  │ 0.443    │ KXNFLGAME-2… │
 │              │ Atlanta (Dec │      │       │       │          │              │
