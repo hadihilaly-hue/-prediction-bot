@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-27 16:18 UTC. Cash **$1136.44** (started $1000.00), realized PnL **$509.20**, fees $106.21, settled 293, wins 125, open positions 30.
+Updated 2026-12-27 16:49 UTC. Cash **$1136.44** (started $1000.00), realized PnL **$509.20**, fees $106.21, settled 293, wins 125, open positions 30.
 
 Brier (lower is better): strategy 0.1902 vs market price 0.1909.
 
@@ -64,10 +64,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-27 16:18 | sharp\_lane | KXEPLGAME-27JAN03MCITOT-TIE — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2030 | +0.0103 | 52 | no | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-27JAN03MCITOT-TIE |
-| 2026-12-27 16:18 | sharp\_lane | KXEPLGAME-26DEC30COVBRE-COV — YES: Kalshi says 23%, we say 24%; would buy at 23¢ | yes | 0.2300 | 0.2423 | +0.0092 | 43 | no | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC30COVBRE-COV |
+| 2026-12-27 16:18 | sharp\_lane | Tie is the result — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2030 | +0.0103 | 52 | no | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-27JAN03MCITOT-TIE |
+| 2026-12-27 16:18 | sharp\_lane | Coventry wins — YES: Kalshi says 23%, we say 24%; would buy at 23¢ | yes | 0.2300 | 0.2423 | +0.0092 | 43 | no | open | sharp lane longshot maker \(bid\_plus\_1\) | KXEPLGAME-26DEC30COVBRE-COV |
 | 2026-12-27 16:18 | sharp\_lane | Everton wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1903 | +0.0077 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
-| 2026-12-27 16:18 | underdog\_value | KXEPLGAME-27JAN03MCITOT-TIE — YES: Kalshi says 19%, we say 21%; would buy at 19¢ | yes | 0.1900 | 0.2102 | +0.0102 | 100 | no | open | underdog \(5.3x payout\); Draw consensus 0.210 from 3 books \(Manchester City vs Tottenham Hotspur\) | KXEPLGAME-27JAN03MCITOT-TIE |
+| 2026-12-27 16:18 | underdog\_value | Tie is the result — YES: Kalshi says 19%, we say 21%; would buy at 19¢ | yes | 0.1900 | 0.2102 | +0.0102 | 100 | no | open | underdog \(5.3x payout\); Draw consensus 0.210 from 3 books \(Manchester City vs Tottenham Hotspur\) | KXEPLGAME-27JAN03MCITOT-TIE |
 | 2026-12-27 13:48 | sharp\_lane | Aston Villa wins — NO: Kalshi says 68%, we say 69%; placed order at 68¢ | no | 0.6800 | 0.6892 | +0.0054 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-AVL |
 | 2026-12-27 12:48 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7591 | +0.0058 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
 | 2026-12-27 12:48 | sharp\_lane | Manchester United wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8122 | +0.0094 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BRIMUN-MUN |
