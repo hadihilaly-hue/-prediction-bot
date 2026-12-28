@@ -71,7 +71,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Valencia CF` (15 events)
 - `Villarreal CF` (15 events)
 - `delaware-blue-hens:0.5-0.6` (1 events)
-- `delaware-blue-hens:0.52-0.6` (1 events)
 - `delaware-blue-hens:0.53-0.6` (2 events)
 - `delaware-blue-hens:0.55-0.61` (1 events)
 - `golden-state-warriors:0.685 vs kalshi 0.5750` (1 events)
@@ -149,7 +148,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC21WMUTXST` | no_market | 7 | 2026-12-21T00:17 |
 | `KXNCAAFGAME-26DEC22ASUWASH` | no_market | 9 | 2026-12-23T00:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-15T00:07 |
-| `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-14T22:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 2 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-18T13:47 |
 | `KXNCAAFGAME-26DEC23STANORST` | no_market | 9 | 2026-12-24T00:17 |
