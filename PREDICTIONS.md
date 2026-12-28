@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-28 04:49 UTC. Cash **$1164.04** (started $1000.00), realized PnL **$481.64**, fees $106.47, settled 301, wins 128, open positions 26.
+Updated 2026-12-28 05:18 UTC. Cash **$1164.04** (started $1000.00), realized PnL **$481.64**, fees $106.47, settled 301, wins 128, open positions 26.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1902.
 
@@ -60,12 +60,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 04:48 | sharp\_lane | KXNFLGAME-27JAN04HOUGB-HOU — NO: Kalshi says 64%, we say 67%; would buy at 64¢ | no | 0.6400 | 0.6653 | +0.0213 | 15 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN04HOUGB-HOU |
-| 2026-12-28 04:48 | sharp\_lane | KXNFLGAME-27JAN03PITTEN-TEN — YES: Kalshi says 45%, we say 47%; would buy at 45¢ | yes | 0.4500 | 0.4745 | +0.0201 | 22 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03PITTEN-TEN |
-| 2026-12-28 04:48 | sharp\_lane | KXNFLGAME-27JAN03NOATL-ATL — NO: Kalshi says 59%, we say 60%; would buy at 59¢ | no | 0.5900 | 0.6012 | +0.0069 | 16 | no | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-27JAN03NOATL-ATL |
-| 2026-12-28 04:48 | sharp\_lane | KXNFLGAME-27JAN03MINNYJ-MIN — NO: Kalshi says 34%, we say 36%; would buy at 34¢ | no | 0.3400 | 0.3605 | +0.0165 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03MINNYJ-MIN |
-| 2026-12-28 04:48 | sharp\_lane | KXNFLGAME-27JAN03LARTB-LAR — NO: Kalshi says 34%, we say 35%; would buy at 34¢ | no | 0.3400 | 0.3549 | +0.0110 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-LAR |
-| 2026-12-28 04:48 | sharp\_lane | KXNFLGAME-27JAN03DENNE-DEN — NO: Kalshi says 37%, we say 38%; would buy at 37¢ | no | 0.3700 | 0.3803 | +0.0062 | 27 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DENNE-DEN |
+| 2026-12-28 04:48 | sharp\_lane | Houston wins — NO: Kalshi says 64%, we say 67%; would buy at 64¢ | no | 0.6400 | 0.6653 | +0.0213 | 15 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN04HOUGB-HOU |
+| 2026-12-28 04:48 | sharp\_lane | Tennessee wins — YES: Kalshi says 45%, we say 47%; would buy at 45¢ | yes | 0.4500 | 0.4745 | +0.0201 | 22 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03PITTEN-TEN |
+| 2026-12-28 04:48 | sharp\_lane | Atlanta wins — NO: Kalshi says 59%, we say 60%; would buy at 59¢ | no | 0.5900 | 0.6012 | +0.0069 | 16 | no | open | sharp lane main maker \(bid\_plus\_1\) | KXNFLGAME-27JAN03NOATL-ATL |
+| 2026-12-28 04:48 | sharp\_lane | Minnesota wins — NO: Kalshi says 34%, we say 36%; would buy at 34¢ | no | 0.3400 | 0.3605 | +0.0165 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03MINNYJ-MIN |
+| 2026-12-28 04:48 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 35%; would buy at 34¢ | no | 0.3400 | 0.3549 | +0.0110 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-LAR |
+| 2026-12-28 04:48 | sharp\_lane | Denver wins — NO: Kalshi says 37%, we say 38%; would buy at 37¢ | no | 0.3700 | 0.3803 | +0.0062 | 27 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DENNE-DEN |
 | 2026-12-28 01:08 | sharp\_lane | Kansas City wins — NO: Kalshi says 20%, we say 22%; placed order at 20¢ | no | 0.2000 | 0.2196 | +0.0168 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-27JAN02KCLAC-KC |
 | 2026-12-28 01:08 | sharp\_lane | Cincinnati wins — NO: Kalshi says 23%, we say 24%; placed order at 23¢ | no | 0.2300 | 0.2436 | +0.0105 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC31BALCIN-CIN |
 | 2026-12-28 00:48 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7853 | +0.0122 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
