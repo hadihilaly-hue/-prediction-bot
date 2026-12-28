@@ -221,7 +221,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-27JAN03DETCHI` | no_market | 2 | 2026-12-28T00:07 |
 | `KXNFLGAME-27JAN03INDCLE` | no_market | 3 | 2026-12-28T00:07 |
 | `KXNFLGAME-27JAN03LARTB` | no_market | 3 | 2026-12-28T00:07 |
-| `KXNFLGAME-27JAN03LVARI` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNFLGAME-27JAN03LVARI` | no_market | 2 | 2026-12-28T00:17 |
 | `KXNFLGAME-27JAN03MINNYJ` | no_market | 3 | 2026-12-28T00:07 |
 | `KXNFLGAME-27JAN03NOATL` | no_market | 3 | 2026-12-28T00:07 |
 | `KXNFLGAME-27JAN03NYGDAL` | no_market | 3 | 2026-12-28T00:07 |
