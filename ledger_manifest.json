@@ -1,11 +1,11 @@
 {
   "version": 1,
   "release_tag": "ledger-store",
-  "asset": "paper-20261228T074840Z-r4425.sqlite.gz",
-  "sha256": "517105d35e7ed45b6f3d6ee618ae221a2d71fc088f2c6e857718cf8d747d9724",
-  "gz_bytes": 27944637,
-  "runs": 4425,
-  "last_run_at": "2026-12-28T07:48:09.835313+00:00",
+  "asset": "paper-20261228T081846Z-r4427.sqlite.gz",
+  "sha256": "aa35dd41fa0645d78f64b59f5d6c0a053dbaa6e5decfc132798f165d8d545cf1",
+  "gz_bytes": 28011715,
+  "runs": 4427,
+  "last_run_at": "2026-12-28T08:18:32.288540+00:00",
   "slots_last_24h": 48,
-  "written_at": "2026-12-28T07:48:40+00:00"
+  "written_at": "2026-12-28T08:18:46+00:00"
 }
