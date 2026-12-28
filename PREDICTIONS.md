@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-28 01:08 UTC. Cash **$1149.04** (started $1000.00), realized PnL **$476.45**, fees $106.47, settled 300, wins 127, open positions 27.
+Updated 2026-12-28 01:38 UTC. Cash **$1149.04** (started $1000.00), realized PnL **$476.45**, fees $106.47, settled 300, wins 127, open positions 27.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1903.
 
@@ -62,7 +62,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-28 01:08 | sharp\_lane | Kansas City wins — NO: Kalshi says 20%, we say 22%; placed order at 20¢ | no | 0.2000 | 0.2196 | +0.0168 | 50 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-27JAN02KCLAC-KC |
-| 2026-12-28 01:08 | sharp\_lane | KXNFLGAME-26DEC31BALCIN-CIN — NO: Kalshi says 23%, we say 24%; placed order at 23¢ | no | 0.2300 | 0.2436 | +0.0105 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC31BALCIN-CIN |
+| 2026-12-28 01:08 | sharp\_lane | Cincinnati wins — NO: Kalshi says 23%, we say 24%; placed order at 23¢ | no | 0.2300 | 0.2436 | +0.0105 | 43 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC31BALCIN-CIN |
 | 2026-12-28 00:48 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7853 | +0.0122 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
 | 2026-12-27 18:48 | sharp\_lane | Tie is the result — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2945 | +0.0110 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-TIE |
 | 2026-12-27 18:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7362 | +0.0127 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-TIE |
