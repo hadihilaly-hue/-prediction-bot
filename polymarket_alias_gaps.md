@@ -70,7 +70,6 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Tottenham Hotspur FC` (102 events)
 - `Valencia CF` (15 events)
 - `Villarreal CF` (15 events)
-- `alabama-crimson-tide:0.75-0.84` (1 events)
 - `delaware-blue-hens:0.5-0.6` (1 events)
 - `delaware-blue-hens:0.52-0.6` (1 events)
 - `delaware-blue-hens:0.53-0.6` (2 events)
@@ -144,7 +143,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNBAGAME-26DEC25PHILAL` | mismatch | 1 | 2026-12-25T01:25 |
 | `KXNCAAFGAME-26DEC15KENNTLSA` | no_market | 1 | 2026-12-15T00:07 |
 | `KXNCAAFGAME-26DEC16USAFRES` | no_market | 3 | 2026-12-17T00:17 |
-| `KXNCAAFGAME-26DEC18CINALA` | wide_book | 1 | 2026-12-14T15:17 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 5 | 2026-12-19T00:18 |
 | `KXNCAAFGAME-26DEC19TTUMIA` | no_market | 3 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC21APPMTU` | no_market | 7 | 2026-12-21T00:17 |
