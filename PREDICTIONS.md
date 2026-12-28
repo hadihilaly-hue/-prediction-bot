@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-28 12:18 UTC. Cash **$1164.04** (started $1000.00), realized PnL **$481.64**, fees $106.47, settled 301, wins 128, open positions 26.
+Updated 2026-12-28 12:48 UTC. Cash **$1164.04** (started $1000.00), realized PnL **$481.64**, fees $106.47, settled 301, wins 128, open positions 26.
 
 Brier (lower is better): strategy 0.1896 vs market price 0.1902.
 
@@ -60,7 +60,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 12:18 | sharp\_lane | KXEPLGAME-26DEC30CRYBOU-TIE — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7490 | +0.0056 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30CRYBOU-TIE |
+| 2026-12-28 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7490 | +0.0056 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30CRYBOU-TIE |
 | 2026-12-28 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7769 | +0.0137 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30COVBRE-TIE |
 | 2026-12-28 12:18 | sharp\_lane | Aston Villa wins — NO: Kalshi says 62%, we say 63%; placed order at 62¢ | no | 0.6200 | 0.6313 | +0.0072 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
 | 2026-12-28 12:18 | sharp\_lane | Brighton wins — NO: Kalshi says 60%, we say 62%; placed order at 60¢ | no | 0.6000 | 0.6177 | +0.0135 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-BRI |
