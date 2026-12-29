@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-29 14:48 UTC. Cash **$1144.34** (started $1000.00), realized PnL **$461.94**, fees $106.69, settled 303, wins 128, open positions 26.
+Updated 2026-12-29 15:18 UTC. Cash **$1134.94** (started $1000.00), realized PnL **$461.94**, fees $106.73, settled 303, wins 128, open positions 27.
 
 Brier (lower is better): strategy 0.1892 vs market price 0.1899.
 
@@ -18,6 +18,7 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 20, settled 106, wins 53, realized PnL $585.16, Brier 0.1881 vs market 0.1937
+- `KXNCAAMBGAME`: open 1, settled 0, wins 0, realized PnL $0.00, Brier - vs market -
 - `KXNFLGAME`: open 1, settled 68, wins 26, realized PnL $-434.49, Brier 0.1737 vs market 0.1616
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -25,7 +26,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (26)
+## Open positions (27)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -54,6 +55,7 @@ Per league (Kalshi series):
 | Louisiana Tech wins | Memphis vs Louisiana Tech \(Jan 2\) | 18 | $9.98 | 57% | `KXNCAAFGAME-27JAN02MEMLT-LT` |
 | Memphis does NOT win | Memphis vs Louisiana Tech \(Jan 2\) | 100 | $25.33 | 27% | `KXNCAAFGAME-27JAN02MEMLT-MEM` |
 | Wisconsin wins | Oklahoma vs Wisconsin \(Jan 2\) | 29 | $9.98 | 36% | `KXNCAAFGAME-27JAN02OKLAWIS-WIS` |
+| NC St. does NOT win | NC St. vs Miami \(FL\) \(Dec 29\) | 12 | $9.40 | 80% | `KXNCAAMBGAME-26DEC29NCSTMIA-NCST` |
 | Kansas City does NOT win | Kansas City vs Los Angeles C \(Jan 2\) | 100 | $19.27 | 21% | `KXNFLGAME-27JAN02KCLAC-KC` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
@@ -65,7 +67,7 @@ Per league (Kalshi series):
 | 2026-12-29 12:18 | sharp\_lane | Fairfield wins — YES: Kalshi says 41%, we say 42%; placed order at 41¢ | yes | 0.4100 | 0.4194 | +0.0051 | 24 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC29SIEFAIR-FAIR |
 | 2026-12-29 12:18 | sharp\_lane | San Diego St. wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8148 | +0.0120 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29SDSUUCLA-SDSU |
 | 2026-12-29 12:18 | sharp\_lane | Rider wins — YES: Kalshi says 29%, we say 30%; placed order at 29¢ | yes | 0.2900 | 0.3002 | +0.0065 | 34 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29QUINRID-RID |
-| 2026-12-29 12:18 | sharp\_lane | NC St. wins — NO: Kalshi says 78%, we say 80%; placed order at 78¢ | no | 0.7800 | 0.8011 | +0.0181 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29NCSTMIA-NCST |
+| 2026-12-29 12:18 | sharp\_lane | NC St. wins — NO: Kalshi says 78%, we say 80%; bought at 78¢ | no | 0.7800 | 0.8011 | +0.0181 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29NCSTMIA-NCST |
 | 2026-12-29 12:18 | sharp\_lane | Illinois St. wins — YES: Kalshi says 71%, we say 72%; placed order at 71¢ | yes | 0.7100 | 0.7220 | +0.0084 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29ILSTEVAN-ILST |
 | 2026-12-29 12:18 | sharp\_lane | Indiana St. wins — NO: Kalshi says 62%, we say 63%; placed order at 62¢ | no | 0.6200 | 0.6345 | +0.0104 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29DRKEINST-INST |
 | 2026-12-29 06:48 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
