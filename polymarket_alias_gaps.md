@@ -34,7 +34,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Hull City AFC` (122 events)
 - `Iowa State` (8 events)
 - `Ipswich Town FC` (151 events)
-- `Jacksonville State` (9 events)
+- `Jacksonville State` (8 events)
 - `Leeds United FC` (95 events)
 - `Levante UD` (20 events)
 - `Liverpool FC` (147 events)
@@ -147,7 +147,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 2 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-18T13:47 |
 | `KXNCAAFGAME-26DEC23STANORST` | no_market | 9 | 2026-12-24T00:17 |
-| `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 9 | 2026-12-23T00:17 |
+| `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 8 | 2026-12-23T00:17 |
 | `KXNCAAFGAME-26DEC24SDSUUNLV` | no_market | 8 | 2026-12-24T00:17 |
 | `KXNCAAFGAME-26DEC29OKSTCLEM` | no_market | 8 | 2026-12-29T00:07 |
 | `KXNCAAFGAME-26DEC30LOUAUB` | no_market | 8 | 2026-12-29T00:07 |
