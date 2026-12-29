@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-29 20:18 UTC. Cash **$1124.82** (started $1000.00), realized PnL **$461.94**, fees $106.86, settled 303, wins 128, open positions 28.
+Updated 2026-12-29 20:48 UTC. Cash **$1124.82** (started $1000.00), realized PnL **$461.94**, fees $106.86, settled 303, wins 128, open positions 28.
 
 Brier (lower is better): strategy 0.1892 vs market price 0.1899.
 
@@ -89,7 +89,7 @@ Per league (Kalshi series):
 | 2026-12-29 16:48 | sharp\_lane | Mount St. Mary's wins — NO: Kalshi says 55%, we say 56%; placed order at 55¢ | no | 0.5500 | 0.5624 | +0.0081 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29MRSTMSM-MSM |
 | 2026-12-29 16:48 | sharp\_lane | Maine wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8144 | +0.0116 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29MEBRWN-ME |
 | 2026-12-29 16:48 | sharp\_lane | Evansville wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2808 | +0.0074 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29ILSTEVAN-EVAN |
-| 2026-12-29 16:48 | sharp\_lane | Harvard wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4726 | +0.0082 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29HARVBRY-HARV |
+| 2026-12-29 16:48 | sharp\_lane | Harvard wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4726 | +0.0082 | 21 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29HARVBRY-HARV |
 | 2026-12-29 16:48 | sharp\_lane | UC Irvine wins — YES: Kalshi says 85%, we say 86%; placed order at 85¢ | yes | 0.8500 | 0.8576 | +0.0053 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29FRESUCI-UCI |
 | 2026-12-29 16:48 | sharp\_lane | Indiana St. wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3719 | +0.0079 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29DRKEINST-INST |
 | 2026-12-29 16:48 | sharp\_lane | Columbia wins — YES: Kalshi says 73%, we say 75%; placed order at 73¢ | yes | 0.7300 | 0.7495 | +0.0160 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29CLMBALBY-CLMB |
