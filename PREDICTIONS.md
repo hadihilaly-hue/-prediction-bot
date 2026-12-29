@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-29 06:18 UTC. Cash **$1144.34** (started $1000.00), realized PnL **$461.94**, fees $106.69, settled 303, wins 128, open positions 26.
+Updated 2026-12-29 06:48 UTC. Cash **$1144.34** (started $1000.00), realized PnL **$461.94**, fees $106.69, settled 303, wins 128, open positions 26.
 
 Brier (lower is better): strategy 0.1892 vs market price 0.1899.
 
@@ -60,6 +60,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-29 06:48 | sharp\_lane | North Dakota St. wins — YES: Kalshi says 77%, we say 79%; placed order at 77¢ | yes | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-NDSU |
 | 2026-12-29 00:08 | sharp\_lane | Las Vegas wins — NO: Kalshi says 29%, we say 30%; would buy at 29¢ | no | 0.2900 | 0.2997 | +0.0061 | 34 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-LV |
 | 2026-12-29 00:08 | sharp\_lane | Indianapolis wins — YES: Kalshi says 31%, we say 32%; would buy at 31¢ | yes | 0.3100 | 0.3242 | +0.0104 | 32 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03INDCLE-IND |
 | 2026-12-29 00:08 | sharp\_lane | Jacksonville wins — NO: Kalshi says 25%, we say 26%; placed order at 25¢ | no | 0.2500 | 0.2606 | +0.0074 | 40 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-27JAN02WASJAC-JAC |
