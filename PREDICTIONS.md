@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-29 19:49 UTC. Cash **$1124.82** (started $1000.00), realized PnL **$461.94**, fees $106.86, settled 303, wins 128, open positions 28.
+Updated 2026-12-29 19:58 UTC. Cash **$1124.82** (started $1000.00), realized PnL **$461.94**, fees $106.86, settled 303, wins 128, open positions 28.
 
 Brier (lower is better): strategy 0.1892 vs market price 0.1899.
 
@@ -63,6 +63,9 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-29 19:58 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7596 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
+| 2026-12-29 19:58 | sharp\_lane | Bournemouth wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5002 | +0.0058 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30CRYBOU-BOU |
+| 2026-12-29 19:58 | sharp\_lane | Liverpool wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3728 | +0.0088 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-LFC |
 | 2026-12-29 19:18 | sharp\_lane | Sunderland wins — NO: Kalshi says 53%, we say 54%; placed order at 53¢ | no | 0.5300 | 0.5445 | +0.0101 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-SUN |
 | 2026-12-29 19:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7817 | +0.0086 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-TIE |
 | 2026-12-29 19:18 | sharp\_lane | Bournemouth wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4352 | +0.0110 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-BOU |
