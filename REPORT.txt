@@ -4,20 +4,20 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1154.01 │
-│ open positions       │      26 │
-│ open cost            │  317.96 │
-│ settled fills        │     302 │
+│ open positions       │      25 │
+│ open cost            │  307.93 │
+│ settled fills        │     303 │
 │ wins                 │     128 │
-│ realized pnl         │  471.97 │
+│ realized pnl         │  461.94 │
 │ fees paid            │  106.62 │
-│ brier (strategy)     │  0.1898 │
-│ brier (market price) │  0.1904 │
+│ brier (strategy)     │  0.1892 │
+│ brier (market price) │  0.1899 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     147 │   79 │      -149.18 │ 12.84 │ 0.1602 │       0.1593 │
+│ sharp_lane   │     148 │   79 │      -159.21 │ 12.84 │ 0.1583 │       0.1574 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      75 │   18 │       456.06 │ 41.73 │ 0.2010 │       0.2029 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │   21 │     105 │   53 │       595.19 │ 0.1894 │       0.1952 │
+│ KXNCAAFGAME   │   20 │     106 │   53 │       585.16 │ 0.1881 │       0.1937 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -58,9 +58,6 @@
 │ Bilbao wins  │ Santander vs │ yes  │ 18    │ 9.98  │ 0.561    │ KXLALIGAGAM… │
 │              │ Bilbao (Jan  │      │       │       │          │              │
 │              │ 3)           │      │       │       │          │              │
-│ Arizona does │ Duke vs      │ no   │ 52    │ 10.03 │ 0.200    │ KXNCAAFGAME… │
-│ NOT win      │ Arizona (Dec │      │       │       │          │              │
-│              │ 28)          │      │       │       │          │              │
 │ South        │ East         │ no   │ 100   │ 16.24 │ 0.183    │ KXNCAAFGAME… │
 │ Carolina     │ Carolina vs  │      │       │       │          │              │
 │ does NOT win │ South        │      │       │       │          │              │
