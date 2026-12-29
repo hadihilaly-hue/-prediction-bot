@@ -41,7 +41,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Manchester City FC` (71 events)
 - `Manchester United FC` (121 events)
 - `Montana State` (2 events)
-- `Montreal Canadiens` (2 events)
+- `Montreal Canadiens` (3 events)
 - `Málaga CF` (14 events)
 - `Newcastle United FC` (96 events)
 - `North Dakota State` (8 events)
@@ -228,3 +228,4 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNHLGAME-26DEC27NYRSTL` | no_market | 1 | 2026-12-27T00:48 |
 | `KXNHLGAME-26DEC27OTTNYI` | no_market | 2 | 2026-12-28T00:07 |
 | `KXNHLGAME-26DEC27PHICHI` | no_market | 1 | 2026-12-27T00:48 |
+| `KXNHLGAME-26DEC29CBJMTL` | no_market | 1 | 2026-12-29T00:47 |
