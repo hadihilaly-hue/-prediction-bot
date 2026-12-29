@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-29 18:19 UTC. Cash **$1124.82** (started $1000.00), realized PnL **$461.94**, fees $106.86, settled 303, wins 128, open positions 28.
+Updated 2026-12-29 18:48 UTC. Cash **$1124.82** (started $1000.00), realized PnL **$461.94**, fees $106.86, settled 303, wins 128, open positions 28.
 
 Brier (lower is better): strategy 0.1892 vs market price 0.1899.
 
@@ -63,11 +63,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 18:18 | sharp\_lane | KXNFLGAME-27JAN03NYGDAL-NYG — NO: Kalshi says 61%, we say 63%; would buy at 61¢ | no | 0.6100 | 0.6331 | +0.0065 | 16 | no | open | sharp lane main taker \(ask\) | KXNFLGAME-27JAN03NYGDAL-NYG |
-| 2026-12-29 18:18 | sharp\_lane | KXNFLGAME-27JAN03LVARI-ARI — NO: Kalshi says 69%, we say 71%; would buy at 69¢ | no | 0.6900 | 0.7070 | +0.0133 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-ARI |
+| 2026-12-29 18:18 | sharp\_lane | New York G wins — NO: Kalshi says 61%, we say 63%; would buy at 61¢ | no | 0.6100 | 0.6331 | +0.0065 | 16 | no | open | sharp lane main taker \(ask\) | KXNFLGAME-27JAN03NYGDAL-NYG |
+| 2026-12-29 18:18 | sharp\_lane | Arizona wins — NO: Kalshi says 69%, we say 71%; would buy at 69¢ | no | 0.6900 | 0.7070 | +0.0133 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-ARI |
 | 2026-12-29 18:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 35%; would buy at 34¢ | no | 0.3400 | 0.3512 | +0.0072 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-LAR |
-| 2026-12-29 18:18 | sharp\_lane | KXNFLGAME-27JAN03INDCLE-CLE — NO: Kalshi says 31%, we say 32%; would buy at 31¢ | no | 0.3100 | 0.3242 | +0.0104 | 32 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03INDCLE-CLE |
-| 2026-12-29 18:18 | sharp\_lane | KXNFLGAME-27JAN03DETCHI-CHI — YES: Kalshi says 64%, we say 66%; would buy at 64¢ | yes | 0.6400 | 0.6641 | +0.0200 | 15 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DETCHI-CHI |
+| 2026-12-29 18:18 | sharp\_lane | Cleveland wins — NO: Kalshi says 31%, we say 32%; would buy at 31¢ | no | 0.3100 | 0.3242 | +0.0104 | 32 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03INDCLE-CLE |
+| 2026-12-29 18:18 | sharp\_lane | Chicago wins — YES: Kalshi says 64%, we say 66%; would buy at 64¢ | yes | 0.6400 | 0.6641 | +0.0200 | 15 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DETCHI-CHI |
 | 2026-12-29 18:18 | sharp\_lane | Denver wins — NO: Kalshi says 39%, we say 40%; would buy at 39¢ | no | 0.3900 | 0.4047 | +0.0105 | 25 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DENNE-DEN |
 | 2026-12-29 18:18 | sharp\_lane | Kansas City wins — YES: Kalshi says 76%, we say 77%; would buy at 76¢ | yes | 0.7600 | 0.7690 | +0.0058 | 13 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN02KCLAC-KC |
 | 2026-12-29 18:18 | sportsbook\_v3 | Dallas wins — YES: Kalshi says 61%, we say 63%; would buy at 61¢ | yes | 0.6100 | 0.6331 | +0.0065 | 39 | no | open | Dallas Cowboys pinnacle reference, 4 books, fair 0.633 | KXNFLGAME-27JAN03NYGDAL-DAL |
