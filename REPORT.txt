@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1056.34 │
-│ open positions       │      33 │
-│ open cost            │  382.88 │
-│ settled fills        │     315 │
-│ wins                 │     135 │
-│ realized pnl         │  439.22 │
-│ fees paid            │  108.61 │
-│ brier (strategy)     │  0.1880 │
-│ brier (market price) │  0.1884 │
+│ cash                 │ 1067.30 │
+│ open positions       │      32 │
+│ open cost            │  373.12 │
+│ settled fills        │     317 │
+│ wins                 │     136 │
+│ realized pnl         │  440.42 │
+│ fees paid            │  108.75 │
+│ brier (strategy)     │  0.1879 │
+│ brier (market price) │  0.1883 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     158 │   86 │      -140.36 │ 14.57 │ 0.1617 │       0.1609 │
+│ sharp_lane   │     160 │   87 │      -139.16 │ 14.71 │ 0.1619 │       0.1611 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      77 │   18 │       414.49 │ 41.99 │ 0.1970 │       0.1985 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   15 │     112 │   55 │       532.03 │ 0.1828 │       0.1877 │
-│ KXNCAAMBGAME  │   12 │       5 │    4 │        24.08 │ 0.3427 │       0.3491 │
+│ KXNCAAMBGAME  │   11 │       7 │    5 │        25.28 │ 0.2775 │       0.2807 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -126,6 +126,9 @@
 │ wins         │ vs           │      │       │       │          │              │
 │              │ Tennessee-M… │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
+│ Richmond     │ Richmond vs  │ yes  │ 45    │ 10.04 │ 0.233    │ KXNCAAMBGAM… │
+│ wins         │ George Mason │      │       │       │          │              │
+│              │ (Dec 30)     │      │       │       │          │              │
 │ St. John's   │ St. John's   │ no   │ 27    │ 10.11 │ 0.385    │ KXNCAAMBGAM… │
 │ does NOT win │ vs           │      │       │       │          │              │
 │              │ Providence   │      │       │       │          │              │
@@ -133,12 +136,6 @@
 │ Fordham wins │ Saint Louis  │ yes  │ 32    │ 10.04 │ 0.322    │ KXNCAAMBGAM… │
 │              │ vs Fordham   │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
-│ Stanford     │ Stanford vs  │ yes  │ 32    │ 10.04 │ 0.327    │ KXNCAAMBGAM… │
-│ wins         │ Notre Dame   │      │       │       │          │              │
-│              │ (Dec 30)     │      │       │       │          │              │
-│ Temple does  │ Temple vs    │ no   │ 21    │ 9.76  │ 0.471    │ KXNCAAMBGAM… │
-│ NOT win      │ Rice (Dec    │      │       │       │          │              │
-│              │ 30)          │      │       │       │          │              │
 │ St.          │ VCU vs St.   │ no   │ 13    │ 9.41  │ 0.731    │ KXNCAAMBGAM… │
 │ Bonaventure  │ Bonaventure  │      │       │       │          │              │
 │ does NOT win │ (Dec 30)     │      │       │       │          │              │
