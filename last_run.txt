@@ -1,40 +1,4 @@
- scanned=3000 signals=0 filled=2 orders_placed=0 settled=0 cash=1171.16
- scanned=1114 signals=0 filled=0 orders_placed=5 settled=0 cash=1171.16
-underdog lane: orders_placed=3 bought_at_ask=0 pulled=0 
-skipped=[lane_entry_window=1]
-sharp lane: orders_placed=2 bought_at_ask=0 pulled=1 skipped=[sharp_lane_band=2,
-sharp_lane_edge=8, sharp_lane_game=5, sharp_lane_held=2, sharp_lane_resting=2]
-┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
-┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
-┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
-│ underdog_… │ KXNCAAMBG… │ yes  │ 0.1800 │ 0.2115 │ 0.0215 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (5.6x     │
-│            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ Colorado  │
-│            │            │      │        │        │        │      │ St Rams   │
-│            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.211 fro │
-│ underdog_… │ KXNCAAMBG… │ yes  │ 0.2200 │ 0.2410 │ 0.0110 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (4.5x     │
-│            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ Richmond  │
-│            │            │      │        │        │        │      │ Spiders   │
-│            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.241 fro │
-│ underdog_… │ KXNCAAMBG… │ yes  │ 0.1500 │ 0.1808 │ 0.0208 │ 100  │ underdog  │
-│            │            │      │        │        │        │      │ (6.7x     │
-│            │            │      │        │        │        │      │ payout);  │
-│            │            │      │        │        │        │      │ Cleveland │
-│            │            │      │        │        │        │      │ St        │
-│            │            │      │        │        │        │      │ Vikings   │
-│            │            │      │        │        │        │      │ consensus │
-│            │            │      │        │        │        │      │ 0.181     │
-│ sharp_lane │ KXNCAAMBG… │ no   │ 0.8500 │ 0.8591 │ 0.0069 │ 11   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-│ sharp_lane │ KXNCAAMBG… │ no   │ 0.8600 │ 0.8752 │ 0.0131 │ 11   │ sharp     │
-│            │            │      │        │        │        │      │ lane main │
-│            │            │      │        │        │        │      │ maker     │
-│            │            │      │        │        │        │      │ (at_bid)  │
-└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
+ scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1171.16
+ scanned=1124 signals=0 filled=0 orders_placed=0 settled=0 cash=1171.16
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]
+sharp lane: orders_placed=0 bought_at_ask=0 pulled=0 skipped=[]

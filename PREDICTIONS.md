@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-29 23:49 UTC. Cash **$1171.16** (started $1000.00), realized PnL **$481.27**, fees $106.93, settled 307, wins 131, open positions 26.
+Updated 2026-12-30 00:18 UTC. Cash **$1171.16** (started $1000.00), realized PnL **$481.27**, fees $106.93, settled 307, wins 131, open positions 26.
 
 Brier (lower is better): strategy 0.1888 vs market price 0.1895.
 
@@ -61,11 +61,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 23:48 | sharp\_lane | KXNCAAMBGAME-26DEC29UICMURR-UIC — NO: Kalshi says 86%, we say 88%; placed order at 86¢ | no | 0.8600 | 0.8752 | +0.0131 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29UICMURR-UIC |
-| 2026-12-29 23:48 | sharp\_lane | KXNCAAMBGAME-26DEC29AFAUTAH-AFA — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8591 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29AFAUTAH-AFA |
-| 2026-12-29 23:49 | underdog\_value | KXNCAAMBGAME-26DEC30WRSTCLEV-CLEV — YES: Kalshi says 15%, we say 18%; placed order at 15¢ | yes | 0.1500 | 0.1808 | +0.0208 | 100 | yes | open | underdog \(6.7x payout\); Cleveland St Vikings consensus 0.181 from 1 books \(Cleveland St Vikings vs Wright St Raiders\) | KXNCAAMBGAME-26DEC30WRSTCLEV-CLEV |
-| 2026-12-29 23:49 | underdog\_value | KXNCAAMBGAME-26DEC30RICHGMU-RICH — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2410 | +0.0110 | 100 | yes | open | underdog \(4.5x payout\); Richmond Spiders consensus 0.241 from 2 books \(George Mason Patriots vs Richmond Spiders\) | KXNCAAMBGAME-26DEC30RICHGMU-RICH |
-| 2026-12-29 23:49 | underdog\_value | KXNCAAMBGAME-26DEC30CSUWIS-CSU — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2115 | +0.0215 | 100 | yes | open | underdog \(5.6x payout\); Colorado St Rams consensus 0.211 from 2 books \(Wisconsin Badgers vs Colorado St Rams\) | KXNCAAMBGAME-26DEC30CSUWIS-CSU |
+| 2026-12-29 23:48 | sharp\_lane | UIC wins — NO: Kalshi says 86%, we say 88%; placed order at 86¢ | no | 0.8600 | 0.8752 | +0.0131 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29UICMURR-UIC |
+| 2026-12-29 23:48 | sharp\_lane | Air Force wins — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8591 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29AFAUTAH-AFA |
+| 2026-12-29 23:49 | underdog\_value | Cleveland St. wins — YES: Kalshi says 15%, we say 18%; placed order at 15¢ | yes | 0.1500 | 0.1808 | +0.0208 | 100 | yes | open | underdog \(6.7x payout\); Cleveland St Vikings consensus 0.181 from 1 books \(Cleveland St Vikings vs Wright St Raiders\) | KXNCAAMBGAME-26DEC30WRSTCLEV-CLEV |
+| 2026-12-29 23:49 | underdog\_value | Richmond wins — YES: Kalshi says 22%, we say 24%; placed order at 22¢ | yes | 0.2200 | 0.2410 | +0.0110 | 100 | yes | open | underdog \(4.5x payout\); Richmond Spiders consensus 0.241 from 2 books \(George Mason Patriots vs Richmond Spiders\) | KXNCAAMBGAME-26DEC30RICHGMU-RICH |
+| 2026-12-29 23:49 | underdog\_value | Colorado St. wins — YES: Kalshi says 18%, we say 21%; placed order at 18¢ | yes | 0.1800 | 0.2115 | +0.0215 | 100 | yes | open | underdog \(5.6x payout\); Colorado St Rams consensus 0.211 from 2 books \(Wisconsin Badgers vs Colorado St Rams\) | KXNCAAMBGAME-26DEC30CSUWIS-CSU |
 | 2026-12-29 19:58 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7596 | +0.0063 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
 | 2026-12-29 19:58 | sharp\_lane | Bournemouth wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.5002 | +0.0058 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30CRYBOU-BOU |
 | 2026-12-29 19:58 | sharp\_lane | Liverpool wins — YES: Kalshi says 36%, we say 37%; placed order at 36¢ | yes | 0.3600 | 0.3728 | +0.0088 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-LFC |
