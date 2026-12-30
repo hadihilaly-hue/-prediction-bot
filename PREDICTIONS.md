@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 00:47 UTC. Cash **$1161.52** (started $1000.00), realized PnL **$481.27**, fees $106.97, settled 307, wins 131, open positions 27.
+Updated 2026-12-30 01:18 UTC. Cash **$1161.52** (started $1000.00), realized PnL **$481.27**, fees $106.97, settled 307, wins 131, open positions 27.
 
 Brier (lower is better): strategy 0.1888 vs market price 0.1895.
 
@@ -62,9 +62,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-30 01:18 | sharp\_lane | KXNFLGAME-27JAN03SEACAR-SEA — YES: Kalshi says 63%, we say 64%; would buy at 63¢ | yes | 0.6300 | 0.6410 | +0.0069 | 15 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03SEACAR-SEA |
 | 2026-12-30 00:47 | sharp\_lane | San Francisco wins — YES: Kalshi says 69%, we say 70%; placed order at 69¢ | yes | 0.6900 | 0.6995 | +0.0057 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29YALESF-SF |
-| 2026-12-30 00:47 | sharp\_lane | KXNCAAMBGAME-26DEC29VALPBRAD-BRAD — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3111 | +0.0074 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29VALPBRAD-BRAD |
-| 2026-12-30 00:47 | sharp\_lane | KXNCAAMBGAME-26DEC29PEPPLMU-LMU — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4365 | +0.0122 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29PEPPLMU-LMU |
+| 2026-12-30 00:47 | sharp\_lane | Bradley wins — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3111 | +0.0074 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29VALPBRAD-BRAD |
+| 2026-12-30 00:47 | sharp\_lane | Loyola Marymount wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4365 | +0.0122 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29PEPPLMU-LMU |
 | 2026-12-29 23:48 | sharp\_lane | UIC wins — NO: Kalshi says 86%, we say 88%; placed order at 86¢ | no | 0.8600 | 0.8752 | +0.0131 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29UICMURR-UIC |
 | 2026-12-29 23:48 | sharp\_lane | Air Force wins — NO: Kalshi says 85%, we say 86%; placed order at 85¢ | no | 0.8500 | 0.8591 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29AFAUTAH-AFA |
 | 2026-12-29 23:49 | underdog\_value | Cleveland St. wins — YES: Kalshi says 15%, we say 18%; placed order at 15¢ | yes | 0.1500 | 0.1808 | +0.0208 | 100 | yes | open | underdog \(6.7x payout\); Cleveland St Vikings consensus 0.181 from 1 books \(Cleveland St Vikings vs Wright St Raiders\) | KXNCAAMBGAME-26DEC30WRSTCLEV-CLEV |
@@ -94,7 +95,7 @@ Per league (Kalshi series):
 | 2026-12-29 16:48 | sharp\_lane | Florida St. wins — YES: Kalshi says 44%, we say 45%; placed order at 44¢ | yes | 0.4400 | 0.4536 | +0.0093 | 22 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29SYRFSU-FSU |
 | 2026-12-29 16:48 | sharp\_lane | Dartmouth wins — NO: Kalshi says 27%, we say 28%; bought at 27¢ | no | 0.2700 | 0.2794 | +0.0059 | 37 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29STNHDART-DART |
 | 2026-12-29 16:48 | sharp\_lane | Mount St. Mary's wins — NO: Kalshi says 55%, we say 56%; placed order at 55¢ | no | 0.5500 | 0.5624 | +0.0081 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29MRSTMSM-MSM |
-| 2026-12-29 16:48 | sharp\_lane | Maine wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8144 | +0.0116 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29MEBRWN-ME |
+| 2026-12-29 16:48 | sharp\_lane | Maine wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8144 | +0.0116 | 12 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29MEBRWN-ME |
 | 2026-12-29 16:48 | sharp\_lane | Evansville wins — YES: Kalshi says 27%, we say 28%; placed order at 27¢ | yes | 0.2700 | 0.2808 | +0.0074 | 37 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29ILSTEVAN-EVAN |
 | 2026-12-29 16:48 | sharp\_lane | Harvard wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4726 | +0.0082 | 21 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29HARVBRY-HARV |
 | 2026-12-29 16:48 | sharp\_lane | UC Irvine wins — YES: Kalshi says 85%, we say 86%; bought at 85¢ | yes | 0.8500 | 0.8576 | +0.0053 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC29FRESUCI-UCI |
