@@ -1,10 +1,10 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 21:48 UTC. Cash **$1067.30** (started $1000.00), realized PnL **$430.31**, fees $108.75, settled 318, wins 136, open positions 31.
+Updated 2026-12-30 22:18 UTC. Cash **$1067.30** (started $1000.00), realized PnL **$420.55**, fees $108.75, settled 319, wins 136, open positions 30.
 
 Brier (lower is better): strategy 0.1879 vs market price 0.1883.
 
-- `sharp_lane`: settled 161, wins 87, realized PnL $-149.27, Brier 0.1619 vs market 0.1611
+- `sharp_lane`: settled 162, wins 87, realized PnL $-159.03, Brier 0.1621 vs market 0.1612
 - `sportsbook_arb`: settled 62, wins 18, realized PnL $176.90, Brier 0.1945 vs market 0.1951
 - `sportsbook_v3`: settled 18, wins 13, realized PnL $-11.81, Brier 0.1937 vs market 0.1884
 - `underdog_value`: settled 77, wins 18, realized PnL $414.49, Brier 0.1970 vs market 0.1985
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.1879 vs market price 0.1883.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
-- `KXEPLGAME`: open 3, settled 23, wins 8, realized PnL $-118.87, Brier 0.1720 vs market 0.1653
+- `KXEPLGAME`: open 2, settled 24, wins 8, realized PnL $-128.63, Brier 0.1726 vs market 0.1657
 - `KXLALIGAGAME`: open 1, settled 24, wins 9, realized PnL $-72.07, Brier 0.1010 vs market 0.0978
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -26,12 +26,11 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (31)
+## Open positions (30)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Aston Villa wins | Aston Villa vs Liverpool \(Dec 30\) | 26 | $9.99 | 39% | `KXEPLGAME-26DEC30AVLLFC-AVL` |
-| Chelsea does NOT win | Ipswich Town vs Chelsea \(Dec 30\) | 23 | $9.76 | 43% | `KXEPLGAME-26DEC30IPSCFC-CFC` |
 | Manchester United does NOT win | Brighton vs Manchester United \(Jan 2\) | 12 | $9.64 | 81% | `KXEPLGAME-27JAN02BRIMUN-MUN` |
 | Bilbao wins | Santander vs Bilbao \(Jan 3\) | 18 | $9.98 | 56% | `KXLALIGAGAME-27JAN03SANATH-ATH` |
 | Miami \(FL\) does NOT win | Miami \(FL\) vs Utah \(Dec 30\) | 21 | $9.97 | 49% | `KXNCAAFGAME-26DEC30MIAUTAH-MIA` |
@@ -222,7 +221,7 @@ Per league (Kalshi series):
 | 2026-12-25 00:58 | sharp\_lane | New England wins — NO: Kalshi says 57%, we say 59%; placed order at 57¢ | no | 0.5700 | 0.5948 | +0.0205 | 17 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
 | 2026-12-25 00:18 | sharp\_lane | Nottingham Forest wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2891 | +0.0055 | 35 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30NEWNFO-NFO |
 | 2026-12-25 00:18 | sharp\_lane | Sunderland wins — YES: Kalshi says 17%, we say 18%; would buy at 17¢ | yes | 0.1700 | 0.1782 | +0.0057 | 58 | no | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30MUNSUN-SUN |
-| 2026-12-25 00:18 | sharp\_lane | Chelsea wins — NO: Kalshi says 42%, we say 43%; bought at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
+| 2026-12-25 00:18 | sharp\_lane | Chelsea wins — NO: Kalshi says 42%, we say 43%; bought at 42¢ | no | 0.4200 | 0.4318 | +0.0075 | 23 | yes | lost (yes) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-CFC |
 | 2026-12-25 00:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-25 00:18 | sharp\_lane | Arsenal wins — NO: Kalshi says 30%, we say 31%; placed order at 30¢ | no | 0.3000 | 0.3106 | +0.0070 | 33 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-ARS |
 | 2026-12-25 00:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2009 | +0.0082 | 52 | no | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-IPS |
@@ -254,7 +253,7 @@ Per league (Kalshi series):
 | 2026-12-23 22:18 | sharp\_lane | Texas wins — YES: Kalshi says 60%, we say 61%; placed order at 60¢ | yes | 0.6000 | 0.6112 | +0.0070 | 16 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN01TEXWAKE-TEX |
 | 2026-12-23 21:28 | sharp\_lane | New England wins — NO: Kalshi says 55%, we say 57%; placed order at 55¢ | no | 0.5500 | 0.5729 | +0.0185 | 18 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27NENYJ-NE |
 | 2026-12-23 21:28 | sharp\_lane | Cincinnati wins — NO: Kalshi says 24%, we say 25%; bought at 24¢ | no | 0.2400 | 0.2501 | +0.0069 | 41 | yes | lost (yes) | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC26CININD-CIN |
-| 2026-12-23 20:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 20%, we say 22%; would buy at 20¢ | yes | 0.2000 | 0.2156 | +0.0128 | 50 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-IPS |
+| 2026-12-23 20:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 20%, we say 22%; would buy at 20¢ | yes | 0.2000 | 0.2156 | +0.0128 | 50 | no | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC30IPSCFC-IPS |
 | 2026-12-23 20:18 | sharp\_lane | Tottenham wins — NO: Kalshi says 61%, we say 63%; placed order at 61¢ | no | 0.6100 | 0.6262 | +0.0120 | 16 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC29TOTBRI-TOT |
 | 2026-12-23 20:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 12%, we say 13%; would buy at 12¢ | yes | 0.1200 | 0.1279 | +0.0061 | 83 | no | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-CRY |
 | 2026-12-23 20:18 | sharp\_lane | Ipswich Town wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2020 | +0.0093 | 52 | no | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC26IPSBRE-IPS |
