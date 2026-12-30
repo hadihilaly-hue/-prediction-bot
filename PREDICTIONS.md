@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 18:18 UTC. Cash **$1076.35** (started $1000.00), realized PnL **$474.48**, fees $108.38, settled 313, wins 135, open positions 33.
+Updated 2026-12-30 18:48 UTC. Cash **$1066.36** (started $1000.00), realized PnL **$474.48**, fees $108.49, settled 313, wins 135, open positions 34.
 
 Brier (lower is better): strategy 0.1889 vs market price 0.1895.
 
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.1889 vs market price 0.1895.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
-- `KXEPLGAME`: open 3, settled 22, wins 8, realized PnL $-108.76, Brier 0.1719 vs market 0.1655
+- `KXEPLGAME`: open 4, settled 22, wins 8, realized PnL $-108.76, Brier 0.1719 vs market 0.1655
 - `KXLALIGAGAME`: open 1, settled 24, wins 9, realized PnL $-72.07, Brier 0.1010 vs market 0.0978
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -26,10 +26,11 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (33)
+## Open positions (34)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
+| Aston Villa wins | Aston Villa vs Liverpool \(Dec 30\) | 26 | $9.99 | 39% | `KXEPLGAME-26DEC30AVLLFC-AVL` |
 | Chelsea does NOT win | Ipswich Town vs Chelsea \(Dec 30\) | 23 | $9.76 | 43% | `KXEPLGAME-26DEC30IPSCFC-CFC` |
 | Manchester United does NOT win | Manchester United vs Sunderland \(Dec 30\) | 25 | $10.11 | 42% | `KXEPLGAME-26DEC30MUNSUN-MUN` |
 | Manchester United does NOT win | Brighton vs Manchester United \(Jan 2\) | 12 | $9.64 | 81% | `KXEPLGAME-27JAN02BRIMUN-MUN` |
@@ -69,7 +70,7 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-30 04:49 | sharp\_lane | Manchester City wins — NO: Kalshi says 41%, we say 43%; placed order at 41¢ | no | 0.4100 | 0.4251 | +0.0109 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-MCI |
-| 2026-12-30 04:49 | sharp\_lane | Aston Villa wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3910 | +0.0068 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
+| 2026-12-30 04:49 | sharp\_lane | Aston Villa wins — YES: Kalshi says 38%, we say 39%; bought at 38¢ | yes | 0.3800 | 0.3910 | +0.0068 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
 | 2026-12-30 02:48 | sharp\_lane | Xavier wins — YES: Kalshi says 55%, we say 57%; bought at 55¢ | yes | 0.5500 | 0.5736 | +0.0193 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30XAVGTWN-XAV |
 | 2026-12-30 02:48 | sharp\_lane | Wright St. wins — YES: Kalshi says 84%, we say 85%; placed order at 84¢ | yes | 0.8400 | 0.8480 | +0.0056 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30WRSTCLEV-WRST |
 | 2026-12-30 02:48 | sharp\_lane | St. Bonaventure wins — NO: Kalshi says 72%, we say 73%; bought at 72¢ | no | 0.7200 | 0.7310 | +0.0075 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30VCUSBON-SBON |
@@ -268,7 +269,7 @@ Per league (Kalshi series):
 | 2026-12-23 08:18 | sharp\_lane | Ohio wins — NO: Kalshi says 77%, we say 79%; placed order at 77¢ | no | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-27JAN02OHIONDSU-OHIO |
 | 2026-12-23 08:18 | sharp\_lane | Duke wins — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6524 | +0.0084 | 15 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAFGAME-26DEC28DUKEARIZ-DUKE |
 | 2026-12-23 06:18 | sharp\_lane | San Francisco wins — NO: Kalshi says 37%, we say 38%; placed order at 37¢ | no | 0.3700 | 0.3810 | +0.0069 | 27 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNFLGAME-26DEC27SFKC-SF |
-| 2026-12-23 04:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 35%, we say 36%; placed order at 35¢ | yes | 0.3500 | 0.3598 | +0.0058 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
+| 2026-12-23 04:18 | sharp\_lane | Aston Villa wins — YES: Kalshi says 35%, we say 36%; bought at 35¢ | yes | 0.3500 | 0.3598 | +0.0058 | 28 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
 | 2026-12-23 04:18 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1989 | +0.0062 | 52 | no | lost (no) | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-26DEC29EVEMCI-EVE |
 | 2026-12-23 04:18 | sharp\_lane | Arsenal wins — NO: Kalshi says 31%, we say 33%; placed order at 31¢ | no | 0.3100 | 0.3255 | +0.0117 | 32 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC27CRYARS-ARS |
 | 2026-12-23 04:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 42%, we say 44%; placed order at 42¢ | yes | 0.4200 | 0.4372 | +0.0129 | 23 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC26TOTBOU-TOT |
