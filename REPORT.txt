@@ -3,13 +3,13 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1096.25 │
-│ open positions       │      31 │
-│ open cost            │  378.23 │
+│ cash                 │ 1076.35 │
+│ open positions       │      33 │
+│ open cost            │  398.13 │
 │ settled fills        │     313 │
 │ wins                 │     135 │
 │ realized pnl         │  474.48 │
-│ fees paid            │  108.16 │
+│ fees paid            │  108.38 │
 │ brier (strategy)     │  0.1889 │
 │ brier (market price) │  0.1895 │
 └──────────────────────┴─────────┘
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     157 │   86 │      -130.43 │ 14.12 │ 0.1624 │       0.1617 │
+│ sharp_lane   │     157 │   86 │      -130.43 │ 14.34 │ 0.1624 │       0.1617 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      76 │   18 │       439.82 │ 41.99 │ 0.1986 │       0.2004 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   17 │     110 │   55 │       567.29 │ 0.1851 │       0.1904 │
-│ KXNCAAMBGAME  │    9 │       5 │    4 │        24.08 │ 0.3427 │       0.3491 │
+│ KXNCAAMBGAME  │   11 │       5 │    4 │        24.08 │ 0.3427 │       0.3491 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -108,11 +108,19 @@
 │ Wisconsin    │ Oklahoma vs  │ yes  │ 29    │ 9.98  │ 0.362    │ KXNCAAFGAME… │
 │ wins         │ Wisconsin    │      │       │       │          │              │
 │              │ (Jan 2)      │      │       │       │          │              │
+│ The Citadel  │ The Citadel  │ yes  │ 35    │ 9.93  │ 0.302    │ KXNCAAMBGAM… │
+│ wins         │ vs UNC       │      │       │       │          │              │
+│              │ Greensboro   │      │       │       │          │              │
+│              │ (Dec 30)     │      │       │       │          │              │
 │ Colorado St. │ Colorado St. │ yes  │ 155   │ 28.31 │ 0.205    │ KXNCAAMBGAM… │
 │ wins         │ vs Wisconsin │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Dayton wins  │ La Salle vs  │ yes  │ 11    │ 9.27  │ 0.848    │ KXNCAAMBGAM… │
 │              │ Dayton (Dec  │      │       │       │          │              │
+│              │ 30)          │      │       │       │          │              │
+│ Virginia     │ Louisville   │ no   │ 19    │ 9.97  │ 0.534    │ KXNCAAMBGAM… │
+│ Tech does    │ vs Virginia  │      │       │       │          │              │
+│ NOT win      │ Tech (Dec    │      │       │       │          │              │
 │              │ 30)          │      │       │       │          │              │
 │ Tennessee-M… │ Morehead St. │ yes  │ 12    │ 9.97  │ 0.848    │ KXNCAAMBGAM… │
 │ wins         │ vs           │      │       │       │          │              │
