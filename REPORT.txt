@@ -4,20 +4,20 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1067.30 │
-│ open positions       │      29 │
-│ open cost            │  343.26 │
-│ settled fills        │     320 │
+│ open positions       │      28 │
+│ open cost            │  333.24 │
+│ settled fills        │     321 │
 │ wins                 │     136 │
-│ realized pnl         │  410.56 │
+│ realized pnl         │  400.54 │
 │ fees paid            │  108.75 │
-│ brier (strategy)     │  0.1878 │
-│ brier (market price) │  0.1882 │
+│ brier (strategy)     │  0.1877 │
+│ brier (market price) │  0.1881 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     163 │   87 │      -169.02 │ 14.71 │ 0.1620 │       0.1610 │
+│ sharp_lane   │     164 │   87 │      -179.04 │ 14.71 │ 0.1617 │       0.1606 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      77 │   18 │       414.49 │ 41.99 │ 0.1970 │       0.1985 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   15 │     112 │   55 │       532.03 │ 0.1828 │       0.1877 │
-│ KXNCAAMBGAME  │   11 │       7 │    5 │        25.28 │ 0.2775 │       0.2807 │
+│ KXNCAAMBGAME  │   10 │       8 │    5 │        15.26 │ 0.2491 │       0.2496 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -101,9 +101,6 @@
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Colorado St. │ Colorado St. │ yes  │ 155   │ 28.31 │ 0.205    │ KXNCAAMBGAM… │
 │ wins         │ vs Wisconsin │      │       │       │          │              │
-│              │ (Dec 30)     │      │       │       │          │              │
-│ Seton Hall   │ Seton Hall   │ yes  │ 30    │ 10.02 │ 0.347    │ KXNCAAMBGAM… │
-│ wins         │ vs DePaul    │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Dayton wins  │ La Salle vs  │ yes  │ 11    │ 9.27  │ 0.848    │ KXNCAAMBGAM… │
 │              │ Dayton (Dec  │      │       │       │          │              │
