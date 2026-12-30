@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 11:18 UTC. Cash **$1106.23** (started $1000.00), realized PnL **$474.48**, fees $108.08, settled 313, wins 135, open positions 30.
+Updated 2026-12-30 11:48 UTC. Cash **$1096.25** (started $1000.00), realized PnL **$474.48**, fees $108.16, settled 313, wins 135, open positions 31.
 
 Brier (lower is better): strategy 0.1889 vs market price 0.1895.
 
@@ -18,7 +18,7 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 17, settled 110, wins 55, realized PnL $567.29, Brier 0.1851 vs market 0.1904
-- `KXNCAAMBGAME`: open 8, settled 5, wins 4, realized PnL $24.08, Brier 0.3427 vs market 0.3491
+- `KXNCAAMBGAME`: open 9, settled 5, wins 4, realized PnL $24.08, Brier 0.3427 vs market 0.3491
 - `KXNFLGAME`: open 1, settled 68, wins 26, realized PnL $-434.49, Brier 0.1737 vs market 0.1616
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -26,7 +26,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (30)
+## Open positions (31)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@ Per league (Kalshi series):
 | Stanford wins | Stanford vs Notre Dame \(Dec 30\) | 32 | $10.04 | 33% | `KXNCAAMBGAME-26DEC30STANND-STAN` |
 | Temple does NOT win | Temple vs Rice \(Dec 30\) | 21 | $9.76 | 47% | `KXNCAAMBGAME-26DEC30TEMRICE-TEM` |
 | St. Bonaventure does NOT win | VCU vs St. Bonaventure \(Dec 30\) | 13 | $9.41 | 73% | `KXNCAAMBGAME-26DEC30VCUSBON-SBON` |
+| Xavier wins | Xavier vs Georgetown \(Dec 30\) | 18 | $9.98 | 57% | `KXNCAAMBGAME-26DEC30XAVGTWN-XAV` |
 | Kansas City does NOT win | Kansas City vs Los Angeles C \(Jan 2\) | 100 | $19.27 | 21% | `KXNFLGAME-27JAN02KCLAC-KC` |
 
 `price` is what we (paper) pay for `side`; `fair` is the strategy's probability that `side` wins; `edge` is fair − price − fees. `traded` = no means the risk limits or cash blocked the fill.
@@ -67,7 +68,7 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-30 04:49 | sharp\_lane | Manchester City wins — NO: Kalshi says 41%, we say 43%; placed order at 41¢ | no | 0.4100 | 0.4251 | +0.0109 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-MCI |
 | 2026-12-30 04:49 | sharp\_lane | Aston Villa wins — YES: Kalshi says 38%, we say 39%; placed order at 38¢ | yes | 0.3800 | 0.3910 | +0.0068 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
-| 2026-12-30 02:48 | sharp\_lane | Xavier wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5736 | +0.0193 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30XAVGTWN-XAV |
+| 2026-12-30 02:48 | sharp\_lane | Xavier wins — YES: Kalshi says 55%, we say 57%; bought at 55¢ | yes | 0.5500 | 0.5736 | +0.0193 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30XAVGTWN-XAV |
 | 2026-12-30 02:48 | sharp\_lane | Wright St. wins — YES: Kalshi says 84%, we say 85%; placed order at 84¢ | yes | 0.8400 | 0.8480 | +0.0056 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30WRSTCLEV-WRST |
 | 2026-12-30 02:48 | sharp\_lane | St. Bonaventure wins — NO: Kalshi says 72%, we say 73%; bought at 72¢ | no | 0.7200 | 0.7310 | +0.0075 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30VCUSBON-SBON |
 | 2026-12-30 02:48 | sharp\_lane | South Florida wins — YES: Kalshi says 36%, we say 38%; placed order at 36¢ | yes | 0.3600 | 0.3773 | +0.0133 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USFTLSA-USF |
