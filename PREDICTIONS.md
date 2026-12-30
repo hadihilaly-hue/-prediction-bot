@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 19:49 UTC. Cash **$1056.34** (started $1000.00), realized PnL **$474.48**, fees $108.61, settled 313, wins 135, open positions 35.
+Updated 2026-12-30 19:58 UTC. Cash **$1056.34** (started $1000.00), realized PnL **$474.48**, fees $108.61, settled 313, wins 135, open positions 35.
 
 Brier (lower is better): strategy 0.1889 vs market price 0.1895.
 
@@ -70,6 +70,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-30 19:58 | sharp\_lane | KXEPLGAME-27JAN03CFCNEW-CFC — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5275 | +0.0132 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03CFCNEW-CFC |
 | 2026-12-30 19:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7815 | +0.0084 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-TIE |
 | 2026-12-30 19:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1938 | +0.0113 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-CRY |
 | 2026-12-30 19:18 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2043 | +0.0116 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN01LEEEVE-EVE |
