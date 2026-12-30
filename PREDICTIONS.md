@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 06:18 UTC. Cash **$1115.99** (started $1000.00), realized PnL **$474.48**, fees $107.98, settled 313, wins 135, open positions 29.
+Updated 2026-12-30 06:48 UTC. Cash **$1106.23** (started $1000.00), realized PnL **$474.48**, fees $108.08, settled 313, wins 135, open positions 30.
 
 Brier (lower is better): strategy 0.1889 vs market price 0.1895.
 
@@ -18,7 +18,7 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 17, settled 110, wins 55, realized PnL $567.29, Brier 0.1851 vs market 0.1904
-- `KXNCAAMBGAME`: open 7, settled 5, wins 4, realized PnL $24.08, Brier 0.3427 vs market 0.3491
+- `KXNCAAMBGAME`: open 8, settled 5, wins 4, realized PnL $24.08, Brier 0.3427 vs market 0.3491
 - `KXNFLGAME`: open 1, settled 68, wins 26, realized PnL $-434.49, Brier 0.1737 vs market 0.1616
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -26,7 +26,7 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (29)
+## Open positions (30)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Per league (Kalshi series):
 | St. John's does NOT win | St. John's vs Providence \(Dec 30\) | 27 | $10.11 | 38% | `KXNCAAMBGAME-26DEC30SJUPROV-SJU` |
 | Fordham wins | Saint Louis vs Fordham \(Dec 30\) | 32 | $10.04 | 32% | `KXNCAAMBGAME-26DEC30SLUFOR-FOR` |
 | Stanford wins | Stanford vs Notre Dame \(Dec 30\) | 32 | $10.04 | 33% | `KXNCAAMBGAME-26DEC30STANND-STAN` |
+| Temple does NOT win | Temple vs Rice \(Dec 30\) | 21 | $9.76 | 47% | `KXNCAAMBGAME-26DEC30TEMRICE-TEM` |
 | St. Bonaventure does NOT win | VCU vs St. Bonaventure \(Dec 30\) | 13 | $9.41 | 73% | `KXNCAAMBGAME-26DEC30VCUSBON-SBON` |
 | Kansas City does NOT win | Kansas City vs Los Angeles C \(Jan 2\) | 100 | $19.27 | 21% | `KXNFLGAME-27JAN02KCLAC-KC` |
 
@@ -73,7 +74,7 @@ Per league (Kalshi series):
 | 2026-12-30 02:48 | sharp\_lane | Purdue wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5689 | +0.0146 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USCPUR-PUR |
 | 2026-12-30 02:48 | sharp\_lane | Tulane wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3468 | +0.0130 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TULNUAB-TULN |
 | 2026-12-30 02:48 | sharp\_lane | Tennessee Tech wins — YES: Kalshi says 80%, we say 81%; placed order at 80¢ | yes | 0.8000 | 0.8131 | +0.0103 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TNTCWOF-TNTC |
-| 2026-12-30 02:48 | sharp\_lane | Temple wins — NO: Kalshi says 46%, we say 47%; placed order at 46¢ | no | 0.4600 | 0.4710 | +0.0067 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30TEMRICE-TEM |
+| 2026-12-30 02:48 | sharp\_lane | Temple wins — NO: Kalshi says 46%, we say 47%; bought at 46¢ | no | 0.4600 | 0.4710 | +0.0067 | 21 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30TEMRICE-TEM |
 | 2026-12-30 02:48 | sharp\_lane | Stanford wins — YES: Kalshi says 31%, we say 33%; bought at 31¢ | yes | 0.3100 | 0.3267 | +0.0130 | 32 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30STANND-STAN |
 | 2026-12-30 02:48 | sharp\_lane | Fordham wins — YES: Kalshi says 31%, we say 32%; bought at 31¢ | yes | 0.3100 | 0.3223 | +0.0086 | 32 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30SLUFOR-FOR |
 | 2026-12-30 02:48 | sharp\_lane | St. John's wins — NO: Kalshi says 37%, we say 38%; bought at 37¢ | no | 0.3700 | 0.3847 | +0.0106 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30SJUPROV-SJU |
