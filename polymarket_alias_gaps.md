@@ -47,7 +47,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `North Dakota State` (10 events)
 - `Nottingham Forest FC` (134 events)
 - `Oklahoma State` (8 events)
-- `Oregon State` (9 events)
+- `Oregon State` (8 events)
 - `Penn State` (9 events)
 - `RC Celta de Vigo` (21 events)
 - `RC Deportivo A Coruña` (17 events)
@@ -146,7 +146,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC22ASUWASH` | no_market | 7 | 2026-12-23T00:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-17T00:17 |
 | `KXNCAAFGAME-26DEC22DELMOH` | wide_book | 1 | 2026-12-18T13:47 |
-| `KXNCAAFGAME-26DEC23STANORST` | no_market | 9 | 2026-12-24T00:17 |
+| `KXNCAAFGAME-26DEC23STANORST` | no_market | 8 | 2026-12-24T00:17 |
 | `KXNCAAFGAME-26DEC23ULLJVST` | no_market | 7 | 2026-12-23T00:17 |
 | `KXNCAAFGAME-26DEC24SDSUUNLV` | no_market | 8 | 2026-12-24T00:17 |
 | `KXNCAAFGAME-26DEC29OKSTCLEM` | no_market | 8 | 2026-12-29T00:07 |
