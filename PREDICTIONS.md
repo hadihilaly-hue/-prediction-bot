@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-30 19:19 UTC. Cash **$1056.34** (started $1000.00), realized PnL **$474.48**, fees $108.61, settled 313, wins 135, open positions 35.
+Updated 2026-12-30 19:49 UTC. Cash **$1056.34** (started $1000.00), realized PnL **$474.48**, fees $108.61, settled 313, wins 135, open positions 35.
 
 Brier (lower is better): strategy 0.1889 vs market price 0.1895.
 
@@ -71,9 +71,9 @@ Per league (Kalshi series):
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-30 19:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7815 | +0.0084 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-TIE |
-| 2026-12-30 19:18 | sharp\_lane | KXEPLGAME-27JAN02BRECRY-CRY — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1938 | +0.0113 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-CRY |
-| 2026-12-30 19:18 | sharp\_lane | KXEPLGAME-27JAN01LEEEVE-EVE — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2043 | +0.0116 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN01LEEEVE-EVE |
-| 2026-12-30 19:19 | underdog\_value | KXEPLGAME-27JAN02LFCCOV-LFC — NO: Kalshi says 22%, we say 25%; would buy at 22¢ | no | 0.2200 | 0.2451 | +0.0151 | 100 | no | open | underdog \(4.5x payout\); Liverpool consensus 0.755 from 4 books \(Liverpool vs Coventry City\) | KXEPLGAME-27JAN02LFCCOV-LFC |
+| 2026-12-30 19:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1938 | +0.0113 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-CRY |
+| 2026-12-30 19:18 | sharp\_lane | Everton wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2043 | +0.0116 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN01LEEEVE-EVE |
+| 2026-12-30 19:19 | underdog\_value | Liverpool wins — NO: Kalshi says 22%, we say 25%; would buy at 22¢ | no | 0.2200 | 0.2451 | +0.0151 | 100 | no | open | underdog \(4.5x payout\); Liverpool consensus 0.755 from 4 books \(Liverpool vs Coventry City\) | KXEPLGAME-27JAN02LFCCOV-LFC |
 | 2026-12-30 04:49 | sharp\_lane | Manchester City wins — NO: Kalshi says 41%, we say 43%; placed order at 41¢ | no | 0.4100 | 0.4251 | +0.0109 | 24 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-MCI |
 | 2026-12-30 04:49 | sharp\_lane | Aston Villa wins — YES: Kalshi says 38%, we say 39%; bought at 38¢ | yes | 0.3800 | 0.3910 | +0.0068 | 26 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-26DEC30AVLLFC-AVL |
 | 2026-12-30 02:48 | sharp\_lane | Xavier wins — YES: Kalshi says 55%, we say 57%; bought at 55¢ | yes | 0.5500 | 0.5736 | +0.0193 | 18 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30XAVGTWN-XAV |
