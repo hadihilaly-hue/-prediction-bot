@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1132.90 │
-│ open positions       │      29 │
-│ open cost            │  338.37 │
-│ settled fills        │     308 │
-│ wins                 │     131 │
-│ realized pnl         │  471.27 │
+│ cash                 │ 1144.90 │
+│ open positions       │      28 │
+│ open cost            │  328.97 │
+│ settled fills        │     309 │
+│ wins                 │     132 │
+│ realized pnl         │  473.87 │
 │ fees paid            │  107.16 │
-│ brier (strategy)     │  0.1889 │
-│ brier (market price) │  0.1895 │
+│ brier (strategy)     │  0.1888 │
+│ brier (market price) │  0.1894 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     152 │   82 │      -133.64 │ 13.38 │ 0.1620 │       0.1613 │
+│ sharp_lane   │     153 │   83 │      -131.04 │ 13.38 │ 0.1616 │       0.1609 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      76 │   18 │       439.82 │ 41.73 │ 0.1986 │       0.2004 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   18 │     109 │   54 │       561.28 │ 0.1852 │       0.1906 │
-│ KXNCAAMBGAME  │    6 │       1 │    1 │        26.88 │ 0.5193 │       0.5329 │
+│ KXNCAAMBGAME  │    5 │       2 │    2 │        29.48 │ 0.4018 │       0.4142 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -116,9 +116,6 @@
 │              │ 29)          │      │       │       │          │              │
 │ UC Irvine    │ Fresno St.   │ yes  │ 11    │ 9.38  │ 0.858    │ KXNCAAMBGAM… │
 │ wins         │ vs UC Irvine │      │       │       │          │              │
-│              │ (Dec 29)     │      │       │       │          │              │
-│ NC St. does  │ NC St. vs    │ no   │ 12    │ 9.40  │ 0.801    │ KXNCAAMBGAM… │
-│ NOT win      │ Miami (FL)   │      │       │       │          │              │
 │              │ (Dec 29)     │      │       │       │          │              │
 │ San Diego    │ San Diego    │ no   │ 12    │ 9.64  │ 0.815    │ KXNCAAMBGAM… │
 │ St. does NOT │ St. vs UCLA  │      │       │       │          │              │
