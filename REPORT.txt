@@ -4,11 +4,11 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1067.30 │
-│ open positions       │      32 │
-│ open cost            │  373.12 │
-│ settled fills        │     317 │
+│ open positions       │      31 │
+│ open cost            │  363.01 │
+│ settled fills        │     318 │
 │ wins                 │     136 │
-│ realized pnl         │  440.42 │
+│ realized pnl         │  430.31 │
 │ fees paid            │  108.75 │
 │ brier (strategy)     │  0.1879 │
 │ brier (market price) │  0.1883 │
@@ -17,7 +17,7 @@
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     160 │   87 │      -139.16 │ 14.71 │ 0.1619 │       0.1611 │
+│ sharp_lane   │     161 │   87 │      -149.27 │ 14.71 │ 0.1619 │       0.1611 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      77 │   18 │       414.49 │ 41.99 │ 0.1970 │       0.1985 │
@@ -27,7 +27,7 @@
 ┃ league        ┃ open ┃ settled ┃ wins ┃ realized pnl ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
 │ KXBUNDESLIGA… │    0 │       5 │    3 │        75.16 │ 0.4459 │       0.4635 │
-│ KXEPLGAME     │    4 │      22 │    8 │      -108.76 │ 0.1719 │       0.1655 │
+│ KXEPLGAME     │    3 │      23 │    8 │      -118.87 │ 0.1720 │       0.1653 │
 │ KXLALIGAGAME  │    1 │      24 │    9 │       -72.07 │ 0.1010 │       0.0978 │
 │ KXLIGUE1GAME  │    0 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
@@ -50,10 +50,6 @@
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Chelsea does │ Ipswich Town │ no   │ 23    │ 9.76  │ 0.432    │ KXEPLGAME-2… │
 │ NOT win      │ vs Chelsea   │      │       │       │          │              │
-│              │ (Dec 30)     │      │       │       │          │              │
-│ Manchester   │ Manchester   │ no   │ 25    │ 10.11 │ 0.418    │ KXEPLGAME-2… │
-│ United does  │ United vs    │      │       │       │          │              │
-│ NOT win      │ Sunderland   │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Manchester   │ Brighton vs  │ no   │ 12    │ 9.64  │ 0.812    │ KXEPLGAME-2… │
 │ United does  │ Manchester   │      │       │       │          │              │
