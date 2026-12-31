@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1119.44 │
-│ open positions       │      24 │
-│ open cost            │  293.80 │
-│ settled fills        │     326 │
-│ wins                 │     139 │
-│ realized pnl         │  413.24 │
+│ cash                 │ 1151.44 │
+│ open positions       │      23 │
+│ open cost            │  283.76 │
+│ settled fills        │     327 │
+│ wins                 │     140 │
+│ realized pnl         │  435.20 │
 │ fees paid            │  109.07 │
-│ brier (strategy)     │  0.1875 │
-│ brier (market price) │  0.1879 │
+│ brier (strategy)     │  0.1881 │
+│ brier (market price) │  0.1885 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     169 │   90 │      -166.34 │ 15.03 │ 0.1620 │       0.1610 │
+│ sharp_lane   │     170 │   91 │      -144.38 │ 15.03 │ 0.1644 │       0.1636 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      77 │   18 │       414.49 │ 41.99 │ 0.1970 │       0.1985 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   14 │     113 │   56 │       546.08 │ 0.1834 │       0.1883 │
-│ KXNCAAMBGAME  │    6 │      12 │    7 │        13.91 │ 0.2023 │       0.2020 │
+│ KXNCAAMBGAME  │    5 │      13 │    8 │        35.87 │ 0.2283 │       0.2297 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -105,9 +105,6 @@
 │ Tennessee-M… │ Morehead St. │ yes  │ 12    │ 9.97  │ 0.848    │ KXNCAAMBGAM… │
 │ wins         │ vs           │      │       │       │          │              │
 │              │ Tennessee-M… │      │       │       │          │              │
-│              │ (Dec 30)     │      │       │       │          │              │
-│ Fordham wins │ Saint Louis  │ yes  │ 32    │ 10.04 │ 0.322    │ KXNCAAMBGAM… │
-│              │ vs Fordham   │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
 │ St.          │ VCU vs St.   │ no   │ 13    │ 9.41  │ 0.731    │ KXNCAAMBGAM… │
 │ Bonaventure  │ Bonaventure  │      │       │       │          │              │
