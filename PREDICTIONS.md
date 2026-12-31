@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-31 01:18 UTC. Cash **$1108.44** (started $1000.00), realized PnL **$431.48**, fees $109.07, settled 323, wins 138, open positions 27.
+Updated 2026-12-31 01:48 UTC. Cash **$1108.44** (started $1000.00), realized PnL **$431.48**, fees $109.07, settled 323, wins 138, open positions 27.
 
 Brier (lower is better): strategy 0.1883 vs market price 0.1887.
 
@@ -80,7 +80,7 @@ Per league (Kalshi series):
 | 2026-12-30 02:48 | sharp\_lane | Wright St. wins — YES: Kalshi says 84%, we say 85%; placed order at 84¢ | yes | 0.8400 | 0.8480 | +0.0056 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30WRSTCLEV-WRST |
 | 2026-12-30 02:48 | sharp\_lane | St. Bonaventure wins — NO: Kalshi says 72%, we say 73%; bought at 72¢ | no | 0.7200 | 0.7310 | +0.0075 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30VCUSBON-SBON |
 | 2026-12-30 02:48 | sharp\_lane | South Florida wins — YES: Kalshi says 36%, we say 38%; placed order at 36¢ | yes | 0.3600 | 0.3773 | +0.0133 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USFTLSA-USF |
-| 2026-12-30 02:48 | sharp\_lane | Purdue wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5689 | +0.0146 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USCPUR-PUR |
+| 2026-12-30 02:48 | sharp\_lane | Purdue wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5689 | +0.0146 | 18 | yes | WON (yes) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USCPUR-PUR |
 | 2026-12-30 02:48 | sharp\_lane | Tulane wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3468 | +0.0130 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TULNUAB-TULN |
 | 2026-12-30 02:48 | sharp\_lane | Tennessee Tech wins — YES: Kalshi says 80%, we say 81%; placed order at 80¢ | yes | 0.8000 | 0.8131 | +0.0103 | 12 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TNTCWOF-TNTC |
 | 2026-12-30 02:48 | sharp\_lane | Temple wins — NO: Kalshi says 46%, we say 47%; bought at 46¢ | no | 0.4600 | 0.4710 | +0.0067 | 21 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30TEMRICE-TEM |
@@ -96,7 +96,7 @@ Per league (Kalshi series):
 | 2026-12-30 02:48 | sharp\_lane | IU Indy wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4336 | +0.0094 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30IUINNKU-IUIN |
 | 2026-12-30 02:48 | sharp\_lane | Seton Hall wins — YES: Kalshi says 33%, we say 35%; bought at 33¢ | yes | 0.3300 | 0.3468 | +0.0130 | 30 | yes | lost (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30HALLDEP-HALL |
 | 2026-12-30 02:48 | sharp\_lane | Green Bay wins — NO: Kalshi says 56%, we say 58%; placed order at 56¢ | no | 0.5600 | 0.5820 | +0.0177 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30GBOAK-GB |
-| 2026-12-30 02:48 | sharp\_lane | VMI wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2641 | +0.0108 | 40 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30FURVMI-VMI |
+| 2026-12-30 02:48 | sharp\_lane | VMI wins — YES: Kalshi says 25%, we say 26%; placed order at 25¢ | yes | 0.2500 | 0.2641 | +0.0108 | 40 | yes | lost (no) | sharp lane longshot maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30FURVMI-VMI |
 | 2026-12-30 02:48 | sharp\_lane | Davidson wins — YES: Kalshi says 57%, we say 58%; placed order at 57¢ | yes | 0.5700 | 0.5820 | +0.0077 | 17 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30DAVDUQ-DAV |
 | 2026-12-30 02:48 | sharp\_lane | Colorado St. wins — YES: Kalshi says 18%, we say 19%; bought at 18¢ | yes | 0.1800 | 0.1933 | +0.0107 | 55 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30CSUWIS-CSU |
 | 2026-12-30 02:48 | sharp\_lane | The Citadel wins — YES: Kalshi says 28%, we say 30%; bought at 28¢ | yes | 0.2800 | 0.3018 | +0.0183 | 35 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30CITUNCG-CIT |
