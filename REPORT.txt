@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1081.44 │
-│ open positions       │      28 │
-│ open cost            │  333.15 │
-│ settled fills        │     322 │
-│ wins                 │     137 │
-│ realized pnl         │  414.59 │
+│ cash                 │ 1108.44 │
+│ open positions       │      27 │
+│ open cost            │  323.04 │
+│ settled fills        │     323 │
+│ wins                 │     138 │
+│ realized pnl         │  431.48 │
 │ fees paid            │  109.07 │
-│ brier (strategy)     │  0.1879 │
-│ brier (market price) │  0.1883 │
+│ brier (strategy)     │  0.1883 │
+│ brier (market price) │  0.1887 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     165 │   88 │      -164.99 │ 15.03 │ 0.1628 │       0.1618 │
+│ sharp_lane   │     166 │   89 │      -148.10 │ 15.03 │ 0.1643 │       0.1635 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
 │ underdog_va… │      77 │   18 │       414.49 │ 41.99 │ 0.1970 │       0.1985 │
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   14 │     113 │   56 │       546.08 │ 0.1834 │       0.1883 │
-│ KXNCAAMBGAME  │   10 │       8 │    5 │        15.26 │ 0.2491 │       0.2496 │
+│ KXNCAAMBGAME  │    9 │       9 │    6 │        32.15 │ 0.2672 │       0.2702 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -49,8 +49,9 @@
 │ United does  │ Manchester   │      │       │       │          │              │
 │ NOT win      │ United (Jan  │      │       │       │          │              │
 │              │ 2)           │      │       │       │          │              │
-│ YES on       │ KXEPLGAME-2… │ yes  │ 18    │ 9.86  │ 0.568    │ KXEPLGAME-2… │
-│ KXEPLGAME-2… │              │      │       │       │          │              │
+│ Brighton     │ Brighton vs  │ yes  │ 18    │ 9.86  │ 0.568    │ KXEPLGAME-2… │
+│ wins         │ Bournemouth  │      │       │       │          │              │
+│              │ (Jan 5)      │      │       │       │          │              │
 │ Bilbao wins  │ Santander vs │ yes  │ 18    │ 9.98  │ 0.561    │ KXLALIGAGAM… │
 │              │ Bilbao (Jan  │      │       │       │          │              │
 │              │ 3)           │      │       │       │          │              │
@@ -114,10 +115,6 @@
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Richmond     │ Richmond vs  │ yes  │ 45    │ 10.04 │ 0.233    │ KXNCAAMBGAM… │
 │ wins         │ George Mason │      │       │       │          │              │
-│              │ (Dec 30)     │      │       │       │          │              │
-│ St. John's   │ St. John's   │ no   │ 27    │ 10.11 │ 0.385    │ KXNCAAMBGAM… │
-│ does NOT win │ vs           │      │       │       │          │              │
-│              │ Providence   │      │       │       │          │              │
 │              │ (Dec 30)     │      │       │       │          │              │
 │ Fordham wins │ Saint Louis  │ yes  │ 32    │ 10.04 │ 0.322    │ KXNCAAMBGAM… │
 │              │ vs Fordham   │      │       │       │          │              │

@@ -8,42 +8,42 @@ them as `polymarket_names` in `teams.json` once checked.
 
 - `1. FC Union Berlin` (2 events)
 - `1. FSV Mainz 05` (10 events)
-- `AFC Bournemouth` (157 events)
+- `AFC Bournemouth` (162 events)
 - `Appalachian State` (4 events)
 - `Arizona State` (6 events)
-- `Arsenal FC` (128 events)
-- `Aston Villa FC` (142 events)
+- `Arsenal FC` (133 events)
+- `Aston Villa FC` (147 events)
 - `Athletic Club` (10 events)
 - `BV Borussia 09 Dortmund` (10 events)
 - `Bayer 04 Leverkusen` (10 events)
 - `Boise State` (2 events)
-- `Brentford FC` (160 events)
-- `Brighton & Hove Albion FC` (123 events)
-- `Chelsea FC` (95 events)
+- `Brentford FC` (165 events)
+- `Brighton & Hove Albion FC` (128 events)
+- `Chelsea FC` (99 events)
 - `Club Atlético de Madrid` (12 events)
-- `Coventry City FC` (126 events)
-- `Crystal Palace FC` (128 events)
+- `Coventry City FC` (130 events)
+- `Crystal Palace FC` (132 events)
 - `Deportivo Alavés` (12 events)
-- `Everton FC` (98 events)
+- `Everton FC` (103 events)
 - `FC Augsburg` (10 events)
 - `FC Barcelona` (4 events)
 - `FC Bayern München` (1 events)
-- `Fulham FC` (162 events)
+- `Fulham FC` (166 events)
 - `Getafe CF` (18 events)
-- `Hull City AFC` (126 events)
+- `Hull City AFC` (131 events)
 - `Iowa State` (12 events)
-- `Ipswich Town FC` (164 events)
+- `Ipswich Town FC` (168 events)
 - `Jacksonville State` (6 events)
-- `Leeds United FC` (87 events)
+- `Leeds United FC` (91 events)
 - `Levante UD` (12 events)
-- `Liverpool FC` (160 events)
-- `Manchester City FC` (65 events)
+- `Liverpool FC` (165 events)
+- `Manchester City FC` (69 events)
 - `Manchester United FC` (132 events)
 - `Montreal Canadiens` (3 events)
 - `Málaga CF` (12 events)
 - `Newcastle United FC` (99 events)
 - `North Dakota State` (12 events)
-- `Nottingham Forest FC` (137 events)
+- `Nottingham Forest FC` (142 events)
 - `Oklahoma State` (8 events)
 - `Oregon State` (7 events)
 - `Penn State` (9 events)
@@ -61,10 +61,10 @@ them as `polymarket_names` in `teams.json` once checked.
 - `San Diego State` (8 events)
 - `Sevilla FC` (4 events)
 - `South Dakota State` (2 events)
-- `Sunderland AFC` (164 events)
+- `Sunderland AFC` (169 events)
 - `TSG 1899 Hoffenheim` (2 events)
 - `Texas State` (4 events)
-- `Tottenham Hotspur FC` (99 events)
+- `Tottenham Hotspur FC` (103 events)
 - `Valencia CF` (6 events)
 - `Villarreal CF` (6 events)
 - `delaware-blue-hens:0.55-0.61` (1 events)
@@ -122,6 +122,15 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-27JAN02SUNHUL` | no_market | 5 | 2026-12-31T00:17 |
 | `KXEPLGAME-27JAN03CFCNEW` | no_market | 5 | 2026-12-31T00:17 |
 | `KXEPLGAME-27JAN03MCITOT` | no_market | 5 | 2026-12-31T00:17 |
+| `KXEPLGAME-27JAN05ARSBRE` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN05BRIBOU` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN05EVEAVL` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN05NFOHUL` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN05SUNLFC` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN06CRYCFC` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN06FULTOT` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN06IPSCOV` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN06LEEMCI` | no_market | 1 | 2026-12-31T01:17 |
 | `KXLALIGAGAME-26DEC19BARRSO` | no_market | 2 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 2 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 2 | 2026-12-19T00:57 |

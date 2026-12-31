@@ -1,10 +1,10 @@
 # Paper-trading predictions
 
-Updated 2026-12-31 00:49 UTC. Cash **$1081.44** (started $1000.00), realized PnL **$414.59**, fees $109.07, settled 322, wins 137, open positions 28.
+Updated 2026-12-31 01:18 UTC. Cash **$1108.44** (started $1000.00), realized PnL **$431.48**, fees $109.07, settled 323, wins 138, open positions 27.
 
-Brier (lower is better): strategy 0.1879 vs market price 0.1883.
+Brier (lower is better): strategy 0.1883 vs market price 0.1887.
 
-- `sharp_lane`: settled 165, wins 88, realized PnL $-164.99, Brier 0.1628 vs market 0.1618
+- `sharp_lane`: settled 166, wins 89, realized PnL $-148.10, Brier 0.1643 vs market 0.1635
 - `sportsbook_arb`: settled 62, wins 18, realized PnL $176.90, Brier 0.1945 vs market 0.1951
 - `sportsbook_v3`: settled 18, wins 13, realized PnL $-11.81, Brier 0.1937 vs market 0.1884
 - `underdog_value`: settled 77, wins 18, realized PnL $414.49, Brier 0.1970 vs market 0.1985
@@ -18,7 +18,7 @@ Per league (Kalshi series):
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 14, settled 113, wins 56, realized PnL $546.08, Brier 0.1834 vs market 0.1883
-- `KXNCAAMBGAME`: open 10, settled 8, wins 5, realized PnL $15.26, Brier 0.2491 vs market 0.2496
+- `KXNCAAMBGAME`: open 9, settled 9, wins 6, realized PnL $32.15, Brier 0.2672 vs market 0.2702
 - `KXNFLGAME`: open 1, settled 68, wins 26, realized PnL $-434.49, Brier 0.1737 vs market 0.1616
 - `KXNHLGAME`: open 0, settled 4, wins 0, realized PnL $-79.22, Brier 0.1013 vs market 0.0752
 - `KXUCLGAME`: open 0, settled 14, wins 3, realized PnL $-15.56, Brier 0.1606 vs market 0.1636
@@ -26,12 +26,12 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (28)
+## Open positions (27)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Manchester United does NOT win | Brighton vs Manchester United \(Jan 2\) | 12 | $9.64 | 81% | `KXEPLGAME-27JAN02BRIMUN-MUN` |
-| YES on KXEPLGAME-27JAN05BRIBOU-BRI | KXEPLGAME-27JAN05BRIBOU | 18 | $9.86 | 57% | `KXEPLGAME-27JAN05BRIBOU-BRI` |
+| Brighton wins | Brighton vs Bournemouth \(Jan 5\) | 18 | $9.86 | 57% | `KXEPLGAME-27JAN05BRIBOU-BRI` |
 | Bilbao wins | Santander vs Bilbao \(Jan 3\) | 18 | $9.98 | 56% | `KXLALIGAGAME-27JAN03SANATH-ATH` |
 | Miami \(FL\) does NOT win | Miami \(FL\) vs Utah \(Dec 30\) | 21 | $9.97 | 49% | `KXNCAAFGAME-26DEC30MIAUTAH-MIA` |
 | Baylor does NOT win | Baylor vs Missouri \(Dec 31\) | 17 | $9.94 | 59% | `KXNCAAFGAME-26DEC31BAYMIZZ-BAY` |
@@ -53,7 +53,6 @@ Per league (Kalshi series):
 | Virginia Tech does NOT win | Louisville vs Virginia Tech \(Dec 30\) | 19 | $9.97 | 53% | `KXNCAAMBGAME-26DEC30LOUVT-VT` |
 | Tennessee-Martin wins | Morehead St. vs Tennessee-Martin \(Dec 30\) | 12 | $9.97 | 85% | `KXNCAAMBGAME-26DEC30MOREUTM-UTM` |
 | Richmond wins | Richmond vs George Mason \(Dec 30\) | 45 | $10.04 | 23% | `KXNCAAMBGAME-26DEC30RICHGMU-RICH` |
-| St. John's does NOT win | St. John's vs Providence \(Dec 30\) | 27 | $10.11 | 38% | `KXNCAAMBGAME-26DEC30SJUPROV-SJU` |
 | Fordham wins | Saint Louis vs Fordham \(Dec 30\) | 32 | $10.04 | 32% | `KXNCAAMBGAME-26DEC30SLUFOR-FOR` |
 | St. Bonaventure does NOT win | VCU vs St. Bonaventure \(Dec 30\) | 13 | $9.41 | 73% | `KXNCAAMBGAME-26DEC30VCUSBON-SBON` |
 | Xavier wins | Xavier vs Georgetown \(Dec 30\) | 18 | $9.98 | 57% | `KXNCAAMBGAME-26DEC30XAVGTWN-XAV` |
@@ -63,11 +62,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN05SUNLFC-TIE — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7703 | +0.0071 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05SUNLFC-TIE |
-| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN05BRIBOU-BRI — YES: Kalshi says 53%, we say 57%; bought at 53¢ | yes | 0.5300 | 0.5677 | +0.0203 | 18 | yes | open | sharp lane main taker \(ask\) | KXEPLGAME-27JAN05BRIBOU-BRI |
-| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN05ARSBRE-TIE — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7982 | +0.0053 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05ARSBRE-TIE |
+| 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7703 | +0.0071 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05SUNLFC-TIE |
+| 2026-12-31 00:48 | sharp\_lane | Brighton wins — YES: Kalshi says 53%, we say 57%; bought at 53¢ | yes | 0.5300 | 0.5677 | +0.0203 | 18 | yes | open | sharp lane main taker \(ask\) | KXEPLGAME-27JAN05BRIBOU-BRI |
+| 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7982 | +0.0053 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05ARSBRE-TIE |
 | 2026-12-31 00:48 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 77%; placed order at 75¢ | no | 0.7500 | 0.7658 | +0.0125 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
-| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN02NFOFUL-TIE — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7314 | +0.0079 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02NFOFUL-TIE |
+| 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7314 | +0.0079 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02NFOFUL-TIE |
 | 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 79%; placed order at 77¢ | no | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-TIE |
 | 2026-12-31 00:48 | sharp\_lane | Bournemouth wins — YES: Kalshi says 40%, we say 42%; placed order at 40¢ | yes | 0.4000 | 0.4150 | +0.0108 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-BOU |
 | 2026-12-30 19:58 | sharp\_lane | Chelsea wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5275 | +0.0132 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03CFCNEW-CFC |
@@ -83,11 +82,11 @@ Per league (Kalshi series):
 | 2026-12-30 02:48 | sharp\_lane | South Florida wins — YES: Kalshi says 36%, we say 38%; placed order at 36¢ | yes | 0.3600 | 0.3773 | +0.0133 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USFTLSA-USF |
 | 2026-12-30 02:48 | sharp\_lane | Purdue wins — YES: Kalshi says 55%, we say 57%; placed order at 55¢ | yes | 0.5500 | 0.5689 | +0.0146 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30USCPUR-PUR |
 | 2026-12-30 02:48 | sharp\_lane | Tulane wins — YES: Kalshi says 33%, we say 35%; placed order at 33¢ | yes | 0.3300 | 0.3468 | +0.0130 | 30 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TULNUAB-TULN |
-| 2026-12-30 02:48 | sharp\_lane | Tennessee Tech wins — YES: Kalshi says 80%, we say 81%; placed order at 80¢ | yes | 0.8000 | 0.8131 | +0.0103 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TNTCWOF-TNTC |
+| 2026-12-30 02:48 | sharp\_lane | Tennessee Tech wins — YES: Kalshi says 80%, we say 81%; placed order at 80¢ | yes | 0.8000 | 0.8131 | +0.0103 | 12 | yes | WON (yes) | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30TNTCWOF-TNTC |
 | 2026-12-30 02:48 | sharp\_lane | Temple wins — NO: Kalshi says 46%, we say 47%; bought at 46¢ | no | 0.4600 | 0.4710 | +0.0067 | 21 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30TEMRICE-TEM |
 | 2026-12-30 02:48 | sharp\_lane | Stanford wins — YES: Kalshi says 31%, we say 33%; bought at 31¢ | yes | 0.3100 | 0.3267 | +0.0130 | 32 | yes | lost (no) | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30STANND-STAN |
 | 2026-12-30 02:48 | sharp\_lane | Fordham wins — YES: Kalshi says 31%, we say 32%; bought at 31¢ | yes | 0.3100 | 0.3223 | +0.0086 | 32 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30SLUFOR-FOR |
-| 2026-12-30 02:48 | sharp\_lane | St. John's wins — NO: Kalshi says 37%, we say 38%; bought at 37¢ | no | 0.3700 | 0.3847 | +0.0106 | 27 | yes | open | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30SJUPROV-SJU |
+| 2026-12-30 02:48 | sharp\_lane | St. John's wins — NO: Kalshi says 37%, we say 38%; bought at 37¢ | no | 0.3700 | 0.3847 | +0.0106 | 27 | yes | WON (no) | sharp lane main maker \(at\_bid\) | KXNCAAMBGAME-26DEC30SJUPROV-SJU |
 | 2026-12-30 02:48 | sharp\_lane | Robert Morris wins — YES: Kalshi says 45%, we say 48%; placed order at 45¢ | yes | 0.4500 | 0.4763 | +0.0219 | 22 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30RMUPFW-RMU |
 | 2026-12-30 02:48 | sharp\_lane | Richmond wins — YES: Kalshi says 22%, we say 23%; bought at 22¢ | yes | 0.2200 | 0.2327 | +0.0097 | 45 | yes | open | sharp lane longshot maker \(bid\_plus\_1\) | KXNCAAMBGAME-26DEC30RICHGMU-RICH |
 | 2026-12-30 02:48 | sharp\_lane | Tennessee-Martin wins — YES: Kalshi says 82%, we say 85%; bought at 82¢ | yes | 0.8200 | 0.8480 | +0.0176 | 12 | yes | open | sharp lane main taker \(ask\) | KXNCAAMBGAME-26DEC30MOREUTM-UTM |
