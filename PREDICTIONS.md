@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-31 00:18 UTC. Cash **$1091.30** (started $1000.00), realized PnL **$414.59**, fees $108.75, settled 322, wins 137, open positions 27.
+Updated 2026-12-31 00:49 UTC. Cash **$1081.44** (started $1000.00), realized PnL **$414.59**, fees $109.07, settled 322, wins 137, open positions 28.
 
 Brier (lower is better): strategy 0.1879 vs market price 0.1883.
 
@@ -12,7 +12,7 @@ Brier (lower is better): strategy 0.1879 vs market price 0.1883.
 Per league (Kalshi series):
 
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
-- `KXEPLGAME`: open 1, settled 25, wins 8, realized PnL $-138.62, Brier 0.1717 vs market 0.1648
+- `KXEPLGAME`: open 2, settled 25, wins 8, realized PnL $-138.62, Brier 0.1717 vs market 0.1648
 - `KXLALIGAGAME`: open 1, settled 24, wins 9, realized PnL $-72.07, Brier 0.1010 vs market 0.0978
 - `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
@@ -26,11 +26,12 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (27)
+## Open positions (28)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Manchester United does NOT win | Brighton vs Manchester United \(Jan 2\) | 12 | $9.64 | 81% | `KXEPLGAME-27JAN02BRIMUN-MUN` |
+| YES on KXEPLGAME-27JAN05BRIBOU-BRI | KXEPLGAME-27JAN05BRIBOU | 18 | $9.86 | 57% | `KXEPLGAME-27JAN05BRIBOU-BRI` |
 | Bilbao wins | Santander vs Bilbao \(Jan 3\) | 18 | $9.98 | 56% | `KXLALIGAGAME-27JAN03SANATH-ATH` |
 | Miami \(FL\) does NOT win | Miami \(FL\) vs Utah \(Dec 30\) | 21 | $9.97 | 49% | `KXNCAAFGAME-26DEC30MIAUTAH-MIA` |
 | Baylor does NOT win | Baylor vs Missouri \(Dec 31\) | 17 | $9.94 | 59% | `KXNCAAFGAME-26DEC31BAYMIZZ-BAY` |
@@ -62,6 +63,13 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN05SUNLFC-TIE — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7703 | +0.0071 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05SUNLFC-TIE |
+| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN05BRIBOU-BRI — YES: Kalshi says 53%, we say 57%; bought at 53¢ | yes | 0.5300 | 0.5677 | +0.0203 | 18 | yes | open | sharp lane main taker \(ask\) | KXEPLGAME-27JAN05BRIBOU-BRI |
+| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN05ARSBRE-TIE — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7982 | +0.0053 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05ARSBRE-TIE |
+| 2026-12-31 00:48 | sharp\_lane | Hull City wins — NO: Kalshi says 75%, we say 77%; placed order at 75¢ | no | 0.7500 | 0.7658 | +0.0125 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02SUNHUL-HUL |
+| 2026-12-31 00:48 | sharp\_lane | KXEPLGAME-27JAN02NFOFUL-TIE — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7314 | +0.0079 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02NFOFUL-TIE |
+| 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 79%; placed order at 77¢ | no | 0.7700 | 0.7856 | +0.0125 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-TIE |
+| 2026-12-31 00:48 | sharp\_lane | Bournemouth wins — YES: Kalshi says 40%, we say 42%; placed order at 40¢ | yes | 0.4000 | 0.4150 | +0.0108 | 25 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-BOU |
 | 2026-12-30 19:58 | sharp\_lane | Chelsea wins — YES: Kalshi says 51%, we say 53%; placed order at 51¢ | yes | 0.5100 | 0.5275 | +0.0132 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03CFCNEW-CFC |
 | 2026-12-30 19:18 | sharp\_lane | Tie is the result — NO: Kalshi says 77%, we say 78%; placed order at 77¢ | no | 0.7700 | 0.7815 | +0.0084 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-TIE |
 | 2026-12-30 19:18 | sharp\_lane | Crystal Palace wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1938 | +0.0113 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN02BRECRY-CRY |
