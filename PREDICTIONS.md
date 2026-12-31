@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2026-12-31 08:18 UTC. Cash **$1203.44** (started $1000.00), realized PnL **$409.59**, fees $109.07, settled 334, wins 143, open positions 17.
+Updated 2026-12-31 08:48 UTC. Cash **$1203.44** (started $1000.00), realized PnL **$409.59**, fees $109.07, settled 334, wins 143, open positions 17.
 
 Brier (lower is better): strategy 0.1871 vs market price 0.1874.
 
@@ -52,6 +52,11 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-31 08:48 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 35%; would buy at 34¢ | no | 0.3400 | 0.3512 | +0.0072 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-LAR |
+| 2026-12-31 08:48 | sharp\_lane | Indianapolis wins — YES: Kalshi says 28%, we say 29%; would buy at 28¢ | yes | 0.2800 | 0.2933 | +0.0098 | 35 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03INDCLE-IND |
+| 2026-12-31 08:48 | sharp\_lane | Chicago wins — YES: Kalshi says 68%, we say 70%; would buy at 68¢ | yes | 0.6800 | 0.6964 | +0.0126 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DETCHI-CHI |
+| 2026-12-31 08:48 | sharp\_lane | Denver wins — NO: Kalshi says 41%, we say 43%; would buy at 41¢ | no | 0.4100 | 0.4289 | +0.0146 | 24 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DENNE-DEN |
+| 2026-12-31 08:48 | sharp\_lane | Kansas City wins — NO: Kalshi says 21%, we say 22%; placed order at 21¢ | no | 0.2100 | 0.2204 | +0.0075 | 47 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-27JAN02KCLAC-KC |
 | 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 77%; placed order at 76¢ | no | 0.7600 | 0.7703 | +0.0071 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05SUNLFC-TIE |
 | 2026-12-31 00:48 | sharp\_lane | Brighton wins — YES: Kalshi says 53%, we say 57%; bought at 53¢ | yes | 0.5300 | 0.5677 | +0.0203 | 18 | yes | open | sharp lane main taker \(ask\) | KXEPLGAME-27JAN05BRIBOU-BRI |
 | 2026-12-31 00:48 | sharp\_lane | Tie is the result — NO: Kalshi says 79%, we say 80%; placed order at 79¢ | no | 0.7900 | 0.7982 | +0.0053 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05ARSBRE-TIE |
