@@ -4,23 +4,23 @@
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
 │ cash                 │ 1151.44 │
-│ open positions       │      23 │
-│ open cost            │  283.76 │
-│ settled fills        │     327 │
+│ open positions       │      22 │
+│ open cost            │  255.45 │
+│ settled fills        │     329 │
 │ wins                 │     140 │
-│ realized pnl         │  435.20 │
+│ realized pnl         │  406.89 │
 │ fees paid            │  109.07 │
-│ brier (strategy)     │  0.1881 │
-│ brier (market price) │  0.1885 │
+│ brier (strategy)     │  0.1867 │
+│ brier (market price) │  0.1870 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     170 │   91 │      -144.38 │ 15.03 │ 0.1644 │       0.1636 │
+│ sharp_lane   │     171 │   91 │      -154.43 │ 15.03 │ 0.1627 │       0.1618 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      18 │   13 │       -11.81 │  9.96 │ 0.1937 │       0.1884 │
-│ underdog_va… │      77 │   18 │       414.49 │ 41.99 │ 0.1970 │       0.1985 │
+│ underdog_va… │      78 │   18 │       396.23 │ 41.99 │ 0.1949 │       0.1962 │
 └──────────────┴─────────┴──────┴──────────────┴───────┴────────┴──────────────┘
                                    Per league                                   
 ┏━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
@@ -33,7 +33,7 @@
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
 │ KXNCAAFGAME   │   14 │     113 │   56 │       546.08 │ 0.1834 │       0.1883 │
-│ KXNCAAMBGAME  │    5 │      13 │    8 │        35.87 │ 0.2283 │       0.2297 │
+│ KXNCAAMBGAME  │    4 │      15 │    8 │         7.56 │ 0.1670 │       0.1648 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
 │ KXUCLGAME     │    0 │      14 │    3 │       -15.56 │ 0.1606 │       0.1636 │
@@ -95,9 +95,6 @@
 │ Wisconsin    │ Oklahoma vs  │ yes  │ 29    │ 9.98  │ 0.362    │ KXNCAAFGAME… │
 │ wins         │ Wisconsin    │      │       │       │          │              │
 │              │ (Jan 2)      │      │       │       │          │              │
-│ Colorado St. │ Colorado St. │ yes  │ 155   │ 28.31 │ 0.205    │ KXNCAAMBGAM… │
-│ wins         │ vs Wisconsin │      │       │       │          │              │
-│              │ (Dec 30)     │      │       │       │          │              │
 │ Virginia     │ Louisville   │ no   │ 19    │ 9.97  │ 0.534    │ KXNCAAMBGAM… │
 │ Tech does    │ vs Virginia  │      │       │       │          │              │
 │ NOT win      │ Tech (Dec    │      │       │       │          │              │
