@@ -38,10 +38,10 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Levante UD` (12 events)
 - `Liverpool FC` (165 events)
 - `Manchester City FC` (69 events)
-- `Manchester United FC` (132 events)
+- `Manchester United FC` (133 events)
 - `Montreal Canadiens` (3 events)
 - `Málaga CF` (12 events)
-- `Newcastle United FC` (99 events)
+- `Newcastle United FC` (100 events)
 - `North Dakota State` (12 events)
 - `Nottingham Forest FC` (142 events)
 - `Oklahoma State` (8 events)
@@ -131,6 +131,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-27JAN06FULTOT` | no_market | 1 | 2026-12-31T01:17 |
 | `KXEPLGAME-27JAN06IPSCOV` | no_market | 1 | 2026-12-31T01:17 |
 | `KXEPLGAME-27JAN06LEEMCI` | no_market | 1 | 2026-12-31T01:17 |
+| `KXEPLGAME-27JAN07MUNNEW` | no_market | 1 | 2026-12-31T22:48 |
 | `KXLALIGAGAME-26DEC19BARRSO` | no_market | 2 | 2026-12-19T00:18 |
 | `KXLALIGAGAME-26DEC19OSAVIL` | no_market | 2 | 2026-12-19T00:57 |
 | `KXLALIGAGAME-26DEC19SEVSAN` | no_market | 2 | 2026-12-19T00:57 |
