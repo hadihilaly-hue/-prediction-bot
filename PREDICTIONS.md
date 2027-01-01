@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-01 02:18 UTC. Cash **$1227.44** (started $1000.00), realized PnL **$403.84**, fees $109.07, settled 337, wins 144, open positions 14.
+Updated 2027-01-01 02:48 UTC. Cash **$1227.44** (started $1000.00), realized PnL **$403.84**, fees $109.07, settled 337, wins 144, open positions 14.
 
 Brier (lower is better): strategy 0.1873 vs market price 0.1876.
 
@@ -49,12 +49,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 02:18 | sharp\_lane | KXLALIGAGAME-27JAN10OSABAR-TIE — YES: Kalshi says 12%, we say 13%; would buy at 12¢ | yes | 0.1200 | 0.1291 | +0.0072 | 83 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-27JAN10OSABAR-TIE |
-| 2027-01-01 02:18 | sharp\_lane | KXLALIGAGAME-27JAN10ATHVIL-ATH — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.4997 | +0.0053 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN10ATHVIL-ATH |
-| 2027-01-01 02:18 | sharp\_lane | KXLALIGAGAME-27JAN09ATMSAN-TIE — NO: Kalshi says 87%, we say 88%; placed order at 87¢ | no | 0.8700 | 0.8839 | +0.0119 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN09ATMSAN-TIE |
-| 2027-01-01 02:18 | sharp\_lane | KXLALIGAGAME-27JAN03VILSEV-TIE — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7586 | +0.0054 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03VILSEV-TIE |
-| 2027-01-01 02:18 | sharp\_lane | KXLALIGAGAME-27JAN03RCCDEP-DEP — YES: Kalshi says 22%, we say 23%; would buy at 22¢ | yes | 0.2200 | 0.2324 | +0.0094 | 45 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-27JAN03RCCDEP-DEP |
-| 2027-01-01 02:18 | sharp\_lane | KXLALIGAGAME-27JAN03MCFELC-ELC — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6492 | +0.0052 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03MCFELC-ELC |
+| 2027-01-01 02:18 | sharp\_lane | Tie is the result — YES: Kalshi says 12%, we say 13%; would buy at 12¢ | yes | 0.1200 | 0.1291 | +0.0072 | 83 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-27JAN10OSABAR-TIE |
+| 2027-01-01 02:18 | sharp\_lane | Bilbao wins — YES: Kalshi says 49%, we say 50%; placed order at 49¢ | yes | 0.4900 | 0.4997 | +0.0053 | 20 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN10ATHVIL-ATH |
+| 2027-01-01 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 87%, we say 88%; placed order at 87¢ | no | 0.8700 | 0.8839 | +0.0119 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN09ATMSAN-TIE |
+| 2027-01-01 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7586 | +0.0054 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03VILSEV-TIE |
+| 2027-01-01 02:18 | sharp\_lane | Deportivo De La Coruna wins — YES: Kalshi says 22%, we say 23%; would buy at 22¢ | yes | 0.2200 | 0.2324 | +0.0094 | 45 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-27JAN03RCCDEP-DEP |
+| 2027-01-01 02:18 | sharp\_lane | Elche wins — NO: Kalshi says 64%, we say 65%; placed order at 64¢ | no | 0.6400 | 0.6492 | +0.0052 | 15 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN03MCFELC-ELC |
 | 2027-01-01 02:18 | sharp\_lane | Vallecano wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1893 | +0.0067 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXLALIGAGAME-27JAN02RVCATM-RVC |
 | 2027-01-01 00:28 | sharp\_lane | Las Vegas wins — NO: Kalshi says 29%, we say 30%; would buy at 29¢ | no | 0.2900 | 0.3041 | +0.0105 | 34 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-LV |
 | 2027-01-01 00:28 | sharp\_lane | Baltimore wins — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1706 | +0.0082 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC31BALCIN-BAL |

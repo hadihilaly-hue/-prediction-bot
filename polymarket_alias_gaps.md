@@ -13,58 +13,58 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Arizona State` (5 events)
 - `Arsenal FC` (141 events)
 - `Aston Villa FC` (157 events)
-- `Athletic Club` (10 events)
+- `Athletic Club` (13 events)
 - `BV Borussia 09 Dortmund` (5 events)
 - `Bayer 04 Leverkusen` (5 events)
 - `Boise State` (1 events)
 - `Brentford FC` (173 events)
 - `Brighton & Hove Albion FC` (135 events)
 - `Chelsea FC` (104 events)
-- `Club Atlético de Madrid` (8 events)
+- `Club Atlético de Madrid` (9 events)
 - `Coventry City FC` (136 events)
 - `Crystal Palace FC` (139 events)
-- `Deportivo Alavés` (8 events)
+- `Deportivo Alavés` (9 events)
 - `Everton FC` (105 events)
 - `FC Augsburg` (5 events)
-- `FC Barcelona` (2 events)
+- `FC Barcelona` (4 events)
 - `Fulham FC` (172 events)
-- `Getafe CF` (15 events)
+- `Getafe CF` (19 events)
 - `Hull City AFC` (138 events)
 - `Iowa State` (14 events)
 - `Ipswich Town FC` (175 events)
 - `Jacksonville State` (5 events)
 - `Leeds United FC` (91 events)
-- `Levante UD` (8 events)
+- `Levante UD` (10 events)
 - `Liverpool FC` (173 events)
 - `Manchester City FC` (70 events)
 - `Manchester United FC` (136 events)
 - `Montreal Canadiens` (3 events)
-- `Málaga CF` (11 events)
+- `Málaga CF` (14 events)
 - `Newcastle United FC` (99 events)
 - `North Dakota State` (14 events)
 - `Nottingham Forest FC` (150 events)
 - `Oklahoma State` (8 events)
 - `Oregon State` (6 events)
 - `Penn State` (9 events)
-- `RC Celta de Vigo` (15 events)
-- `RC Deportivo A Coruña` (13 events)
-- `RCD Espanyol de Barcelona` (3 events)
-- `Rayo Vallecano de Madrid` (4 events)
-- `Real Betis Balompié` (3 events)
-- `Real Madrid CF` (13 events)
-- `Real Racing Club` (9 events)
-- `Real Sociedad de Fútbol` (2 events)
+- `RC Celta de Vigo` (17 events)
+- `RC Deportivo A Coruña` (15 events)
+- `RCD Espanyol de Barcelona` (5 events)
+- `Rayo Vallecano de Madrid` (5 events)
+- `Real Betis Balompié` (4 events)
+- `Real Madrid CF` (16 events)
+- `Real Racing Club` (12 events)
+- `Real Sociedad de Fútbol` (4 events)
 - `SC Paderborn 07` (5 events)
 - `SV 07 Elversberg` (5 events)
 - `San Diego State` (6 events)
-- `Sevilla FC` (2 events)
+- `Sevilla FC` (4 events)
 - `South Dakota State` (1 events)
 - `Sunderland AFC` (177 events)
 - `TSG 1899 Hoffenheim` (1 events)
 - `Texas State` (3 events)
 - `Tottenham Hotspur FC` (105 events)
-- `Valencia CF` (3 events)
-- `Villarreal CF` (3 events)
+- `Valencia CF` (5 events)
+- `Villarreal CF` (5 events)
 - `delaware-blue-hens:0.55-0.61` (1 events)
 - `golden-state-warriors:0.685 vs kalshi 0.5750` (1 events)
 - `los-angeles-lakers:0.495 vs kalshi 0.6050` (1 events)
@@ -139,7 +139,16 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-26DEC20RCCATM` | no_market | 2 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC20RVCMCF` | no_market | 2 | 2026-12-20T00:17 |
 | `KXLALIGAGAME-26DEC21ATHRBB` | no_market | 3 | 2026-12-21T00:17 |
+| `KXLALIGAGAME-27JAN02ESPBAR` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN02RSOOSA` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN02RVCATM` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN03MCFELC` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN03RCCDEP` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN03RMAGET` | no_market | 1 | 2027-01-01T02:47 |
 | `KXLALIGAGAME-27JAN03SANATH` | no_market | 7 | 2027-01-01T00:17 |
+| `KXLALIGAGAME-27JAN03VILSEV` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN04RBBALA` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN08ELCGET` | no_market | 1 | 2027-01-01T02:47 |
 | `KXNBAGAME-26DEC23GSWLAC` | mismatch | 1 | 2026-12-24T02:47 |
 | `KXNBAGAME-26DEC25PHILAL` | mismatch | 1 | 2026-12-25T01:25 |
 | `KXNCAAFGAME-26DEC19BSUTEX` | no_market | 1 | 2026-12-19T00:18 |
