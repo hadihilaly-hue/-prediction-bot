@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-01 00:18 UTC. Cash **$1227.44** (started $1000.00), realized PnL **$413.62**, fees $109.07, settled 336, wins 144, open positions 15.
+Updated 2027-01-01 00:28 UTC. Cash **$1227.44** (started $1000.00), realized PnL **$413.62**, fees $109.07, settled 336, wins 144, open positions 15.
 
 Brier (lower is better): strategy 0.1872 vs market price 0.1875.
 
@@ -50,6 +50,8 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-01 00:28 | sharp\_lane | Las Vegas wins — NO: Kalshi says 29%, we say 30%; would buy at 29¢ | no | 0.2900 | 0.3041 | +0.0105 | 34 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-LV |
+| 2027-01-01 00:28 | sharp\_lane | Baltimore wins — YES: Kalshi says 16%, we say 17%; placed order at 16¢ | yes | 0.1600 | 0.1706 | +0.0082 | 62 | yes | open | sharp lane longshot maker \(at\_bid\) | KXNFLGAME-26DEC31BALCIN-BAL |
 | 2026-12-31 22:18 | sharp\_lane | Manchester United wins — NO: Kalshi says 51%, we say 52%; placed order at 51¢ | no | 0.5100 | 0.5210 | +0.0066 | 19 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN07MUNNEW-MUN |
 | 2026-12-31 22:18 | sharp\_lane | Tie is the result — YES: Kalshi says 26%, we say 27%; would buy at 26¢ | yes | 0.2600 | 0.2695 | +0.0062 | 38 | no | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06IPSCOV-TIE |
 | 2026-12-31 22:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7587 | +0.0054 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06CRYCFC-TIE |
