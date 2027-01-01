@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-01 19:48 UTC. Cash **$1234.68** (started $1000.00), realized PnL **$410.90**, fees $109.17, settled 338, wins 145, open positions 14.
+Updated 2027-01-01 20:18 UTC. Cash **$1234.68** (started $1000.00), realized PnL **$410.90**, fees $109.17, settled 338, wins 145, open positions 14.
 
 Brier (lower is better): strategy 0.1873 vs market price 0.1876.
 
@@ -49,10 +49,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 19:48 | sharp\_lane | KXEPLGAME-27JAN06FULTOT-TOT — NO: Kalshi says 53%, we say 54%; placed order at 53¢ | no | 0.5300 | 0.5418 | +0.0074 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06FULTOT-TOT |
-| 2027-01-01 19:48 | sharp\_lane | KXEPLGAME-27JAN03CFCNEW-NEW — YES: Kalshi says 21%, we say 22%; would buy at 21¢ | yes | 0.2100 | 0.2217 | +0.0088 | 47 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN03CFCNEW-NEW |
+| 2027-01-01 19:48 | sharp\_lane | Tottenham wins — NO: Kalshi says 53%, we say 54%; placed order at 53¢ | no | 0.5300 | 0.5418 | +0.0074 | 18 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06FULTOT-TOT |
+| 2027-01-01 19:48 | sharp\_lane | Newcastle wins — YES: Kalshi says 21%, we say 22%; would buy at 21¢ | yes | 0.2100 | 0.2217 | +0.0088 | 47 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN03CFCNEW-NEW |
 | 2027-01-01 19:48 | sharp\_lane | Tie is the result — NO: Kalshi says 86%, we say 87%; placed order at 86¢ | no | 0.8600 | 0.8680 | +0.0059 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02LFCCOV-TIE |
-| 2027-01-01 19:48 | sharp\_lane | KXEPLGAME-27JAN02BOUAVL-TIE — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7407 | +0.0072 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-TIE |
+| 2027-01-01 19:48 | sharp\_lane | Tie is the result — NO: Kalshi says 73%, we say 74%; placed order at 73¢ | no | 0.7300 | 0.7407 | +0.0072 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-TIE |
 | 2027-01-01 18:18 | sharp\_lane | Carolina wins — YES: Kalshi says 33%, we say 34%; would buy at 33¢ | yes | 0.3300 | 0.3414 | +0.0075 | 30 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03SEACAR-CAR |
 | 2027-01-01 18:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 35%; would buy at 34¢ | no | 0.3400 | 0.3512 | +0.0072 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-LAR |
 | 2027-01-01 18:18 | sharp\_lane | Chicago wins — YES: Kalshi says 68%, we say 70%; would buy at 68¢ | yes | 0.6800 | 0.6964 | +0.0126 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DETCHI-CHI |
