@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-01 10:48 UTC. Cash **$1244.44** (started $1000.00), realized PnL **$410.90**, fees $109.07, settled 338, wins 145, open positions 13.
+Updated 2027-01-01 11:17 UTC. Cash **$1234.68** (started $1000.00), realized PnL **$410.90**, fees $109.17, settled 338, wins 145, open positions 14.
 
 Brier (lower is better): strategy 0.1873 vs market price 0.1876.
 
@@ -14,7 +14,7 @@ Per league (Kalshi series):
 - `KXBUNDESLIGAGAME`: open 0, settled 5, wins 3, realized PnL $75.16, Brier 0.4459 vs market 0.4635
 - `KXEPLGAME`: open 2, settled 25, wins 8, realized PnL $-138.62, Brier 0.1717 vs market 0.1648
 - `KXLALIGAGAME`: open 1, settled 24, wins 9, realized PnL $-72.07, Brier 0.1010 vs market 0.0978
-- `KXLIGUE1GAME`: open 0, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
+- `KXLIGUE1GAME`: open 1, settled 8, wins 1, realized PnL $-37.86, Brier 0.0761 vs market 0.0724
 - `KXMLBGAME`: open 0, settled 5, wins 5, realized PnL $352.16, Brier 0.5809 vs market 0.6401
 - `KXMLSGAME`: open 0, settled 4, wins 1, realized PnL $-21.50, Brier 0.1083 vs market 0.0696
 - `KXNCAAFGAME`: open 9, settled 118, wins 59, realized PnL $558.42, Brier 0.1842 vs market 0.1890
@@ -26,13 +26,14 @@ Per league (Kalshi series):
 - `KXUELGAME`: open 0, settled 21, wins 10, realized PnL $155.07, Brier 0.2259 vs market 0.2288
 - `KXUFCFIGHT`: open 0, settled 2, wins 2, realized PnL $164.02, Brier 0.6503 vs market 0.6889
 
-## Open positions (13)
+## Open positions (14)
 
 | bet | game | contracts | cost | our chance | ticker |
 |---|---|---|---|---|---|
 | Manchester United does NOT win | Brighton vs Manchester United \(Jan 2\) | 12 | $9.64 | 81% | `KXEPLGAME-27JAN02BRIMUN-MUN` |
 | Brighton wins | Brighton vs Bournemouth \(Jan 5\) | 18 | $9.86 | 57% | `KXEPLGAME-27JAN05BRIBOU-BRI` |
 | Bilbao wins | Santander vs Bilbao \(Jan 3\) | 18 | $9.98 | 56% | `KXLALIGAGAME-27JAN03SANATH-ATH` |
+| Lorient does NOT win | Lorient vs Auxerre \(Jan 2\) | 23 | $9.76 | 43% | `KXLIGUE1GAME-27JAN02FCLAUX-FCL` |
 | Georgia wins | BYU vs Georgia \(Jan 1\) | 11 | $9.60 | 88% | `KXNCAAFGAME-27JAN01BYUUGA-UGA` |
 | Iowa does NOT win | Iowa vs Notre Dame \(Jan 1\) | 32 | $24.73 | 78% | `KXNCAAFGAME-27JAN01IOWAND-IOWA` |
 | Notre Dame wins | Iowa vs Notre Dame \(Jan 1\) | 12 | $9.28 | 79% | `KXNCAAFGAME-27JAN01IOWAND-ND` |
@@ -52,7 +53,7 @@ Per league (Kalshi series):
 | 2027-01-01 10:18 | sharp\_lane | Le Havre wins — NO: Kalshi says 89%, we say 90%; placed order at 89¢ | no | 0.8900 | 0.8986 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN03PARHAC-HAC |
 | 2027-01-01 10:18 | sharp\_lane | Le Mans wins — YES: Kalshi says 24%, we say 25%; would buy at 24¢ | yes | 0.2400 | 0.2516 | +0.0084 | 41 | no | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-27JAN03MANOL-MAN |
 | 2027-01-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7373 | +0.0137 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02STBOLM-TIE |
-| 2027-01-01 10:18 | sharp\_lane | Lorient wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4293 | +0.0050 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02FCLAUX-FCL |
+| 2027-01-01 10:18 | sharp\_lane | Lorient wins — NO: Kalshi says 42%, we say 43%; bought at 42¢ | no | 0.4200 | 0.4293 | +0.0050 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02FCLAUX-FCL |
 | 2027-01-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7560 | +0.0126 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02ESTREN-TIE |
 | 2027-01-01 10:18 | sharp\_lane | Nice wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7514 | +0.0081 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02ASMNIC-NIC |
 | 2027-01-01 07:48 | sharp\_lane | Leeds United wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2930 | +0.0095 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06LEEMCI-LEE |
