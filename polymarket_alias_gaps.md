@@ -23,7 +23,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Brentford FC` (172 events)
 - `Brighton & Hove Albion FC` (134 events)
 - `Chelsea FC` (104 events)
-- `Club Atlético de Madrid` (9 events)
+- `Club Atlético de Madrid` (10 events)
 - `Coventry City FC` (136 events)
 - `Crystal Palace FC` (139 events)
 - `Deportivo Alavés` (9 events)
@@ -58,14 +58,14 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Paris Saint-Germain FC` (1 events)
 - `Penn State` (9 events)
 - `RC Celta de Vigo` (17 events)
-- `RC Deportivo A Coruña` (15 events)
+- `RC Deportivo A Coruña` (16 events)
 - `RC Strasbourg Alsace` (3 events)
 - `RCD Espanyol de Barcelona` (5 events)
 - `Racing Club de Lens` (1 events)
-- `Rayo Vallecano de Madrid` (5 events)
+- `Rayo Vallecano de Madrid` (6 events)
 - `Real Betis Balompié` (4 events)
 - `Real Madrid CF` (16 events)
-- `Real Racing Club` (12 events)
+- `Real Racing Club` (13 events)
 - `Real Sociedad de Fútbol` (4 events)
 - `SC Paderborn 07` (5 events)
 - `SV 07 Elversberg` (5 events)
@@ -164,6 +164,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXLALIGAGAME-27JAN03VILSEV` | no_market | 1 | 2027-01-01T02:47 |
 | `KXLALIGAGAME-27JAN04RBBALA` | no_market | 1 | 2027-01-01T02:47 |
 | `KXLALIGAGAME-27JAN08ELCGET` | no_market | 1 | 2027-01-01T02:47 |
+| `KXLALIGAGAME-27JAN09ATMSAN` | no_market | 1 | 2027-01-01T16:47 |
 | `KXLIGUE1GAME-27JAN02ASMNIC` | no_market | 1 | 2027-01-01T10:47 |
 | `KXLIGUE1GAME-27JAN02ESTREN` | no_market | 1 | 2027-01-01T10:47 |
 | `KXLIGUE1GAME-27JAN02FCLAUX` | no_market | 1 | 2027-01-01T10:47 |
