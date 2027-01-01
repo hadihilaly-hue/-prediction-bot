@@ -48,7 +48,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Montreal Canadiens` (3 events)
 - `Málaga CF` (14 events)
 - `Newcastle United FC` (99 events)
-- `North Dakota State` (14 events)
+- `North Dakota State` (15 events)
 - `Nottingham Forest FC` (150 events)
 - `OGC Nice` (4 events)
 - `Oklahoma State` (8 events)
@@ -187,6 +187,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNCAAFGAME-26DEC29OKSTCLEM` | no_market | 8 | 2026-12-29T00:07 |
 | `KXNCAAFGAME-26DEC30LOUAUB` | no_market | 9 | 2026-12-30T00:17 |
 | `KXNCAAFGAME-26DEC30PSUUK` | no_market | 9 | 2026-12-30T00:17 |
+| `KXNCAAFGAME-27JAN01TEXWAKE` | no_market | 1 | 2027-01-01T19:17 |
 | `KXNCAAFGAME-27JAN02ISULSU` | no_market | 7 | 2027-01-01T00:17 |
 | `KXNCAAFGAME-27JAN02OHIONDSU` | no_market | 7 | 2027-01-01T00:17 |
 | `KXNCAAMBGAME-26DEC29AFAUTAH` | no_market | 2 | 2026-12-30T00:17 |
