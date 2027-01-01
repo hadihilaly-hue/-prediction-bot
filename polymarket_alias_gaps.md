@@ -34,7 +34,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `FC Lorient` (4 events)
 - `Fulham FC` (166 events)
 - `Getafe CF` (19 events)
-- `Hull City AFC` (133 events)
+- `Hull City AFC` (132 events)
 - `Iowa State` (14 events)
 - `Ipswich Town FC` (169 events)
 - `Jacksonville State` (5 events)
@@ -42,12 +42,12 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Leeds United FC` (86 events)
 - `Levante UD` (10 events)
 - `Lille OSC` (3 events)
-- `Liverpool FC` (168 events)
-- `Manchester City FC` (69 events)
+- `Liverpool FC` (167 events)
+- `Manchester City FC` (68 events)
 - `Manchester United FC` (136 events)
 - `Montreal Canadiens` (3 events)
 - `Málaga CF` (14 events)
-- `Newcastle United FC` (98 events)
+- `Newcastle United FC` (97 events)
 - `North Dakota State` (15 events)
 - `Nottingham Forest FC` (150 events)
 - `OGC Nice` (4 events)
@@ -109,7 +109,7 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXEPLGAME-26DEC26FULBRI` | no_market | 8 | 2026-12-26T00:17 |
 | `KXEPLGAME-26DEC26HULLFC` | no_market | 8 | 2026-12-26T00:17 |
 | `KXEPLGAME-26DEC26IPSBRE` | no_market | 8 | 2026-12-26T00:17 |
-| `KXEPLGAME-26DEC26NEWMCI` | no_market | 9 | 2026-12-26T00:17 |
+| `KXEPLGAME-26DEC26NEWMCI` | no_market | 8 | 2026-12-26T00:17 |
 | `KXEPLGAME-26DEC26TOTBOU` | no_market | 8 | 2026-12-26T00:17 |
 | `KXEPLGAME-26DEC27COVCFC` | no_market | 9 | 2026-12-27T00:17 |
 | `KXEPLGAME-26DEC27CRYARS` | no_market | 9 | 2026-12-27T00:17 |
