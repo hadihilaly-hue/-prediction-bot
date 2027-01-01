@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-01 10:18 UTC. Cash **$1244.44** (started $1000.00), realized PnL **$410.90**, fees $109.07, settled 338, wins 145, open positions 13.
+Updated 2027-01-01 10:48 UTC. Cash **$1244.44** (started $1000.00), realized PnL **$410.90**, fees $109.07, settled 338, wins 145, open positions 13.
 
 Brier (lower is better): strategy 0.1873 vs market price 0.1876.
 
@@ -48,13 +48,13 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN03RCLPSG-RCL — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1879 | +0.0053 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-27JAN03RCLPSG-RCL |
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN03PARHAC-HAC — NO: Kalshi says 89%, we say 90%; placed order at 89¢ | no | 0.8900 | 0.8986 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN03PARHAC-HAC |
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN03MANOL-MAN — YES: Kalshi says 24%, we say 25%; would buy at 24¢ | yes | 0.2400 | 0.2516 | +0.0084 | 41 | no | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-27JAN03MANOL-MAN |
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN02STBOLM-TIE — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7373 | +0.0137 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02STBOLM-TIE |
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN02FCLAUX-FCL — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4293 | +0.0050 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02FCLAUX-FCL |
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN02ESTREN-TIE — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7560 | +0.0126 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02ESTREN-TIE |
-| 2027-01-01 10:18 | sharp\_lane | KXLIGUE1GAME-27JAN02ASMNIC-NIC — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7514 | +0.0081 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02ASMNIC-NIC |
+| 2027-01-01 10:18 | sharp\_lane | Lens wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1879 | +0.0053 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-27JAN03RCLPSG-RCL |
+| 2027-01-01 10:18 | sharp\_lane | Le Havre wins — NO: Kalshi says 89%, we say 90%; placed order at 89¢ | no | 0.8900 | 0.8986 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN03PARHAC-HAC |
+| 2027-01-01 10:18 | sharp\_lane | Le Mans wins — YES: Kalshi says 24%, we say 25%; would buy at 24¢ | yes | 0.2400 | 0.2516 | +0.0084 | 41 | no | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-27JAN03MANOL-MAN |
+| 2027-01-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 74%; placed order at 72¢ | no | 0.7200 | 0.7373 | +0.0137 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02STBOLM-TIE |
+| 2027-01-01 10:18 | sharp\_lane | Lorient wins — NO: Kalshi says 42%, we say 43%; placed order at 42¢ | no | 0.4200 | 0.4293 | +0.0050 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02FCLAUX-FCL |
+| 2027-01-01 10:18 | sharp\_lane | Tie is the result — NO: Kalshi says 74%, we say 76%; placed order at 74¢ | no | 0.7400 | 0.7560 | +0.0126 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02ESTREN-TIE |
+| 2027-01-01 10:18 | sharp\_lane | Nice wins — NO: Kalshi says 74%, we say 75%; placed order at 74¢ | no | 0.7400 | 0.7514 | +0.0081 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN02ASMNIC-NIC |
 | 2027-01-01 07:48 | sharp\_lane | Leeds United wins — YES: Kalshi says 28%, we say 29%; placed order at 28¢ | yes | 0.2800 | 0.2930 | +0.0095 | 35 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06LEEMCI-LEE |
 | 2027-01-01 07:48 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7770 | +0.0138 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05SUNLFC-TIE |
 | 2027-01-01 07:48 | sharp\_lane | Tottenham wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.2027 | +0.0100 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-TOT |
