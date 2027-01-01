@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-01 18:18 UTC. Cash **$1234.68** (started $1000.00), realized PnL **$410.90**, fees $109.17, settled 338, wins 145, open positions 14.
+Updated 2027-01-01 18:48 UTC. Cash **$1234.68** (started $1000.00), realized PnL **$410.90**, fees $109.17, settled 338, wins 145, open positions 14.
 
 Brier (lower is better): strategy 0.1873 vs market price 0.1876.
 
@@ -49,10 +49,10 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 18:18 | sharp\_lane | KXNFLGAME-27JAN03SEACAR-CAR — YES: Kalshi says 33%, we say 34%; would buy at 33¢ | yes | 0.3300 | 0.3414 | +0.0075 | 30 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03SEACAR-CAR |
+| 2027-01-01 18:18 | sharp\_lane | Carolina wins — YES: Kalshi says 33%, we say 34%; would buy at 33¢ | yes | 0.3300 | 0.3414 | +0.0075 | 30 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03SEACAR-CAR |
 | 2027-01-01 18:18 | sharp\_lane | Los Angeles R wins — NO: Kalshi says 34%, we say 35%; would buy at 34¢ | no | 0.3400 | 0.3512 | +0.0072 | 29 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-LAR |
 | 2027-01-01 18:18 | sharp\_lane | Chicago wins — YES: Kalshi says 68%, we say 70%; would buy at 68¢ | yes | 0.6800 | 0.6964 | +0.0126 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DETCHI-CHI |
-| 2027-01-01 18:18 | sharp\_lane | KXNFLGAME-27JAN03DENNE-NE — YES: Kalshi says 42%, we say 43%; would buy at 42¢ | yes | 0.4200 | 0.4326 | +0.0083 | 23 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DENNE-NE |
+| 2027-01-01 18:18 | sharp\_lane | New England wins — YES: Kalshi says 42%, we say 43%; would buy at 42¢ | yes | 0.4200 | 0.4326 | +0.0083 | 23 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03DENNE-NE |
 | 2027-01-01 18:18 | sharp\_lane | Jacksonville wins — YES: Kalshi says 73%, we say 74%; would buy at 73¢ | yes | 0.7300 | 0.7387 | +0.0053 | 13 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN02WASJAC-JAC |
 | 2027-01-01 10:18 | sharp\_lane | Lens wins — YES: Kalshi says 18%, we say 19%; would buy at 18¢ | yes | 0.1800 | 0.1879 | +0.0053 | 55 | no | open | sharp lane longshot maker \(at\_bid\) | KXLIGUE1GAME-27JAN03RCLPSG-RCL |
 | 2027-01-01 10:18 | sharp\_lane | Le Havre wins — NO: Kalshi says 89%, we say 90%; placed order at 89¢ | no | 0.8900 | 0.8986 | +0.0069 | 11 | yes | open | sharp lane main maker \(at\_bid\) | KXLIGUE1GAME-27JAN03PARHAC-HAC |
