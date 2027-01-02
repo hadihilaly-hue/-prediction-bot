@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-02 12:18 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
+Updated 2027-01-02 12:48 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
 
 Brier (lower is better): strategy 0.1868 vs market price 0.1871.
 
@@ -46,7 +46,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-02 12:18 | sharp\_lane | KXEPLGAME-27JAN06LEEMCI-MCI — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4313 | +0.0071 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06LEEMCI-MCI |
+| 2027-01-02 12:18 | sharp\_lane | Manchester City wins — YES: Kalshi says 42%, we say 43%; placed order at 42¢ | yes | 0.4200 | 0.4313 | +0.0071 | 23 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06LEEMCI-MCI |
 | 2027-01-02 12:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7770 | +0.0138 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05SUNLFC-TIE |
 | 2027-01-02 12:18 | sharp\_lane | Tottenham wins — YES: Kalshi says 19%, we say 20%; would buy at 19¢ | yes | 0.1900 | 0.1998 | +0.0071 | 52 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN03MCITOT-TOT |
 | 2027-01-02 08:18 | sharp\_lane | Arizona wins — NO: Kalshi says 68%, we say 70%; would buy at 68¢ | no | 0.6800 | 0.6969 | +0.0131 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-ARI |
