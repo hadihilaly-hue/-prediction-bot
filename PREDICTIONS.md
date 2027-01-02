@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-02 02:18 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
+Updated 2027-01-02 02:48 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
 
 Brier (lower is better): strategy 0.1868 vs market price 0.1871.
 
@@ -48,7 +48,7 @@ Per league (Kalshi series):
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2027-01-02 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7603 | +0.0070 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06CRYCFC-TIE |
 | 2027-01-02 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7751 | +0.0119 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05NFOHUL-TIE |
-| 2027-01-02 02:18 | sharp\_lane | KXEPLGAME-27JAN05EVEAVL-EVE — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3097 | +0.0060 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05EVEAVL-EVE |
+| 2027-01-02 02:18 | sharp\_lane | Everton wins — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3097 | +0.0060 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05EVEAVL-EVE |
 | 2027-01-02 02:18 | sharp\_lane | Brentford wins — YES: Kalshi says 15%, we say 17%; would buy at 15¢ | yes | 0.1500 | 0.1659 | +0.0137 | 66 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN05ARSBRE-BRE |
 | 2027-01-02 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7323 | +0.0088 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02NFOFUL-TIE |
 | 2027-01-02 02:18 | sharp\_lane | Aston Villa wins — NO: Kalshi says 68%, we say 70%; placed order at 68¢ | no | 0.6800 | 0.6955 | +0.0117 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-AVL |

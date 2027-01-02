@@ -39,7 +39,7 @@ them as `polymarket_names` in `teams.json` once checked.
 - `Liverpool FC` (169 events)
 - `Manchester City FC` (67 events)
 - `Manchester United FC` (139 events)
-- `Montreal Canadiens` (3 events)
+- `Montreal Canadiens` (2 events)
 - `Málaga CF` (16 events)
 - `Newcastle United FC` (94 events)
 - `North Dakota State` (16 events)
@@ -283,7 +283,6 @@ them as `polymarket_names` in `teams.json` once checked.
 | `KXNFLGAME-27JAN03PITTEN` | no_market | 8 | 2027-01-02T00:17 |
 | `KXNFLGAME-27JAN03SEACAR` | no_market | 8 | 2027-01-02T00:17 |
 | `KXNFLGAME-27JAN04HOUGB` | no_market | 6 | 2027-01-02T00:17 |
-| `KXNHLGAME-26DEC19MTLMIN` | no_market | 1 | 2026-12-19T02:48 |
 | `KXNHLGAME-26DEC22MTLCBJ` | no_market | 1 | 2026-12-22T00:47 |
 | `KXNHLGAME-26DEC27BOSNJ` | no_market | 2 | 2026-12-28T00:07 |
 | `KXNHLGAME-26DEC27COLANA` | no_market | 2 | 2026-12-28T00:07 |
