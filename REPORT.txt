@@ -3,21 +3,21 @@
 ┃ metric               ┃   value ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
 │ starting cash        │ 1000.00 │
-│ cash                 │ 1278.68 │
-│ open positions       │      12 │
-│ open cost            │  142.21 │
-│ settled fills        │     340 │
-│ wins                 │     147 │
-│ realized pnl         │  420.89 │
+│ cash                 │ 1289.68 │
+│ open positions       │      11 │
+│ open cost            │  132.61 │
+│ settled fills        │     341 │
+│ wins                 │     148 │
+│ realized pnl         │  422.29 │
 │ fees paid            │  109.17 │
-│ brier (strategy)     │  0.1869 │
-│ brier (market price) │  0.1872 │
+│ brier (strategy)     │  0.1868 │
+│ brier (market price) │  0.1871 │
 └──────────────────────┴─────────┘
                                   Per strategy                                  
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┓
 ┃ strategy     ┃ settled ┃ wins ┃ realized pnl ┃  fees ┃  brier ┃ market brier ┃
 ┡━━━━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━┩
-│ sharp_lane   │     181 │   97 │      -147.70 │ 15.13 │ 0.1658 │       0.1649 │
+│ sharp_lane   │     182 │   98 │      -146.30 │ 15.13 │ 0.1654 │       0.1645 │
 │ sportsbook_… │      62 │   18 │       176.90 │ 42.09 │ 0.1945 │       0.1951 │
 │ sportsbook_… │      19 │   14 │        -4.54 │  9.96 │ 0.1867 │       0.1821 │
 │ underdog_va… │      78 │   18 │       396.23 │ 41.99 │ 0.1949 │       0.1962 │
@@ -32,7 +32,7 @@
 │ KXLIGUE1GAME  │    1 │       8 │    1 │       -37.86 │ 0.0761 │       0.0724 │
 │ KXMLBGAME     │    0 │       5 │    5 │       352.16 │ 0.5809 │       0.6401 │
 │ KXMLSGAME     │    0 │       4 │    1 │       -21.50 │ 0.1083 │       0.0696 │
-│ KXNCAAFGAME   │    7 │     120 │   61 │       568.41 │ 0.1833 │       0.1881 │
+│ KXNCAAFGAME   │    6 │     121 │   62 │       569.81 │ 0.1829 │       0.1878 │
 │ KXNCAAMBGAME  │    0 │      19 │   10 │        -0.77 │ 0.1800 │       0.1774 │
 │ KXNFLGAME     │    1 │      68 │   26 │      -434.49 │ 0.1737 │       0.1616 │
 │ KXNHLGAME     │    0 │       4 │    0 │       -79.22 │ 0.1013 │       0.0752 │
@@ -58,9 +58,6 @@
 │ Lorient does │ Lorient vs   │ no   │ 23    │ 9.76  │ 0.429    │ KXLIGUE1GAM… │
 │ NOT win      │ Auxerre (Jan │      │       │       │          │              │
 │              │ 2)           │      │       │       │          │              │
-│ Georgia wins │ BYU vs       │ yes  │ 11    │ 9.60  │ 0.883    │ KXNCAAFGAME… │
-│              │ Georgia (Jan │      │       │       │          │              │
-│              │ 1)           │      │       │       │          │              │
 │ Wake Forest  │ Texas vs     │ no   │ 16    │ 9.67  │ 0.611    │ KXNCAAFGAME… │
 │ does NOT win │ Wake Forest  │      │       │       │          │              │
 │              │ (Jan 1)      │      │       │       │          │              │
