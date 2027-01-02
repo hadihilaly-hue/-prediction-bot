@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-02 07:48 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
+Updated 2027-01-02 08:18 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
 
 Brier (lower is better): strategy 0.1868 vs market price 0.1871.
 
@@ -46,6 +46,7 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 08:18 | sharp\_lane | Arizona wins — NO: Kalshi says 68%, we say 70%; would buy at 68¢ | no | 0.6800 | 0.6969 | +0.0131 | 14 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LVARI-ARI |
 | 2027-01-02 03:48 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 76%; placed order at 72¢ | no | 0.7200 | 0.7570 | +0.0335 | 13 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-27JAN16RENRCL-TIE |
 | 2027-01-02 03:48 | sharp\_lane | Le Mans wins — NO: Kalshi says 77%, we say 80%; placed order at 77¢ | no | 0.7700 | 0.8012 | +0.0281 | 12 | yes | open | sharp lane main maker \(bid\_plus\_1\) | KXLIGUE1GAME-27JAN16RCSMAN-MAN |
 | 2027-01-02 03:48 | sharp\_lane | Le Havre wins — YES: Kalshi says 12%, we say 15%; would buy at 12¢ | yes | 0.1200 | 0.1505 | +0.0287 | 83 | no | open | sharp lane longshot maker \(bid\_plus\_1\) | KXLIGUE1GAME-27JAN16NICHAC-HAC |
