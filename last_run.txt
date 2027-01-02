@@ -1,1 +1,30 @@
  scanned=3000 signals=0 filled=0 orders_placed=0 settled=0 cash=1289.68
+ scanned=1071 signals=0 filled=0 orders_placed=5 settled=0 cash=1289.68
+underdog lane: orders_placed=0 bought_at_ask=0 pulled=0 
+skipped=[cohort_rejected=3]
+sharp lane: orders_placed=5 bought_at_ask=0 pulled=2 skipped=[cohort_rejected=1,
+sharp_lane_edge=17, sharp_lane_game=10, sharp_lane_held=1, sharp_lane_resting=4]
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━━━━━┓
+┃ strategy   ┃ ticker     ┃ side ┃ price  ┃ fair   ┃ edge   ┃ size ┃ why       ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━━━━━┩
+│ sharp_lane │ KXLIGUE1G… │ no   │ 0.7600 │ 0.7747 │ 0.0115 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLIGUE1G… │ no   │ 0.7900 │ 0.7981 │ 0.0052 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (at_bid)  │
+│ sharp_lane │ KXLIGUE1G… │ no   │ 0.7000 │ 0.7394 │ 0.0357 │ 14   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLIGUE1G… │ no   │ 0.7700 │ 0.8012 │ 0.0281 │ 12   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+│ sharp_lane │ KXLIGUE1G… │ no   │ 0.7200 │ 0.7570 │ 0.0335 │ 13   │ sharp     │
+│            │            │      │        │        │        │      │ lane main │
+│            │            │      │        │        │        │      │ maker     │
+│            │            │      │        │        │        │      │ (bid_plu… │
+└────────────┴────────────┴──────┴────────┴────────┴────────┴──────┴───────────┘
