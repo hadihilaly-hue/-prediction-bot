@@ -1,6 +1,6 @@
 # Paper-trading predictions
 
-Updated 2027-01-02 01:48 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
+Updated 2027-01-02 02:18 UTC. Cash **$1289.68** (started $1000.00), realized PnL **$422.29**, fees $109.17, settled 341, wins 148, open positions 11.
 
 Brier (lower is better): strategy 0.1868 vs market price 0.1871.
 
@@ -46,6 +46,12 @@ Per league (Kalshi series):
 
 | when (UTC) | strategy | prediction | side | price | fair | edge | size | traded | result | why | ticker |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 75%, we say 76%; placed order at 75¢ | no | 0.7500 | 0.7603 | +0.0070 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN06CRYCFC-TIE |
+| 2027-01-02 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 76%, we say 78%; placed order at 76¢ | no | 0.7600 | 0.7751 | +0.0119 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05NFOHUL-TIE |
+| 2027-01-02 02:18 | sharp\_lane | KXEPLGAME-27JAN05EVEAVL-EVE — YES: Kalshi says 30%, we say 31%; placed order at 30¢ | yes | 0.3000 | 0.3097 | +0.0060 | 33 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN05EVEAVL-EVE |
+| 2027-01-02 02:18 | sharp\_lane | Brentford wins — YES: Kalshi says 15%, we say 17%; would buy at 15¢ | yes | 0.1500 | 0.1659 | +0.0137 | 66 | no | open | sharp lane longshot maker \(at\_bid\) | KXEPLGAME-27JAN05ARSBRE-BRE |
+| 2027-01-02 02:18 | sharp\_lane | Tie is the result — NO: Kalshi says 72%, we say 73%; placed order at 72¢ | no | 0.7200 | 0.7323 | +0.0088 | 13 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02NFOFUL-TIE |
+| 2027-01-02 02:18 | sharp\_lane | Aston Villa wins — NO: Kalshi says 68%, we say 70%; placed order at 68¢ | no | 0.6800 | 0.6955 | +0.0117 | 14 | yes | open | sharp lane main maker \(at\_bid\) | KXEPLGAME-27JAN02BOUAVL-AVL |
 | 2027-01-02 00:47 | sharp\_lane | Osasuna wins — NO: Kalshi says 80%, we say 81%; placed order at 80¢ | no | 0.8000 | 0.8124 | +0.0096 | 12 | yes | open | sharp lane main maker \(at\_bid\) | KXLALIGAGAME-27JAN02RSOOSA-OSA |
 | 2027-01-01 21:28 | sharp\_lane | Seattle wins — NO: Kalshi says 33%, we say 34%; would buy at 33¢ | no | 0.3300 | 0.3414 | +0.0075 | 30 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03SEACAR-SEA |
 | 2027-01-01 21:28 | sharp\_lane | Tampa Bay wins — NO: Kalshi says 64%, we say 65%; would buy at 64¢ | no | 0.6400 | 0.6509 | +0.0068 | 15 | no | open | sharp lane main maker \(at\_bid\) | KXNFLGAME-27JAN03LARTB-TB |
